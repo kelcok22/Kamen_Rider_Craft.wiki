@@ -113,11 +113,11 @@ This rider Transforms with the
 <img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/ea6033eb-854e-487c-86be-6c8a4a619d74" />
 </h3></summary>
     <ul>
-       <img width="265" height="480" alt="Ichigo Power Up 1 21 1" src="https://github.com/user-attachments/assets/cf5dd364-cd7b-4430-b962-3d78cf8bd655" />
+       <img width="256" height="480" alt="Ichigo Manga 1 21 1" src="https://github.com/user-attachments/assets/a80ccc14-2e19-4e03-ab8f-f155a98a9752" />
         <div></div>
             Accessed with the
-           <img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/5dad3aa1-c806-42e0-8547-74c6609a0f1c" />
-            <b>Power Up Typhoon Core.</b>
+           <img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/7efbb5af-3abf-46e2-86fc-96d53d75747c" />
+            <b>Kamen Rider Manga.</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -129,6 +129,8 @@ This rider Transforms with the
                         <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
+                    <li>
+                        <img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/bdf6003f-2ce5-4c85-b806-e0a43c1ecba8" /> Flatten </li>
                 </ul>
     </ul>
 </details>
