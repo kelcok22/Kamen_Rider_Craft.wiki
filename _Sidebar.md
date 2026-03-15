@@ -1,7 +1,9 @@
 This wiki describes how to obtain riders and items from **Kamen Rider Craft** as well where to find structures and certain mobs!
 
 <details>
-    <summary>Kamen Rider (1971)</summary>
+    <summary>Kamen Rider (1971)
+<img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8" />
+</summary>
     <ul>
         <details>
             <summary>Riders</summary>
@@ -32,7 +34,9 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
 </details>
 
 <details>
-    <summary>Kamen Rider V3 (1973)</summary>
+    <summary>Kamen Rider V3 (1973)
+<img width="16" height="16" alt="v3head" src="https://github.com/user-attachments/assets/c89d9f15-a1b6-453a-a82c-c9b0ddaf9673" />
+</summary>
     <ul>
         <details>
             <summary>Riders</summary>
