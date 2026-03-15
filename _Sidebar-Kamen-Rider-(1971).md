@@ -1,1 +1,0 @@
-Any items, mobs, or riders related to Kamen Rider (1971).
