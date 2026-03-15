@@ -55,3 +55,80 @@ This rider Transforms with the
     </ul>
 </details>
 
+<details>
+    <summary>
+        <h3>Sakurajima Edition
+<img width="16" height="16" alt="sakurajima_typhoon_core" src="https://github.com/user-attachments/assets/8f121c69-fbe5-42a5-b243-de32638fc963" />
+</h3></summary>
+    <ul>
+        <img width="256" height="480" alt="Ichigo Sakurajima 1 21 1" src="https://github.com/user-attachments/assets/a797c096-5928-45ba-ad8a-6d94ec2d92d0" />
+        <div></div>
+            Accessed with the
+            <img width="16" height="16" alt="sakurajima_typhoon_core" src="https://github.com/user-attachments/assets/ba3dbe53-9cfa-454d-8f6d-4d5322b5171c" />
+            <b>Typhoon Core (Sakurajima).</b>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
+                    <li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116" /> Jump Boost III </li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
+                </ul>
+    </ul>
+</details>
+
+<details>
+    <summary>
+        <h3>Base form (2016)
+<img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/0afd52a7-ff9f-4b8b-92b6-3ff1e27bbb68" />
+</h3></summary>
+    <ul>
+       <img width="265" height="480" alt="Ichigo Power Up 1 21 1" src="https://github.com/user-attachments/assets/cf5dd364-cd7b-4430-b962-3d78cf8bd655" />
+        <div></div>
+            Accessed with the
+           <img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/5dad3aa1-c806-42e0-8547-74c6609a0f1c" />
+            <b>Power Up Typhoon Core.</b>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
+                    <li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116" /> Jump Boost III </li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
+                </ul>
+    </ul>
+</details>
+
+<details>
+    <summary>
+        <h3>Base form (Manga)
+<img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/ea6033eb-854e-487c-86be-6c8a4a619d74" />
+</h3></summary>
+    <ul>
+       <img width="265" height="480" alt="Ichigo Power Up 1 21 1" src="https://github.com/user-attachments/assets/cf5dd364-cd7b-4430-b962-3d78cf8bd655" />
+        <div></div>
+            Accessed with the
+           <img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/5dad3aa1-c806-42e0-8547-74c6609a0f1c" />
+            <b>Power Up Typhoon Core.</b>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
+                    <li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116" /> Jump Boost III </li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
+                </ul>
+    </ul>
+</details>
