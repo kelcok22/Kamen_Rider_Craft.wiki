@@ -10,7 +10,7 @@ Accessed with the
 <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
 Typhoon Core.
 <div>
-** This forms effects include:**
+<b>This forms effects include:</b>
 <ul>
 <li> 
 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" />
