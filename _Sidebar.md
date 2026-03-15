@@ -2,5 +2,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
 
 <details>
 <summary>Kamen Rider (1971)</summary>
-[Kamen Rider Ichigo](https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo)
+<ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
+</ul>
 </details>
