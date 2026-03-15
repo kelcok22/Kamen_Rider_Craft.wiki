@@ -25,6 +25,9 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders">Shocker Riders
 <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44" />
 </a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Norider">Kamen Norider
+<img width="16" height="16" alt="nophoon_kamen_norider" src="https://github.com/user-attachments/assets/26b10c26-21d0-4b24-b782-cbb2ed3e2446" />
+</a></li>
             </ul>
         </details>
         <details>
