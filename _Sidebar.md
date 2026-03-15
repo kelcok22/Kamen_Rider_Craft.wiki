@@ -8,17 +8,14 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
             <ul>
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
             </ul>
-
             <summary>Mobs</summary>
             <ul>
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
             </ul>
-
             <summary>Items</summary>
             <ul>
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
             </ul>
-
             <summary>Structures</summary>
             <ul>
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
