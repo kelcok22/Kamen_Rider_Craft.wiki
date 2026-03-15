@@ -2,9 +2,9 @@
 
 ## Mod Installation:
     1. Install NeoForge for 1.21.1 (google a tutorial if you do not know how)
-    2. Place the Kamen Rider Craft in your `Mods` folder
-    3. Place the latest version of GeckoLib for 1.21.1 in your `Mods` folder
-    4. Place the latest version of Patchouli for 1.21.1 in your `Mods` folder.
+    2. Place the Kamen Rider Craft in your 'Mods' folder
+    3. Place the latest version of GeckoLib for 1.21.1 in your 'Mods' folder
+    4. Place the latest version of Patchouli for 1.21.1 in your 'Mods' folder.
 
 ## Known Incompatibilities:
     * Optifine
