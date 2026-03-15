@@ -1,16 +1,19 @@
 ### This page goes over the forms and effects for Kamen Rider Ichigo.
 This rider Transforms with the 
 <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
-Typhoon (Ichigo).
+<b>Typhoon (Ichigo)</b>.
 
-## Base form:
+<details>
+<summary><h3>Base Form
+<img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/6b0660c6-12d1-4f60-88fa-9559dd301471" />
+</h3></summary>
 <img width="276" height="518" alt="Ichigo 1 21 1" src="https://github.com/user-attachments/assets/b49f3f43-9682-48c5-90b4-336fa07710f7" />
 <div>
 Accessed with the 
 <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
-Typhoon Core.
+<b>Typhoon Core.</b>
 <div>
-<b> # This forms effects include:</b>
+<b><h2>This forms effects include:</h2></b>
 <ul>
 <li> 
 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" />
