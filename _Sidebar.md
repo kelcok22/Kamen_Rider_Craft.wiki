@@ -1,1 +1,1 @@
-Kamen Rider (1971)
+This wiki describes how to obtain riders and items from **Kamen Rider Craft** as well where to find structures and certain mobs!
