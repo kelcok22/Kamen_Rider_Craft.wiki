@@ -7,11 +7,9 @@
     4. Place the latest version of Patchouli for 1.21.1 in your `Mods` folder.
 
 ## Known Incompatibilities:
-    * 
-    * 
-    * 
-    * 
-
+    * Optifine
+    * Epic Fight
+    * Apotheosis
 
 ## FAQ:
     Q: How do I transform?
