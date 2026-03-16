@@ -95,7 +95,8 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <details>
             <summary>Items</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">Armor</a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">Armor</a>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items">Items</a>
             </ul>
         </details>
         <details>
