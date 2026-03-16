@@ -1,5 +1,23 @@
 This wiki describes how to obtain riders and items from **Kamen Rider Craft** as well where to find structures and certain mobs!
 <details>
+    <summary>Dimensions</summary>
+    <ul>
+        <details>
+             <summary>Dimensions</summary>
+             <ul>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Sands of Time
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">The Moon
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Helheim
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Northern Base
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">The City
+             </ul>
+        </details>
+        <details>
+             <summary>The City Structures</summary>
+        </details>
+    </ul>
+</details>
+<details>
     <summary>Showa Era Riders <img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8" /> </summary>
 <ul>
 <details>
