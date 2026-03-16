@@ -41,6 +41,23 @@
                 </ul>
     </ul>
 </details>
-Spawns in: <b>Overworld below light level 6.</b>
+Has a 10% chance to spawn a <b>Shocker Rider</b>
+<div></div>
+Spawns in:
+<li><b>Overworld</b></li>
+<li><b>Below Light Level 8</b></li>
+<li><b>All Biomes</b></li>
 <div></div>
 This Mob appears in: <b>Kamen Rider (1971, TV show)</b>
+
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         Between <b>December 22nd</b> and <b>December 28th</b>, Shocker Combatmen will be in their Christmas Variant, and drop a <img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/e3ac2ca5-3fa7-416f-bca5-c0dfde645992" /><b>Gift</b> on defeat. </li>
+<img width="277" height="476" alt="Shocker Combatman Christmas" src="https://github.com/user-attachments/assets/16331b19-9fb2-483b-bf7f-3f7f45011fba" />
+
+    </ul>
+</details>
