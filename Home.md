@@ -16,7 +16,8 @@
     A: Equip the armor for the corresponding series and equip the driver!
 
     Q: How do I change forms?
-    A: To change forms, right click using the corresponding form item!
+    A: To change forms, right-click using the corresponding form item for the corresponding driver (i.e. the Dragon Amadam for the Arcle)!
+       Some forms may have different conditions to transform which you can read about in the form information on that rider's page!
 
     Q: How do I go to the X Dimension?
     A: Check the side of the wiki for the dimension you wish to go to!
