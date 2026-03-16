@@ -28,6 +28,15 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Norider">Kamen Norider
 <img width="16" height="16" alt="nophoon_kamen_norider" src="https://github.com/user-attachments/assets/26b10c26-21d0-4b24-b782-cbb2ed3e2446" />
 </a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Ichigo">Dark Ichigo
+<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/9b04e811-0c46-44f5-8705-623e8151bc22" />
+</a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Nigo">Dark Nigo
+<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/0d779b24-fa4c-4882-aec0-2e30feffe0e1" />
+</a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
+</a></li>
             </ul>
         </details>
         <details>
