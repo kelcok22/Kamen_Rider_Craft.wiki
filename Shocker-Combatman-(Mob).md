@@ -35,13 +35,13 @@
                     <li>
                         <img width="16" height="16" alt="sakurajima_typhoon_core" src="https://github.com/user-attachments/assets/c3193a60-3b3c-4250-a771-3dca68715c31" /> <b>Typhoon Core (Sakurajima)</b> (6.3%) </li>
                     <li>
-                        <img width="16" height="16" alt="lets_go_rider_kick_music_disc" src="https://github.com/user-attachments/assets/1d70168c-c55e-4e1d-86a4-7e83f7ae07bf" /> <b>Let's Go!! Rider Kick Music Disc</b> (If defeated via Rider Kick from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo.)</li>
+                        <img width="16" height="16" alt="lets_go_rider_kick_music_disc" src="https://github.com/user-attachments/assets/1d70168c-c55e-4e1d-86a4-7e83f7ae07bf" /> <b>Let's Go!! Rider Kick Music Disc</b> (If defeated via Rider Kick from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a>.)</li>
                     <li>
                         <img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/e3ac2ca5-3fa7-416f-bca5-c0dfde645992" /> <b>Gift</b> (If defeated between December 22nd and December 28th.) </li>
                 </ul>
     </ul>
 </details>
-Has a 10% chance to spawn a <b>Shocker Rider</b>
+Has a 10% chance to spawn a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider</b>
 <div></div>
 Spawns in:
 <li><b>Overworld</b></li>
