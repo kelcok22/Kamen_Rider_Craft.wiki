@@ -37,6 +37,15 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
 <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
 </a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
+</a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
+</a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
+</a></li>
             </ul>
         </details>
         <details>
