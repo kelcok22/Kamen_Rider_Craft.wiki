@@ -12,7 +12,7 @@ This debatable rider Transforms with the
             <img width="16" height="16" alt="taki_vampire_core" src="https://github.com/user-attachments/assets/19665211-2814-4ef5-b5ee-b082ea291292" />
             <b>Taki Vampire Core.</b>
             <div></div>
-                <b><h2>This riders effects include:</h2></b>
+                <b><h2>This debatable riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
