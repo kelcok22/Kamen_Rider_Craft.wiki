@@ -148,12 +148,12 @@ Belt is not craftable.
 </details>
         <details>
     <summary>
-        <h3>Typhoon (Shocker Rider No.1)
+        <h3>Typhoon (Shocker Rider No.2)
 <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no1">Shocker Rider No.1.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no2">Shocker Rider No.2.</b>
             <div></div>
                 <b><h2>How to Craft:</h2></b>
                 <ul>
@@ -161,12 +161,129 @@ Belt is not craftable.
 </details>
         <details>
     <summary>
-        <h3>Typhoon (Shocker Rider No.1)
+        <h3>Typhoon (Shocker Rider No.3)
 <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no1">Shocker Rider No.1.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no3">Shocker Rider No.3.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.4)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no4">Shocker Rider No.4.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.5)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no5">Shocker Rider No.5.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.6)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no6">Shocker Rider No.6.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.7)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no7">Shocker Rider No.7.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.8)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no8">Shocker Rider No.8.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.9)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no9">Shocker Rider No.9.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.10)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no10">Shocker Rider No.10.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.11)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no11">Shocker Rider No.11.</b>
+            <div></div>
+                <b><h2>How to Craft:</h2></b>
+                <ul>
+Belt is not craftable.
+</details>
+        <details>
+    <summary>
+        <h3>Typhoon (Shocker Rider No.12)
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no12">Shocker Rider No.12.</b>
             <div></div>
                 <b><h2>How to Craft:</h2></b>
                 <ul>
