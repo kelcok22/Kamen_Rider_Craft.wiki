@@ -1,4 +1,4 @@
-**This page goes over how to get to the Norther Base dimension and the structure in the Northern Base dimension.**
+**This page goes over how to get to the Northern Base dimension and the structure in the Northern Base dimension.**
 <details>
     <summary><h3><b>Getting to/Exiting the Northern Base</b></h3></summary>
     <ul>
