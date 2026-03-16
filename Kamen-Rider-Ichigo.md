@@ -226,6 +226,6 @@ This form appears in: <b>S.I.C. Takumi Damashii Vol. 2 (2003, Toyline)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+This form appears in: <b>Ultraman vs. Kamen Rider (1993, TV special)</b>
     </ul>
 </details>
