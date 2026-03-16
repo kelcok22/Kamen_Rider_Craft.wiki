@@ -2,7 +2,7 @@
 <details>
     <summary><h3><b>Getting to/Leaving The Moon</b></h3></summary>
     <ul>
-        Right-click using the gate switch. Note: Add link to switch when added.
+        Right-click using the gate switch to get to The Moon. Note: Add link to switch when added.
     </ul>
 </details>
 <details>
