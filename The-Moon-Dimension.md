@@ -2,13 +2,13 @@
 <details>
     <summary><h3><b>Getting to/Leaving the Moon</b></h3></summary>
     <ul>
-        Right-click using the gate switch to get to The Moon. Note: Add link to switch when added.
+        Right-click using the gate switch to get to the Moon. Note: Add link to switch when added.
     </ul>
 </details>
 <details>
     <summary><h3><b>Effects of the Moon</b></h3></summary>
     <ul>
-        The Moon dimension will passively grant low gravity to any entity. Note: Add link to effect when added.
+        The Moon dimension will grant low gravity to every entity on the Moon. Note: Add link to effect when added.
     </ul>
 </details>
 <details>
