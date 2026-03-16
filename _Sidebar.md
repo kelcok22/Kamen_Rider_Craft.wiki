@@ -88,6 +88,8 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
             <ul>
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)">Shocker Combatman
 </a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider
+</a></li>
             </ul>
         </details>
         <details>
