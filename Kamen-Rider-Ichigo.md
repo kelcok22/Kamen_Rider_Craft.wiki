@@ -199,3 +199,33 @@ This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
 This form appears in: <b>S.I.C. Takumi Damashii Vol. 2 (2003, Toyline)</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Giant Form
+<img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/84f09eb5-fc81-4949-bc8c-c79c0fad5b04" />
+</h3></summary>
+    <ul>
+        <img width="276" height="518" alt="Ichigo 1 21 1" src="https://github.com/user-attachments/assets/b49f3f43-9682-48c5-90b4-336fa07710f7" />
+        <div></div>
+            Accessed with the
+            <img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/5a2388a6-d2aa-4cf7-9339-1d3eb34e460d" />
+            <b>Ultraman Typhoon Core.</b>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
+                    <li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116" /> Jump Boost III </li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
+<li>
+                        <img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f" /> Giant III </li>
+<li>
+                        <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/e6ab76f3-1600-434f-8caa-8b3f5e1db5ba" />Flying II </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
+                </ul>
+This form appears in: <b>Kamen Rider (1971, TV show)</b>
+    </ul>
+</details>
