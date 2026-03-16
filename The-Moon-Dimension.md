@@ -1,4 +1,4 @@
-**This page goes over how to get to the Moon dimension, the effects of The toon dimension, and the structures on The toon dimension.**
+**This page goes over how to get to the Moon dimension, the effects of the Moon dimension, and the structures on the Moon dimension.**
 <details>
     <summary><h3><b>Getting to/Leaving the Moon</b></h3></summary>
     <ul>
