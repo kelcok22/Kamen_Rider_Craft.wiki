@@ -37,14 +37,17 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
 <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
 </a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaia">Kamen Rider Gaia
+<img width="16" height="16" alt="gaia_belt" src="https://github.com/user-attachments/assets/a90cb4ed-e16d-4f36-94e1-9493b82d08f4" />
 </a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Taki-Rider">Taki Rider
+<img width="16" height="16" alt="taki_belt" src="https://github.com/user-attachments/assets/ac593b95-2337-43f5-99fe-d12a3913d727" />
 </a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Eins">Kamen Rider Eins
+<img width="16" height="16" alt="cyborg_super_energy_converter" src="https://github.com/user-attachments/assets/cb95a92b-3044-4817-902c-be662e115c2e" />
+</a></li>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman">Shocker Combatman
+<img width="16" height="16" alt="shocker_belt" src="https://github.com/user-attachments/assets/ac81e97a-a907-4dcf-bdcd-b6d5523d12ff" />
 </a></li>
             </ul>
         </details>
