@@ -15,6 +15,14 @@
     Q: How do I transform?
     A: Equip the armor for the corresponding series and equip the driver!
 
+    Q: How do I change forms?
+    A: To change forms, right click using the corresponding form item!
+
+    Q: How do I go to the X Dimension?
+    A: Check the side of the wiki for the dimension you wish to go to!
+
+    Q: How do I get the X item?
+    A: Check the side of the wiki and drop down the "Pages" section, then search for the item you wish to acquire!
 
     Q: Can you make this mod an add-on for Bedrock?
     A: No, add-ons function too differently from Java mods and would split the development focus.
