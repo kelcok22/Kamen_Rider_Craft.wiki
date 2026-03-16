@@ -5,11 +5,11 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <details>
              <summary>Dimensions</summary>
              <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Sands of Time
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Sands-of-Time-Dimension">Sands of Time
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Moon-Dimension">The Moon
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Helheim
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Northern Base
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">The City
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Helheim-Dimension">Helheim
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Northern-Base-Dimension">Northern Base
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City
              </ul>
         </details>
         <details>
