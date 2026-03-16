@@ -58,6 +58,4 @@ This Mob appears in: <b>Kamen Rider (1971, TV show)</b>
                     <li>
                          Between <b>December 22nd</b> and <b>December 28th</b>, Shocker Combatmen will be in their Christmas Variant, and drop a <img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/e3ac2ca5-3fa7-416f-bca5-c0dfde645992" /><b>Gift</b> on defeat. </li>
 <img width="277" height="476" alt="Shocker Combatman Christmas" src="https://github.com/user-attachments/assets/16331b19-9fb2-483b-bf7f-3f7f45011fba" />
-
-    </ul>
 </details>
