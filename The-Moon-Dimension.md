@@ -1,4 +1,4 @@
-**This page goes over how to get to The Moon dimension, the effects of The Moon dimension, and the structures of The Moon dimension.**
+**This page goes over how to get to The Moon dimension, the effects of The Moon dimension, and the structures on The Moon dimension.**
 <details>
     <summary><h3><b>Getting to The Moon</b></h3></summary>
     <ul>
@@ -12,7 +12,7 @@
     </ul>
 </details>
 <details>
-    <summary><h3><b>Structures of the Moon</b></h3></summary>
+    <summary><h3><b>Structures on the Moon</b></h3></summary>
     <ul>
         Link to Structure Entries
     </ul>
