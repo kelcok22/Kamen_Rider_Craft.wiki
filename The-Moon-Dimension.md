@@ -1,6 +1,6 @@
 **This page goes over how to get to The Moon dimension, the effects of The Moon dimension, and the structures on The Moon dimension.**
 <details>
-    <summary><h3><b>Getting to The Moon</b></h3></summary>
+    <summary><h3><b>Getting to/Leaving The Moon</b></h3></summary>
     <ul>
         Right-click using the gate switch. Note: Add link to switch when added.
     </ul>
