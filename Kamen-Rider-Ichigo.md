@@ -26,6 +26,7 @@ This rider Transforms with the
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
+This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
 </details>
 
@@ -52,6 +53,7 @@ This rider Transforms with the
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
+This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
 </details>
 
@@ -78,6 +80,7 @@ This rider Transforms with the
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
+This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
 </details>
 
@@ -104,6 +107,7 @@ This rider Transforms with the
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
+This form appears in: <b>Kamen Rider 1 (2016, Movie)</b>
     </ul>
 </details>
 
@@ -132,6 +136,7 @@ This rider Transforms with the
                     <li>
                         <img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/bdf6003f-2ce5-4c85-b806-e0a43c1ecba8" /> Flatten </li>
                 </ul>
+This form appears in: <b>Kamen Rider (1971, Manga)</b>
     </ul>
 </details>
 
@@ -164,6 +169,7 @@ This rider Transforms with the
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
+This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
     </ul>
 </details>
 
@@ -190,5 +196,6 @@ This rider Transforms with the
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
+This form appears in: <b>S.I.C. Takumi Damashii Vol. 2 (2003, Toyline)</b>
     </ul>
 </details>
