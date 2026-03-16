@@ -18,6 +18,20 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
     </ul>
 </details>
 <details>
+    <summary>Effects</summary>
+    <ul>
+        <details>
+             <summary>Positive Effects</summary>
+        </details>
+        <details>
+             <summary>Neutral Effects</summary>
+        </details>
+        <details>
+             <summary>Negative Effects</summary>
+        </details>
+    </ul>
+</details>
+<details>
     <summary>Showa Era Riders <img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8" /> </summary>
 <ul>
 <details>
