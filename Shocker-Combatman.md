@@ -17,5 +17,6 @@ This henchman Transforms with the
                     <li>
                         <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
                 </ul>
+This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
 </details>
