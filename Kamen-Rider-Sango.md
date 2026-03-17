@@ -12,8 +12,8 @@ This rider Transforms with the
        <img width="256" height="480" alt="Sango 1 21 1" src="https://github.com/user-attachments/assets/24e6071e-9820-48bd-9be3-80dcd5e28e00" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
-            <b>Typhoon Core (Sango).</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
+            <b>Typhoon Core (Sango).</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -39,8 +39,8 @@ This form appears in: <b>Super Hero Taisen GP: Kamen Rider 3 (2015, Movie)</b>
         <img width="256" height="480" alt="Sango Manga 1 21 1" src="https://github.com/user-attachments/assets/9ffc867c-3fad-4c53-b7e3-254511685ba5" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="rider3_vs_the_demon_of_general_black" src="https://github.com/user-attachments/assets/6a291a15-b93b-42f9-afed-87cdbb19496c" />
-            <b>Rider 3 vs. The Demon of General Black Manga.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="rider3_vs_the_demon_of_general_black" src="https://github.com/user-attachments/assets/6a291a15-b93b-42f9-afed-87cdbb19496c" />
+            <b>Rider 3 vs. The Demon of General Black Manga.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
