@@ -215,3 +215,16 @@ Traded by:
     </ul>
 </details>
 </details>
+<details>
+    <summary>
+        <h3>Shocker Emblem
+<img width="16" height="16" alt="shocker_emblem" src="https://github.com/user-attachments/assets/f73c890c-773a-46b4-8d51-5157ca71c140" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor#shocker-belt">Shocker Belt.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider
+    </ul>
+</details>
