@@ -12,8 +12,8 @@ This rider Transforms with the
        <img width="256" height="480" alt="Nigo 1 21 1" src="https://github.com/user-attachments/assets/ae6598db-917d-4450-bec8-9a392d5b8a33" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
-            <b>Typhoon Core (Nigo).</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
+            <b>Typhoon Core (Nigo).</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -39,8 +39,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
         <img width="256" height="480" alt="Nigo Original 1 21 1" src="https://github.com/user-attachments/assets/f727796b-4f79-4937-91eb-69f98063f6c5" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/416354ae-74b2-4eb7-8991-5cb723d835af" />
-            <b>Typhoon Core (Original).</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/416354ae-74b2-4eb7-8991-5cb723d835af" />
+            <b>Typhoon Core (Original).</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
