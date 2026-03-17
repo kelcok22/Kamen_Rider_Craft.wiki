@@ -7,7 +7,7 @@
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.1)</b>.
       <ul>
          <details>
@@ -18,8 +18,8 @@
         <img width="237" height="444" alt="Shocker Rider 1" src="https://github.com/user-attachments/assets/2bd2749a-536a-4cde-a637-962f3e3338ac" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -33,7 +33,7 @@
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
 This form appears in: <b>Kamen Rider (1971, TV show)</b>
-</ul>
+</details>
 <details>
     <summary>
         <h3> Greatest Kaijin
@@ -42,8 +42,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
         <img width="237" height="444" alt="Shocker Rider 1 Greatest Kaijin" src="https://github.com/user-attachments/assets/fe88887f-75d3-4442-8d15-a235d54088cf" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="saikyo_kaijin_typhoon_core" src="https://github.com/user-attachments/assets/71600b21-5909-426c-8e1e-459727650471" />
-            <b>Greatest Kaijin Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="saikyo_kaijin_typhoon_core" src="https://github.com/user-attachments/assets/71600b21-5909-426c-8e1e-459727650471" />
+            <b>Greatest Kaijin Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -68,14 +68,14 @@ This form appears in: <b>Kamen Rider (1998, Video Game)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.2)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 2" src="https://github.com/user-attachments/assets/ac1ecc0f-e674-44ce-852f-db69c43c13f5" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -100,14 +100,14 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.3)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 3" src="https://github.com/user-attachments/assets/c6d93156-3609-4ecc-8b39-2405402464ee" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -132,14 +132,14 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.4)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 4" src="https://github.com/user-attachments/assets/cf7c4a5b-047b-4fce-97db-a14058fd0073" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -164,14 +164,14 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.5)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 5" src="https://github.com/user-attachments/assets/4079641e-fd6d-4e9d-b7a3-5d77bd6a307d" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -196,14 +196,14 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.6)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 6" src="https://github.com/user-attachments/assets/4abb0330-50f9-46ed-81cf-54249bca3915" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -228,14 +228,14 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.7)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 7" src="https://github.com/user-attachments/assets/38aa0464-42da-4566-bd29-5327be494aca" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -260,14 +260,14 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.8)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 8" src="https://github.com/user-attachments/assets/8ad76c89-3144-470a-b0c9-ff4076c47b1a" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -292,14 +292,14 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.9)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 9" src="https://github.com/user-attachments/assets/693eb125-ff1a-47c8-9397-5594a22545c8" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -324,14 +324,14 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.10)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 10" src="https://github.com/user-attachments/assets/5ef38082-a065-4d93-8940-4d47a5acb952" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -356,14 +356,14 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.11)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 11" src="https://github.com/user-attachments/assets/4f3f3c40-83fd-4694-b002-1027a608add5" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -388,14 +388,14 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
 </h3></summary>
     <ul>
         This Debatable Rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.12)</b>.
       <ul>
         <img width="237" height="444" alt="Shocker Rider 12" src="https://github.com/user-attachments/assets/37b5c5f0-73cf-42d4-88a9-340cf960de5f" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/1ce68497-7b84-4eb3-8806-b333172ec1ae" />
-            <b>Shocker Rider Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
+            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
