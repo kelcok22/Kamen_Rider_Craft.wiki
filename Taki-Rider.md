@@ -8,9 +8,6 @@ This debatable rider Transforms with the
 <ul>
       <img width="256" height="440" alt="taki rider" src="https://github.com/user-attachments/assets/c2b12517-9eb7-47e6-926c-ac069c37ca8b" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="taki_vampire_core" src="https://github.com/user-attachments/assets/19665211-2814-4ef5-b5ee-b082ea291292" />
-            <b>Taki Vampire Core.</b></a>
             <div></div>
                 <b><h2>This debatable riders effects include:</h2></b>
                 <ul>
