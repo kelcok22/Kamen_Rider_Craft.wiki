@@ -73,11 +73,8 @@ This form appears in: <b>Kamen Rider (1998, Video Game)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 2" src="https://github.com/user-attachments/assets/ac1ecc0f-e674-44ce-852f-db69c43c13f5" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -105,11 +102,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 3" src="https://github.com/user-attachments/assets/c6d93156-3609-4ecc-8b39-2405402464ee" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -137,11 +131,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 4" src="https://github.com/user-attachments/assets/cf7c4a5b-047b-4fce-97db-a14058fd0073" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -169,11 +160,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 5" src="https://github.com/user-attachments/assets/4079641e-fd6d-4e9d-b7a3-5d77bd6a307d" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -201,11 +189,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 6" src="https://github.com/user-attachments/assets/4abb0330-50f9-46ed-81cf-54249bca3915" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -233,11 +218,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 7" src="https://github.com/user-attachments/assets/38aa0464-42da-4566-bd29-5327be494aca" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -265,11 +247,8 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 8" src="https://github.com/user-attachments/assets/8ad76c89-3144-470a-b0c9-ff4076c47b1a" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -297,11 +276,8 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 9" src="https://github.com/user-attachments/assets/693eb125-ff1a-47c8-9397-5594a22545c8" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -329,11 +305,8 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 10" src="https://github.com/user-attachments/assets/5ef38082-a065-4d93-8940-4d47a5acb952" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -361,11 +334,8 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 11" src="https://github.com/user-attachments/assets/4f3f3c40-83fd-4694-b002-1027a608add5" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
@@ -393,11 +363,8 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
       <ul>
         <img width="237" height="444" alt="Shocker Rider 12" src="https://github.com/user-attachments/assets/37b5c5f0-73cf-42d4-88a9-340cf960de5f" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
-            <b>Shocker Rider Typhoon Core.</b></a>
             <div></div>
-                <b><h2>This forms effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
