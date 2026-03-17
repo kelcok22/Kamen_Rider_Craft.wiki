@@ -8,9 +8,6 @@ This rider Transforms with the
 <ul>
       <img width="237" height="444" alt="Dark ichigo" src="https://github.com/user-attachments/assets/7eb29cb8-f209-4b95-b6ff-5d210a20dbac" />
         <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
-            <b>Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This riders effects include:</h2></b>
                 <ul>
