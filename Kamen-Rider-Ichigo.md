@@ -12,8 +12,8 @@ This rider Transforms with the
         <img width="276" height="518" alt="Ichigo 1 21 1" src="https://github.com/user-attachments/assets/b49f3f43-9682-48c5-90b4-336fa07710f7" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
-            <b>Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
+            <b>Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -39,8 +39,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
         <img width="256" height="480" alt="Ichigo Original 1 21 1" src="https://github.com/user-attachments/assets/d67e7820-2ea6-4e61-9cc6-38437187c142" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/416354ae-74b2-4eb7-8991-5cb723d835af" />
-            <b>Typhoon Core (Original).</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/416354ae-74b2-4eb7-8991-5cb723d835af" />
+            <b>Typhoon Core (Original).</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -66,8 +66,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
         <img width="256" height="480" alt="Ichigo Sakurajima 1 21 1" src="https://github.com/user-attachments/assets/a797c096-5928-45ba-ad8a-6d94ec2d92d0" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="sakurajima_typhoon_core" src="https://github.com/user-attachments/assets/ba3dbe53-9cfa-454d-8f6d-4d5322b5171c" />
-            <b>Typhoon Core (Sakurajima).</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="sakurajima_typhoon_core" src="https://github.com/user-attachments/assets/ba3dbe53-9cfa-454d-8f6d-4d5322b5171c" />
+            <b>Typhoon Core (Sakurajima).</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -93,8 +93,8 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
        <img width="265" height="480" alt="Ichigo Power Up 1 21 1" src="https://github.com/user-attachments/assets/cf5dd364-cd7b-4430-b962-3d78cf8bd655" />
         <div></div>
             Accessed with the
-           <img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/5dad3aa1-c806-42e0-8547-74c6609a0f1c" />
-            <b>Power Up Typhoon Core.</b>
+                 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/5dad3aa1-c806-42e0-8547-74c6609a0f1c" />
+            <b>Power Up Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -120,8 +120,8 @@ This form appears in: <b>Kamen Rider 1 (2016, Movie)</b>
        <img width="256" height="480" alt="Ichigo Manga 1 21 1" src="https://github.com/user-attachments/assets/a80ccc14-2e19-4e03-ab8f-f155a98a9752" />
         <div></div>
             Accessed with the
-           <img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/7efbb5af-3abf-46e2-86fc-96d53d75747c" />
-            <b>Kamen Rider Manga.</b>
+           <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/7efbb5af-3abf-46e2-86fc-96d53d75747c" />
+            <b>Kamen Rider Manga.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
@@ -208,8 +208,8 @@ This form appears in: <b>S.I.C. Takumi Damashii Vol. 2 (2003, Toyline)</b>
         <img width="276" height="518" alt="Ichigo 1 21 1" src="https://github.com/user-attachments/assets/b49f3f43-9682-48c5-90b4-336fa07710f7" />
         <div></div>
             Accessed with the
-            <img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/5a2388a6-d2aa-4cf7-9339-1d3eb34e460d" />
-            <b>Ultraman Typhoon Core.</b>
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/5a2388a6-d2aa-4cf7-9339-1d3eb34e460d" />
+            <b>Ultraman Typhoon Core.</b></a>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
