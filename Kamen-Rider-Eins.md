@@ -1,6 +1,6 @@
 ### This page goes over the effects for <b>Kamen Rider Eins.</b>
 This rider Transforms with the 
-<img width="16" height="16" alt="cyborg_super_energy_converter" src="https://github.com/user-attachments/assets/bc9c3820-8168-4a51-8f7e-9e9897c8645e" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="cyborg_super_energy_converter" src="https://github.com/user-attachments/assets/bc9c3820-8168-4a51-8f7e-9e9897c8645e" />
 <b>Wirbelwind.</b>
 
 
@@ -8,9 +8,6 @@ This rider Transforms with the
 <ul>
       <img width="238" height="461" alt="eins" src="https://github.com/user-attachments/assets/02786fbb-f9f5-4050-a2d2-031d873c8018" />
         <div></div>
-            Accessed with the
-            <img width="16" height="16" alt="cyborg_super_energy_converter_core" src="https://github.com/user-attachments/assets/dbdd88e5-389e-4c7c-a881-5664fdd0a5c6" />
-            <b>Wirbelwind Core.</b>
             <div></div>
                 <b><h2>This riders effects include:</h2></b>
                 <ul>
