@@ -28,15 +28,12 @@
     Q: Can you make this mod an add-on for Bedrock?
     A: No, add-ons function too differently from Java mods and would split the development focus.
 
-
     Q: Where are henshin animations?
     A: They are slowly being added when possible.
-
 
     Q: Where are henshin sounds?
     A: In the future, generic transformation sounds may be added, but sounds from the shows/toy will not be added as they 
        would take a lot of effort to implement and drastically increase the file size.
-
 
     Q: When are mod updates released?
     A: We try to release towards the start of every month, but bigger updates may require two months before release.
