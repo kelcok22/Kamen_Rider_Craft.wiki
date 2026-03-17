@@ -9,7 +9,7 @@ This rider Transforms with the
        <img width="256" height="480" alt="Yongo 1 21 1" src="https://github.com/user-attachments/assets/22d6d72f-6638-4c8c-8a0e-ada75dbc30ef" />
         <div></div>
             <div></div>
-                <b><h2>This riders effects include:</h2></b>
+                <b><h2>This Riders effects include:</h2></b>
                 <ul>
                     <li>
                         <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
