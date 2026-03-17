@@ -5,11 +5,21 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <details>
              <summary>Dimensions</summary>
              <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Sands-of-Time-Dimension">Sands of Time
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Moon-Dimension">The Moon
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Helheim-Dimension">Helheim
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Northern-Base-Dimension">Northern Base
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Sands-of-Time-Dimension">Sands of Time</a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Moon-Dimension">The Moon</a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Helheim-Dimension">Helheim</a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Northern-Base-Dimension">Northern Base</a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City</a>
+                </li>
              </ul>
         </details>
         <details>
@@ -32,106 +42,167 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
     </ul>
 </details>
 <details>
-    <summary>Showa Era Riders <img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8" /> </summary>
+    <summary>
+        Showa Era Riders 
+        <img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8">
+    </summary>
 <ul>
 <details>
-    <summary>Kamen Rider (1971)
-<img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8" />
+    <summary>
+        Kamen Rider (1971) 
+        <img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8">
 </summary>
     <ul>
         <details>
             <summary>Riders</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nigo">Kamen Rider Nigo
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Sango">Kamen Rider Sango
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Yongo">Kamen Rider Yongo
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders">Shocker Riders
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Norider">Kamen Norider
-<img width="16" height="16" alt="nophoon_kamen_norider" src="https://github.com/user-attachments/assets/26b10c26-21d0-4b24-b782-cbb2ed3e2446" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Ichigo">Dark Ichigo
-<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/9b04e811-0c46-44f5-8705-623e8151bc22" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Nigo">Dark Nigo
-<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/0d779b24-fa4c-4882-aec0-2e30feffe0e1" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">Fake Ichigo
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaia">Kamen Rider Gaia
-<img width="16" height="16" alt="gaia_belt" src="https://github.com/user-attachments/assets/a90cb4ed-e16d-4f36-94e1-9493b82d08f4" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Taki-Rider">Taki Rider
-<img width="16" height="16" alt="taki_belt" src="https://github.com/user-attachments/assets/ac593b95-2337-43f5-99fe-d12a3913d727" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Eins">Kamen Rider Eins
-<img width="16" height="16" alt="cyborg_super_energy_converter" src="https://github.com/user-attachments/assets/cb95a92b-3044-4817-902c-be662e115c2e" />
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman">Shocker Combatman
-<img width="16" height="16" alt="shocker_belt" src="https://github.com/user-attachments/assets/ac81e97a-a907-4dcf-bdcd-b6d5523d12ff" />
-</a></li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">
+                        Kamen Rider Ichigo 
+                        <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nigo">
+                        Kamen Rider Nigo 
+                        <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Sango">
+                        Kamen Rider Sango 
+                        <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Yongo">
+                        Kamen Rider Yongo 
+                        <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders">
+                        Shocker Riders 
+                        <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Norider">
+                        Kamen Norider 
+                        <img width="16" height="16" alt="nophoon_kamen_norider" src="https://github.com/user-attachments/assets/26b10c26-21d0-4b24-b782-cbb2ed3e2446">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Ichigo">
+                        Dark Ichigo 
+                        <img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/9b04e811-0c46-44f5-8705-623e8151bc22">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Nigo">
+                        Dark Nigo 
+                        <img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/0d779b24-fa4c-4882-aec0-2e30feffe0e1">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Ichigo">
+                        Fake Ichigo 
+                        <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2011eccb-0f1e-45ca-9db8-3d3e61148a8a">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaia">
+                        Kamen Rider Gaia 
+                        <img width="16" height="16" alt="gaia_belt" src="https://github.com/user-attachments/assets/a90cb4ed-e16d-4f36-94e1-9493b82d08f4">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Taki-Rider">
+                        Taki Rider 
+                        <img width="16" height="16" alt="taki_belt" src="https://github.com/user-attachments/assets/ac593b95-2337-43f5-99fe-d12a3913d727">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Eins">
+                        Kamen Rider Eins 
+                        <img width="16" height="16" alt="cyborg_super_energy_converter" src="https://github.com/user-attachments/assets/cb95a92b-3044-4817-902c-be662e115c2e">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman">
+                        Shocker Combatman 
+                        <img width="16" height="16" alt="shocker_belt" src="https://github.com/user-attachments/assets/ac81e97a-a907-4dcf-bdcd-b6d5523d12ff">
+                    </a>
+                </li>
             </ul>
         </details>
         <details>
             <summary>Mobs</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)">Shocker Combatman
-</a></li>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider
-</a></li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)">
+                     Shocker Combatman 
+                     <img width="16" height="16" alt="shocker_belt" src="https://github.com/user-attachments/assets/ac81e97a-a907-4dcf-bdcd-b6d5523d12ff">
+                     </a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">
+                    Shocker Rider 
+                    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44">
+                    </a>
+                </li>
             </ul>
         </details>
         <details>
             <summary>Items</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Logo">Kamen Rider Logo</a>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">Armor</a>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items">Items</a>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Blocks">Blocks</a>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Logo">Kamen Rider Logo</a>
+                </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">Armor</a>
+                </li>    
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items">Items</a>
+                </li>    
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Blocks">Blocks</a>
+                </li>
             </ul>
         </details>
         <details>
             <summary>Structures</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Shocker-Base">
+                    The Shocker Base 
+                    <img width="16" height="16" alt="shocker_belt" src="https://github.com/user-attachments/assets/ac81e97a-a907-4dcf-bdcd-b6d5523d12ff">
+                    </a>
+                </li>
             </ul>
         </details>
-        </li>
     </ul>
 </details>
 
 <details>
-    <summary>Kamen Rider V3 (1973)
-<img width="16" height="16" alt="v3head" src="https://github.com/user-attachments/assets/c89d9f15-a1b6-453a-a82c-c9b0ddaf9673" />
-</summary>
+    <summary>
+        Kamen Rider V3 (1973)
+        <img width="16" height="16" alt="v3head" src="https://github.com/user-attachments/assets/c89d9f15-a1b6-453a-a82c-c9b0ddaf9673">
+    </summary>
     <ul>
         <details>
             <summary>Riders</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
             </ul>
         </details>
         <details>
             <summary>Mobs</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
             </ul>
         </details>
         <details>
             <summary>Items</summary>
             <ul>
-                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo</a></li>
             </ul>
         </details>
     </ul>
