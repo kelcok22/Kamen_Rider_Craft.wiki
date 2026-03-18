@@ -24,16 +24,20 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost III
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost III
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
         </ul>
         <br>
@@ -60,16 +64,20 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost III
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost III
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
         </ul>
         <br>
@@ -96,16 +104,20 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost III
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost III
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
         </ul>
         <br>
@@ -132,16 +144,20 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost III
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost III
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
         </ul>
         <br>
@@ -167,19 +183,24 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost III
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost III
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
             <li>
-                <img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/bdf6003f-2ce5-4c85-b806-e0a43c1ecba8"> Flatten
+                <img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/bdf6003f-2ce5-4c85-b806-e0a43c1ecba8"> 
+                Flatten
             </li>
         </ul>
         <br>
@@ -205,25 +226,32 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed IV
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed IV
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost V
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost V
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength IV
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength IV
             </li>
             <li>
-                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/58fb38e9-2acf-44e0-9d23-bad96ea4fc62"> Resistance IV
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/58fb38e9-2acf-44e0-9d23-bad96ea4fc62"> 
+                Resistance IV
             </li>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/3ef32f89-deb1-4348-aa92-29cccf9ad447"> Punch V
+                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/3ef32f89-deb1-4348-aa92-29cccf9ad447"> 
+                Punch V
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/5cd6eb25-7c3d-4e9c-b125-4059c3691525"> Flying II
+                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/5cd6eb25-7c3d-4e9c-b125-4059c3691525"> 
+                Flying II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
         </ul>
         <br>
@@ -249,16 +277,20 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost III
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost III
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
         </ul>
         <br>
@@ -284,22 +316,28 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> Jump Boost III
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost III
             </li>
             <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f"> Giant III
+                <img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f"> 
+                Giant III
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/e6ab76f3-1600-434f-8caa-8b3f5e1db5ba">Flying II
+                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/e6ab76f3-1600-434f-8caa-8b3f5e1db5ba">
+                Flying II
             </li>
             <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
             </li>
         </ul>
         <br>
