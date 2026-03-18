@@ -31,5 +31,5 @@ This rider Transforms with the
             </li>
         </ul>
     <br>
-    This form appears in: <b>Pachinko Kamen Rider: Full Throttle (2015, Pachinko Game)</b>
+    This rider appears in: <b>Pachinko Kamen Rider: Full Throttle (2015, Pachinko Game)</b>
 </ul>
