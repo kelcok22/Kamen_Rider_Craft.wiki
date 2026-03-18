@@ -9,7 +9,6 @@ This rider transforms with the
 <ul>
     <img width="256" height="479" alt="Dark V3" src="https://github.com/user-attachments/assets/0961665d-c766-4fbe-8a99-c3a410734380">
     <br>
-        </a>
         <br>
         <br>
         <b><h2>This rider's effects include:</h2></b>
