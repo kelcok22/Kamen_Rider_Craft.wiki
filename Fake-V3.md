@@ -1,7 +1,7 @@
 ### This page goes over the effects for <b>Fake V3.</b>
-This debatable rider Transforms with the
+This debatable rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">
-    <img width="16" height="16" alt="fake_double_typhoon" src="https://github.com/user-attachments/assets/ab2ad3a5-b0b0-410a-942d-535c8315b8a5" />
+    <img width="16" height="16" alt="fake_double_typhoon" src="https://github.com/user-attachments/assets/ab2ad3a5-b0b0-410a-942d-535c8315b8a5">
     <b>Fake Double Typhoon</b>.
 </a>
 
