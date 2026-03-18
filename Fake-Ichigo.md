@@ -1,14 +1,15 @@
 ### This page goes over the effects for <b>Fake Ichigo.</b>
-This debatable rider Transforms with the
+This debatable rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
     <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2d17755b-bb49-42b6-a77d-f72e4736666f">
     <b>Typhoon (Fake Ichigo)</b>.
 </a>
+
 <ul>
     <img width="237" height="444" alt="Fake ichigo" src="https://github.com/user-attachments/assets/4830a640-66ad-424a-b19d-6b6c896e4beb">
     <br>
     <br>
-    <b><h2>This debatable riders effects include:</h2></b>
+    <b><h2>This debatable rider's effects include:</h2></b>
     <ul>
         <li>
             <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II 
