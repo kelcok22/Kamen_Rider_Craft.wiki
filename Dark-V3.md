@@ -1,12 +1,13 @@
 ### This page goes over the effects for <b>Dark V3.</b>
-This rider Transforms with the
+This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">
-    <img width="16" height="16" alt="dark_double_typhoon" src="https://github.com/user-attachments/assets/268b4cdd-c524-4665-b810-8e8e3411b1b8" />
-    <b>Double Typhoon (Dark V3)</b>.</a>
+    <img width="16" height="16" alt="dark_double_typhoon" src="https://github.com/user-attachments/assets/268b4cdd-c524-4665-b810-8e8e3411b1b8">
+    <b>Double Typhoon (Dark V3)</b>.
+</a>
 
 
 <ul>
-    <img width="256" height="479" alt="Dark V3" src="https://github.com/user-attachments/assets/0961665d-c766-4fbe-8a99-c3a410734380" />
+    <img width="256" height="479" alt="Dark V3" src="https://github.com/user-attachments/assets/0961665d-c766-4fbe-8a99-c3a410734380">
     <br>
         </a>
         <br>
