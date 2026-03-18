@@ -204,6 +204,24 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 <img width="16" height="16" alt="riderman_belt" src="https://github.com/user-attachments/assets/6936673d-3a35-4c8a-aa60-44850874dcea" />
                             </a>
                         </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-V3">
+                                Dark V3
+                                <img width="16" height="16" alt="dark_double_typhoon" src="https://github.com/user-attachments/assets/9c02df16-d1f5-4cce-b5ed-d3b33f6fcd1b" />
+                            </a>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Riderman">
+                                Dark Riderman
+                                <img width="16" height="16" alt="dark_riderman_belt" src="https://github.com/user-attachments/assets/0d982e65-0e2a-418f-85e2-66824f30625d" />
+                            </a>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-V3">
+                                Fake V3
+                                <img width="16" height="16" alt="fake_double_typhoon" src="https://github.com/user-attachments/assets/f6493779-c780-4bc1-926b-0abd2e85a35d" />
+                            </a>
+                        </li>
+                        </li>
+                        </li>
                     </ul>
                 </details>
                 <details>
