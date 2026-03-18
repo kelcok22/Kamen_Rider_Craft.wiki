@@ -39,6 +39,7 @@ This rider transforms with the
                 Rider Kick
             </li>
         </ul>
+        <br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
 </details>
