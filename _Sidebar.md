@@ -193,6 +193,10 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <details>
             <summary>Riders</summary>
             <ul>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3">
+                    Kamen Rider V3
+                    <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/5cd26af0-2ba8-4589-b34c-1af86066404b"/>
+                </a>
             </ul>
         </details>
         <details>
