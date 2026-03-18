@@ -11,7 +11,7 @@ This rider Transforms with the
         </a>
         <br>
         <br>
-        <b><h2>This forms effects include:</h2></b>
+        <b><h2>This rider's effects include:</h2></b>
         <ul>
             <li>
                 <img width="18" height="18" alt="regeneration" src="https://github.com/user-attachments/assets/20fc200c-9533-4627-a432-c51bebff9fb0" />
