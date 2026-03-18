@@ -94,9 +94,8 @@ This rider transforms with the
         <br>
         <br>
         Accessed with the
-            <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/1a376126-7f20-482d-a4f2-ae1bd3227b95">
-            <b>S.I.C. Hero Saga.</b>
-        </a>
+        <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/1a376126-7f20-482d-a4f2-ae1bd3227b95">
+        <b>S.I.C. Hero Saga.</b>
         <br>
         <br>
         <b><h2>This form's effects include:</h2></b>
