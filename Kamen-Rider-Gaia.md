@@ -4,6 +4,7 @@ This rider transforms with the
     <img width="16" height="16" alt="gaia_belt" src="https://github.com/user-attachments/assets/f6fab7c2-718f-4ad4-aa8c-39c3e2f8cd14">
     <b>Gaia Typhoon</b>.
 </a>
+
 <ul>
     <img width="237" height="444" alt="Gaia" src="https://github.com/user-attachments/assets/cd401ebe-18fa-45b9-8f48-92149bc830f6">
     <br>
