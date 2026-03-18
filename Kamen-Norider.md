@@ -1,13 +1,14 @@
 ### This page goes over the effects for <b>Kamen Norider.</b>
-This rider Transforms with the
+This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
     <img width="16" height="16" alt="nophoon_kamen_norider" src="https://github.com/user-attachments/assets/77fc0ec8-5eb4-4620-96e9-ec2293169484">
     <b>Nophoon</b>.
 </a>
+
 <ul>
     <img width="237" height="444" alt="Norider" src="https://github.com/user-attachments/assets/5fb3a40a-8099-4f01-b0c3-103e7eb7cf34">
     <br>
-    <b><h2>This riders effects include:</h2></b>
+    <b><h2>This rider's effects include:</h2></b>
     <ul>
         <li>
             <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II 
