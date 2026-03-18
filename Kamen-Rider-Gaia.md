@@ -1,5 +1,5 @@
 ### This page goes over the effects for <b>Kamen Rider Gaia.</b>
-This rider Transforms with the
+This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
     <img width="16" height="16" alt="gaia_belt" src="https://github.com/user-attachments/assets/f6fab7c2-718f-4ad4-aa8c-39c3e2f8cd14">
     <b>Gaia Typhoon</b>.
