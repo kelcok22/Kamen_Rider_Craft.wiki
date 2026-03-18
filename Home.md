@@ -8,8 +8,11 @@
 
 ## Known Incompatibilities:
     * Optifine
+        * Rider suits will appear as diamond armor. Recommended to use Sodium instead.
     * Epic Fight
+        * Rider suits will appear as diamond armor. Recommended to use Better Combat instead.
     * Apotheosis
+        * Mobs that spawn with Rider armor may have their armor/weapons overridden with affixed items.
 
 ## FAQ:
     Q: How do I transform?
