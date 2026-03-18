@@ -1,58 +1,85 @@
 ### This page goes over the forms and effects for <b>Kamen Rider Nigo.</b>
-This rider Transforms with the 
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
+This rider transforms with the
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
 <b>Typhoon (Nigo)</b>.
 
 <details>
     <summary>
         <h3>Base Form
-<img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/6b0660c6-12d1-4f60-88fa-9559dd301471" />
-</h3></summary>
+            <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/6b0660c6-12d1-4f60-88fa-9559dd301471">
+        </h3>
+    </summary>
     <ul>
-       <img width="256" height="480" alt="Nigo 1 21 1" src="https://github.com/user-attachments/assets/ae6598db-917d-4450-bec8-9a392d5b8a33" />
-        <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc" />
-            <b>Typhoon Core (Nigo).</b></a>
-            <div></div>
-                <b><h2>This forms effects include:</h2></b>
-                <ul>
-                    <li>
-                        <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
-                    <li>
-                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116" /> Jump Boost III </li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
-                </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+        <img width="256" height="480" alt="Nigo 1 21 1" src="https://github.com/user-attachments/assets/ae6598db-917d-4450-bec8-9a392d5b8a33">
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items">
+            <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/97402766-f4e6-4a79-95b8-594064c218cc">
+            <b>Typhoon Core (Nigo).</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf">
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116">
+                Jump Boost III
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
+                Strength II
+            </li>
+            <li>
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e">
+                Rider Kick
+            </li>
+        </ul>
+        This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
 </details>
 
 <details>
     <summary>
         <h3>Original Edition
-<img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/fb8e050b-bdfc-41ba-b5f5-23aac3d4df2d" />
-</h3></summary>
+            <img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/fb8e050b-bdfc-41ba-b5f5-23aac3d4df2d">
+        </h3>
+    </summary>
     <ul>
-        <img width="256" height="480" alt="Nigo Original 1 21 1" src="https://github.com/user-attachments/assets/f727796b-4f79-4937-91eb-69f98063f6c5" />
-        <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/416354ae-74b2-4eb7-8991-5cb723d835af" />
-            <b>Typhoon Core (Original).</b></a>
-            <div></div>
-                <b><h2>This forms effects include:</h2></b>
-                <ul>
-                    <li>
-                        <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf" /> Speed II </li>
-                    <li>
-                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116" /> Jump Boost III </li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17" /> Strength II </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
-                </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+        <img width="256" height="480" alt="Nigo Original 1 21 1" src="https://github.com/user-attachments/assets/f727796b-4f79-4937-91eb-69f98063f6c5">
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items">
+            <img width="16" height="16" alt="original_typhoon_core" src="https://github.com/user-attachments/assets/416354ae-74b2-4eb7-8991-5cb723d835af">
+            <b>Typhoon Core (Original).</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf">
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116">
+                Jump Boost III
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
+                Strength II
+            </li>
+            <li>
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e">
+                Rider Kick
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
 </details>
