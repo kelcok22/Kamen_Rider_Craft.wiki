@@ -24,11 +24,11 @@ This rider Transforms with the
         <b><h2>This forms effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"/>
+                <img width="18" height="18" alt="regeneration" src="https://github.com/user-attachments/assets/c18b9267-4dc3-412a-a777-c01ccc6171b5" />
                 Regeneration
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"/>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/8082f6db-38ed-4fd1-b4ef-8df286bb92ef" />
                 Haste III
             </li>
             <li>
@@ -101,11 +101,11 @@ This rider Transforms with the
         <b><h2>This forms effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"/>
+                <img width="18" height="18" alt="regeneration" src="https://github.com/user-attachments/assets/20fc200c-9533-4627-a432-c51bebff9fb0" />
                 Regeneration
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"/>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/3d8d292f-3e1b-4793-b079-00128bf5d327" />
                 Haste III
             </li>
             <li>
