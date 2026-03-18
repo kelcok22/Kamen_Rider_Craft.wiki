@@ -1,14 +1,15 @@
 ### This page goes over the effects for <b>Dark Ichigo.</b>
-This rider Transforms with the
+This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
     <img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/a08dba65-0ef7-4ba5-ad84-bb35166f8c32">
     <b>Typhoon (Dark Ichigo)</b>.
 </a>
+
 <ul>
     <img width="237" height="444" alt="Dark ichigo" src="https://github.com/user-attachments/assets/7eb29cb8-f209-4b95-b6ff-5d210a20dbac">
     <br>
     <br>
-    <b><h2>This riders effects include:</h2></b>
+    <b><h2>This rider's effects include:</h2></b>
     <ul>
         <li>
             <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II
