@@ -4,6 +4,7 @@ This henchman transforms with the
     <img width="16" height="16" alt="shocker_belt" src="https://github.com/user-attachments/assets/4def5506-c092-4d63-aef7-cc87a52480c8">
     <b>Shocker Belt.</b>
 </a>
+
 <ul>
     <img width="220" height="378" alt="shocker combatman" src="https://github.com/user-attachments/assets/5a77ad6d-7ad6-4e1b-948f-fbac79ad5eb6">
     <br>
