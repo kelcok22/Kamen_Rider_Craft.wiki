@@ -1,5 +1,6 @@
 ### This page goes over the effects for <b>Kamen Rider Eins.</b>
 This rider transforms with the
+
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
     <img width="16" height="16" alt="cyborg_super_energy_converter" src="https://github.com/user-attachments/assets/bc9c3820-8168-4a51-8f7e-9e9897c8645e">
     <b>Wirbelwind.</b>
