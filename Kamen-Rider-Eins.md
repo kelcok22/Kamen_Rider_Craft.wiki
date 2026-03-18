@@ -8,7 +8,7 @@ This rider transforms with the
     <img width="238" height="461" alt="eins" src="https://github.com/user-attachments/assets/02786fbb-f9f5-4050-a2d2-031d873c8018">
     <br>
     <br>
-    <b><h2>This riders effects include:</h2></b>
+    <b><h2>This rider's effects include:</h2></b>
     <ul>
         <li>
             <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> Speed II 
