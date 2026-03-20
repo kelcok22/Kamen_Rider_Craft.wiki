@@ -3,62 +3,79 @@
 <details>
     <summary>
         <h3>Cores
-<img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/015b70cb-a19f-40bd-9d7c-48e215af5df8"
-</h3></summary>
+            <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/015b70cb-a19f-40bd-9d7c-48e215af5df8">
+        </h3>
+    </summary>
     <ul>
-<details>
-    <summary>
-        <h3>Double Typhoon Core
-<img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/1eee1f72-1f61-4804-a332-c4654f155b11"
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3">Kamen Rider V3's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">Double Typhoon</a>.</b>
-            <div></div>
+        <details>
+            <summary>
+                <h3>Double Typhoon Core
+                    <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/1eee1f72-1f61-4804-a332-c4654f155b11">
+                </h3>
+            </summary>
+            <ul>
+                Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3">Kamen Rider V3's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">Double Typhoon</a>.</b>
+                <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Destron-Combatman">Destron Combatman
-    </ul>
-</details>
-<details>
-    <summary>
-        <h3>Blue Double Typhoon Core
-<img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/16941894-2556-4d1a-9b78-98c5cec3f84f"
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3">Kamen Rider V3's</a> Blue Form</b>.
-            <div></div>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Destron-Combatman">Destron Combatman</a></li>
+            </ul>
+        </details>
+        <details>
+            <summary>
+                <h3>Blue Double Typhoon Core
+                    <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/16941894-2556-4d1a-9b78-98c5cec3f84f">
+                </h3>
+            </summary>
+            <ul>
+                Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3">Kamen Rider V3's</a> Blue Form</b>.
+                <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Destron-Combatman">Destron Combatman
-    </ul>
-</details>
-<details>
-    <summary>
-        <h3>Rider Buckle Core
-<img width="16" height="16" alt="riderman_belt_core" src="https://github.com/user-attachments/assets/7d5612b8-9509-4a32-a473-c6ef0ac287e5"
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Riderman">Riderman's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">Rider Buckle</a>.</b>
-            <div></div>
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Destron-Combatman">Destron Combatman</a></li>
+            </ul>
+        </details>
+        <details>
+            <summary>
+                <h3>Rider Buckle Core
+                    <img width="16" height="16" alt="riderman_belt_core" src="https://github.com/user-attachments/assets/7d5612b8-9509-4a32-a473-c6ef0ac287e5">
+                </h3>
+            </summary>
+            <ul>
+                Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Riderman">Riderman's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">Rider Buckle</a>.</b>
+                <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Destron-Combatman">Destron Combatman
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Destron-Combatman">Destron Combatman</a></li>
+            </ul>
+        </details>
     </ul>
-</details>
 </details>
 <details>
     <summary>
         <h3>V3 Hopper
-<img width="16" height="16" alt="v3_hopper" src="https://github.com/user-attachments/assets/4c300637-12a9-46e9-a72c-1b52e6b280d1"
-</h3></summary>
+            <img width="16" height="16" alt="v3_hopper" src="https://github.com/user-attachments/assets/4c300637-12a9-46e9-a72c-1b52e6b280d1">
+        </h3>
+    </summary>
     <ul>
-           Makes nearby Mobs glow when <b>Right-Clicked.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                <ul>
-<img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/aa784bcc-2df0-431b-8fc6-e74f660ed916" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Double Typhoon Core</b>
-<li> 1 <b>Rider Circuit</b>
-<li> 1 <b>Iron Ingot</b>
+        Makes nearby Mobs glow when <b>Right-Clicked.</b>
+        <div></div>
+        <b><h2>How to obtain:</h2></b>
+        <ul>
+            <img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/aa784bcc-2df0-431b-8fc6-e74f660ed916">
+            <br>
+            Crafted with:
+            <blockquote>
+                <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Double Typhoon Core</b></a>
+                    <li>
+                        1 <b>Rider Circuit</b>
+                    </li>
+                    <li>
+                        1 <b>Iron Ingot</b>
+                    </li>
+                </li>
+            </blockquote>
+        </ul>
+    </ul>
+</details>
+
