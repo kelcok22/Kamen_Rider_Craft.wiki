@@ -41,13 +41,21 @@
                 </ul>
     </ul>
 </details>
-Has a 10% chance to spawn a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider</b>
 <div></div>
+<details>
+    <summary>
+        <h3>Spawn Locations
+</h3></summary>
+    <ul>
 Spawns in:
 <li><b>Overworld</b></li>
 <li><b>Below Light Level 8</b></li>
 <li><b>All Biomes</b></li>
-<div></div>
+    </ul>
+</details>
+<br>
+Has a 10% chance to spawn a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider</b>
+<br>
 This Mob appears in: <b>Kamen Rider (1971, TV show)</b>
 
 <details>
