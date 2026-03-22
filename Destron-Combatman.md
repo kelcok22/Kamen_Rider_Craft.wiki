@@ -46,18 +46,21 @@ Spawns in:
 <li><b>Below Light Level 8</b></li>
 <h2>Biomes:</h2>
 <li><b>Desert</b></li>
-<li><b>Desert</b></li>
+<li><b>Windswept Hills</b></li>
+<li><b>Forest</b></li>
+<li><b>Swamp</b></li>
+<li><b>Mangrove Swamp</b></li>
+<li><b>Frozen Ocean</b></li>
+<li><b>Deep Frozen Ocean</b></li>
+<li><b>Frozen River</b></li>
+<li><b>Birch Forest</b></li>
+<li><b>Snowy Taiga</b></li>
+<li><b>Old Growth Pine Taiga</b></li>
+<li><b>Windswept Forest</b></li>
+<li><b>Badlands</b></li>
+<li><b>Eroded Badlands</b></li>
+<li><b>Wooded Badlands</b></li>
     </ul>
 </details>
 <br>
 This Mob appears in: <b>Kamen Rider V3 (1973, TV show)</b>
-
-<details>
-    <summary>
-        <h3>Special Features
-</h3></summary>
-    <ul>
-                    <li>
-                         Between <b>December 22nd</b> and <b>December 28th</b>, Shocker Combatmen will be in their Christmas Variant, and drop a <img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/e3ac2ca5-3fa7-416f-bca5-c0dfde645992" /><b>Gift</b> on defeat. </li>
-<img width="277" height="476" alt="Shocker Combatman Christmas" src="https://github.com/user-attachments/assets/16331b19-9fb2-483b-bf7f-3f7f45011fba" />
-</details>
