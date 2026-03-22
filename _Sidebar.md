@@ -261,3 +261,52 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+        <details>
+            <summary>
+                Kamen Rider X (1974)
+                <img width="16" height="16" alt="xhead" src="https://github.com/user-attachments/assets/b7f522b4-faa0-4d02-8ce7-c3bd89cf810c" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X">
+                                Kamen Rider X
+                                <img width="16" height="16" alt="ridol" src="https://github.com/user-attachments/assets/8436de5b-0ff8-42cb-8b43-0e13273062a6" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/X-Logos">
+                                X Logo
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/X-Armor">
+                                Armor
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Items">
+                                Items
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Weapons">
+                                Weapons
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
