@@ -28,6 +28,6 @@ This rider transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>Kamen Rider X (1974, TV Show)</b>
+    This rider appears in: <b>Kamen Rider X (1974, TV Show)</b>
 </ul>
 </details>
