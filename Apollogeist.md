@@ -1,4 +1,4 @@
-### This page goes over the form's and effects for <b>Apollogeist.</b>
+### This page goes over the forms and effects for <b>Apollogeist.</b>
 This kaijin transforms with the
 <img width="16" height="16" alt="apollogeist_belt" src="https://github.com/user-attachments/assets/fcf80bf0-df32-4f2b-89b5-906b48f53a38" />
 <b>Apollogeist Belt</b>.
