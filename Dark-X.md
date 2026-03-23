@@ -1,11 +1,11 @@
 ### This page goes over the effects for <b>Dark X.</b>
 This rider transforms with the
-<img width="16" height="16" alt="ridol" src="https://github.com/user-attachments/assets/445819c3-d939-49d7-a26b-cf00e9da52ec" />
+<img width="16" height="16" alt="dark_ridol" src="https://github.com/user-attachments/assets/66d0a988-1e87-4812-aaab-e4e2a68fe17f" />
 <b>Ridol (Dark X)</b>.
 
 <ul>
     
-<img width="16" height="16" alt="dark_ridol" src="https://github.com/user-attachments/assets/8574e762-bbbe-4c01-a60b-e2f3bae83143" />
+<img width="320" height="554" alt="Dark X" src="https://github.com/user-attachments/assets/f2be4c78-54c4-42e7-802c-a85d0e676e4d" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
