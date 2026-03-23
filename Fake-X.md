@@ -1,11 +1,11 @@
 ### This page goes over the effects for <b>Fake X.</b>
 This debatable rider transforms with the
-<img width="16" height="16" alt="dark_ridol" src="https://github.com/user-attachments/assets/66d0a988-1e87-4812-aaab-e4e2a68fe17f" />
+<img width="16" height="16" alt="ridol" src="https://github.com/user-attachments/assets/929f664d-daca-4a1f-81f9-6ff18edb4c28" />
 <b>Fake Ridol</b>.
 
 <ul>
     
-<img width="320" height="554" alt="Dark X" src="https://github.com/user-attachments/assets/f2be4c78-54c4-42e7-802c-a85d0e676e4d" />
+<img width="320" height="554" alt="Fake X" src="https://github.com/user-attachments/assets/13cc2712-e13d-4f5f-921d-b69a572754ec" />
     <br>
     <br>
     <b><h2>This debatable riders effects include:</h2></b>
