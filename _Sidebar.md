@@ -276,6 +276,24 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 <img width="16" height="16" alt="ridol" src="https://github.com/user-attachments/assets/8436de5b-0ff8-42cb-8b43-0e13273062a6" />
                             </a>
                         </li>
+<li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-X">
+                                Dark X
+                                <img width="16" height="16" alt="dark_ridol" src="https://github.com/user-attachments/assets/ed1db0d3-fa7e-4cfa-8c25-1dcdf881f847" />
+                            </a>
+                        </li>
+<li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-X">
+                                Fake X
+                                <img width="16" height="16" alt="ridol" src="https://github.com/user-attachments/assets/8436de5b-0ff8-42cb-8b43-0e13273062a6" />
+                            </a>
+                        </li>
+<li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Apollogeist">
+                                Apollogeist
+                                <img width="16" height="16" alt="apollogeist_belt" src="https://github.com/user-attachments/assets/4b00c1d9-d497-44d9-a6fd-e758ab5f1484" />
+                            </a>
+                        </li>
                     </ul>
                 </details>
                 <details>
