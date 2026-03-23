@@ -264,7 +264,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <details>
             <summary>
                 Kamen Rider X (1974)
-                <img width="16" height="16" alt="xhead" src="https://github.com/user-attachments/assets/b7f522b4-faa0-4d02-8ce7-c3bd89cf810c" />
+                <img width="16" height="16" alt="xhead" src="https://github.com/user-attachments/assets/3db8100d-b91e-4b50-a20e-f6073c6bf8c9" />
             </summary>
             <ul>
                 <details>
