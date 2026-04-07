@@ -339,3 +339,26 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+<details>
+            <summary>
+                Kamen Rider Amazon (1974)
+                <img width="16" height="16" alt="amazonhead" src="https://github.com/user-attachments/assets/87acb4ca-4fc7-4109-94a8-6850dae27444" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                    </ul>
+                </details>
+            </ul>
+        </details>
