@@ -299,6 +299,17 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 <details>
                     <summary>Mobs</summary>
                     <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/G.O.D. Warfare Agent">
+                                G.O.D. Warfare Agent
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Apollogeist-(Mob)">
+                                Apollogeist
+                                <img width="16" height="16" alt="apollogeist_belt" src="https://github.com/user-attachments/assets/e898e6ad-c5fc-45c0-a14f-df72089cafbc" />
+                            </a>
+                        </li>
                     </ul>
                 </details>
                 <details>
