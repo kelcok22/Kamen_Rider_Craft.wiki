@@ -1,0 +1,28 @@
+### This page goes over the stats for the <b>Apollogeist Mob.</b>
+
+<img width="277" height="532" alt="Apollogeist" src="https://github.com/user-attachments/assets/c02f34ea-0201-4114-9c70-1280717cc1a3" />
+<ul>
+<br>
+This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Weapons"><b>Apollo Shot</b></a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Weapons"><b>Geist Cutter</b></a>.
+<br>   
+    <b><h2>This Mobs stats are:</h2></b>
+    <ul>           
+        <li>                    Health: 45
+        <li>                    Attack Damage: 4
+        <li>                    Armor: 3 
+    </ul>         
+    <details>
+        <summary><h3>Drops</h3></summary>
+        <ul>
+            <li><img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 4-6 <b>Rider Circuits</b>
+            <li><img width="16" height="16" alt="apollogeist_core" src="https://github.com/user-attachments/assets/9b22c22d-e1b7-43b6-9b4a-e7bd9dc1d97b" /> <b>Apollogeist Core</b> (83.3%)
+            <li><img width="16" height="16" alt="apollogeist_reborn_core" src="https://github.com/user-attachments/assets/5946fab5-d6c9-4742-a0c3-16075b78b437" /> <b>Apollogeist Reborn Core</b> (16.6%)
+        </ul>
+    </details>
+</ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/G.O.D.-Warfare-Agent">G.O.D. Warfare Agent </a></b>(10%)
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider X (1974, TV show)</b>
