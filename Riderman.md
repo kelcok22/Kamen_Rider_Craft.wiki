@@ -39,6 +39,15 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>Kamen Rider V3 (1973, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+<img width="189" height="462" alt="Riderman SD" src="https://github.com/user-attachments/assets/689dc061-023d-4986-86cf-61a5d916f8a9" />
+</details>
     </ul>
 </details>
 
