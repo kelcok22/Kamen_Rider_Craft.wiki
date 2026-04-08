@@ -1,7 +1,9 @@
 ### This page goes over the effects for <b>Kamen Rider Yongo.</b>
 This rider transforms with the
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
-<b>Typhoon (Yongo)</b>.
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
+    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
+    <b>Typhoon (Yongo)</b>.
+</a>
 
 <ul>
     <img width="256" height="480" alt="Yongo 1 21 1" src="https://github.com/user-attachments/assets/22d6d72f-6638-4c8c-8a0e-ada75dbc30ef">
