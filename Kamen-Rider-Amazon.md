@@ -1,7 +1,9 @@
 ### This page goes over the form's and effects for <b>Kamen Rider Amazon.</b>
 This rider transforms with the
-<img width="16" height="16" alt="condorer" src="https://github.com/user-attachments/assets/2bece56b-ba01-455f-a192-1dc3dd055a71" />
-<b>Condorer</b>.
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Amazon-Armor">
+    <img width="16" height="16" alt="condorer" src="https://github.com/user-attachments/assets/41bbceb8-af54-4c51-9122-b7d2efea1165" />
+    <b>Condorer</b>.
+</a>
 
 <details>
     <summary>
