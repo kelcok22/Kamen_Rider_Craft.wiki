@@ -18,4 +18,13 @@ This henchman transforms with the
     </ul>
     <br>
     This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this henchmens suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="436" alt="Shocker Combatman SD" src="https://github.com/user-attachments/assets/a1dfb4de-d461-45e2-a2c8-d3d82b3eb308" />
+</details>
 </ul>
