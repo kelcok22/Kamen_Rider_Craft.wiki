@@ -42,6 +42,15 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="489" alt="Ichigo SD" src="https://github.com/user-attachments/assets/c88914c1-cba5-41f9-9a27-56db1ae6b038" />
+</details>
     </ul>
 </details>
 
