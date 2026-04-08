@@ -33,6 +33,15 @@
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
 This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="489" alt="Shocker Rider 1 SD" src="https://github.com/user-attachments/assets/7363338c-e0b6-4f2f-95f8-cfddd96eca66" />
+</details>
 </details>
 <details>
     <summary>
@@ -86,6 +95,15 @@ This form appears in: <b>Kamen Rider (1998, Video Game)</b>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
 This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="489" alt="Shocker Rider 2 SD" src="https://github.com/user-attachments/assets/57ca46e4-5aa8-4d49-ba4e-5c9a2e61c194" />
+</details>
     </ul>
 </ul>
 </details>
@@ -115,6 +133,15 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
 This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="489" alt="Shocker Rider 3 SD" src="https://github.com/user-attachments/assets/b212c911-ebb3-450b-9ae4-57230ce4566e" />
+</details>
     </ul>
 </ul>
 </details>
@@ -144,6 +171,15 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
 This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="489" alt="Shocker Rider 4 SD" src="https://github.com/user-attachments/assets/9173f753-57e1-4465-87c0-1db4500ceeba" />
+</details>
     </ul>
 </ul>
 </details>
@@ -173,6 +209,15 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
 This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="489" alt="Shocker Rider 5 SD" src="https://github.com/user-attachments/assets/8658c670-191d-48c4-a49e-033dd3187e3c" />
+</details>
     </ul>
 </ul>
 </details>
@@ -202,6 +247,15 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
 This form appears in: <b>Kamen Rider (1971, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+<img width="204" height="489" alt="Shocker Rider 6 SD" src="https://github.com/user-attachments/assets/ab979c5c-5207-497b-b1fe-cb1866678a31" />
+</details>
     </ul>
 </ul>
 </details>
