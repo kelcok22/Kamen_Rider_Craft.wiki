@@ -41,6 +41,15 @@ This kaijin transforms with the
         </ul>
         <br>
         This form appears in: <b>Kamen Rider X (1974, TV Show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <b>SD Effect</b> is applied, this kaijins suit will transform into the <b>SD Variant:</b></li>
+<img width="332" height="511" alt="Apollogeist SD" src="https://github.com/user-attachments/assets/960f918f-415a-4552-a7f1-ecced9b1e166" />
+</details>
     </ul>
 </details>
 
