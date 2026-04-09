@@ -6,7 +6,7 @@
 Used for display or can be used for <b>one of three banner patterns:</b>
 <br>
 <br>
-<img width="681" height="438" alt="Ichigo Banners" src="https://github.com/user-attachments/assets/a2595fdd-370c-401d-9286-49fad5d6dfbd">
+<img width="691" height="417" alt="image" src="https://github.com/user-attachments/assets/cb991e1a-0d27-4c61-a6da-19b0b2cf5110" />
 <b><h2>How to obtain:</h2></b>
 <img width="250" height="124" alt="Kamen Rider Logo Recipe" src="https://github.com/user-attachments/assets/3d525066-e72b-42e2-b6cf-3edabfa2610c">
 <br>
