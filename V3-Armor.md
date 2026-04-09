@@ -5,6 +5,7 @@
 <img width="16" height="16" alt="v3head" src="https://github.com/user-attachments/assets/c1e82ac8-69f0-456f-b381-fbc285e391ae"
 </h3></summary>
     <ul>
+<h2>Worn Alongside a V3 belt to transform.</h2>
 <details>
     <summary>
         <h3>V3 Helmet
@@ -65,6 +66,7 @@ Crafted with:
 <img width="16" height="16" alt="double_typhoon" src="https://github.com/user-attachments/assets/883f318c-a1be-4ac8-92df-1bf8af37e8ce" 
 </h3></summary>
     <ul>
+<h2>Worn Alongside the V3 armor to transform.</h2>
         <details>
     <summary>
         <h3>Double Typhoon (V3)
