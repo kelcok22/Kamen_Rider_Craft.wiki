@@ -5,6 +5,7 @@
 <img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/3056631a-c6ee-4961-9abe-ce15deb9dafe" />
 </h3></summary>
     <ul>
+<h2>Worn Alongside an Ichigo belt to transform.</h2>
         <details>
     <summary>
         <h3>Ichigo Helmet
@@ -59,6 +60,7 @@ Crafted with:
 <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/c4889981-819e-4557-8a0f-0812036b1446" />
 </h3></summary>
     <ul>
+<h2>Worn Alongside the Ichigo armor to transform.</h2>
         <details>
     <summary>
         <h3>Typhoon (Ichigo)
