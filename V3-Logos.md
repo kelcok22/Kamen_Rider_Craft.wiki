@@ -10,7 +10,7 @@
 Used for display or can be used for <b>one of three banner patterns:</b>
 <br>
 <br>
-<img width="564" height="389" alt="image" src="https://github.com/user-attachments/assets/aa33dd63-577a-48fc-a49f-3589244eefa1" />
+<img width="871" height="416" alt="image" src="https://github.com/user-attachments/assets/7eb9bd79-3a99-459b-96e8-a8e90b626fb8" />
 <b><h2>How to obtain:</h2></b>
 <img width="245" height="121" alt="image" src="https://github.com/user-attachments/assets/0835b86b-3c56-4894-a005-2eab04c5eed8" />
 <br>
@@ -37,7 +37,7 @@ Crafted with:
 Used for display or can be used as <b>a banner pattern:</b>
 <br>
 <br>
-<img width="423" height="534" alt="image" src="https://github.com/user-attachments/assets/18f5859f-955a-4556-90a7-aa0449cb2eb1" />
+<img width="539" height="448" alt="image" src="https://github.com/user-attachments/assets/c05ffd48-7b0e-4b36-b4ab-06ce5a3efae4" />
 <b><h2>How to obtain:</h2></b>
 <img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/2c5678f5-da69-40d7-9800-45b94fa1c715" />
 <br>
