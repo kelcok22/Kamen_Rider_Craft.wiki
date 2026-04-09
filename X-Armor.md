@@ -5,6 +5,7 @@
 <img width="16" height="16" alt="xhead" src="https://github.com/user-attachments/assets/3a758df8-87aa-4da9-89cc-b3d70a7c69c5" 
 </h3></summary>
     <ul>
+<h2>Worn Alongside an X belt to transform.</h2>
 <details>
     <summary>
         <h3>X Helmet
@@ -62,6 +63,7 @@ Crafted with:
 <img width="16" height="16" alt="ridol" src="https://github.com/user-attachments/assets/96056cae-a0fe-4e7e-b663-c4fc3eb94c49" 
 </h3></summary>
     <ul>
+<h2>Worn Alongside the X armor to transform.</h2>
         <details>
     <summary>
         <h3>Ridol (X)
