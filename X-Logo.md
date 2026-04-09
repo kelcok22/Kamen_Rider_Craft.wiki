@@ -6,8 +6,7 @@
 Used for display or can be used as <b>a banner pattern:</b>
 <br>
 <br>
-<img width="572" height="537" alt="image" src="https://github.com/user-attachments/assets/6ba1c147-a9f4-42af-ae72-6a002ef2904c" />
-<b><h2>How to obtain:</h2></b>
+<img width="427" height="377" alt="image" src="https://github.com/user-attachments/assets/9659f4f8-a356-42ac-b5e2-969fb1d2a1c9" /><b><h2>How to obtain:</h2></b>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/957ba959-4a9e-4e1b-bf0b-4d9247326961" />
 <br>
 Crafted with:
