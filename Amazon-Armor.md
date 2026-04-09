@@ -5,7 +5,7 @@
 <img width="16" height="16" alt="amazonhead" src="https://github.com/user-attachments/assets/a90d158c-b36f-419f-b20d-2c3721bb623d" />
 </h3></summary>
     <ul>
-<h2>Worn Alongside a belt to transform.</h2>
+<h2>Worn Alongside an Amazon belt to transform.</h2>
 <details>
     <summary>
         <h3>Amazon Helmet
@@ -63,7 +63,7 @@ Crafted with:
 <img width="16" height="16" alt="condorer" src="https://github.com/user-attachments/assets/55f70fc9-f98f-47d3-87ce-0ccb9b9ed895" />
 </h3></summary>
     <ul>
-<h2>Worn Alongside the series armor to transform.</h2>
+<h2>Worn Alongside the Amazon armor to transform.</h2>
         <details>
     <summary>
         <h3>Condorer (Amazon)
