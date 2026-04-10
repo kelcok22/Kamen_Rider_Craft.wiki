@@ -1,0 +1,53 @@
+### This page goes over the stats for the <b>Red Follower Mob.</b>
+
+
+<ul>
+      <img width="277" height="475" alt="Red Follower" src="https://github.com/user-attachments/assets/acb3d855-45aa-489f-939f-f13675dc09f5" />
+        <div></div>
+            <div></div>
+                <b><h2>This Mobs stats are:</h2></b>
+                <ul>
+                    <li>
+                        Health: 45 </li>
+<li>
+                        Attack Damage: 4 </li>
+<li>
+                        Armor: 3 </li>
+
+             
+</details>
+
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                    <li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (50%) </li>
+                    <li>
+                        <img width="16" height="16" alt="condorer_wheel" src="https://github.com/user-attachments/assets/4579130d-3353-4e79-b99c-917b7083b26b" /> <b>Condorer Wheel</b> (50%) </li>
+                    <li>
+                        <img width="16" height="16" alt="clear_drill_switch" src="https://github.com/user-attachments/assets/60cf5c11-0c4a-4e51-9fbb-e4a0ec04a662" /> <b>Clear Drill Switch</b> (4%) </li>
+                </ul>
+    </ul>
+</details>
+<div></div>
+<details>
+    <summary>
+        <h3>Spawn Locations
+</h3></summary>
+    <ul>
+Spawns in:
+<li><b>Overworld</b></li>
+<li><b>Below Light Level 8</b></li>
+<h2>Biomes:</h2>
+<li><b>Desert</b></li>
+<li><b>Desert</b></li>
+<li><b>Desert</b></li>
+<li><b>Desert</b></li>
+    </ul>
+</details>
+<br>
+This Mob appears in: <b>Kamen Rider Amazon (1974, TV show)</b>
