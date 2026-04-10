@@ -44,9 +44,14 @@ Spawns in:
 <li><b>Below Light Level 8</b></li>
 <h2>Biomes:</h2>
 <li><b>Desert</b></li>
-<li><b>Desert</b></li>
-<li><b>Desert</b></li>
-<li><b>Desert</b></li>
+<li><b>Jungle</b></li>
+<li><b>Savannah</b></li>
+<li><b>Savannah Plateau</b></li>
+<li><b>Windswept Savannah</b></li>
+<li><b>Beach</b></li>
+<li><b>Badlands</b></li>
+<li><b>Eroded Badlands</b></li>
+<li><b>Wooded Badlands</b></li>
     </ul>
 </details>
 <br>
