@@ -39,7 +39,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
 <img width="204" height="489" alt="Shocker Rider 1 SD" src="https://github.com/user-attachments/assets/7363338c-e0b6-4f2f-95f8-cfddd96eca66" />
 </details>
 </details>
