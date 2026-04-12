@@ -386,3 +386,59 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+<details>
+            <summary>
+                Kamen Rider Stronger (1975)
+                <img width="16" height="16" alt="strongerhead" src="https://github.com/user-attachments/assets/61f5e18c-0327-4cca-af60-8b62e74259cd" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger">
+                                Kamen Rider Stronger
+                                <img width="16" height="16" alt="electrer" src="https://github.com/user-attachments/assets/bb24a07f-0161-4dad-869d-f40a6cd0245d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Tackle">
+                                Electronic Wave Humanoid Tackle
+                                <img width="16" height="16" alt="tackle_belt" src="https://github.com/user-attachments/assets/089e2224-1fb9-4dc0-b7b3-ab609579b7ed" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dark-Stronger">
+                                Dark Stronger
+                                <img width="16" height="16" alt="dark_electrer" src="https://github.com/user-attachments/assets/152c27c5-6d6a-479f-9a03-d6ba58594daa" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Black-Tackle">
+                                Electronic Wave Humanoid Black Tackle
+                                <img width="16" height="16" alt="black_tackle_belt" src="https://github.com/user-attachments/assets/5a76c880-4b0c-4bee-a834-9f93a614721c" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stronger-Logo">Stronger Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stronger-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items">Items</a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
