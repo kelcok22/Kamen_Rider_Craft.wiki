@@ -1,7 +1,9 @@
 ### This page goes over the forms and effects for <b>Kamen Rider Nigo.</b>
 This rider transforms with the
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
-<b>Typhoon (Nigo)</b>.
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
+    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
+    <b>Typhoon (Nigo)</b>.
+</a>
 
 <details>
     <summary>
