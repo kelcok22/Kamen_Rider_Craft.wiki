@@ -48,7 +48,7 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
 <img width="204" height="489" alt="Ichigo SD" src="https://github.com/user-attachments/assets/a458bca4-7648-47a1-8a7e-3a4206a22f68" />
 </details>
     </ul>
