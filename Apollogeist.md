@@ -47,7 +47,7 @@ This kaijin transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this kaijins suit will transform into the <b>SD Variant:</b></li>
+                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
 <img width="332" height="511" alt="Apollogeist SD" src="https://github.com/user-attachments/assets/960f918f-415a-4552-a7f1-ecced9b1e166" />
 </details>
     </ul>
