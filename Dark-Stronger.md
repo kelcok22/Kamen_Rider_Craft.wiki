@@ -2,7 +2,7 @@
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stronger-Armor">
     <img width="16" height="16" alt="dark_electrer" src="https://github.com/user-attachments/assets/5413ddd8-99f8-4b2f-8991-1fa0b548418b" />
-    <b>Electrer</b>.
+    <b>Electrer (Dark Stronger)</b>.
 </a>
 
 <ul>
