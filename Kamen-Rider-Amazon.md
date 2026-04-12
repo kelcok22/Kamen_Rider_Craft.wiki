@@ -49,7 +49,7 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
 <img width="257" height="524" alt="Amazon SD" src="https://github.com/user-attachments/assets/23bd1119-7ee6-4b84-82d2-02a1a80f9ac6" />
 </details>
     </ul>
