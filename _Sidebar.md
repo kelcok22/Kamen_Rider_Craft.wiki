@@ -461,15 +461,15 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Skyrider">
-                                Fake Skyrider
-                                <img width="16" height="16" alt="fake_tornado" src="https://github.com/user-attachments/assets/78561665-c3a2-4055-b0e0-7a27b4e36561" />
-                            </a>
-                        </li>
-                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/GanGan-G">
                                 GanGan G
                                 <img width="16" height="16" alt="gangan_g_belt" src="https://github.com/user-attachments/assets/d53cf217-2199-4e4f-9052-24fff4622585" />
+                            </a>
+                        </li>
+<li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Skyrider">
+                                Fake Skyrider
+                                <img width="16" height="16" alt="fake_tornado" src="https://github.com/user-attachments/assets/78561665-c3a2-4055-b0e0-7a27b4e36561" />
                             </a>
                         </li>
                     </ul>
