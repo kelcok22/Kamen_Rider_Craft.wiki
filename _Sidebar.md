@@ -445,3 +445,56 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+<details>
+            <summary>
+                Kamen Rider (1979)
+                <img width="16" height="16" alt="skyriderhead" src="https://github.com/user-attachments/assets/e16de49e-b2fb-40b9-b219-48116b3ee774" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider">
+                                Skyrider
+                                <img width="16" height="16" alt="tornado" src="https://github.com/user-attachments/assets/25ef69aa-3523-413c-882e-f7ee7e39d55e" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Skyrider">
+                                Fake Skyrider
+                                <img width="16" height="16" alt="fake_tornado" src="https://github.com/user-attachments/assets/78561665-c3a2-4055-b0e0-7a27b4e36561" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/GanGan-G">
+                                GanGan G
+                                <img width="16" height="16" alt="gangan_g_belt" src="https://github.com/user-attachments/assets/d53cf217-2199-4e4f-9052-24fff4622585" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ari-Commando">Ari Commando</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider-Logo">Skyrider Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider-Items">Items</a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
