@@ -508,13 +508,13 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <summary>Riders</summary>
                     <ul>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super-1">
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super%E2%80%901">
                                 Kamen Rider Super-1
                                 <img width="16" height="16" alt="cyclode" src="https://github.com/user-attachments/assets/9b61b41c-2d77-41ee-94e1-17a247ef906a" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Robot-Super-1">
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Robot-Super%E2%80%901">
                                 Robot Super-1
                                 <img width="16" height="16" alt="cyclode" src="https://github.com/user-attachments/assets/21a62bbe-8f60-4cad-8038-da88c3eb5c07" />
                             </a>
