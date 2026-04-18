@@ -498,3 +498,50 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+<details>
+            <summary>
+                Kamen Rider Super-1 (1980)
+                <img width="16" height="16" alt="super_1head" src="https://github.com/user-attachments/assets/0683879a-b71a-4ff4-b141-93a35456e554" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super-1">
+                                Kamen Rider Super-1
+                                <img width="16" height="16" alt="cyclode" src="https://github.com/user-attachments/assets/9b61b41c-2d77-41ee-94e1-17a247ef906a" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Robot-Super-1">
+                                Robot Super-1
+                                <img width="16" height="16" alt="cyclode" src="https://github.com/user-attachments/assets/21a62bbe-8f60-4cad-8038-da88c3eb5c07" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dogma-Fighter">Dogma Fighter</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Super-1-Logo">Skyrider Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Super-1-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super-1-Items">Items</a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
