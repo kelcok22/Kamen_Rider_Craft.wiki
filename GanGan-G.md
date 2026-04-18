@@ -9,5 +9,5 @@ This debatable rider transforms with the
     <img width="243" height="557" alt="Gan Gan G" src="https://github.com/user-attachments/assets/861c3198-fdd5-4508-a92a-4747a98c19e4" />
     <br>
     <br>
-    This form appears in: <b>Kamen Rider (1979, TV Show)</b>
+    This debatable rider appears in: <b>Kamen Rider (1979, TV Show)</b>
 </ul>
