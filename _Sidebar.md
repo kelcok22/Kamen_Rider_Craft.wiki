@@ -447,7 +447,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         </details>
 <details>
             <summary>
-                Kamen Rider (1979)
+                Skyrider (1979)
                 <img width="16" height="16" alt="skyriderhead" src="https://github.com/user-attachments/assets/e16de49e-b2fb-40b9-b219-48116b3ee774" />
             </summary>
             <ul>
