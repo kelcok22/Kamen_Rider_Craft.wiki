@@ -17,7 +17,7 @@ This henchman transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>Kamen Rider (1971, TV show)</b>
+    This henchman appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
         <h3>Special Features
