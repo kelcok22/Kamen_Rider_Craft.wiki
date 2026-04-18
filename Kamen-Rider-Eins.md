@@ -21,5 +21,5 @@ This rider transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>Kamen Rider Eins with Girls Remix (2025, TTFC Special)</b>
+    This rider appears in: <b>Kamen Rider Eins with Girls Remix (2025, TTFC Special)</b>
 </ul>
