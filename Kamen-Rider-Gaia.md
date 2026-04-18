@@ -25,5 +25,5 @@ This rider transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>Kamen Rider Eve -Masked Rider Gaia- (2004, Novel)</b>
+    This rider appears in: <b>Kamen Rider Eve -Masked Rider Gaia- (2004, Novel)</b>
 </ul>
