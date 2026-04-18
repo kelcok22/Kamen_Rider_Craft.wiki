@@ -94,7 +94,7 @@ This form appears in: <b>Kamen Rider (1998, Video Game)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
         <h3>Special Features
@@ -132,7 +132,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
         <h3>Special Features
@@ -170,7 +170,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
         <h3>Special Features
@@ -208,7 +208,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
         <h3>Special Features
@@ -246,7 +246,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, TV show)</b>
+This debatable appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
         <h3>Special Features
@@ -284,7 +284,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, Manga)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
     </ul>
 </ul>
 </details>
@@ -313,7 +313,7 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, Manga)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
     </ul>
 </ul>
 </details>
@@ -342,7 +342,7 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, Manga)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
     </ul>
 </ul>
 </details>
@@ -371,7 +371,7 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, Manga)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
     </ul>
 </ul>
 </details>
@@ -400,7 +400,7 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, Manga)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
     </ul>
 </ul>
 </details>
@@ -429,7 +429,7 @@ This form appears in: <b>Kamen Rider (1971, Manga)</b>
                     <li>
                         <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e" /> Rider Kick </li>
                 </ul>
-This form appears in: <b>Kamen Rider (1971, Manga)</b>
+This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
     </ul>
 </ul>
 </details>
