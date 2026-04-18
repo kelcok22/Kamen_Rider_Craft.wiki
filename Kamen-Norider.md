@@ -21,5 +21,5 @@ This rider transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>Kamen Norider (1988, TV show)</b>
+    This debatable rider appears in: <b>Kamen Norider (1988, TV show)</b>
 </ul>
