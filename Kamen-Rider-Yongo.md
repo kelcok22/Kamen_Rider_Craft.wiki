@@ -29,6 +29,6 @@ This rider transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>D-Video Special: Kamen Rider 4 (2015, Web Series)</b>
+    This rider appears in: <b>D-Video Special: Kamen Rider 4 (2015, Web Series)</b>
 </ul>
 </details>
