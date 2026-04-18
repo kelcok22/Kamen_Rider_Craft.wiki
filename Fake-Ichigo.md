@@ -25,5 +25,5 @@ This debatable rider transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>Kamen Rider Super Live 2017 (2017, Stageshow)</b>
+    This debatable rider appears in: <b>Kamen Rider Super Live 2017 (2017, Stageshow)</b>
 </ul>
