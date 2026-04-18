@@ -29,5 +29,5 @@ This debatable rider transforms with the
         </li>
     </ul>
     <br>
-    This form appears in: <b>Kamen Rider SPIRITS (2001, Manga)</b>
+    This debatable rider appears in: <b>Kamen Rider SPIRITS (2001, Manga)</b>
 </ul>
