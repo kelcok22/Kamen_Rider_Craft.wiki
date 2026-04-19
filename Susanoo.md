@@ -1,0 +1,32 @@
+### This page goes over the effects for <b>Susanoo.</b>
+This Debatable Rider transforms with the
+<img width="16" height="16" alt="susanoo_belt" src="https://github.com/user-attachments/assets/43dfa0dd-9860-45e7-9099-a3263e506add" />
+<b>Susanoo Belt</b>.
+
+<ul>
+    
+<img width="299" height="565" alt="Susanoo" src="https://github.com/user-attachments/assets/f8960c24-1946-4c9b-8a24-e0ba28ee0d4e" />
+    <br>
+    <br>
+    <b><h2>This Debatable Riders effects include:</h2></b>
+    <ul>
+        <li>
+            <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+            Speed III
+        </li>
+        <li>
+            <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+            Jump Boost II
+        </li>
+        <li>
+            <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+            Strength II 
+        </li>
+        <li>
+            <img width="18" height="18" alt="regeneration" src="https://github.com/user-attachments/assets/07695244-5096-4054-8612-30aef8d48c9f" />
+            Regeneration
+        </li>
+    </ul>
+    <br>
+    This rider appears in: <b>Kamen Rider SPIRITS (2001, Manga)</b>
+</ul>
