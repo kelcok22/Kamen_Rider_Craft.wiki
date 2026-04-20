@@ -533,13 +533,72 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <summary>Items</summary>
                     <ul>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Super-1-Logo">Skyrider Logo</a>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Super-1-Logo">Super-1 Logo</a>
                         </li>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Super-1-Armor">Armor</a>
                         </li>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super-1-Items">Items</a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
+<details>
+            <summary>
+                Kamen Rider ZX (1984)
+                <img width="16" height="16" alt="zx_head" src="https://github.com/user-attachments/assets/b1cd5163-af1f-48a4-9eb9-db4ff6a7a9c6" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX">
+                                Kamen Rider ZX
+                                <img width="16" height="16" alt="tsukuyomi_belt" src="https://github.com/user-attachments/assets/cf3e6822-0401-4e48-ac53-65bd32e9f310" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Susanoo">
+                                Susanoo
+                                <img width="16" height="16" alt="susanoo_belt" src="https://github.com/user-attachments/assets/4e499992-cb38-44c2-810b-955b549f03a8" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Tsukuyomi">
+                                Tsukuyomi
+                                <img width="16" height="16" alt="tsukuyomi_belt" src="https://github.com/user-attachments/assets/502f20a5-ef8a-44b2-af44-b2aa70dfbdc4" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Amaterasu">
+                                Amaterasu
+                                <img width="16" height="16" alt="tsukuyomi_belt" src="https://github.com/user-attachments/assets/92151ecc-c0ee-4f5f-ac98-8e910e5b5872" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Combat-Roid">Combat Roid</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/ZX-Logo">ZX Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/ZX-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items">Items</a>
                         </li>
                     </ul>
                 </details>
