@@ -8,12 +8,12 @@ This Debatable Rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         This debatable riders texture has been altered since the latest release! You can find the original texture here:</b></li>
-<img width="220" height="413" alt="Tsukuyomi ZX old" src="https://github.com/user-attachments/assets/737ab12d-b181-452d-9bfd-d008a3b1f703" />
+                         This debatable riders texture has been altered since the latest release! You can find the new texture here:</b></li>
+<img width="276" height="519" alt="Tsukuyomi ZX updated" src="https://github.com/user-attachments/assets/8258695d-f818-48f8-8ff1-0d861b5f12e0" />
 </details>
 <ul>
 
-<img width="276" height="519" alt="Tsukuyomi ZX updated" src="https://github.com/user-attachments/assets/2d5faead-c3bf-4166-948b-7166280a87b4" />
+<img width="220" height="413" alt="Tsukuyomi ZX old" src="https://github.com/user-attachments/assets/737ab12d-b181-452d-9bfd-d008a3b1f703" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
