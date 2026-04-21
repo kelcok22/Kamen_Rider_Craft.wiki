@@ -8,12 +8,12 @@ This Debatable Rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         This debatable riders texture has been altered since the latest release! You can find the original texture here:</b></li>
-<img width="220" height="413" alt="Amaterasu ZX old" src="https://github.com/user-attachments/assets/f9599d76-584b-40bc-88e8-de994b109f3d" />
+                         This debatable riders texture has been altered since the latest release! You can find the new texture here:</b></li>
+<img width="276" height="519" alt="Amaterasu ZX updated" src="https://github.com/user-attachments/assets/4903b95c-d30c-4d91-9717-e721971a0fb5" />
 </details>
 <ul>
 
-<img width="276" height="519" alt="Amaterasu ZX updated" src="https://github.com/user-attachments/assets/4903b95c-d30c-4d91-9717-e721971a0fb5" />
+<img width="220" height="413" alt="Amaterasu ZX old" src="https://github.com/user-attachments/assets/975df819-b58d-47bc-bd8b-ba578814ff12" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
