@@ -609,3 +609,55 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+<details>
+            <summary>
+                Kamen Rider Black (1987)
+                <img width="16" height="16" alt="black_head" src="https://github.com/user-attachments/assets/59003745-74e7-4bec-9a7b-56cf0d791bd1" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black">
+                                Kamen Rider Black
+                                <img width="16" height="16" alt="vital_charger" src="https://github.com/user-attachments/assets/da64c96c-d98b-4a90-b7fd-3f8d8f20427a" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon">
+                                Shadow Moon
+                                <img width="16" height="16" alt="shadow_charger" src="https://github.com/user-attachments/assets/862e6747-d52b-45cc-af05-34c7ff387ac0" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Black-Logo">Black Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Black-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Weapons">
+                                Weapons
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
