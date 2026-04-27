@@ -1,0 +1,29 @@
+### This page goes over the stats for the <b>Shadow Moon Mob.</b>
+
+<img width="277" height="475" alt="Shadow Moon" src="https://github.com/user-attachments/assets/6cbc7bbf-7e77-4773-931e-fc82e805d0c4" />
+<ul>
+<br>
+This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Weapons"><b>Satansaber</b></a>.
+<br>   
+    <b><h2>This Mobs stats are:</h2></b>
+    <ul>           
+        <li>                    Health: 45
+        <li>                    Attack Damage: 6
+        <li>                    Armor: 3 
+    </ul>         
+    <details>
+        <summary><h3>Drops</h3></summary>
+        <ul>
+            <li><img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 4-6 <b>Rider Circuits</b>
+            <li><img width="16" height="16" alt="green_king_stone" src="https://github.com/user-attachments/assets/15010d0a-6433-4842-b21d-5b833c51d757" /><b>Green Kingstone</b> (91%)
+            <li><img width="16" height="16" alt="moon_rx_core" src="https://github.com/user-attachments/assets/1216d107-35fa-494c-828a-b91d909e078b" /> <b>Another RX Core</b> (9%)
+            <li><img width="16" height="16" alt="masked_rider_music_disc" src="https://github.com/user-attachments/assets/f35174c5-8ef9-438f-b77c-5a8c2167270e" /> <b>Masked Rider Music Disc</b> (If defeated during April 1st.) </li>
+        </ul>
+    </details>
+</ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap </a></b>(10%)
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider Black (1987, TV show)</b>
