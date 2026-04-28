@@ -85,61 +85,29 @@ This rider transforms with the
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/5cdc2567-5730-4461-ba85-cfb5738f732f" />
                 Jump Boost II
             </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b73dce3f-9dcb-4f5d-b966-28afa3adca6f" />
+                Resistance II
+            </li>
         </ul>
         <br>
-        This form appears in: <b>Kamen Rider 3D Battle from Ganbaride (2014, 3D Film)</b>
+        This form appears in: <b>Kamen Rider Black RX (1988, TV Show)</b>
     </ul>
 </details>
 
 <details>
     <summary>
-        <h3>Creation King Another Shadow Moon
-            <img width="16" height="16" alt="another_king_stone" src="https://github.com/user-attachments/assets/dc6fa414-d3a0-436b-b7e3-6cb8edb61a69" />
+        <h3>Biorider
+            <img width="16" height="16" alt="bio_rider" src="https://github.com/user-attachments/assets/979b2f4a-1909-4841-93c6-7003695b6058" />
         </h3>
     </summary>
     <ul>
-        <img width="276" height="482" alt="Shadow Moon Another" src="https://github.com/user-attachments/assets/4a6632a5-3343-4755-b2ca-05701c56772a" />
+        <img width="277" height="496" alt="Biorider" src="https://github.com/user-attachments/assets/daeb8491-9486-4086-80e3-2a75e38491cd" />
         <br>
         <br>
         Accessed with the
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items">
-            <img width="16" height="16" alt="another_king_stone" src="https://github.com/user-attachments/assets/26e15552-3922-4f55-881f-a8ca3a592ac4" />            <b>Another King Stone.</b>
-        </a>
-        <br>
-        <br>
-        <b><h2>This form's effects include:</h2></b>
-        <ul>
-            <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
-                Strength IV
-            </li>
-            <li>
-                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/8ba6b7f8-986b-4562-bb5f-7a9d85e8bf7e" />
-                Haste II
-            </li>
-            <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/5cdc2567-5730-4461-ba85-cfb5738f732f" />
-                Jump Boost V
-            </li>
-        </ul>
-        <br>
-        This form appears in: <b>After 0 (2002, S.I.C. Hero Saga)</b>
-    </ul>
-</details>
-
-<details>
-    <summary>
-        <h3>Base Form (Hajime Sorayama Ver.)
-            <img width="16" height="16" alt="green_king_stone_hajime_sorayama" src="https://github.com/user-attachments/assets/db0e96dd-555c-4f8b-b632-fdfc83a395e8" />
-        </h3>
-    </summary>
-    <ul>
-        <img width="277" height="481" alt="Shadow Moon white" src="https://github.com/user-attachments/assets/a19b0622-4e93-4c92-9c1a-ce03293dd17b" />
-        <br>
-        <br>
-        Accessed with the
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items">
-            <img width="16" height="16" alt="green_king_stone_hajime_sorayama" src="https://github.com/user-attachments/assets/f1e9cc1a-bdef-4ef5-9c8f-1b7f387c254f" />            <b>Green Kingstone (Hajime Sorayama Ver.).</b>
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX-Items">
+            <img width="16" height="16" alt="bio_rider" src="https://github.com/user-attachments/assets/ba160806-58de-44aa-a8c4-a90b8672a11d" />            <b>Biorider Core.</b>
         </a>
         <br>
         <br>
@@ -150,15 +118,19 @@ This rider transforms with the
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/8ba6b7f8-986b-4562-bb5f-7a9d85e8bf7e" />
-                Haste
+                <img width="18" height="18" alt="dolphins_grace" src="https://github.com/user-attachments/assets/8c3b811b-67a7-42f3-b6f2-f1316403e4a8" />
+                Dolphins Grace
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/5cdc2567-5730-4461-ba85-cfb5738f732f" />
-                Jump Boost II
+                <img width="18" height="18" alt="water_breathing" src="https://github.com/user-attachments/assets/052e23b4-8f60-45ed-9cf8-267ddbee4f59" />
+                Water Breathing
+            </li>
+            <li>
+                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/597dfc6b-6c1e-4719-85b3-2a2b9febaf92" />
+                Punch II
             </li>
         </ul>
         <br>
-        This form appears in: <b>Medicom Toy 25th Anniversary Exhibition (2021, Exhibition)</b>
+        This form appears in: <b>Kamen Rider Black RX (1988, TV Show)</b>
     </ul>
 </details>
