@@ -661,3 +661,63 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+<details>
+            <summary>
+                Kamen Rider Black RX (1988)
+                <img width="16" height="16" alt="rxhead" src="https://github.com/user-attachments/assets/7bbbe04f-7149-4f5f-8bf2-ab30c03f12a5" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX">
+                                Kamen Rider Black RX
+                                <img width="16" height="16" alt="sun_riser" src="https://github.com/user-attachments/assets/798bd58d-694c-49b8-9da8-890af381194c" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/White-RX">
+                                White RX (Another RX)
+                                <img width="16" height="16" alt="moon_riser" src="https://github.com/user-attachments/assets/8f3f6c28-8040-4305-b5ed-d0eaad1ae5f7" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gray-Chap">Grey Chap</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Black-RX-Logo">Black RX Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Black-RX-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX-Weapons">
+                                Weapons
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
