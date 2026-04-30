@@ -1,4 +1,4 @@
-### This page goes over the effects for <b>Kamen Rider Shin.</b>
+### This page goes over the effects for <b>Kamen Rider ZO.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/ZO-Armor">
     <img width="16" height="16" alt="zo_core" src="https://github.com/user-attachments/assets/ad982693-4a2b-4271-8da9-91ff1cf93bf0" />
