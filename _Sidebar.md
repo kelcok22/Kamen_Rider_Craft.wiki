@@ -691,9 +691,6 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap</a>
                         </li>
                     </ul>
-                </details>
-                <details>
-                    <summary>Mobs</summary>
                     <ul>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gray-Chap">Grey Chap</a>
