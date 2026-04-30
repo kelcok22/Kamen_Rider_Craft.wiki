@@ -4,6 +4,14 @@ This kaijin transforms with the
     <img width="16" height="16" alt="cyborg_soldier_level_3_dna" src="https://github.com/user-attachments/assets/2980e63a-4cfd-486a-857d-307650c3ffd9" />
     <b>Cyborg Soldier Level 3 DNA</b>.
 </a>
+<details>
+    <summary>
+        <h3>Notes (Please read!)
+</h3></summary>
+    <ul>
+                    <li>
+                         This Kaijin is not currently in the latest release, and will be featured in the next mod release!</b></li>
+</details>
     
 <img width="280" height="524" alt="Cyborg Soldier lvl3" src="https://github.com/user-attachments/assets/34375498-b3bc-4354-bc71-fa634a0f5d81" />
     <br>
