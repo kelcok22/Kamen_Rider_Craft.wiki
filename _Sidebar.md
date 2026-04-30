@@ -734,15 +734,15 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Cyborg-Soldier-Level-2">
-                                Cyborg Soldier Level 2
-                                <img width="16" height="16" alt="cyborg_soldier_level_2_dna" src="https://github.com/user-attachments/assets/ed8aa3fa-6443-4b1b-b8ba-75e9fa80a0cb" />
-                            </a>
-                        </li>
-                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Cyborg-Soldier-Level-3">
                                 Cyborg Soldier Level 3
                                 <img width="16" height="16" alt="cyborg_soldier_level_3_dna" src="https://github.com/user-attachments/assets/7cab6f47-96f1-43d0-ac41-c42f79ef2df4" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Cyborg-Soldier-Level-2">
+                                Cyborg Soldier Level 2
+                                <img width="16" height="16" alt="cyborg_soldier_level_2_dna" src="https://github.com/user-attachments/assets/ed8aa3fa-6443-4b1b-b8ba-75e9fa80a0cb" />
                             </a>
                         </li>
                     </ul>
