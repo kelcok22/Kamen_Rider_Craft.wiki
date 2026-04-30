@@ -718,3 +718,114 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+<details>
+            <summary>
+                Shin Kamen Rider: Prologue (1992)
+                <img width="16" height="16" alt="shinhead" src="https://github.com/user-attachments/assets/3ba7479d-626e-430c-be9a-8c06928ead18" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin">
+                                Kamen Rider Shin
+                                <img width="16" height="16" alt="grasshopper_dna" src="https://github.com/user-attachments/assets/cd64139f-1894-4f1e-b030-174054a1faf2" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Cyborg-Soldier-Level-2">
+                                Cyborg Soldier Level 2
+                                <img width="16" height="16" alt="cyborg_soldier_level_2_dna" src="https://github.com/user-attachments/assets/ed8aa3fa-6443-4b1b-b8ba-75e9fa80a0cb" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Cyborg-Soldier-Level-3">
+                                Cyborg Soldier Level 3
+                                <img width="16" height="16" alt="cyborg_soldier_level_3_dna" src="https://github.com/user-attachments/assets/7cab6f47-96f1-43d0-ac41-c42f79ef2df4" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shin-Logo">Shin Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shin-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items">Items</a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
+<details>
+            <summary>
+                Kamen Rider ZO (1993)
+                <img width="16" height="16" alt="zohead" src="https://github.com/user-attachments/assets/5c070115-889f-4df6-a491-808b69c00ac9" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZO">
+                                Kamen Rider ZO
+                                <img width="16" height="16" alt="zo_core" src="https://github.com/user-attachments/assets/cbdc8007-585e-4e0a-be96-1b46018674eb" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/ZO-Logo">ZO Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/ZO-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZO-Items">Items</a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
+<details>
+            <summary>
+                Kamen Rider J (1994)
+                <img width="16" height="16" alt="jhead" src="https://github.com/user-attachments/assets/ddfe99e8-786b-4447-b262-e9fa734cf1b4" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-J">
+                                Kamen Rider J
+                                <img width="16" height="16" alt="j_spirit" src="https://github.com/user-attachments/assets/2f383561-8369-4a04-a269-11c81637d72b" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/J-Logo">J Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/J-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-J-Items">Items</a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
