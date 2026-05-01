@@ -93,3 +93,47 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
 </details>
+         <details>
+    <summary>
+        <h3>Pegasus Form
+<img width="16" height="16" alt="kuuga_pegasus" src="https://github.com/user-attachments/assets/51d43203-05e0-4f27-9967-2149cc370b5a" />
+</h3></summary>
+        <img width="277" height="503" alt="Kuuga Pegasus" src="https://github.com/user-attachments/assets/d5180191-af04-4bba-81b5-54c547c917e1" />
+        <div></div>
+            Accessed with the
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_pegasus" src="https://github.com/user-attachments/assets/fc1ba403-beaf-407d-9536-9c64c7e0262d" />
+            <b>Kuuga Pegasus Amadam.</b></a>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/ea956d6c-c404-414c-ba4c-42196c7795c7" /> Radar </li>
+                    <li>
+                        <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/129c3e8d-4f15-4c63-ae8c-00470869213a" /> Night Vision </li>
+                </ul>
+        <br>
+This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+</details>
+         <details>
+    <summary>
+        <h3>Titan Form
+<img width="16" height="16" alt="kuuga_titan" src="https://github.com/user-attachments/assets/738e7d35-c2ee-46d1-922a-6b6e3d5844df" />
+</h3></summary>
+        <img width="302" height="504" alt="Kuuga Titan" src="https://github.com/user-attachments/assets/6baf89a7-ee2e-4203-bd97-95eb9d66729e" />
+        <div></div>
+            Accessed with the
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_titan" src="https://github.com/user-attachments/assets/70cf85e2-db82-448e-8281-a264271e9f6e" />
+            <b>Kuuga Titan Amadam.</b></a>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/82e24e55-5eff-4eee-a30f-d08d8fe41a0e" /> Slowness </li>
+                    <li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/f9101488-02ea-4449-904c-e30c8552fc06" /> Strength </li>
+                </ul>
+        <br>
+This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+</details>
