@@ -829,3 +829,83 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+</details>
+<details>
+    <summary>
+        Heisei Era Riders
+        <img width="16" height="16" alt="kuugahead" src="https://github.com/user-attachments/assets/f810b1a3-1e83-4f59-bb36-aba19400e77d" />
+    </summary>
+    <ul>
+        <details>
+            <summary>
+                Kamen Rider Kuuga (2000)
+                <img width="16" height="16" alt="kuugahead" src="https://github.com/user-attachments/assets/1773f2b6-f097-4e28-a2b3-a24409f3ed80" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">
+                                Kamen Rider Kuuga
+                                <img width="16" height="16" alt="arcle" src="https://github.com/user-attachments/assets/0587c1a6-dce0-49da-b5ca-c6a9b21b6a2f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-(Manga)">
+                                Kamen Rider Kuuga (Manga)
+                                <img width="16" height="16" alt="manga_arcle" src="https://github.com/user-attachments/assets/05de96d2-2f80-499b-addf-95eca7ea99a1" />                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba">
+                                N.Daguva.Zeba
+                                <img width="16" height="16" alt="n_daguva_zeba_belt" src="https://github.com/user-attachments/assets/da246c43-1083-4d85-abf4-6aa57e368975" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zu-Gumun-Ba">
+                                Zu.Gumun.Ba
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)">
+                                N.Daguva.Zeba
+                                <img width="16" height="16" alt="n_daguva_zeba_belt" src="https://github.com/user-attachments/assets/da246c43-1083-4d85-abf4-6aa57e368975" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Logo">Kuuga Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Blocks">Blocks</a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Structures</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Ruin">
+                                Kuuga Ruins
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
