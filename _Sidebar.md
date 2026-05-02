@@ -42,6 +42,23 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
     </ul>
 </details>
 <details>
+    <summary>Extra Items</summary>
+    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+                                Misc Items
+                                <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2d9936ec-8acf-4973-acc6-f6e78e7b229b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">
+                                Misc Blocks
+                                <img width="16" height="16" alt="gashapon_machine_3" src="https://github.com/user-attachments/assets/9cd5afea-d3b6-4575-9277-d0cb922b2159" />
+                            </a>
+                        </li>
+    </ul>
+</details>
+<details>
     <summary>
         Showa Era Riders
         <img width="16" height="16" alt="ichigohead" src="https://github.com/user-attachments/assets/6752b389-bdd5-40d7-8dd6-da31bd6ea0a8">
