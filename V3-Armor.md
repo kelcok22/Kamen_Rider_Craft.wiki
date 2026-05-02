@@ -81,7 +81,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="126" alt="image" src="https://github.com/user-attachments/assets/867793db-5d26-4747-b495-4bb83f4f4cc7" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Double Typhoon Core</b>
 </details>
 <details>
@@ -98,7 +98,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="245" height="124" alt="image" src="https://github.com/user-attachments/assets/f5acb142-4842-4b93-8a04-924afccf3cc4" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Rider Buckle Core</b>
 </details>
 <details>
@@ -115,9 +115,9 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="119" alt="image" src="https://github.com/user-attachments/assets/73943f51-b137-4b38-9829-1bcf3673c1b9" />
 <br>
 Crafted with:
-<li> 7 <b>Rider Circuits</b>
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Double Typhoon Core</b>
-<li> 1 <b>Sinister Pachinko Ball</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b>
 </details>
 <details>
     <summary>
@@ -133,9 +133,9 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="244" height="123" alt="image" src="https://github.com/user-attachments/assets/3eba4d52-edb5-42ef-a482-eabeb1a8c094" />
 <br>
 Crafted with:
-<li> 7 <b>Rider Circuits</b>
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Rider Buckle Core</b>
-<li> 1 <b>Sinister Pachinko Ball</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b>
 </details>
 <details>
     <summary>
