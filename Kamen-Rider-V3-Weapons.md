@@ -30,7 +30,7 @@
 Crafted with:
 <blockquote>
     <li>
-        6 <b>Rider Circuits</b>
+        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
     <li>
         1
@@ -39,7 +39,7 @@ Crafted with:
         </a>
     </li>
     <li>
-        1 <b>Base Weapon</b>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
     <li>
         1 <b>Fishing Rod</b>
@@ -78,7 +78,7 @@ Crafted with:
 Crafted with:
 <blockquote>
     <li>
-        6 <b>Rider Circuits</b>
+        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
     <li>
         1
@@ -87,7 +87,7 @@ Crafted with:
         </a>
     </li>
     <li>
-        1 <b>Base Weapon</b>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
     <li>
         1 <b>Axe (of any material)</b>
@@ -126,7 +126,7 @@ Crafted with:
 Crafted with:
 <blockquote>
     <li>
-        6 <b>Rider Circuits</b>
+        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
     <li>
         1
@@ -135,7 +135,7 @@ Crafted with:
         </a>
     </li>
     <li>
-        1 <b>Base Weapon</b>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
     <li>
         1 <b>Pickaxe (of any material)</b>
@@ -174,7 +174,7 @@ Crafted with:
 Crafted with:
 <blockquote>
     <li>
-        6 <b>Rider Circuits</b>
+        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
     <li>
         1
@@ -183,7 +183,7 @@ Crafted with:
         </a>
     </li>
     <li>
-        1 <b>Base Weapon</b>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
     <li>
         1 <b>Bow</b>
@@ -222,7 +222,7 @@ Crafted with:
 Crafted with:
 <blockquote>
     <li>
-        6 <b>Rider Circuits</b>
+        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
     <li>
         1
@@ -231,7 +231,7 @@ Crafted with:
         </a>
     </li>
     <li>
-        1 <b>Base Weapon</b>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
     <li>
         1 <b>Sword (of any material)</b>
