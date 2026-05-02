@@ -23,15 +23,15 @@
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b> </li>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (33%) </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a> (33%) </li>
                     <li>
-                        <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/f2eeea76-e9f2-4e44-a526-15c47ad337f8" /> <b>Double Typhoon Core</b> (33%) </li>
+                        <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/f2eeea76-e9f2-4e44-a526-15c47ad337f8" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Double Typhoon Core</b></a> (33%) </li>
                     <li>
-                        <img width="16" height="16" alt="riderman_belt_core" src="https://github.com/user-attachments/assets/d34b217a-70a6-49cb-a3e0-c87813916b19" /> <b>Rider Buckle Core</b> (26%) </li>
+                        <img width="16" height="16" alt="riderman_belt_core" src="https://github.com/user-attachments/assets/d34b217a-70a6-49cb-a3e0-c87813916b19" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Rider Buckle Core</b></a> (26%) </li>
                     <li>
-                        <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/9f220678-090e-48f6-9a9f-6966f1312a10" /> <b>Blue Double Typhoon Core</b> (6.3%) </li>
+                        <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/9f220678-090e-48f6-9a9f-6966f1312a10" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items"><b>Blue Double Typhoon Core</b></a> (6.3%) </li>
                 </ul>
     </ul>
 </details>
