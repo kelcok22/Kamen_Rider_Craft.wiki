@@ -19,7 +19,7 @@
 <img width="249" height="126" alt="Ichigo Helmet Recipe" src="https://github.com/user-attachments/assets/6ffb5dbb-a851-476c-9446-c8a6087572ed" />
 <br>
 Crafted with:
-<li> 5 <b>Rider Circuits</b>
+<li> 5 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 </details>
 <details>
     <summary>
@@ -34,7 +34,7 @@ Crafted with:
 <img width="246" height="123" alt="Ichigo Chestplate Recipe" src="https://github.com/user-attachments/assets/27692a7f-61cd-433a-973f-52dca8d67738" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 </details>
 <details>
     <summary>
@@ -49,7 +49,7 @@ Crafted with:
 <img width="245" height="120" alt="Ichigo Leggings Recipe" src="https://github.com/user-attachments/assets/ef3b52ab-e2d9-4d41-9091-8e831f1c595e" />
 <br>
 Crafted with:
-<li> 7 <b>Rider Circuits</b>
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 </details>
     </ul>
 </details>
@@ -75,7 +75,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core</b>
 </details>
 <details>
@@ -92,7 +92,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core (Nigo)</b>
 </details>
 <details>
@@ -109,7 +109,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core (Sango)</b>
 </details>
 <details>
@@ -126,7 +126,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core (Yongo)</b>
 </details>
 <details>
@@ -306,7 +306,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="122" alt="Nophoon Recipe" src="https://github.com/user-attachments/assets/d56ed050-7ce7-4b30-8d2c-d832a88b776b" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Nophoon Core</b>
 </details>
 <details>
@@ -323,9 +323,9 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="122" alt="Dark Typhoon Recipe" src="https://github.com/user-attachments/assets/4dc17ebf-b18c-486a-92a7-a7f4b2cfbbfa" />
 <br>
 Crafted with:
-<li> 7 <b>Rider Circuits</b>
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core</b>
-<li> 1 <b>Sinister Pachinko Ball</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b>
 </details>
 <details>
     <summary>
@@ -341,9 +341,9 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="122" alt="Dark Typhoon Recipe" src="https://github.com/user-attachments/assets/42d3aa14-6c15-4d7a-b83c-2c363feec790" />
 <br>
 Crafted with:
-<li> 7 <b>Rider Circuits</b>
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core (Nigo)</b>
-<li> 1 <b>Sinister Pachinko Ball</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b>
 </details>
 <details>
     <summary>
@@ -372,7 +372,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="123" alt="Gaia Typhoon Recipe" src="https://github.com/user-attachments/assets/f2723b0f-aa82-4277-b427-908f5b19345b" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Gaia Typhoon Core</b>
 </details>
         <details>
@@ -389,7 +389,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="244" height="123" alt="Taki Belt Recipe" src="https://github.com/user-attachments/assets/9f9302f0-8d50-4118-8672-e1c94a96a6a7" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Taki Vampire Core</b>
 </details>
         <details>
@@ -406,7 +406,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="123" alt="Wirbelwind Recipe" src="https://github.com/user-attachments/assets/20f0a980-c7ad-4067-9d48-1cad1497f5f7" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Wirbelwind Core</b>
 </details>
         <details>
@@ -423,6 +423,6 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="244" height="123" alt="Shocker Belt Recipe" src="https://github.com/user-attachments/assets/415321fc-62fe-430a-a464-beca933284dd" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Shocker Emblem</b>
 </details>
