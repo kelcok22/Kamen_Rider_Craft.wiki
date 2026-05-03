@@ -78,6 +78,6 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/9ad65001-b8eb-4b70-ab95-a54b818eecef" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZO-Items"><b>ZO Stone</b>
 </details>
