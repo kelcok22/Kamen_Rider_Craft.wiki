@@ -395,3 +395,211 @@ Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Fusion Eagle Rouze Card</b>
 </details>
 </details>
+<details>
+    <summary>
+        <h3>Weapons
+<img width="32" height="32" alt="grandgouram_rod" src="https://github.com/user-attachments/assets/bde9b37f-285a-439e-9e45-38978a56a236" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Gronginus
+<img width="32" height="32" alt="grandgouram_rod" src="https://github.com/user-attachments/assets/59105b4a-2457-4f19-b03a-6a3f80d48c39" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">
+            <b>Kamen Rider Kuuga.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/a46c78ff-6d3c-4af4-953a-34eccfe6b778" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <b>GrandGouram Ride Monster Card</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Herculespader Sword
+<img width="16" height="16" alt="herculespader_sword" src="https://github.com/user-attachments/assets/22dd03c2-bff9-45e0-913f-ddcb82aaf41b" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">
+            <b>Kamen Rider Blade.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/43244756-3e29-4ce5-b8e7-1d23fad766b3" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <b>Herculespader Ride Monster Card</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Darkwing Sword
+<img width="16" height="16" alt="darkwing_sword" src="https://github.com/user-attachments/assets/358fefaf-6a0c-4c4c-9cc7-846c78b4b21a" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">
+            <b>Kamen Rider Knight.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                13 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/4c7774ba-66c5-4d7d-8792-c0e9120a3af3" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <b>Darkwing Ride Monster Card</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Flarecalibur
+<img width="16" height="16" alt="flaresalamander_sword" src="https://github.com/user-attachments/assets/58eef83a-18ac-4ae2-94e8-73bece2a847f" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3">
+            <b>Kamen Rider V3.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                13 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/cfc2d37c-568d-44c3-9446-8e3158b26a60" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <b>Flaresalamander Ride Monster Card</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Gashapon Capsules
+<img width="16" height="16" alt="gashapon_capsule" src="https://github.com/user-attachments/assets/8e8ec167-feee-4802-89d5-980a71c0ad32" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Gashapon Capsule
+<img width="16" height="16" alt="gashapon_capsule" src="https://github.com/user-attachments/assets/210682b0-31bc-4a58-bd96-3b1949afece4" />
+</h3></summary>
+    <ul>
+           When Right-Clicked, this Gashapon Capsule will drop one of these items:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Tomorrow's Underwear
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Continue Pipe
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Ichigo Mask
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">V3 Mask
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine
+    </ul>
+</details>
+</details>
