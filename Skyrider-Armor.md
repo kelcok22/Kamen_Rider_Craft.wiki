@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/626337b3-552d-488c-9780-d9401f31d446" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider-Items"><b>Tornado Core</b>
 </details>
 <details>
@@ -95,7 +95,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/e0708563-bfe9-458e-9e15-0265a62dd64c" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider-Items"><b>GanGan G Emblem</b>
 </details>
         <details>
