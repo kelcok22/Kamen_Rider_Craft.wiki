@@ -23,15 +23,15 @@
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b> </li>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (40%) </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a> (40%) </li>
                     <li>
-                        <img width="16" height="16" alt="electrer_core" src="https://github.com/user-attachments/assets/64e58ce7-b61a-4f5e-9234-4e033482c1e6" /> <b>Electrer Core</b> (40%) </li>
+                        <img width="16" height="16" alt="electrer_core" src="https://github.com/user-attachments/assets/64e58ce7-b61a-4f5e-9234-4e033482c1e6" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>Electrer Core</b></a> (40%) </li>
                     <li>
-                        <img width="16" height="16" alt="charge_up" src="https://github.com/user-attachments/assets/6e30004d-9802-4584-ab1c-950d60e0c712" /> <b>Super Electronic Dynamo</b> (4%) </li>
+                        <img width="16" height="16" alt="charge_up" src="https://github.com/user-attachments/assets/6e30004d-9802-4584-ab1c-950d60e0c712" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>Super Electronic Dynamo</b></a> (4%) </li>
                     <li>
-                        <img width="16" height="16" alt="tackle_core" src="https://github.com/user-attachments/assets/45025623-9a00-48fc-8a4b-80aff1b034fc" /> <b>Tackle Core</b> (16%) </li>
+                        <img width="16" height="16" alt="tackle_core" src="https://github.com/user-attachments/assets/45025623-9a00-48fc-8a4b-80aff1b034fc" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>Tackle Core</b></a> (16%) </li>
                 </ul>
     </ul>
 </details>
