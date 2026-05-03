@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/6a49d756-c130-42e9-b4bc-a2969d8bb919" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>Electrer Core</b>
 </details>
         <details>
@@ -95,7 +95,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/d252b648-e8e5-4de7-8250-68c4e0ef8252" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>Tackle Core</b>
 </details>
 <details>
@@ -112,9 +112,9 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="124" alt="image" src="https://github.com/user-attachments/assets/37f244e4-06ff-4e86-9238-4d8dd746354d" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>Electrer Core</b>
-<li> 1 <b>Sinister Pachinko Ball</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b>
 </details>
 <details>
     <summary>
