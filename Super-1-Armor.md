@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="249" height="124" alt="image" src="https://github.com/user-attachments/assets/6b78db65-a205-4808-8086-0a950981f0ca" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super-1-Items"><b>Cyclode Core</b>
 </details>
 <details>
