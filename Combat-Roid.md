@@ -23,11 +23,11 @@
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b> </li>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (50%) </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a> (50%) </li>
                     <li>
-                        <img width="16" height="16" alt="zx_belt_core" src="https://github.com/user-attachments/assets/3c56416f-5e59-4cc8-8380-9d446e0a3af1" /> <b>ZX Belt Core</b> (50%) </li>
+                        <img width="16" height="16" alt="zx_belt_core" src="https://github.com/user-attachments/assets/3c56416f-5e59-4cc8-8380-9d446e0a3af1" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>ZX Belt Core</b></a> (50%) </li>
                 </ul>
     </ul>
 </details>
