@@ -77,7 +77,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/9bc26a87-b557-4f92-9a30-31c58925ddab" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items"><b>Shin Stone</b>
 </details>
         <details>
@@ -94,7 +94,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/5974bba1-b72a-4b5b-a13f-ad6bb263a50a" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items"><b>Cyborg Soldier Level 3 Cell Sample</b>
 </details>
         <details>
@@ -111,6 +111,6 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/5447c696-c45a-4450-b116-3cfc01c73b6b" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items"><b>Cyborg Soldier Level 2 Core</b>
 </details>
