@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="245" height="122" alt="image" src="https://github.com/user-attachments/assets/dbdb519d-9b17-4511-9ad3-8a53813fcad4" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items"><b>Red Kingstone</b>
 </details>
 <details>
@@ -95,6 +95,6 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/0e08bc1d-c521-4c69-867f-d8057e5f20c6" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items"><b>Green Kingstone</b>
 </details>
