@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/886233b5-0c4b-4af3-9f9b-a99279e780ad" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>ZX Belt Core</b>
 </details>
         <details>
@@ -95,7 +95,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="250" height="121" alt="image" src="https://github.com/user-attachments/assets/bb61d678-8248-450e-b79d-238fcbdca017" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>Susanoo Belt Core</b>
 </details>
         <details>
@@ -112,7 +112,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/c5e88334-a63e-488b-aba6-49aea653a7c6" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>Tsukuyomi Belt Core</b>
 </details>
         <details>
@@ -129,6 +129,6 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/5ef6139c-2b02-4cfd-a1cf-45f02565fa16" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>Amaterasu Belt Core</b>
 </details>
