@@ -30,7 +30,7 @@
 Crafted with:
 <blockquote>
     <li>
-        3 <b>Rider Circuits</b>
+        3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
     <li>
         1
@@ -39,7 +39,7 @@ Crafted with:
         </a>
     </li>
     <li>
-        1 <b>Base Weapon</b>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
     <li>
         4 <b>Chains</b>
@@ -78,7 +78,7 @@ Crafted with:
 Crafted with:
 <blockquote>
     <li>
-        3 <b>Rider Circuits</b>
+        3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
     <li>
         1
@@ -87,7 +87,7 @@ Crafted with:
         </a>
     </li>
     <li>
-        1 <b>Base Weapon</b>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
 </blockquote>
     </ul>
