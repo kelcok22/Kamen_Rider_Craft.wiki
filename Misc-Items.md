@@ -592,14 +592,111 @@ Crafted with:
 </h3></summary>
     <ul>
            When Right-Clicked, this Gashapon Capsule will drop one of these items:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Tomorrow's Underwear
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Continue Pipe
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Ichigo Mask
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">V3 Mask
+<li>
+<img width="16" height="16" alt="tomorrows_underwear" src="https://github.com/user-attachments/assets/133ba4a3-4990-4d2f-b107-4c1bd7494356" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Tomorrow's Underwear
+<li>
+<img width="16" height="16" alt="genm_continue" src="https://github.com/user-attachments/assets/dcc942be-f44e-4b9c-935a-40098dfd9bf5" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Continue Pipe
+<li>
+<img width="16" height="16" alt="ichigo_mask" src="https://github.com/user-attachments/assets/9fa87133-2a7c-4a96-bfa2-a2ea3caab505" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Ichigo Mask
+<li>
+<img width="16" height="16" alt="v3_mask" src="https://github.com/user-attachments/assets/5f533860-382f-4c5a-bec3-a2cd885f9697" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">V3 Mask
+<li>
+<img width="16" height="16" alt="akiko_no_slipper" src="https://github.com/user-attachments/assets/1499b78e-2a44-4683-b939-27ec916a45d2" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-W-Items">Akiko no Slipper
+<li>
+<img width="16" height="16" alt="bloody_rose" src="https://github.com/user-attachments/assets/0e7ed3f3-ec7b-46d6-93a2-deefba653399" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kiva-Items">Bloody Rose
+<li>
+<img width="16" height="16" alt="kuuga_phone" src="https://github.com/user-attachments/assets/fe915087-807f-47bd-b2f6-d23a95628474" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items">Kuuga's Phone
+<li>
+<img width="16" height="24" alt="red_ichigo_chair" src="https://github.com/user-attachments/assets/9ab50a55-a7e8-4319-b44f-a36d10b01e8f" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Aka-Rider Chair
+<li>
+<img width="16" height="16" alt="shin_o_belt" src="https://github.com/user-attachments/assets/c727be9f-3068-477c-b99d-20a25ef685f2" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Den-O-Armor">Shin-O Belt
+<li>
+<img width="16" height="16" alt="shark_raise_buckle" src="https://github.com/user-attachments/assets/93e2028a-e2f5-4361-8721-f39c669ea081" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Geats-Items">Shark Buckle
+<li>
+<img width="16" height="16" alt="shin_chan_switch" src="https://github.com/user-attachments/assets/2ea47ef3-0d73-460a-9643-abe3b1c931be" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fourze-Items">Shin-chan Switch
+<li>
+<img width="16" height="16" alt="yurusen_gamma_eyecon" src="https://github.com/user-attachments/assets/2c0648ca-f58a-4b3f-abdd-c82e69deed98" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ghost-Items">Yurusen Gamma Icon
+<li>
+<img width="16" height="16" alt="sister_gamma_eyecon" src="https://github.com/user-attachments/assets/f714f683-3b60-4b46-9d73-8c908ace4eca" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ghost-Items">Sister Gamma Icon
+<li>
+<img width="16" height="16" alt="kuuga_ball" src="https://github.com/user-attachments/assets/e6fca014-b630-4544-8861-39f0cffe86e1" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items">Final FormRide Kuuga Ball
+<li>
+<img width="16" height="16" alt="kirin_vistamp" src="https://github.com/user-attachments/assets/19a63bb1-3ecb-4481-99e9-6a6e87c683c2" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Revice-Items">Kirin Vistamp
+<li>
+<img width="16" height="16" alt="niwatori_vistamp" src="https://github.com/user-attachments/assets/66f157ee-651c-4e69-bc63-64865db1cd5e" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Revice-Items">Niwatori Vistamp
+<li>
+<img width="16" height="16" alt="funkorogashi_vistamp" src="https://github.com/user-attachments/assets/ad9c600f-32b4-4fd8-8174-d934712493e6" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Revice-Items">Funkorogashi Vistamp
+<li>
+<img width="16" height="16" alt="gg_core" src="https://github.com/user-attachments/assets/64048638-2f53-463c-bd99-601077bb36d5" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider-Items">GanGan G Emblem
+<li>
+<img width="16" height="16" alt="zeztz_horse_armor" src="https://github.com/user-attachments/assets/aac45542-8c88-42f2-b712-17568cc8beef" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Zeztz Horse Armor
+<li>
+<img width="16" height="16" alt="gumgumgum_gochizo" src="https://github.com/user-attachments/assets/0bfa7855-9b46-45db-a0f5-b6f58c84333b" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gavv-Items">Gum Gum Gum Gochizo
+<li>
+<img width="16" height="16" alt="vice_ducky" src="https://github.com/user-attachments/assets/68b1c4e8-0503-4e91-a0bb-f28832e4f0f4" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Revice-Items">Vice Rubber Ducky
+<li>
+<img width="16" height="16" alt="akari_cannon" src="https://github.com/user-attachments/assets/3e306da9-1b93-4633-9367-a3d4a56e00cc" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ghost-Items">Akari Cannon
+<li>
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Items"><img width="16" height="16" alt="roulette_lockseed" src="https://github.com/user-attachments/assets/b2a0e01d-acfd-4412-98f5-d7c88730215d" />Roulette Lockseed
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Gashapon Capsule (Halloween)
+<img width="16" height="16" alt="halloween_gashapon_capsule" src="https://github.com/user-attachments/assets/0e482759-556f-40a8-9aa8-b2a46e3b6792" />
+</h3></summary>
+    <ul>
+           When Right-Clicked, this Gashapon Capsule will drop one of these items:
+<li>
+<img width="17" height="16" alt="punkjackolantern" src="https://github.com/user-attachments/assets/c85dbe01-9eab-4ae6-991d-daf929cbbc3e" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">PunkJack O'Lantern
+<li>
+<img width="16" height="16" alt="doracan_gochizo" src="https://github.com/user-attachments/assets/377749d6-82a2-45fb-af28-9753e024c8f2" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gavv-Items">Doracan Gochizo
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gavv-Items"><img width="16" height="16" alt="chocozon_gochizo" src="https://github.com/user-attachments/assets/7eb58488-b812-472b-8eca-667efc674bff" />Chocozon Gochizo
+<li>
+<img width="16" height="16" alt="poppingummy_gochizo_halloween" src="https://github.com/user-attachments/assets/00c415ab-f7cd-4b6d-934f-8b583b6d2ee8" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gavv-Items">Mischevious Poppingummy Gochizo
+<li>
+<img width="16" height="16" alt="pumpkin_gochizo" src="https://github.com/user-attachments/assets/e647c610-ef4d-4b67-aa67-fa9a22de41aa" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gavv-Items">Pumpky Macaron Gochizo
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><img width="16" height="16" alt="bibiru_geiz_ridewatch" src="https://github.com/user-attachments/assets/412f440a-e0fb-4f12-aba4-968bc2c2fba9" />Bibiru Geiz Ridewatch
+<img width="16" height="16" alt="clear_arrow_raise_buckle" src="https://github.com/user-attachments/assets/b248f837-237a-4260-9862-2dd14de6cca9" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Geats-Items">Arrow Buckle (Clear ver.)
+<li>
+<img width="16" height="16" alt="Ferbus" src="https://github.com/user-attachments/assets/864e00e3-1552-4986-803d-371b23c157b8" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Ferbus
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><img width="16" height="16" alt="sweets_capsem" src="https://github.com/user-attachments/assets/f7cca62d-90dc-4098-b4f9-bc5600f783fa" />Sweets Capsem
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During October 24th to October 31st)
     </ul>
 </details>
 </details>
