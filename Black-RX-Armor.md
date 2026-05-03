@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/cbcd9476-112e-439e-888b-8745ed626ba0" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX-Items"><b>Split Kingstone</b>
 </details>
 <details>
@@ -95,6 +95,6 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="250" height="123" alt="image" src="https://github.com/user-attachments/assets/95684382-3c3d-49c5-9113-7c82f1eeb5a0" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX-Items"><b>Another RX Core</b>
 </details>
