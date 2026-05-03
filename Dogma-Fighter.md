@@ -23,11 +23,11 @@
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b> </li>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (50%) </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a> (50%) </li>
                     <li>
-                        <img width="16" height="16" alt="cyclode_core" src="https://github.com/user-attachments/assets/9a7b7844-fdf4-4a7f-a360-619bb10ead4f" /> <b>Cyclode Core</b> (50%) </li>
+                        <img width="16" height="16" alt="cyclode_core" src="https://github.com/user-attachments/assets/9a7b7844-fdf4-4a7f-a360-619bb10ead4f" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super-1-Items"><b>Cyclode Core</b></a> (50%) </li>
                 </ul>
     </ul>
 </details>
