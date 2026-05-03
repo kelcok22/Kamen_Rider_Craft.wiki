@@ -692,11 +692,49 @@ Drops from:
 <li>
 <img width="16" height="16" alt="Ferbus" src="https://github.com/user-attachments/assets/864e00e3-1552-4986-803d-371b23c157b8" />
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Ferbus
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><img width="16" height="16" alt="sweets_capsem" src="https://github.com/user-attachments/assets/f7cca62d-90dc-4098-b4f9-bc5600f783fa" />Sweets Capsem
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><img width="16" height="16" alt="sweets_capsem" src="https://github.com/user-attachments/assets/f7cca62d-90dc-4098-b4f9-bc5600f783fa" />Zeztz Capsem (Sweets ver.)
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During October 24th to October 31st)
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Gashapon Capsule (Valentines)
+<img width="16" height="16" alt="valentine_gashapon_capsule" src="https://github.com/user-attachments/assets/409d52d2-8ce7-4e94-b552-78b528c19bf3" />
+</h3></summary>
+    <ul>
+           When Right-Clicked, this Gashapon Capsule will drop one of these items:
+<li>
+<img width="16" height="16" alt="manhole_cover" src="https://github.com/user-attachments/assets/737d35ce-598d-4ec6-9454-2b76099d2ba9" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Weapons">Manhole Cover
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items"><img width="16" height="16" alt="final_form_ride_chalice_choco" src="https://github.com/user-attachments/assets/2589360f-b68d-4000-8caa-44f6941c27d4" />Final FormRide Chalice Choco
+<li>
+<img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/121a8714-bdfb-42f6-896c-32c0e73a4139" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Love Core Medal (Head)
+<li>
+<img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/c38645cf-939e-44e4-aae0-8bab41a65915" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Love Core Medal (Torso)
+<li>
+<img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/0f48a849-434e-4bb4-8133-9e011be7263a" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Love Core Medal (Legs)
+<li>
+<img width="16" height="16" alt="lovekov_plush" src="https://github.com/user-attachments/assets/4b4a432c-114f-4d25-ad46-e6f7f1bbc7ed" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Geats-Items">Lovekov Plush
+<li>
+<img width="16" height="16" alt="firemars_ride_chemy_card_televikun" src="https://github.com/user-attachments/assets/7820cf07-4187-4524-a32e-7831e2a76b8d" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gotchard-Items">Firemars Ride Chemy Card (Televi-Kun ver.)
+<li>
+<img width="16" height="16" alt="inphoenix_ride_chemy_card_televikun" src="https://github.com/user-attachments/assets/ab9564ff-0606-4425-8327-47f634150b9c" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gotchard-Items">Inphoenix Ride Chemy Card (Televi-Kun ver.)
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ex-Aid-Items">
+<img width="16" height="16" alt="toki_meki_bridal_gashat" src="https://github.com/user-attachments/assets/5b893cf0-1b55-4b9a-a20c-113402cf785d" />
+Toki Meki Bridal Gashat
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During Feburary 13th to Feburary 18th)
     </ul>
 </details>
 </details>
