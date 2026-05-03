@@ -23,11 +23,11 @@
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b></a> </li>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (50%) </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a> (50%) </li>
                     <li>
-                        <img width="16" height="16" alt="tornado_core" src="https://github.com/user-attachments/assets/8686c769-4dbd-4dd5-bd40-e2f4602f54cd" /> <b>Tornado Core</b> (50%) </li>
+                        <img width="16" height="16" alt="tornado_core" src="https://github.com/user-attachments/assets/8686c769-4dbd-4dd5-bd40-e2f4602f54cd" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Skyrider-Items"><b>Tornado Core</b></a> (50%) </li>
                 </ul>
     </ul>
 </details>
