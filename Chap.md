@@ -23,13 +23,13 @@
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b> </li>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (45%) </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a> (45%) </li>
                     <li>
-                        <img width="16" height="16" alt="red_king_stone" src="https://github.com/user-attachments/assets/ba0d3cf8-efff-483c-8efb-500c17e89412" /> <b>Red Kingstone</b> (45%) </li>
+                        <img width="16" height="16" alt="red_king_stone" src="https://github.com/user-attachments/assets/ba0d3cf8-efff-483c-8efb-500c17e89412" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items"><b>Red Kingstone</b></a> (45%) </li>
                     <li>
-                        <img width="16" height="16" alt="batta_man_king_stone" src="https://github.com/user-attachments/assets/af4c40f0-55b1-428e-87b8-6d67a0bcf95b" /> <b>Batta Man Kingstone</b> (10%) </li>
+                        <img width="16" height="16" alt="batta_man_king_stone" src="https://github.com/user-attachments/assets/af4c40f0-55b1-428e-87b8-6d67a0bcf95b" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items"><b>Batta Man Kingstone</b></a> (10%) </li>
                 </ul>
     </ul>
 </details>
