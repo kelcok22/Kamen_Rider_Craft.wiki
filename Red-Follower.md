@@ -23,13 +23,13 @@
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <b>Rider Circuits</b> </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b> </li>
                     <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <b>Rider Circuit</b> (50%) </li>
+                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a> (50%) </li>
                     <li>
-                        <img width="16" height="16" alt="condorer_wheel" src="https://github.com/user-attachments/assets/4579130d-3353-4e79-b99c-917b7083b26b" /> <b>Condorer Wheel</b> (50%) </li>
+                        <img width="16" height="16" alt="condorer_wheel" src="https://github.com/user-attachments/assets/4579130d-3353-4e79-b99c-917b7083b26b" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon-Items"><b>Condorer Wheel</b></a> (50%) </li>
                     <li>
-                        <img width="16" height="16" alt="clear_drill_switch" src="https://github.com/user-attachments/assets/60cf5c11-0c4a-4e51-9fbb-e4a0ec04a662" /> <b>Clear Drill Switch</b> (4%) </li>
+                        <img width="16" height="16" alt="clear_drill_switch" src="https://github.com/user-attachments/assets/60cf5c11-0c4a-4e51-9fbb-e4a0ec04a662" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fourze-Items"><b>Clear Drill Switch</b></a> (4%) </li>
                 </ul>
     </ul>
 </details>
