@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/4dcd08eb-2917-48d0-8703-a594ad28bab7" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon-Items"><b>Condorer Wheel</b>
 </details>
 <details>
@@ -95,7 +95,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/b3baf5a4-b3a5-4f66-9e29-f3e88d36520b" />
 <br>
 Crafted with:
-<li> 8 <b>Rider Circuits</b>
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon-Items"><b>Condorer Wheel</b>
-<li> 1 <b>Sinister Pachinko Ball</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b>
 </details>
