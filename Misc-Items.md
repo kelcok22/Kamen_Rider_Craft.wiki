@@ -84,6 +84,21 @@ Crafted with:
 </details>
 <details>
     <summary>
+        <h3>Empty Vial
+<img width="16" height="16" alt="empty_vial" src="https://github.com/user-attachments/assets/3e20ad45-4363-4442-b7af-368d65687ac9" />
+</h3></summary>
+    <ul>
+           Used to obtain <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazons-Items"><b>Amazon Cell Vials</b></a>, <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Sun-Items"><b>Creation King Extract Vials</b></a>, and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items"><b>Cyborg Soldier Level 3 Cell Sample.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="248" height="124" alt="image" src="https://github.com/user-attachments/assets/655d66e1-93c0-40e6-8ce7-29ffbba50fb7" />
+<br>
+Crafted with:
+<li> 3 <b>Glass Blocks</b>
+</details>
+<details>
+    <summary>
         <h3>S.I.C. Hero Saga
 <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/46fe7003-5c8a-4cc4-bc79-64590a7ff9b0" />
 </h3></summary>
@@ -93,6 +108,39 @@ Crafted with:
                 <b><h2>How to obtain:</h2></b>
 Traded from:
 <li><b> Wandering Trader</b>
+</details>
+<details>
+    <summary>
+        <h3>Sinister Pachinko Ball
+<img width="16" height="16" alt="sinister_pachinko_ball" src="https://github.com/user-attachments/assets/98cba6b1-809e-4a68-8b42-477fd6e04a52" />
+</h3></summary>
+    <ul>
+           Used to craft the:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
+<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/676bedd6-60b7-4a6c-9a5f-565b9ef04a6a" />
+<b>Typhoon (Dark Ichigo)</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
+<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/676bedd6-60b7-4a6c-9a5f-565b9ef04a6a" />
+<b>Typhoon (Dark Nigo)</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">
+<img width="16" height="16" alt="dark_double_typhoon" src="https://github.com/user-attachments/assets/69a569ba-6d62-4088-8203-83613dc68235" />
+<b>Double Typhoon (Dark V3)</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">
+<img width="16" height="16" alt="dark_riderman_belt" src="https://github.com/user-attachments/assets/3579115d-356d-4aac-abc8-7548b56959ed" />
+<b>Rider Buckle (Dark Riderman)</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/X-Armor">
+<img width="16" height="16" alt="dark_ridol" src="https://github.com/user-attachments/assets/2570aabd-d8b3-42bd-86fc-ae040965540f" />
+<b>Ridol (Dark X)</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Amazon-Armor">
+<img width="16" height="16" alt="dark_condorer" src="https://github.com/user-attachments/assets/b1154f5a-8f3e-4da3-960c-616ecb950a89" />
+<b>Condorer (Dark Amazon)</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stronger-Armor">
+<img width="16" height="16" alt="dark_electrer" src="https://github.com/user-attachments/assets/913375d7-3c78-441e-a87f-497648630b29" />
+<b>Electrer (Dark Stronger)</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Traded from:
+<li><b> Apprentice Shocker Villager</b>
 </details>
 <details>
     <summary>
@@ -737,4 +785,77 @@ Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During Feburary 13th to Feburary 18th)
     </ul>
 </details>
+</details>
+<details>
+    <summary>
+        <h3>Gift
+<img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/0fc4f056-f9d2-496f-b5da-55e50d6eef4f" />
+</h3></summary>
+    <ul>
+           When Right-Clicked, this Gift will drop one of these items:
+<li>
+<img width="16" height="16" alt="coal" src="https://github.com/user-attachments/assets/068853f0-0d6f-4cf1-8151-0f4bde8e8ea7" />
+ Coal
+<li> 
+<img width="16" height="16" alt="cake" src="https://github.com/user-attachments/assets/6ca65b97-1534-4d34-826d-e0ba87106f13" />
+Cake
+<li>
+<img width="16" height="16" alt="charadeco_capsem" src="https://github.com/user-attachments/assets/cfc01530-604e-4992-af02-2c8dec93f3bd" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Zeztz Capsem (Charadeco ver.)
+<li>
+<img width="16" height="16" alt="rocket_switch_christmas_ver" src="https://github.com/user-attachments/assets/b2730f44-6875-4201-b387-40bdc612d22f" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fourze-Items">Rocket Switch (Christmas ver.)
+<li>
+<img width="16" height="16" alt="merry_christmas_ring" src="https://github.com/user-attachments/assets/d8e27ccc-f220-40d1-a01a-cfbb5c7eb99b" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Wizard-Items">Merry Christmas Wizard Ring
+<li>
+<img width="16" height="16" alt="holy_christmas" src="https://github.com/user-attachments/assets/208dbc1f-d8bc-4cb2-8202-6df9548b98e0" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Drive-Items">Shift Holy Christmas
+<li>
+<img width="16" height="16" alt="santa_ghost_eyecon" src="https://github.com/user-attachments/assets/9ecdf735-3626-4531-9732-6fdef93609b1" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ghost-Items">Santa Ghost Eyecon
+<li>
+<img width="16" height="16" alt="christmas_energy_item" src="https://github.com/user-attachments/assets/d1d492b0-b089-4bda-aca4-eef7fc46f167" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ex-Aid-Items">Christmas Energy Item
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Build-Items">
+<img width="16" height="16" alt="santa_claus_full_bottle" src="https://github.com/user-attachments/assets/62f60b1f-8f8c-43f1-a465-61c9de948573" />
+Santa Claus Fullbottle
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Build-Items">
+<img width="16" height="16" alt="cake_full_bottle" src="https://github.com/user-attachments/assets/03b32f06-d578-42d3-9d0e-425912ff0257" />
+Cake Fullbottle
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items">
+<img width="16" height="16" alt="christmas_ridewatch" src="https://github.com/user-attachments/assets/5879cfb1-b9ef-4a53-b5e2-95dcfb4edc1b" />
+Zi-O Ridewatch (Christmas ver.)
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+<img width="16" height="16" alt="p_a_r_t_y_universe_festival_music_disc" src="https://github.com/user-attachments/assets/ba0ed01a-e54a-4132-8751-359772b1c3a0" />
+P. A. R. T. Y. ~Universe Festival~ Music Disc
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zero-One-Items">
+<img width="16" height="16" alt="christmas_rising_hopper_progrisekey" src="https://github.com/user-attachments/assets/a5c30607-cad3-44df-ba0a-f77eb6dde645" />
+Christmas Rising Hopper Progrisekey
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Saber-Items">
+<img width="16" height="16" alt="happy_brave_dragon_wonder_ride_book" src="https://github.com/user-attachments/assets/527ce754-50a3-4ea5-b784-0a6d368b36de" />
+Happy Brave Dragon Wonder Ride Book
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Revice-Items">
+<img width="16" height="16" alt="rex_vistamp_christmas" src="https://github.com/user-attachments/assets/acd48002-7c14-412e-8b37-ddfde84d2061" />
+Rex Vistamp (Christmas)
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Geats-Items">
+<img width="16" height="16" alt="christmas_buckle" src="https://github.com/user-attachments/assets/f72dd179-62a4-45a8-9c7c-3017904684a7" />
+Christmas Buckle
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gotchard-Items">
+<img width="16" height="16" alt="santaclaus_ride_chemy_card" src="https://github.com/user-attachments/assets/cb72e5ad-488d-4223-9598-220c6da1d6ee" />
+Santaclaus Ride Chemy Card
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gotchard-Items">
+<img width="16" height="16" alt="tonakailiner_ride_chemy_card" src="https://github.com/user-attachments/assets/7faba398-1bca-448d-97e4-6cca20bd433b" />
+Tonakailiner Ride Chemy Card
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gavv-Items">
+<img width="16" height="16" alt="poppingummy_gochizo_charadeco_ver" src="https://github.com/user-attachments/assets/7f835232-08b4-41c6-a51e-7241ada95281" />
+Poppingummy Gochizo (Charadeco ver.)
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gavv-Items">
+<img width="16" height="16" alt="merrychristmas_gochizo" src="https://github.com/user-attachments/assets/17333047-1d1f-434b-9dd1-fcd2e84b90c8" />
+Merry Christmas Gochizo
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During Feburary 13th to Feburary 18th)
+    </ul>
 </details>
