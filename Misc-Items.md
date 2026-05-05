@@ -204,7 +204,7 @@ Crafted with:
 <img width="16" height="16" alt="herculespader" src="https://github.com/user-attachments/assets/897d2ae6-df15-43fa-a3ee-8a83f60bf184" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's</a> Super Mode (Herculespader).</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's</a> Super Mode.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
@@ -236,7 +236,7 @@ Crafted with:
 <img width="16" height="16" alt="greywolch" src="https://github.com/user-attachments/assets/26818358-a9a3-487b-a5c5-6444673c205a" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">Kamen Rider Faiz's</a> Super Mode (Greywolch).</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">Kamen Rider Faiz's</a> Super Mode.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
@@ -252,7 +252,7 @@ Crafted with:
 <img width="16" height="16" alt="grand_gouram" src="https://github.com/user-attachments/assets/75827bb9-7f33-449e-8733-8c6a846f08ec" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">Kamen Rider Kuuga's</a> Super Mode (GrandGouram).</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">Kamen Rider Kuuga's</a> Super Mode.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
@@ -364,7 +364,7 @@ Crafted with:
 <img width="16" height="16" alt="akanetaka" src="https://github.com/user-attachments/assets/6f950a53-18cd-4130-a714-0fd2674feea4" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki">Kamen Rider Hibiki's</a> Super Mode (Akanetaka).</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki">Kamen Rider Hibiki's</a> Super Mode.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
@@ -412,7 +412,7 @@ Crafted with:
 <img width="16" height="16" alt="bakuen_no_senshi" src="https://github.com/user-attachments/assets/17a8e89c-af92-4a2d-8c7a-7a8f6931c4ec" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki">Kamen Rider Hibiki</a>, <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">Kamen Rider Faiz</a>, and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuga">Kamen Rider Ryuga's </a> Super Mode (Bakuen No Survive).</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki">Kamen Rider Hibiki</a>, <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">Kamen Rider Faiz</a>, and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuga">Kamen Rider Ryuga's </a> Bakuen No Warrior Form.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
@@ -430,7 +430,7 @@ Crafted with:
 <img width="16" height="16" alt="jinrai_no_senshi" src="https://github.com/user-attachments/assets/e5543a27-e631-46f2-9b4b-82c5d2b1d81e" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dark-Kabuto">Kamen Rider Dark Kabuto</a>, <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">Kamen Rider Kuuga</a>, and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's </a> Super Mode (Jinrai No Survive).</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dark-Kabuto">Kamen Rider Dark Kabuto</a>, <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">Kamen Rider Kuuga</a>, and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's </a> Jinrai No Warrior Form.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
