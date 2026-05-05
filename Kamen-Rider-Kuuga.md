@@ -482,3 +482,158 @@ This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Mo
         <br>
 This form appears in: <b>World of OOO (2015, S.I.C. Hero Saga)</b>
 </details>
+</details>
+<details>
+    <summary>
+        <h3>Extra Forms
+<img width="16" height="16" alt="kuuga_touma" src="https://github.com/user-attachments/assets/23cab97b-9419-4064-9399-ac6bce44248e" />
+</h3></summary>
+    <ul>
+         <details>
+    <summary>
+        <h3>Super Mode
+<img width="16" height="16" alt="grand_gouram" src="https://github.com/user-attachments/assets/375b8c7a-9cbe-4fc7-9b2a-661513d80ccb" />
+</h3></summary>
+        <img width="392" height="521" alt="Kuuga Grand Gouram" src="https://github.com/user-attachments/assets/520f8d69-f8b8-4417-8bf1-ee623d482d29" />
+        <div></div>
+            Accessed with the
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><img width="16" height="16" alt="grand_gouram" src="https://github.com/user-attachments/assets/9eae4c1d-42e1-4bd1-a251-549624d0d72e" />
+            <b>GrandGouram Ride Monster Card.</b></a>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength (With empty hand)</li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III (While holding a weapon)</li>
+                    <li>
+                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch IX </li>
+                    <li>
+                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
+                    <li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
+                    <li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost II </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                </ul>
+        <br>
+This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
+</details>
+         <details>
+    <summary>
+        <h3>Jinrai no Warrior
+<img width="16" height="16" alt="jinrai_no_senshi" src="https://github.com/user-attachments/assets/ca71c565-bfed-46d8-9f0c-9e1806314139" />
+</h3></summary>
+        <img width="524" height="480" alt="Kuuga Jinrai No Senshi" src="https://github.com/user-attachments/assets/a0d6e2db-43e8-4c0f-ace6-d11483a459f1" />
+        <div></div>
+            Accessed with the
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><img width="16" height="16" alt="jinrai_no_senshi" src="https://github.com/user-attachments/assets/bbc6365c-5070-4576-8102-643051f591dd" />
+            <b>Jinrai no Survive Card.</b></a>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VII (With empty hand)</li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III (While holding a weapon)</li>
+                    <li>
+                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch IV </li>
+                    <li>
+                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed IV </li>
+                    <li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
+                    <li>
+                        <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/b6575a4c-f9b7-4ca5-86d2-c2000af00500" /> Haste IV </li>
+                    <li>
+                        <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/af02b023-7993-4cf7-9221-4717a36a25d1" /> Flying </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                </ul>
+        <br>
+This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
+</details>
+         <details>
+    <summary>
+        <h3>Amazing Mighty Form (S.I.C. Artist Series)
+<img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/8c1b2432-36c2-405a-9988-397d5519657e" />
+</h3></summary>
+       <img width="277" height="503" alt="Kuuga Artist" src="https://github.com/user-attachments/assets/271113d3-47e9-473c-b006-f411f497b40d" />
+        <div></div>
+            Accessed with the
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/131e05f5-c578-4b43-aa59-1dc002f7fbf2" />
+            <b>S.I.C Hero Saga.</b></a>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VIII (With empty hand)</li>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III (While holding a weapon)</li>
+                    <li>
+                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch V </li>
+                    <li>
+                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
+                    <li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
+                    <li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost II </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                </ul>
+        <br>
+This form appears in: <b>S.I.C. Takumi Damashii Vol. 5 (2005, Toyline)</b>
+</details>
+         <details>
+    <summary>
+        <h3>Kuuga Ball
+<img width="16" height="16" alt="kuuga_ball" src="https://github.com/user-attachments/assets/f1fecb86-cd7e-44f1-a7a6-e20bca708f44" />
+</h3></summary>
+<details>
+    <summary>
+        <h3>Notes (Please read!)
+</h3></summary>
+    <ul>
+                    <li>
+                         Due to complications while taking the screenshot, the main form image has been edited slighty. Here is an image of the form in game to apologize:</b></li>
+<img width="637" height="469" alt="image" src="https://github.com/user-attachments/assets/2ce9cadd-7e3e-45e2-ba35-e63c9ecb6d07" />
+</details>
+        <img width="369" height="373" alt="Kuuga Ball" src="https://github.com/user-attachments/assets/0e0b98aa-0556-4477-94e4-1aa8983fc0a7" />
+        <div></div>
+            Accessed with the
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items"><img width="16" height="16" alt="kuuga_ball" src="https://github.com/user-attachments/assets/30a2d35a-8428-4d0e-8457-7938cf423237" />
+            <b>Final FormRide Kuuga Ball.</b></a>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (With empty hand)</li>
+                    <li>
+                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
+                    <li>
+                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                </ul>
+        <br>
+This form appears in: <b>Kamen Rider Battle: Ganbaride (2008, Arcade Game)</b>
+         <details>
+    <summary>
+        <h3>Mighty Form (-TOUMA- Ver.)
+<img width="16" height="16" alt="kuuga_touma" src="https://github.com/user-attachments/assets/51a7ad28-1000-43da-bfa8-db42da9fea54" />
+</h3></summary>
+        <img width="277" height="503" alt="Kuuga Touma" src="https://github.com/user-attachments/assets/9fb9fe77-f402-4371-b9fb-fc5945d4f47f" />
+        <div></div>
+            Accessed with the
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_touma" src="https://github.com/user-attachments/assets/fb7e1940-34fd-47cc-afef-8d6b7d3d673c" />
+            <b>Kuuga Mighty Amadam (-TOUMA-).</b></a>
+            <div></div>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+                    <li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (With empty hand)</li>
+                    <li>
+                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
+                </ul>
+        <br>
+This form appears in: <b>HEROES VINYL ART Kamen Rider Kuuga -TOUMA- (2025, Toyline)</b>
+</details>
+</details>
