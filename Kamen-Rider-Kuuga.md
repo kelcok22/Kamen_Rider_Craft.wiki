@@ -615,6 +615,7 @@ This form appears in: <b>S.I.C. Takumi Damashii Vol. 5 (2005, Toyline)</b>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Battle: Ganbaride (2008, Arcade Game)</b>
+</details>
          <details>
     <summary>
         <h3>Mighty Form (-TOUMA- Ver.)
