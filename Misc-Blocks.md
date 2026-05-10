@@ -34,6 +34,13 @@ Found in:
 </details>
 <details>
     <summary>
+        <h3>Ore Blocks
+<img width="16" height="16" alt="stone_kuuga" src="https://github.com/user-attachments/assets/1010859b-eb7d-49ee-ada0-1b2d1808cf3f" />
+</h3></summary>
+    <ul>
+</details>
+<details>
+    <summary>
         <h3>Decoration Blocks
 <img width="16" height="16" alt="shockermonitorfront" src="https://github.com/user-attachments/assets/19629e89-8281-4d06-b407-aa49675d1e79" />
 </h3></summary>
