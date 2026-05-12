@@ -38,6 +38,68 @@ Found in:
 <img width="16" height="16" alt="stone_kuuga" src="https://github.com/user-attachments/assets/1010859b-eb7d-49ee-ada0-1b2d1808cf3f" />
 </h3></summary>
     <ul>
+<details>
+    <summary>
+        <h3>Kuuga Ore
+<img width="16" height="16" alt="stone_kuuga" src="https://github.com/user-attachments/assets/1010859b-eb7d-49ee-ada0-1b2d1808cf3f" />
+</h3></summary>
+<img width="265" height="294" alt="Kuuga Stone" src="https://github.com/user-attachments/assets/182c5ba2-3056-44ad-9bd3-9ca941c0747a" />
+    <ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/dc9b3ad6-2182-4517-9fff-ca7a9196b214" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Growing Amadam</b></a> (57%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_mighty" src="https://github.com/user-attachments/assets/a0443e29-5c8c-4c98-a9b9-29c30d7fd490" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Mighty Amadam</b></a> (22%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_dragon" src="https://github.com/user-attachments/assets/835d1ace-b8ee-4f7c-86d4-8f33d104c161" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Dragon Amadam</b></a> (7%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_pegasus" src="https://github.com/user-attachments/assets/ad5a87db-ad53-4e93-a9e4-6886f4cc4c55" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Pegasus Amadam</b></a> (7%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_titan" src="https://github.com/user-attachments/assets/24939eb3-808d-4d0a-9e1c-1b7fc6552d27" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Titan Amadam</b></a> (7%) </li>
+</ul>
+    </ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+Found in:
+<li><b> Stone Caves</b>
+<ul>
+</details>
+<details>
+    <summary>
+        <h3>Deepslate Kuuga Ore
+<img width="16" height="16" alt="deepslate_stone_kuuga" src="https://github.com/user-attachments/assets/9aca459d-ed57-4cbc-bbd5-b6446b2f6ae6" />
+</h3></summary>
+<img width="265" height="294" alt="Kuuga Deepslate" src="https://github.com/user-attachments/assets/58b64dd5-da4a-406f-be6a-fc53fd4da6e2" />
+    <ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/dc9b3ad6-2182-4517-9fff-ca7a9196b214" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Growing Amadam</b></a> (40%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_mighty" src="https://github.com/user-attachments/assets/a0443e29-5c8c-4c98-a9b9-29c30d7fd490" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Mighty Amadam</b></a> (30%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_dragon" src="https://github.com/user-attachments/assets/835d1ace-b8ee-4f7c-86d4-8f33d104c161" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Dragon Amadam</b></a> (10%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_pegasus" src="https://github.com/user-attachments/assets/ad5a87db-ad53-4e93-a9e4-6886f4cc4c55" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Pegasus Amadam</b></a> (10%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_titan" src="https://github.com/user-attachments/assets/24939eb3-808d-4d0a-9e1c-1b7fc6552d27" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Titan Amadam</b></a> (10%) </li>
+</ul>
+    </ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+Found in:
+<li><b> Deepslate Caves</b>
+<ul>
+</details>
 </details>
 <details>
     <summary>
