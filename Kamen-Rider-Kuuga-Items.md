@@ -1,4 +1,4 @@
-### This page goes over the items for <b>Kamen Rider (1971).</b>
+### This page goes over the items for <b>Kamen Rider Kuuga.</b>
 
 <details>
     <summary>
