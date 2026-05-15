@@ -345,3 +345,16 @@ Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Gashapon Capsule
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Kuuga Manga
+<img width="16" height="16" alt="kuuga_manga_01" src="https://github.com/user-attachments/assets/3598031c-6fe1-42d1-8ea0-4938a8f27b43" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Armor">Arcle (Manga).</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Traded by:
+<li><b> Novice Librarian Villager.</b>
+    </ul>
+</details>
