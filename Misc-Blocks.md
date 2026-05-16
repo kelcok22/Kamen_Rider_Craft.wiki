@@ -24,6 +24,7 @@ Found in:
 <li><b> The City</b>
 <ul>
 </details>
+</ul>
 </details>
 <details>
     <summary>
@@ -31,6 +32,24 @@ Found in:
 <img width="16" height="16" alt="n_daguva_zeba_boss_block" src="https://github.com/user-attachments/assets/7352ecc6-96c1-4027-a1a9-ccaab302d0d7" />
 </h3></summary>
     <ul>
+<details>
+    <summary>
+        <h3>N.Daguva.Zeba Boss Block
+<img width="16" height="16" alt="n_daguva_zeba_boss_block" src="https://github.com/user-attachments/assets/7352ecc6-96c1-4027-a1a9-ccaab302d0d7" />
+</h3></summary>
+<img width="265" height="294" alt="Daguva Boss Block" src="https://github.com/user-attachments/assets/47070df9-3797-4b01-966e-ffccd5a74a7b" />
+    <ul>
+           Spawns <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"><b>N.Daguva.Zeba</b></a> when mined.
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/dab46129-944e-4e11-bccc-0c5d961c41fd" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Rinto Stone</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Ultimate Amadam</b>
+</details>
+</ul>
 </details>
 <details>
     <summary>
@@ -107,7 +126,24 @@ Found in:
 <img width="16" height="16" alt="shockermonitorfront" src="https://github.com/user-attachments/assets/19629e89-8281-4d06-b407-aa49675d1e79" />
 </h3></summary>
     <ul>
-
+<details>
+    <summary>
+        <h3>Monitor
+<img width="16" height="16" alt="monitorfront" src="https://github.com/user-attachments/assets/f14baa3c-4d68-4a6f-ad4c-1f9096a12a27" />
+</h3></summary>
+<img width="264" height="293" alt="Monitor" src="https://github.com/user-attachments/assets/29faeb9e-73ae-48a9-85ee-51066419c635" />
+    <ul>
+           Used to craft <b>multiple Machine Blocks.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/429784a1-b23a-4569-af0e-9f2d24f29366" />
+<br>
+Crafted with:
+<li> 4 <b>Iron Ingots</b>
+<li> 4 <b>Redstone<b>
+<li> 1 <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Rider Circuit </b>
+    </ul>
+</details>
 <details>
     <summary>
         <h3>Shocker Monitor
@@ -138,5 +174,19 @@ Crafted with:
                 <b><h2>How to obtain:</h2></b>
 Found in:
 <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Shocker-Base"> The Shocker Base.</b>
+</details>
+<details>
+    <summary>
+        <h3>Rinto Stone
+<img width="16" height="16" alt="kuuga_tomb" src="https://github.com/user-attachments/assets/7acedba1-4947-42a0-97a2-c43ea2c413a1" />
+</h3></summary>
+<img width="265" height="294" alt="Kuuga Ruin" src="https://github.com/user-attachments/assets/cbe7ee43-fbb3-46d1-864d-13a887b59fe9" />
+    <ul>
+           Used to craft the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>N.Daguva.Zeba Boss Block.</b></a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Found in:
+<li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Ruin">Kuuga Ruin</b>
+    </ul>
 </details>
 </details>
