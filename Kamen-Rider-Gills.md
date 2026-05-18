@@ -1,0 +1,155 @@
+### This page goes over the forms and effects for <b>Kamen Rider Gills.</b>
+This rider transforms with the
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor">
+    <img width="16" height="16" alt="meta_factor" src="https://github.com/user-attachments/assets/ee4e3022-62e5-4d9f-bc04-c1060b628d27" />
+    <b>Meta Factor</b>.
+</a>
+
+<details>
+    <summary>
+        <h3>Base Form
+            <img width="16" height="16" alt="gills" src="https://github.com/user-attachments/assets/6ab1d6bc-609f-4a78-8a8b-9aafb5e53c69" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="277" height="503" alt="Gills" src="https://github.com/user-attachments/assets/7aa3f926-6271-4129-ab8f-c85881c4e989" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <img width="16" height="16" alt="gills" src="https://github.com/user-attachments/assets/6ab1d6bc-609f-4a78-8a8b-9aafb5e53c69" />
+            <b>Gills Philosopher's Stone.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/a92c1c6a-5f58-4319-85a6-cf5fb2d4c62c" /> 
+                Jump Boost
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Agito (2001, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Exceed Form
+            <img width="16" height="16" alt="exceed_gills" src="https://github.com/user-attachments/assets/0f37dfed-e591-4e3a-adcb-39ce2268854d" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="438" height="503" alt="Gills Exceed" src="https://github.com/user-attachments/assets/cc255d0c-fa4d-4f74-bf47-afde3f12e28c" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <img width="16" height="16" alt="exceed_gills" src="https://github.com/user-attachments/assets/126939f4-3d3c-4be1-8a0d-538e665dd920" />
+            <b>Exceed Gills Philosopher's Stone.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/17be6173-794c-4433-91ae-e650bf21d5da" /> 
+                Resistance II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/a92c1c6a-5f58-4319-85a6-cf5fb2d4c62c" /> 
+                Jump Boost IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength III
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Agito (2001, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Gold Exceed Form
+            <img width="16" height="16" alt="gold_exceed_gills" src="https://github.com/user-attachments/assets/9da04150-1383-4187-85f0-98da32b77b8f" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="438" height="503" alt="Gills Gold Exceed" src="https://github.com/user-attachments/assets/e0bf9014-5f4f-4362-8d3e-1287011d1e7b" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <img width="16" height="16" alt="gold_exceed_gills" src="https://github.com/user-attachments/assets/5c61ae61-401f-4ab5-b31d-aaaa359954f0" />
+            <b>Gold Exceed Gills Philosopher's Stone.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/17be6173-794c-4433-91ae-e650bf21d5da" /> 
+                Resistance II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/a92c1c6a-5f58-4319-85a6-cf5fb2d4c62c" /> 
+                Jump Boost IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength III
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Rider Hero Series (2001, Toyline)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Super Mode
+            <img width="16" height="16" alt="leatheraider" src="https://github.com/user-attachments/assets/1ecadb64-3375-4d24-bcea-7c72123a2395" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="407" height="562" alt="Gills Leatheraider" src="https://github.com/user-attachments/assets/bb81ac05-08e7-4478-80e7-df3fbf4a31e3" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <img width="16" height="16" alt="leatheraider" src="https://github.com/user-attachments/assets/e5a54c87-276a-4bd1-8d58-52e92785938e" />
+            <b>Leatheraider Ride Monster Card.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/a92c1c6a-5f58-4319-85a6-cf5fb2d4c62c" /> 
+                Jump Boost
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
+    </ul>
+</details>
