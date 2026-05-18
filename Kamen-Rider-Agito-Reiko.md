@@ -1,0 +1,34 @@
+### This page goes over the effects for <b>Kamen Rider Agito (Reiko Tanako).</b>
+This rider transforms with the
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor">
+    <img width="16" height="16" alt="alter_ring" src="https://github.com/user-attachments/assets/26a2aa63-f346-440e-a5b7-846bb32f36ac" />
+    <b>Altering (Reiko Tanako)</b>.
+</a>
+
+<ul>
+    <img width="276" height="518" alt="Female Agito Trinity" src="https://github.com/user-attachments/assets/10723d81-e683-4267-a324-0be0db802a90" />
+    <br>
+    <br>
+    <b><h2>This Riders effects include:</h2></b>
+                <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/a92c1c6a-5f58-4319-85a6-cf5fb2d4c62c" /> 
+                Jump Boost
+            </li>
+            <li>
+                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/28f1184c-9c7b-4950-a7b2-56ba874ebd50" /> 
+                Fire Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength
+            </li>
+                </ul>
+    <br>
+    This rider appears in: <b>Kamen Rider Kuuga (2015, Manga)</b>
+</ul>
+</details>
