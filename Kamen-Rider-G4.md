@@ -26,6 +26,3 @@ This rider transforms with the
                 </ul>
     <br>
     This rider appears in: <b>Kamen Rider Agito: Project G4 (2001, Movie)</b>
-</ul>
-</details>
-ew
