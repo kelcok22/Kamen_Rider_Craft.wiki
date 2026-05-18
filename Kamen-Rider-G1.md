@@ -1,0 +1,20 @@
+### This page goes over the effects for <b>Kamen Rider G1.</b>
+This rider transforms with the
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor">
+    <img width="16" height="16" alt="g1_belt" src="https://github.com/user-attachments/assets/09bcb74b-bac7-4685-abf9-5f68dc5aafb3" />
+    <b>G-Buckle (G1)</b>.
+</a>
+
+<ul>
+    <img width="277" height="503" alt="G1" src="https://github.com/user-attachments/assets/50015f99-e002-42de-8908-b8307b5b6ce3" />
+    <br>
+    <br>
+    <b><h2>This Riders effects include:</h2></b>
+                <ul>
+            <li>
+                <img width="18" height="18" alt="weakness" src="https://github.com/user-attachments/assets/10ecbe09-0780-44ce-8188-62f0a14d279a" /> 
+                Weakness
+            </li>
+                </ul>
+    <br>
+    This rider appears in: <b>Project G1 (2007, S.I.C. Hero Saga)</b>
