@@ -26,5 +26,3 @@ This rider transforms with the
                 </ul>
     <br>
     This rider appears in: <b>Kamen Rider Agito (2001, TV Show)</b>
-</ul>
-</details>
