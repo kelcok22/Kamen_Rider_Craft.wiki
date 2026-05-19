@@ -58,11 +58,11 @@ Found in:
 </details>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/dab46129-944e-4e11-bccc-0c5d961c41fd" />
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/e4b69165-620e-44b4-a05e-2895ec7c1c5c" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Rinto Stone</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Ultimate Amadam</b>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Blank G-System Chips</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Monitor</b>
 </details>
 </ul>
 </details>
