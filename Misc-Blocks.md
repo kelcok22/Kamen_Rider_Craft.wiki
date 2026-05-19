@@ -24,6 +24,46 @@ Found in:
 <li><b> The City</b>
 <ul>
 </details>
+<details>
+    <summary>
+        <h3>G-Chip Programmer
+<img width="16" height="16" alt="g_chip_programer" src="https://github.com/user-attachments/assets/3d5dcae9-3db9-4f72-afd5-0a4c8af1e8ba" />
+</h3></summary>
+<img width="265" height="294" alt="G_Chip_programmer" src="https://github.com/user-attachments/assets/86843806-216b-41b7-9104-be03fdf3a724" />
+    <ul>
+           Drops a random <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>G-Chip</b></a> when right-clicked with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"></a>
+<img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/c7d10a93-23f4-45e7-b0ba-93cc86b688ce" />
+<b>Blank G-System Chip.</b>
+            <div></div>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="g3" src="https://github.com/user-attachments/assets/edc36bf3-2c94-4147-b270-16dba096de36" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3 Chip</b></a> (50%) </li>
+                    <li>
+                        <img width="16" height="16" alt="g3x" src="https://github.com/user-attachments/assets/8780578c-9a01-47a7-bf4c-b9dc37f734f4" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3-X Chip</b></a> (15%) </li>
+                    <li>
+                        <img width="16" height="16" alt="g3mild" src="https://github.com/user-attachments/assets/4d414089-78e0-4e3b-a9ae-5fff7303c569" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3 Mild Chip</b></a> (10%) </li>
+                    <li>
+                        <img width="16" height="16" alt="v1_chip" src="https://github.com/user-attachments/assets/4fe2605a-4334-4517-8e92-efb116f0177e" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> V1 Chip</b></a> (10%) </li>
+                    <li>
+                        <img width="16" height="16" alt="g4" src="https://github.com/user-attachments/assets/a14e65eb-de7f-47c1-92da-0f2292d717fd" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G4 Chip</b></a> (5%) </li>
+                    <li>
+                        <img width="16" height="16" alt="g6" src="https://github.com/user-attachments/assets/b294a74f-e48d-4e0c-b7b9-0d9999329b4b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G6 Chip</b></a> (5%) </li>
+                    <li>
+                        <img width="16" height="16" alt="g1" src="https://github.com/user-attachments/assets/120b5284-6e4a-45ac-81ab-31f47425b95d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G1 Chip</b></a> (5%) </li>
+</ul>
+</details>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/dab46129-944e-4e11-bccc-0c5d961c41fd" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Rinto Stone</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Ultimate Amadam</b>
+</details>
 </ul>
 </details>
 <details>
