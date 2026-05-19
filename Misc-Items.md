@@ -70,7 +70,11 @@ Crafted with:
 <img width="16" height="16" alt="rider_case" src="https://github.com/user-attachments/assets/f20f4170-3f7e-432d-b70e-d4ac35daf8a9" />
 </h3></summary>
     <ul>
-           Used to Hold <b>1 Armor Set </b>and <b>6 Rider Items.</b>
+           Used to Hold <b>1 Armor Set </b>and <b>6 Rider Items:</b>
+<br>
+<br>
+<img width="348" height="328" alt="image" src="https://github.com/user-attachments/assets/2c9181e9-e794-4963-9a74-91449fd7bed9" />
+<br>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
@@ -856,6 +860,8 @@ Merry Christmas Gochizo
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During Feburary 13th to Feburary 18th)
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)">Shocker Combatmen</a> (During December 22nd to December 28th)</li>
+<br>
+Obtained every 4.3 minutes with the <b>Gift Effect.</b>
     </ul>
 </details>
