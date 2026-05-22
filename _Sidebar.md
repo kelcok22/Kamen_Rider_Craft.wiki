@@ -995,6 +995,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G7">
+                                Kamen Rider G7
+                                <img width="16" height="16" alt="g7_belt" src="https://github.com/user-attachments/assets/93afc5b8-0eb6-4817-a6e5-33b6088eaa2d" />
+                            </a>
+                        </li>
+                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G1">
                                 Kamen Rider G1
                                 <img width="16" height="16" alt="g1_belt" src="https://github.com/user-attachments/assets/aeacfb73-adeb-47a6-b1db-3f1bde5487a3" />
