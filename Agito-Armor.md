@@ -233,6 +233,19 @@ Crafted with:
 </details>
         <details>
     <summary>
+        <h3>G-Buckle Mark 7
+<img width="16" height="16" alt="g7_belt" src="https://github.com/user-attachments/assets/8dc71467-7fd2-4dce-9023-af7e82b0a210" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G7">Kamen Rider G7.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+Item is currently unobtainable.
+                <ul>
+</details>
+        <details>
+    <summary>
         <h3>G-Buckle (G1)
 <img width="16" height="16" alt="g1_belt" src="https://github.com/user-attachments/assets/10726634-23cf-48c1-859f-36763db411e7" />
 </h3></summary>
