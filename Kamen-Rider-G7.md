@@ -1,0 +1,40 @@
+### This page goes over the effects for <b>Kamen Rider G7.</b>
+This rider transforms with the
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor">
+    <img width="16" height="16" alt="g7_belt" src="https://github.com/user-attachments/assets/baa2c3fb-7edd-4e91-ace1-eed4a31434a3" />
+    <b>G-Buckle Mark 7</b>.
+</a>
+<details>
+    <summary>
+        <h3>Notes (Please read!)
+</h3></summary>
+    <ul>
+                    <li>
+                         This Rider is not currently in the latest release, and will be featured in the next mod release!</b></li>
+</details>
+
+<ul>
+    <img width="269" height="470" alt="G7" src="https://github.com/user-attachments/assets/beff0a0b-9b57-44d4-8206-694d996a9337" />
+    <br>
+    <br>
+    <b><h2>This Riders effects include:</h2></b>
+                <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed III
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/17be6173-794c-4433-91ae-e650bf21d5da" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/f71e83d4-72ab-46f6-860e-90e1a195a9e7" /> 
+                Night Vision II
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength III
+            </li>
+                </ul>
+    <br>
+    This rider appears in: <b>Agito: Psychic War (2026, Movie)</b>
