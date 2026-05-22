@@ -328,6 +328,17 @@ Crafted with:
 </details>
         <details>
     <summary>
+        <h3>G7 Chip
+<img width="16" height="16" alt="g7" src="https://github.com/user-attachments/assets/c82e6b3f-cb61-441f-86c6-e81e4fe55f9b" />
+</h3></summary>
+    <ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+    </ul>
+</details>
+        <details>
+    <summary>
         <h3>G1 Chip
 <img width="16" height="16" alt="g1" src="https://github.com/user-attachments/assets/427aef2a-6322-4f8e-85c9-ff2d150adeeb" />
 </h3></summary>
