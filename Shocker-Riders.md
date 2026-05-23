@@ -15,7 +15,7 @@
         <h3>Base Form
 <img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/20d2f32f-3219-4958-9e83-1a24a5bd27c2" />
 </h3></summary>
-        <img width="237" height="444" alt="Shocker Rider 1" src="https://github.com/user-attachments/assets/2bd2749a-536a-4cde-a637-962f3e3338ac" />
+        <img width="276" height="518" alt="shocker 1 new" src="https://github.com/user-attachments/assets/625f582b-40b6-466a-beb0-e667d20f68bf" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="shocker_rider_typhoon_core" src="https://github.com/user-attachments/assets/f7b79456-0093-470c-8d5f-826c4f143c87" />
@@ -40,7 +40,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Shocker Rider 1 SD" src="https://github.com/user-attachments/assets/7363338c-e0b6-4f2f-95f8-cfddd96eca66" />
+<img width="203" height="500" alt="shocker 1 sd" src="https://github.com/user-attachments/assets/cac5058e-101e-4b48-a779-3ce32b7e8c50" />
 </details>
 </details>
 <details>
@@ -48,7 +48,7 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
         <h3> Greatest Kaijin
 <img width="16" height="16" alt="saikyo_kaijin_typhoon_core" src="https://github.com/user-attachments/assets/480efa4f-a028-4d8a-8746-f77ff57fa2b7" />
 </h3></summary>
-        <img width="237" height="444" alt="Shocker Rider 1 Greatest Kaijin" src="https://github.com/user-attachments/assets/fe88887f-75d3-4442-8d15-a235d54088cf" />
+        <img width="276" height="518" alt="shocker rider 1 kaijin idc" src="https://github.com/user-attachments/assets/1b96799e-d29c-4720-a070-71aabe8f3ffa" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="saikyo_kaijin_typhoon_core" src="https://github.com/user-attachments/assets/71600b21-5909-426c-8e1e-459727650471" />
@@ -80,7 +80,7 @@ This form appears in: <b>Kamen Rider (1998, Video Game)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.2)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 2" src="https://github.com/user-attachments/assets/ac1ecc0f-e674-44ce-852f-db69c43c13f5" />
+        <img width="276" height="518" alt="Shocker rider 2 new" src="https://github.com/user-attachments/assets/049f7213-eb0a-4e67-817d-d609252eb7cc" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -102,7 +102,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Shocker Rider 2 SD" src="https://github.com/user-attachments/assets/57ca46e4-5aa8-4d49-ba4e-5c9a2e61c194" />
+<img width="203" height="500" alt="shocker 2 sd" src="https://github.com/user-attachments/assets/8e840490-7f95-4859-8e25-dea24933d405" />
 </details>
     </ul>
 </ul>
@@ -118,7 +118,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.3)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 3" src="https://github.com/user-attachments/assets/c6d93156-3609-4ecc-8b39-2405402464ee" />
+        <img width="276" height="518" alt="shocker rider 3 new" src="https://github.com/user-attachments/assets/99893b45-0583-42f3-94f9-01788f56305b" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -140,7 +140,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Shocker Rider 3 SD" src="https://github.com/user-attachments/assets/b212c911-ebb3-450b-9ae4-57230ce4566e" />
+<img width="203" height="489" alt="shocker 3 sd" src="https://github.com/user-attachments/assets/76aa61bd-f205-405f-aed9-b5a7411801be" />
 </details>
     </ul>
 </ul>
@@ -156,7 +156,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.4)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 4" src="https://github.com/user-attachments/assets/cf7c4a5b-047b-4fce-97db-a14058fd0073" />
+        <img width="276" height="518" alt="shocker rider 4 new" src="https://github.com/user-attachments/assets/cc761b6e-f40e-4f46-96da-72d6a0ea73bb" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -178,7 +178,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Shocker Rider 4 SD" src="https://github.com/user-attachments/assets/9173f753-57e1-4465-87c0-1db4500ceeba" />
+<img width="203" height="500" alt="shocker 4 sd" src="https://github.com/user-attachments/assets/621f0504-8166-4ac2-a5af-d293b45f2879" />
 </details>
     </ul>
 </ul>
@@ -194,7 +194,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.5)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 5" src="https://github.com/user-attachments/assets/4079641e-fd6d-4e9d-b7a3-5d77bd6a307d" />
+        <img width="276" height="518" alt="shocker rider 5 new" src="https://github.com/user-attachments/assets/7b7785ac-16cc-4886-baab-545c0b728f9f" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -216,7 +216,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Shocker Rider 5 SD" src="https://github.com/user-attachments/assets/8658c670-191d-48c4-a49e-033dd3187e3c" />
+<img width="203" height="500" alt="shocker 5 sd" src="https://github.com/user-attachments/assets/deeacbdc-d634-4e99-adb8-4de311c54b20" />
 </details>
     </ul>
 </ul>
@@ -232,7 +232,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.6)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 6" src="https://github.com/user-attachments/assets/4abb0330-50f9-46ed-81cf-54249bca3915" />
+        <img width="276" height="518" alt="shocker rider 6 new" src="https://github.com/user-attachments/assets/97adf649-c4cf-4d56-85df-545ab7df9715" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -254,7 +254,7 @@ This debatable appears in: <b>Kamen Rider (1971, TV show)</b>
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Shocker Rider 6 SD" src="https://github.com/user-attachments/assets/ab979c5c-5207-497b-b1fe-cb1866678a31" />
+<img width="203" height="500" alt="shocker 6 sd" src="https://github.com/user-attachments/assets/00529831-8102-4075-a839-95e571128f25" />
 </details>
     </ul>
 </ul>
@@ -270,7 +270,7 @@ This debatable appears in: <b>Kamen Rider (1971, TV show)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.7)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 7" src="https://github.com/user-attachments/assets/38aa0464-42da-4566-bd29-5327be494aca" />
+        <img width="276" height="518" alt="shocker rider 7 new" src="https://github.com/user-attachments/assets/bddd4c01-b506-43ba-b644-f6c5870d15c5" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -299,7 +299,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.8)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 8" src="https://github.com/user-attachments/assets/8ad76c89-3144-470a-b0c9-ff4076c47b1a" />
+        <img width="276" height="518" alt="shocker rider 8 new" src="https://github.com/user-attachments/assets/134bf483-6587-47f6-b7d7-7a873d822b19" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -328,7 +328,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.9)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 9" src="https://github.com/user-attachments/assets/693eb125-ff1a-47c8-9397-5594a22545c8" />
+        <img width="276" height="518" alt="shocker rider 9 new" src="https://github.com/user-attachments/assets/c9aedd97-d587-4bc9-a59c-74e0a7539dcf" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -357,7 +357,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.10)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 10" src="https://github.com/user-attachments/assets/5ef38082-a065-4d93-8940-4d47a5acb952" />
+        <img width="276" height="518" alt="shocker rider 10 new" src="https://github.com/user-attachments/assets/aec75ca5-0e64-43c5-9ac7-9f8962ca7a99" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -386,7 +386,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.11)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 11" src="https://github.com/user-attachments/assets/4f3f3c40-83fd-4694-b002-1027a608add5" />
+        <img width="276" height="518" alt="shocker rider 11 new" src="https://github.com/user-attachments/assets/6623b368-dac0-4614-aa7c-20c7c5c6a12d" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
@@ -415,7 +415,7 @@ This debatable rider appears in: <b>Kamen Rider (1971, Manga)</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a" />
 <b>Typhoon (Shocker Rider No.12)</b>.
       <ul>
-        <img width="237" height="444" alt="Shocker Rider 12" src="https://github.com/user-attachments/assets/37b5c5f0-73cf-42d4-88a9-340cf960de5f" />
+        <img width="276" height="518" alt="shocker rider 12 new" src="https://github.com/user-attachments/assets/50aca328-dd23-45bd-9c65-51370d86e885" />
         <div></div>
             <div></div>
                 <b><h2>This Debatable Riders effects include:</h2></b>
