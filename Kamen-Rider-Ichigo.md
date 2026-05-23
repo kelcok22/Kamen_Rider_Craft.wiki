@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo 1 21 1" src="https://github.com/user-attachments/assets/b49f3f43-9682-48c5-90b4-336fa07710f7">
+        <img width="276" height="518" alt="Ichigo new" src="https://github.com/user-attachments/assets/e6ed5469-8b09-492c-b25f-9c545d1943a1" />
         <br>
         <br>
         Accessed with the
@@ -49,7 +49,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Ichigo SD" src="https://github.com/user-attachments/assets/a458bca4-7648-47a1-8a7e-3a4206a22f68" />
+<img width="203" height="500" alt="Ichigo sd new" src="https://github.com/user-attachments/assets/8c0ea095-cee3-4e20-85d4-1a27f3993d73" />
 </details>
     </ul>
 </details>
@@ -61,7 +61,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Ichigo Original 1 21 1" src="https://github.com/user-attachments/assets/d67e7820-2ea6-4e61-9cc6-38437187c142">
+        <img width="276" height="518" alt="Ichigo Original new" src="https://github.com/user-attachments/assets/9bee2978-1f06-4b85-b3c9-4df9fd6ddf02" />
         <br>
         <br>
         Accessed with the
@@ -101,7 +101,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Ichigo Sakurajima 1 21 1" src="https://github.com/user-attachments/assets/a797c096-5928-45ba-ad8a-6d94ec2d92d0">
+        <img width="276" height="518" alt="Ichigo Sakurajima new" src="https://github.com/user-attachments/assets/a9c3c11a-11b4-4e81-9eb7-3ec5c5652a32" />
         <br>
         <br>
         Accessed with the
@@ -141,7 +141,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="480" alt="Ichigo Power Up 1 21 1" src="https://github.com/user-attachments/assets/cf5dd364-cd7b-4430-b962-3d78cf8bd655">
+        <img width="286" height="518" alt="Ichigo Power UP new" src="https://github.com/user-attachments/assets/7fe6acbd-cff5-40de-9a4e-da74d476035b" />
         <br>
         <br>
         Accessed with the
@@ -181,7 +181,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Ichigo Manga 1 21 1" src="https://github.com/user-attachments/assets/a80ccc14-2e19-4e03-ab8f-f155a98a9752">
+        <img width="276" height="518" alt="Ichigo Manga new" src="https://github.com/user-attachments/assets/ef7d866a-f727-4af5-9f69-9d65c8b99c77" />
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/7efbb5af-3abf-46e2-86fc-96d53d75747c">
@@ -271,11 +271,11 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Base form (S.I.C. Artist Series)
-            <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/f54714d2-6a21-4411-b893-d745d69707f7">
+            <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/e2e07004-fa04-4378-b76d-30e9249ef4db">
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Ichigo Artist 1 21 1" src="https://github.com/user-attachments/assets/46193f5c-2026-483c-9eda-bf9d50b3c003">
+        <img width="276" height="518" alt="Ichigo artist new" src="https://github.com/user-attachments/assets/ad42a807-961f-4a78-a78c-81233600a11d" />
         <br>
         <br>
         Accessed with the
@@ -309,11 +309,11 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Giant Form
-            <img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/84f09eb5-fc81-4949-bc8c-c79c0fad5b04">
+            <img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/4dab243b-c916-4cbd-90b9-5e17cc079791" />
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo 1 21 1" src="https://github.com/user-attachments/assets/b49f3f43-9682-48c5-90b4-336fa07710f7">
+        <img width="276" height="518" alt="Ichigo new" src="https://github.com/user-attachments/assets/e5455766-fdfe-46a2-843e-2ce4d25f90a4" />
         <br>
         <br>
         Accessed with the
