@@ -2,18 +2,9 @@
 This Debatable Rider transforms with the
 <img width="16" height="16" alt="tsukuyomi_belt" src="https://github.com/user-attachments/assets/2dbb3c8b-8fa2-43cd-9dbb-d62514881ae2" />
 <b>Amaterasu Belt</b>.
-<details>
-    <summary>
-        <h3>Notes (Please read!)
-</h3></summary>
-    <ul>
-                    <li>
-                         This debatable riders texture has been altered since the latest release! You can find the new texture here:</b></li>
-<img width="276" height="519" alt="Amaterasu ZX updated" src="https://github.com/user-attachments/assets/4903b95c-d30c-4d91-9717-e721971a0fb5" />
-</details>
 <ul>
 
-<img width="220" height="413" alt="Amaterasu ZX old" src="https://github.com/user-attachments/assets/975df819-b58d-47bc-bd8b-ba578814ff12" />
+<img width="276" height="519" alt="Amaterasu ZX updated" src="https://github.com/user-attachments/assets/aa57d791-db65-4357-9a1c-23c1addb2e88" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
