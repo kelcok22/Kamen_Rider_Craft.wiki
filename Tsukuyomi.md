@@ -2,18 +2,9 @@
 This Debatable Rider transforms with the
 <img width="16" height="16" alt="tsukuyomi_belt" src="https://github.com/user-attachments/assets/2dbb3c8b-8fa2-43cd-9dbb-d62514881ae2" />
 <b>Tsukuyomi Belt</b>.
-<details>
-    <summary>
-        <h3>Notes (Please read!)
-</h3></summary>
-    <ul>
-                    <li>
-                         This debatable riders texture has been altered since the latest release! You can find the new texture here:</b></li>
-<img width="276" height="519" alt="Tsukuyomi ZX updated" src="https://github.com/user-attachments/assets/8258695d-f818-48f8-8ff1-0d861b5f12e0" />
-</details>
 <ul>
 
-<img width="220" height="413" alt="Tsukuyomi ZX old" src="https://github.com/user-attachments/assets/737ab12d-b181-452d-9bfd-d008a3b1f703" />
+<img width="276" height="519" alt="Tsukuyomi ZX updated" src="https://github.com/user-attachments/assets/88d90994-19eb-41a7-8478-240a0ccf15a1" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
