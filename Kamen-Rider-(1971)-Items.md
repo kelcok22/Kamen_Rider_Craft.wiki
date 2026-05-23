@@ -60,6 +60,18 @@
 </details>
 <details>
     <summary>
+        <h3>Takoyaki Typhoon Core
+<img width="16" height="16" alt="takoyaki_typhoon_core" src="https://github.com/user-attachments/assets/502eaeec-ab05-45f1-bce5-891753c38857" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo's</a> Takoyaki Form.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+    </ul>
+</details>
+<details>
+    <summary>
         <h3>Typhoon Core (Sango)
 <img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/6b0660c6-12d1-4f60-88fa-9559dd301471" />
 </h3></summary>
