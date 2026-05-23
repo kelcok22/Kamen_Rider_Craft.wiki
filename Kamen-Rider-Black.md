@@ -11,25 +11,8 @@ This rider transforms with the
             <img width="16" height="16" alt="red_king_stone" src="https://github.com/user-attachments/assets/dfe9031d-20a6-444e-846a-d5a001ba7a2d" />
         </h3>
     </summary>
-<details>
-    <summary>
-        <h3>Notes (Please read!)
-</h3></summary>
     <ul>
-                    <li>
-                         This forms texture has been altered since the latest release! You can find the new texture here:</b></li>
-<img width="276" height="518" alt="Black" src="https://github.com/user-attachments/assets/5d3bc2cd-d0e7-4b96-9d5a-2aa4737b274e" />
-<details>
-    <summary>
-        <h3>Special Features
-</h3></summary>
-    <ul>
-                    <li>
-                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="220" height="540" alt="Black SD" src="https://github.com/user-attachments/assets/291cd340-09e5-4ab4-98e1-2f52588085c3" /></details>
-</details>
-    <ul>
-        <img width="277" height="481" alt="Black old" src="https://github.com/user-attachments/assets/7ce4d437-de2d-45cd-bd2a-ded1a16d267f" />
+        <img width="276" height="518" alt="Black" src="https://github.com/user-attachments/assets/55f3f06a-ba4d-490d-908c-da557808f2b5" />
         <br>
         <br>
         Accessed with the
@@ -67,7 +50,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="238" height="514" alt="Black SD old" src="https://github.com/user-attachments/assets/82e5ce44-4630-416a-999d-f8cea8ff412b" />
+<img width="220" height="540" alt="Black SD" src="https://github.com/user-attachments/assets/d605605b-604d-4742-8679-ea06e424b560" />
 </details>
     </ul>
 </details>
@@ -78,17 +61,8 @@ This rider transforms with the
             <img width="16" height="16" alt="batta_man_king_stone" src="https://github.com/user-attachments/assets/7a7667c9-0233-46f3-8a3b-7da44d8b65c2" />
         </h3>
     </summary>
-<details>
-    <summary>
-        <h3>Notes (Please read!)
-</h3></summary>
     <ul>
-                    <li>
-                         This forms texture has been altered since the latest release! You can find the new texture here:</b></li>
-<img width="276" height="518" alt="Black Batta Man" src="https://github.com/user-attachments/assets/b99e993f-ce6f-4c96-8976-e833d7b37c62" />
-</details>
-    <ul>
-        <img width="277" height="481" alt="Black Batta Man old" src="https://github.com/user-attachments/assets/b386ec05-9171-4548-9d78-ec3170f1a8f2" />
+        <img width="276" height="518" alt="Black Batta Man" src="https://github.com/user-attachments/assets/059aae3a-5959-4980-a972-bfb2a141eb3b" />
         <br>
         <br>
         Accessed with the
