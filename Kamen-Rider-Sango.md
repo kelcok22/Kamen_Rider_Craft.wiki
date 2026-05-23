@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Sango 1 21 1" src="https://github.com/user-attachments/assets/24e6071e-9820-48bd-9be3-80dcd5e28e00">
+        <img width="276" height="518" alt="Sango new" src="https://github.com/user-attachments/assets/dcc0856b-9904-46c5-ac55-8b179bf5df3b" />
         <br>
         <br>
         Accessed with the
@@ -53,7 +53,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Sango Manga 1 21 1" src="https://github.com/user-attachments/assets/9ffc867c-3fad-4c53-b7e3-254511685ba5">
+        <img width="276" height="518" alt="sango manga new" src="https://github.com/user-attachments/assets/b44434ee-4f79-4f58-b047-38497ea3ac1d" />
         <br>
         <br>
         Accessed with the
