@@ -353,3 +353,55 @@ This rider transforms with the
         This form appears in: <b>Ultraman vs. Kamen Rider (1993, TV special)</b>
     </ul>
 </details>
+
+<details>
+    <summary>
+        <h3>Takoyaki Form
+            <img width="16" height="16" alt="takoyaki_typhoon_core" src="https://github.com/user-attachments/assets/597cfaae-8812-41be-9268-2e19ad007e90" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="118" height="137" alt="Ichigo Takoyaki" src="https://github.com/user-attachments/assets/5073b4d8-8c0b-4f44-9246-1eb9487bb81c" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="takoyaki_typhoon_core" src="https://github.com/user-attachments/assets/597cfaae-8812-41be-9268-2e19ad007e90" />
+            <b>Takoyaki Typhoon Core.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
+                Rider Kick
+            </li>
+            <li>
+                <img width="18" height="18" alt="small" src="https://github.com/user-attachments/assets/996e6c08-cad2-4811-a9a2-eb378a65bbe5" /> 
+                Shrink VII
+            </li>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="weakness" src="https://github.com/user-attachments/assets/c73afd20-7dd5-4842-bd51-3f426062bdbd" /> 
+                Weakness
+            </li>
+            <li>
+                <img width="18" height="18" alt="saturation" src="https://github.com/user-attachments/assets/33ee8366-a8ab-4a29-91c9-e3b8d6e43b0b" /> 
+                Saturation
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
+                Jump Boost IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="form_lock" src="https://github.com/user-attachments/assets/1aebe411-0ed1-496e-abc9-cbe05733cf76" /> 
+                Form Lock
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Tojima Wants to be a Kamen Rider (2025, Anime)</b>
+    </ul>
+</details>
