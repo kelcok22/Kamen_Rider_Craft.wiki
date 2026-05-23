@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Nigo 1 21 1" src="https://github.com/user-attachments/assets/ae6598db-917d-4450-bec8-9a392d5b8a33">
+        <img width="276" height="518" alt="nigo new" src="https://github.com/user-attachments/assets/9bb7231d-f5fe-4b03-967e-b96cfed90467" />
         <br>
         <br>
         Accessed with the
@@ -50,7 +50,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="489" alt="Nigo SD" src="https://github.com/user-attachments/assets/3b96165e-281f-4d62-8563-af33d341a019" />
+<img width="189" height="463" alt="nigo sd new" src="https://github.com/user-attachments/assets/18999a93-83bb-412b-8871-488058be793b" />
 </details>
     </ul>
 </details>
@@ -62,7 +62,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Nigo Original 1 21 1" src="https://github.com/user-attachments/assets/f727796b-4f79-4937-91eb-69f98063f6c5">
+        <img width="276" height="518" alt="nigo original new" src="https://github.com/user-attachments/assets/0d92687c-f887-4afb-9c50-b9fce40b8fe9" />
         <br>
         <br>
         Accessed with the
