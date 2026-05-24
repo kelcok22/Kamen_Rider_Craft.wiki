@@ -216,3 +216,39 @@ Crafted with:
 </details>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Rising Beat Armor
+<img width="16" height="16" alt="rising_beat_armor" src="https://github.com/user-attachments/assets/2b3b7390-239e-427d-acdc-0d4827a84b6a" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">
+            <b>Kamen Rider Kuuga.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon functions as a Shield.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/6c75ed2f-70bd-43c0-8917-cf2ddc2a80dd" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Growing Amadams</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Items">
+            <b>Kuuga Mighty Amadam</b>
+        </a>
+    </li>
+    <li>
+        1 <b>Shield</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
