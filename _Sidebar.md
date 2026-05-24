@@ -792,6 +792,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 <img width="16" height="16" alt="zo_core" src="https://github.com/user-attachments/assets/cbdc8007-585e-4e0a-be96-1b46018674eb" />
                             </a>
                         </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Doras">
+                                Doras
+                                <img width="16" height="16" alt="doras_core" src="https://github.com/user-attachments/assets/1c331ed8-738b-4940-9cb4-b50ea22e7743" />
+                            </a>
+                        </li>
                     </ul>
                 </details>
                 <details>
