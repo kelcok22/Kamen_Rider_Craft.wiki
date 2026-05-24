@@ -81,3 +81,20 @@ Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZO-Items"><b>ZO Stone</b>
 </details>
+        <details>
+    <summary>
+        <h3>Doras Core
+<img width="16" height="16" alt="doras_core" src="https://github.com/user-attachments/assets/7512ca45-5e34-4ec6-97ee-b4d291378375" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Doras">Doras.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/88e17cd2-39f9-4d08-802d-ce84062acf8e" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZO-Items"><b>Neonoid Core</b>
+</details>
