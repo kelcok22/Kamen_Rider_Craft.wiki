@@ -4,14 +4,6 @@ This rider transforms with the
     <img width="16" height="16" alt="g7_belt" src="https://github.com/user-attachments/assets/baa2c3fb-7edd-4e91-ace1-eed4a31434a3" />
     <b>G-Buckle Mark 7</b>.
 </a>
-<details>
-    <summary>
-        <h3>Notes (Please read!)
-</h3></summary>
-    <ul>
-                    <li>
-                         This Rider is not currently in the latest release, and will be featured in the next mod release!</b></li>
-</details>
 
 <ul>
     <img width="269" height="470" alt="G7" src="https://github.com/user-attachments/assets/beff0a0b-9b57-44d4-8206-694d996a9337" />
