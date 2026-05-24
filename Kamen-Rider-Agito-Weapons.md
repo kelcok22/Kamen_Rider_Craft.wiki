@@ -54,10 +54,10 @@ Crafted with:
 <details>
     <summary>
         <h3>Storm Halberd
-<img width="16" height="16" alt="storm_halberd" src="https://github.com/user-attachments/assets/985ef61c-2f69-407e-be3b-1e2189275d9b" />
         </h3>
     </summary>
     <ul>
+<img width="160" height="160" alt="storm_halberd" src="https://github.com/user-attachments/assets/5a8453e4-9085-4895-8324-55ab419b7030" />
         <br>
         <br>
         Primarily used by
@@ -98,10 +98,10 @@ Crafted with:
 <details>
     <summary>
         <h3>Shining Calibur (Single Mode)
-<img width="16" height="16" alt="shining_caliber_summoned" src="https://github.com/user-attachments/assets/fca1d176-8732-4308-abac-97176fcfe129" />
         </h3>
     </summary>
     <ul>
+<img width="160" height="160" alt="shining_calibur" src="https://github.com/user-attachments/assets/acf616ef-e242-4ecb-99b5-6355e441f785" />
         <br>
         <br>
         Primarily used by
@@ -289,10 +289,10 @@ Crafted with:
 <details>
     <summary>
         <h3>GG-02 Salamander
-<img width="16" height="16" alt="gg_02_salamander" src="https://github.com/user-attachments/assets/84da2eae-abe6-4fa0-9d55-339f1380e4a4" />
         </h3>
     </summary>
     <ul>
+<img width="160" height="160" alt="gg_02_salamander" src="https://github.com/user-attachments/assets/ed2fc569-7e8d-4c23-91fd-690127eefcf1" />
         <br>
         <br>
         Primarily used by
@@ -329,6 +329,100 @@ Crafted with:
     </li>
     <li>
         1 <b>Blaze Powder</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>GS-03 Destroyer
+        </h3>
+    </summary>
+    <ul>
+        <img width="319" height="232" alt="gs_03_destroyer" src="https://github.com/user-attachments/assets/9fb23f32-14c7-46cb-8618-0ed28dd21c05" />
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3">
+            <b>Kamen Rider G3.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/39b2c83e-659e-4e24-8b31-90503fc0e3a0" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        5 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G3 Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>GA-04 Antares
+        </h3>
+    </summary>
+    <ul>
+        <img width="326" height="256" alt="ga_04_antares" src="https://github.com/user-attachments/assets/e2541c43-3d5f-4899-92f9-782c916362ad" />
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3">
+            <b>Kamen Rider G3.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/39b2c83e-659e-4e24-8b31-90503fc0e3a0" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        5 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G3 Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
 </blockquote>
     </ul>
