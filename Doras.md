@@ -1,5 +1,5 @@
 ### This page goes over the form's and effects for <b>Doras.</b>
-This rider transforms with the
+This Kaijin transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/ZO-Armor">
     <img width="16" height="16" alt="doras_core" src="https://github.com/user-attachments/assets/e67b9603-078b-4c5f-8654-fe95b2c8fe5d" />
     <b>Doras Core</b>.
