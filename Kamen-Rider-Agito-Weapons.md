@@ -1,4 +1,4 @@
-### This page goes over the weapons for <b>Kamen Rider Agito. (W.I.P.)</b>
+### This page goes over the weapons for <b>Kamen Rider Agito.</b>
 
 <details>
     <summary>
