@@ -54,10 +54,10 @@ Crafted with:
 <details>
     <summary>
         <h3>Storm Halberd
+<img width="16" height="16" alt="storm_halberd" src="https://github.com/user-attachments/assets/49a0f129-74a1-4517-8e7c-5cfe6088c03c" />
         </h3>
     </summary>
     <ul>
-<img width="160" height="160" alt="storm_halberd" src="https://github.com/user-attachments/assets/5a8453e4-9085-4895-8324-55ab419b7030" />
         <br>
         <br>
         Primarily used by
@@ -98,10 +98,10 @@ Crafted with:
 <details>
     <summary>
         <h3>Shining Calibur (Single Mode)
+<img width="16" height="16" alt="shining_caliber_summoned" src="https://github.com/user-attachments/assets/609c8a3e-6fa9-4424-803d-2bc3a595a7a5" />
         </h3>
     </summary>
     <ul>
-<img width="160" height="160" alt="shining_calibur" src="https://github.com/user-attachments/assets/acf616ef-e242-4ecb-99b5-6355e441f785" />
         <br>
         <br>
         Primarily used by
@@ -289,10 +289,10 @@ Crafted with:
 <details>
     <summary>
         <h3>GG-02 Salamander
+<img width="16" height="16" alt="gg_02_salamander" src="https://github.com/user-attachments/assets/a229745f-875f-4ff9-b9b0-ff29ecc5a6dd" />
         </h3>
     </summary>
     <ul>
-<img width="160" height="160" alt="gg_02_salamander" src="https://github.com/user-attachments/assets/ed2fc569-7e8d-4c23-91fd-690127eefcf1" />
         <br>
         <br>
         Primarily used by
@@ -425,6 +425,489 @@ Crafted with:
         2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
     </li>
 </blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>GX-05 Kerberos
+        </h3>
+    </summary>
+    <ul>
+        <img width="160" height="160" alt="GX kerberos" src="https://github.com/user-attachments/assets/bab1c160-1c86-4574-b587-ef51222bf2a3" />
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3-X">
+            <b>Kamen Rider G3-X.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                8 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/f03f2504-08a9-4815-b1d6-58d468673882" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        4 <b>Iron Ingots</b>
+    </li>
+    <li>
+        3 <b>Gunpowder</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G3-X Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>GX Launcher
+        </h3>
+    </summary>
+    <ul>
+        <img width="160" height="160" alt="GX launcher" src="https://github.com/user-attachments/assets/e423f122-cf75-47f1-af09-c528b9ae0315" />
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3-X">
+            <b>Kamen Rider G3-X.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                8 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/f03f2504-08a9-4815-b1d6-58d468673882" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        4 <b>Iron Ingots</b>
+    </li>
+    <li>
+        3 <b>Gunpowder</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons">
+            <b>GX-05 Kerberos</b>
+        </a>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons">
+            <b>GM-01 Scorpion</b>
+        </a>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>GK-06 Unicorn
+<img width="16" height="16" alt="gk_06_unicorn" src="https://github.com/user-attachments/assets/c67fb935-a54d-402d-a227-3f68054f5659" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3-X">
+            <b>Kamen Rider G3-X.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/7bb783b5-3918-4de5-abd6-e56f7d426654" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        6 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G3-X Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>GH-09 Orthrus
+<img width="16" height="16" alt="gh_09_orthrus" src="https://github.com/user-attachments/assets/71955ac2-8d81-4a1c-b39f-1a31fd24548e" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G6">
+            <b>Kamen Rider G6.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/2acc08dd-8ddd-4764-a756-1d5d3548ceab" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        6 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G6 Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        1 <b>Gunpowder</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>GZ-10 Orochi
+<img width="16" height="16" alt="gz_10_orochi" src="https://github.com/user-attachments/assets/bde65f5f-5a7f-4e6c-ab11-d302d44704c2" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G7">
+            <b>Kamen Rider G7.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                11 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/0f776084-5982-4451-8bea-3a5ada42d786" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        6 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G7 Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>G3 Shield
+<img width="16" height="16" alt="g3_shield" src="https://github.com/user-attachments/assets/71baf860-5529-4f0e-8322-4984d3c7655d" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3">
+            <b>Kamen Rider G3.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon functions as a Shield.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/f2dfa7d2-37d7-4975-beb6-c910df957641" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        6 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G3 Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        1 <b>Shield</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>G3-X Shield
+<img width="16" height="16" alt="g3x_shield" src="https://github.com/user-attachments/assets/401264d8-d29a-4a58-ac98-e8033330e98d" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3-X">
+            <b>Kamen Rider G3-X.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon functions as a Shield.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<img width="245" height="122" alt="image" src="https://github.com/user-attachments/assets/945b4f9f-85bf-46a7-8d01-93ee475cbae6" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        6 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G3-X Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        1 <b>Shield</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>G4 Gigant
+        </h3>
+    </summary>
+    <ul>
+        <img width="446" height="315" alt="g4_gigant" src="https://github.com/user-attachments/assets/8b99a797-c2c0-4513-8f9c-905f97767d70" />
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G4">
+            <b>Kamen Rider G4.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                8 Attack Damage
+            </li>
+            <li>
+                5 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="244" height="124" alt="image" src="https://github.com/user-attachments/assets/a054819d-71c7-4c91-ba62-58890ffd2e35" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        4 <b>Gunpowder</b>
+    </li>
+    <li>
+        3
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <b>Rider Circuits</b>
+        </a>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>G4 Chip</b>
+        </a>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <b>Base Weapon</b>
+        </a>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>V1 Shot
+<img width="16" height="16" alt="v1_shot" src="https://github.com/user-attachments/assets/7cbc1ddc-a7c6-4e3c-86b7-585eadd76eee" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V1">
+            <b>V1.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<img width="244" height="122" alt="image" src="https://github.com/user-attachments/assets/2d9d9a65-55c3-4e3f-84a9-6e65194a7bfe" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        6 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">
+            <b>V1 Chip</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        1 <b>Gunpowder</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Unknown Weapons
+<img width="16" height="16" alt="judgment_staff" src="https://github.com/user-attachments/assets/a9ceb72f-b235-4974-9982-4b0768d14294" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Judgement Staff
+<img width="16" height="16" alt="judgment_staff" src="https://github.com/user-attachments/assets/a9ceb72f-b235-4974-9982-4b0768d14294" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">
+            <b>Anguis Masculus.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Anguis Masculus
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Resentment of Du Sanga
+<img width="16" height="16" alt="el_of_the_water_staff" src="https://github.com/user-attachments/assets/3c485ce2-48c4-4546-942f-ca82008d0ee8" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/El-of-the-Water">
+            <b>El of the Water.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/El-of-the-Water">El of the Water
     </ul>
 </details>
     </ul>
