@@ -934,7 +934,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <details>
             <summary>
                 Kamen Rider Agito (2001)
-                <img width="16" height="16" alt="agitohead" src="https://github.com/user-attachments/assets/ed40046f-c6cd-4a9c-a492-c03ec063b3fc" />
+                <img width="16" height="16" alt="agitohead" src="https://github.com/user-attachments/assets/20c2f856-c5aa-40ab-a65a-28d9741183ea" />
             </summary>
             <ul>
                 <details>
