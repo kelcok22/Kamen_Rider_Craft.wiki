@@ -49,7 +49,7 @@ Spawns in:
     </ul>
 </details>
 <br>
-Has a 10% chance to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Another-Agito-(Mob)">Another Agito</b>
+Has a 10% chance to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">Kamen Rider Another Agito</b>
 <br>
 <br>
 This Mob appears in: <b>Kamen Rider Agito (2001, TV show)</b>
