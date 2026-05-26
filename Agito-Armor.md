@@ -2,21 +2,21 @@
 <details>
     <summary>
         <h3>Armors
-<img width="16" height="16" alt="agitohead" src="https://github.com/user-attachments/assets/44ce4928-4d72-4ccc-a4d9-3bd1454bb6de" />
+<img width="16" height="16" alt="agitohead" src="https://github.com/user-attachments/assets/413fa5d3-1c66-432b-90fc-ad34d74f5875" />
 </h3></summary>
     <ul>
 <h2>Worn Alongside an Agito belt to transform.</h2>
 <details>
     <summary>
         <h3>Agito Helmet
-<img width="16" height="16" alt="agitohead" src="https://github.com/user-attachments/assets/d1cf7f02-2577-484c-ab5e-915bc6ac6462" />
+<img width="16" height="16" alt="agitohead" src="https://github.com/user-attachments/assets/2af1ba8c-b5d2-44d7-a75d-a05b63b11fce" />
 </h3></summary>
     <ul>
         <div></div>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="245" height="120" alt="image" src="https://github.com/user-attachments/assets/fc643aba-01ed-4a92-8fc3-a9f0fd7cf306" />
+<img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/f209d897-73a9-464b-ba32-23c7b9127f07" />
 <br>
 Crafted with:
 <li> 5 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
@@ -24,14 +24,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Agito Chestplate
-<img width="16" height="16" alt="agitotroso" src="https://github.com/user-attachments/assets/097778cf-0568-470e-8047-f8bdae6f1622" />
+<img width="16" height="16" alt="agitotroso" src="https://github.com/user-attachments/assets/299d001b-09c2-4463-a856-595a7746c378" />
 </h3></summary>
     <ul>
         <div></div>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="243" height="123" alt="image" src="https://github.com/user-attachments/assets/2c255cbf-524b-4f74-bd33-893ad905b8ef" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c18b1092-d932-4c2b-976b-b6e59c3f6981" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
@@ -39,14 +39,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Agito Leggings
-<img width="16" height="16" alt="agitolegs" src="https://github.com/user-attachments/assets/732b6ce5-4645-4930-a389-48bab2fe391b" />
+<img width="16" height="16" alt="agitolegs" src="https://github.com/user-attachments/assets/42e1e94f-81f0-4e66-a9a7-c0bcc96090e6" />
 </h3></summary>
     <ul>
         <div></div>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="124" alt="image" src="https://github.com/user-attachments/assets/de5a52fc-757c-4e0a-8e10-5361a575d123" />
+<img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/8cf2965f-6de6-44df-8f0b-fc3a4bcd8389" />
 <br>
 Crafted with:
 <li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
