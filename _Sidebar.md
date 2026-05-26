@@ -1099,93 +1099,111 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <summary>Riders</summary>
                     <ul>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito">
-                                Kamen Rider Agito
-                                <img width="16" height="16" alt="alter_ring" src="https://github.com/user-attachments/assets/d36d19a7-e670-4cd5-8dad-96d402973841" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
+                                Kamen Rider Ryuki
+                                <img width="16" height="16" alt="v_buckle_ryuki" src="https://github.com/user-attachments/assets/90a8a98d-d2f9-41c2-a363-ae0ffc897e90" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Reiko">
-                                Kamen Rider Agito (Reiko Tanako)
-                                <img width="16" height="16" alt="alter_ring" src="https://github.com/user-attachments/assets/9c911159-7fa0-4353-8ec6-3f4be3b018b6" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">
+                                Kamen Rider Knight
+                                <img width="16" height="16" alt="v_buckle_knight" src="https://github.com/user-attachments/assets/1563c2ec-bf8e-441b-bbd7-da6ecbf9bb01" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gills">
-                                Kamen Rider Gills
-                                <img width="16" height="16" alt="meta_factor" src="https://github.com/user-attachments/assets/0bb0d033-d58a-431c-90d4-a6f10853d19f" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors">
+                                Kamen Rider Scissors
+                                <img width="16" height="16" alt="v_buckle_scissors" src="https://github.com/user-attachments/assets/9c367a79-54fb-4311-a7b1-c22970238db4" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito">
-                                Kamen Rider Another Agito
-                                <img width="16" height="16" alt="ank_point" src="https://github.com/user-attachments/assets/df638cd9-c7e1-4653-b55d-0feaf1892859" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">
+                                Kamen Rider Zolda
+                                <img width="16" height="16" alt="v_buckle_zolda" src="https://github.com/user-attachments/assets/73125cf3-9054-4254-aab6-bb3c28ddcf5b" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3">
-                                Kamen Rider G3
-                                <img width="16" height="16" alt="g3_belt" src="https://github.com/user-attachments/assets/b126af88-52a4-4b04-9386-25f8cf405cc5" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">
+                                Kamen Rider Raia
+                                <img width="16" height="16" alt="v_buckle_raia" src="https://github.com/user-attachments/assets/5d2a40e5-5065-46ce-9931-c808433dc8b3" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3-X">
-                                Kamen Rider G3-X
-                                <img width="16" height="16" alt="g3_belt" src="https://github.com/user-attachments/assets/b126af88-52a4-4b04-9386-25f8cf405cc5" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gai">
+                                Kamen Rider Gai
+                                <img width="16" height="16" alt="v_buckle_gai" src="https://github.com/user-attachments/assets/f4359186-8b8c-40f6-b30b-bf737f6830bc" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G3-Mild">
-                                Kamen Rider G3 Mild
-                                <img width="16" height="16" alt="g3_belt" src="https://github.com/user-attachments/assets/b126af88-52a4-4b04-9386-25f8cf405cc5" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">
+                                Kamen Rider Ouja
+                                <img width="16" height="16" alt="v_buckle_ouja" src="https://github.com/user-attachments/assets/3e057241-d79a-41b3-a82f-a272c9b7ab3f" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G4">
-                                Kamen Rider G4
-                                <img width="16" height="16" alt="g3_belt" src="https://github.com/user-attachments/assets/b126af88-52a4-4b04-9386-25f8cf405cc5" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin">
+                                Kamen Rider Odin
+                                <img width="16" height="16" alt="v_buckle_odin" src="https://github.com/user-attachments/assets/0073efef-de78-4d35-a502-2a842ed70f12" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G4-X">
-                                Kamen Rider G4-X
-                                <img width="16" height="16" alt="g3_belt" src="https://github.com/user-attachments/assets/b126af88-52a4-4b04-9386-25f8cf405cc5" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Tiger">
+                                Kamen Rider Tiger
+                                <img width="16" height="16" alt="v_buckle_tiger" src="https://github.com/user-attachments/assets/a4cdb193-2a33-42e9-b1c8-7e40760cfbc3" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G6">
-                                Kamen Rider G6
-                                <img width="16" height="16" alt="g3_belt" src="https://github.com/user-attachments/assets/b126af88-52a4-4b04-9386-25f8cf405cc5" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Imperer">
+                                Kamen Rider Imperer
+                                <img width="16" height="16" alt="v_buckle_imperer" src="https://github.com/user-attachments/assets/ec0a600d-b420-44d1-ab94-7c81cb78a499" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G7">
-                                Kamen Rider G7
-                                <img width="16" height="16" alt="g7_belt" src="https://github.com/user-attachments/assets/93afc5b8-0eb6-4817-a6e5-33b6088eaa2d" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Femme">
+                                Kamen Rider Femme
+                                <img width="16" height="16" alt="v_buckle_femme" src="https://github.com/user-attachments/assets/8eccdcb8-1d6c-4477-bbb5-45b397b857f3" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G1">
-                                Kamen Rider G1
-                                <img width="16" height="16" alt="g1_belt" src="https://github.com/user-attachments/assets/aeacfb73-adeb-47a6-b1db-3f1bde5487a3" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuga">
+                                Kamen Rider Ryuga
+                                <img width="16" height="16" alt="v_buckle_ryuga" src="https://github.com/user-attachments/assets/e1b1f987-4b8c-41ad-910f-3ccd10afd128" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V1">
-                                V1
-                                <img width="16" height="16" alt="v1_belt" src="https://github.com/user-attachments/assets/b4b2af0a-e04b-4dde-9a4d-ba451de0529e" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Verde">
+                                Kamen Rider Verde
+                                <img width="16" height="16" alt="v_buckle_verde" src="https://github.com/user-attachments/assets/e77a9fc2-165c-4675-860f-76e7050d753e" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Mirage-Agito">
-                                Kamen Rider Mirage Agito
-                                <img width="16" height="16" alt="alter_ring_miracle" src="https://github.com/user-attachments/assets/4033bcf9-e87b-4931-a4be-bed2be059115" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Abyss">
+                                Kamen Rider Abyss
+                                <img width="16" height="16" alt="v_buckle_abyss" src="https://github.com/user-attachments/assets/729722e6-aa2f-419d-afb0-f270f8cf4ce3" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-Kouji">
-                                Kamen Rider Another Agito (Kouji Majima)
-                                <img width="16" height="16" alt="ank_point_burning" src="https://github.com/user-attachments/assets/e72e5918-c003-4749-b376-6a4e977c6150" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fatale">
+                                Kamen Rider Fatale
+                                <img width="16" height="16" alt="v_buckle_fatale" src="https://github.com/user-attachments/assets/e5903d94-74da-477b-9b1e-902e1bfb5854" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Alternative">
+                                Alternative
+                                <img width="16" height="16" alt="alternativebelt" src="https://github.com/user-attachments/assets/83730bef-2ac9-4bb5-a8ec-80864e10eb42" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Alternative-Zero">
+                                Alternative Zero
+                                <img width="16" height="16" alt="alternativebelt" src="https://github.com/user-attachments/assets/83730bef-2ac9-4bb5-a8ec-80864e10eb42" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Ryuki">
+                                Kamen Rider Blade
+                                <img width="16" height="16" alt="v_buckle_blade" src="https://github.com/user-attachments/assets/d707012e-b2e0-43de-a7d1-65b1ef86a158" />
                             </a>
                         </li>
                     </ul>
@@ -1194,24 +1212,15 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <summary>Mobs</summary>
                     <ul>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Pantheras-Luteus">
-                                Pantheras Luteus
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">
+                                Mirror Rider
+                                <img width="16" height="16" alt="v_buckle_ryuki" src="https://github.com/user-attachments/assets/4e3a319b-540f-4685-8341-d599d1a640eb" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/El-of-the-Water">
-                                El of the Water
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">
-                                Anguis Masculus
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">
-                                Kamen Rider Another Agito
-                                <img width="16" height="16" alt="ank_point" src="https://github.com/user-attachments/assets/6fc3ff9d-1026-44c6-aeeb-a9999b898d77" />
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin-(Mob)">
+                                Kamen Rider Odin
+                                <img width="16" height="16" alt="v_buckle_odin" src="https://github.com/user-attachments/assets/a29b7f84-d3cd-4b3c-8a9b-6a0a46bf680c" />
                             </a>
                         </li>
                     </ul>
@@ -1220,27 +1229,17 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <summary>Items</summary>
                     <ul>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Logo">Agito Logo</a>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Logo">Ryuki Logo</a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor">Armor</a>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">Armor</a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items">Items</a>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Items</a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons">
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">
                                 Weapons
-                            </a>
-                        </li>
-                    </ul>
-                </details>
-                <details>
-                    <summary>Structures</summary>
-                    <ul>
-                        <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Overlord-OOPart">
-                                Overlord OOPArt
                             </a>
                         </li>
                     </ul>
