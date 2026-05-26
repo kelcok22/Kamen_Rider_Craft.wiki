@@ -5,6 +5,7 @@
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons#resentment-of-du-sanga--------"><b>Resentment of Du Sanga</b></a>.
 <br>   
+</ul>
     <b><h2>This Mobs stats are:</h2></b>
     <ul>           
         <li>                    Health: 60
