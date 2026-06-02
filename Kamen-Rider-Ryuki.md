@@ -1,0 +1,280 @@
+### This page goes over the forms and effects for <b>Kamen Rider Ryuki.</b>
+This rider transforms with the
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">
+    <img width="16" height="16" alt="v_buckle_ryuki" src="https://github.com/user-attachments/assets/83da02fc-c5e3-4b7f-80cc-c37db58a1b9a" />
+    <b>V Buckle (Ryuki)</b>.
+</a>
+
+<details>
+    <summary>
+        <h3>Blank Form
+            <img width="16" height="16" alt="contract_advent" src="https://github.com/user-attachments/assets/9b9e6ddf-c288-4d3e-a795-0e62ad11ba16" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="265" height="445" alt="Ryuki Blank" src="https://github.com/user-attachments/assets/6b60822f-e28c-4687-bb20-9d2216ff811a" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="contract_advent" src="https://github.com/user-attachments/assets/826b32c3-c35c-4e69-9b21-5c72d688d53b" />
+            <b>Contract Card.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="weakness" src="https://github.com/user-attachments/assets/945d20dd-6ac0-4b7b-9a00-e31c90d69e8a" /> 
+                Weakness
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Base Form
+            <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/fc649e89-536b-4702-b708-51573718d5d6" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="265" height="445" alt="Ryuki" src="https://github.com/user-attachments/assets/e429726f-4096-4654-beee-18c1fbd81f7f" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/e646f0da-215d-4cc1-b995-adf39f992281" />
+            <b>Dragreder Advent Card.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/115dba9e-4a4c-41c3-ab27-b282b95b99aa" /> 
+                Haste
+            </li>
+            <li>
+                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/0cf85611-c214-4694-bd15-b8bef021b386" /> 
+                Fire Resistance
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Guard Vent
+            <img width="16" height="16" alt="drag_shield_vent_form" src="https://github.com/user-attachments/assets/88450f01-09af-44a7-9475-0130b3a6fea5" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="362" height="445" alt="Ryuki Dragshield" src="https://github.com/user-attachments/assets/05f698e1-da53-4fcb-a9ec-cbcee8644f75" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="drag_shield_vent_form" src="https://github.com/user-attachments/assets/26a9ba83-b92e-4614-bf58-67ce7cdd5c17" />
+            <b>Drag Sheild Guard Card (Form).</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/14873ab2-545f-4be1-8216-e700b96f4d9c" /> 
+                Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/115dba9e-4a4c-41c3-ab27-b282b95b99aa" /> 
+                Haste
+            </li>
+            <li>
+                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/0cf85611-c214-4694-bd15-b8bef021b386" /> 
+                Fire Resistance
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Survive
+            <img width="16" height="16" alt="survive_advent" src="https://github.com/user-attachments/assets/064dcdfb-a09a-466e-ac7d-17a3a743ab56" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="265" height="494" alt="Ryuki Survive" src="https://github.com/user-attachments/assets/f2131e0b-3fcf-4116-b1fb-b2ad7db251aa" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="survive_advent" src="https://github.com/user-attachments/assets/d9d9a17c-d86a-421c-a011-e67af8745e5b" />
+            <b>Survive Card (Rekka).</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/14873ab2-545f-4be1-8216-e700b96f4d9c" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/115dba9e-4a4c-41c3-ab27-b282b95b99aa" /> 
+                Haste II
+            </li>
+            <li>
+                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/0cf85611-c214-4694-bd15-b8bef021b386" /> 
+                Fire Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/5b835360-d584-4600-bb45-438aca77c026" />
+                Strength V
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Survive (Black)
+            <img width="16" height="16" alt="survive_ryuki_advent_black" src="https://github.com/user-attachments/assets/63545a1b-1b53-4bde-a647-de5cf56def43" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="265" height="494" alt="Ryuki Survive Black" src="https://github.com/user-attachments/assets/50faee41-4a2d-43f3-bafe-81565f4fd17f" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="survive_ryuki_advent_black" src="https://github.com/user-attachments/assets/a61482c6-4ee5-462a-ba73-ebfb4e4bf280" />
+            <b>Survive Card (Black).</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/14873ab2-545f-4be1-8216-e700b96f4d9c" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/115dba9e-4a4c-41c3-ab27-b282b95b99aa" /> 
+                Haste II
+            </li>
+            <li>
+                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/0cf85611-c214-4694-bd15-b8bef021b386" /> 
+                Fire Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/5b835360-d584-4600-bb45-438aca77c026" />
+                Strength V
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Rider Hero Series (2002, Toyline)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Super Mode
+            <img width="16" height="16" alt="dragreder" src="https://github.com/user-attachments/assets/7966c0bc-b793-4c4d-a40e-27023792fce7" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="552" height="462" alt="Ryuki Dragreder" src="https://github.com/user-attachments/assets/56e3401d-79c7-4b59-894b-231182b9768e" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <img width="16" height="16" alt="dragreder" src="https://github.com/user-attachments/assets/73ef3edd-b363-4bb5-88e9-706899d7d5c2" />
+            <b>Dragreder Ride Monster Card.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/115dba9e-4a4c-41c3-ab27-b282b95b99aa" /> 
+                Haste
+            </li>
+            <li>
+                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/0cf85611-c214-4694-bd15-b8bef021b386" /> 
+                Fire Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/abde3148-e79b-41c9-af97-7bf1ded6aaa2" /> 
+                Flying II
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Super Mode (Survive)
+            <img width="16" height="16" alt="dragranzer" src="https://github.com/user-attachments/assets/eab13ecb-3981-49fa-8f3a-cd81dff775cb" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="552" height="500" alt="Ryuki Dragranzer" src="https://github.com/user-attachments/assets/66dea99c-0e2c-46e1-b5ab-232ef859efde" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+            <img width="16" height="16" alt="dragranzer" src="https://github.com/user-attachments/assets/fb4d125c-f488-4db4-9145-a23907273e79" />
+            <b>Dragranzer Ride Monster Card.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/14873ab2-545f-4be1-8216-e700b96f4d9c" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/115dba9e-4a4c-41c3-ab27-b282b95b99aa" /> 
+                Haste II
+            </li>
+            <li>
+                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/0cf85611-c214-4694-bd15-b8bef021b386" /> 
+                Fire Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/5b835360-d584-4600-bb45-438aca77c026" />
+                Strength V
+            </li>
+            <li>
+                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/abde3148-e79b-41c9-af97-7bf1ded6aaa2" /> 
+                Flying II
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
+    </ul>
+</details>
