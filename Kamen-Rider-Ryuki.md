@@ -80,7 +80,7 @@ This rider transforms with the
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
             <img width="16" height="16" alt="drag_shield_vent_form" src="https://github.com/user-attachments/assets/26a9ba83-b92e-4614-bf58-67ce7cdd5c17" />
-            <b>Drag Sheild Guard Card (Form).</b>
+            <b>Drag Shield Guard Card (Form).</b>
         </a>
         <br>
         <b><h2>This form's effects include:</h2></b>
