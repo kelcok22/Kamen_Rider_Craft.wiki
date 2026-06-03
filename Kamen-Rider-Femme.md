@@ -31,4 +31,3 @@ This rider transforms with the
     <br>
     This rider appears in: <b>Kamen Rider Ryuki: Episode Final (2002, Movie)</b>
 </ul>
-</details>
