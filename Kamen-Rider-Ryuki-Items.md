@@ -52,7 +52,7 @@
 <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/ec0497f3-262b-4d63-a57f-2c1bb7171eb8" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">V Buckle (Ryuki)</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Ryuki)</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -189,7 +189,7 @@
 <img width="16" height="16" alt="darkwing_advent" src="https://github.com/user-attachments/assets/05d3bb92-2406-45e8-8724-1710fa99b733" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">V Buckle (Knight)</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Knight)</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -298,6 +298,183 @@
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Knight
+    </ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Scissors Cards
+<img width="16" height="16" alt="volcancer_advent" src="https://github.com/user-attachments/assets/30bf4465-6c63-463c-9e2a-979ffcacf173" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Volcancer Advent Card
+<img width="16" height="16" alt="volcancer_advent" src="https://github.com/user-attachments/assets/30bf4465-6c63-463c-9e2a-979ffcacf173" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Scissors)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Scissors
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Scissorspinch Strike Vent Card
+<img width="16" height="16" alt="scissors_pinch_vent" src="https://github.com/user-attachments/assets/ba903016-9e8e-4591-bb5e-2339c7f56557" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Scissorspinch</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Scissorsvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors">Kamen Rider Scissors.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Scissors
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Shelldefense Guard Vent Card
+<img width="16" height="16" alt="shell_defense" src="https://github.com/user-attachments/assets/8332c11f-ec9a-43b5-afbb-f7b1acee63f0" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Shelldefense</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Scissorsvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors">Kamen Rider Scissors.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Scissors
+    </ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Zolda Cards
+<img width="16" height="16" alt="magnugiga_advent" src="https://github.com/user-attachments/assets/0b42fd74-13cd-494f-b4e7-e3058611e7b2" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Magnugiga Advent Card
+<img width="16" height="16" alt="magnugiga_advent" src="https://github.com/user-attachments/assets/694c95d6-b836-48a4-9673-1a69336b5ff6" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">Kamen Rider Zolda's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Zolda)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Zolda
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gigahorn Strike Vent Card
+<img width="16" height="16" alt="giga_horn_vent" src="https://github.com/user-attachments/assets/88df276a-9b54-4c7b-9ae1-1b3293003043" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Gigahorn</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Magnavisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">Kamen Rider Zolda.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Zolda
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gigalauncher Shoot Vent Card
+<img width="16" height="16" alt="giga_launcher_vent" src="https://github.com/user-attachments/assets/1e1a05a2-b194-4667-9b8a-ce29aebeaaab" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Gigalauncher</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Magnavisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">Kamen Rider Zolda.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Zolda
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gigacannon Shoot Vent Card
+<img width="16" height="16" alt="giga_cannon_vent" src="https://github.com/user-attachments/assets/0322d9cb-cd9c-4c07-992d-62483edefe2e" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">Kamen Rider Zolda's</a> Shoot Vent Form.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Zolda
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gigaarmor Guard Vent Card
+<img width="16" height="16" alt="giga_armor_vent" src="https://github.com/user-attachments/assets/bde3ef81-a0c9-4b31-a774-b99410733e0f" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Gigaarmor</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Magnavisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">Kamen Rider Zolda.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Zolda
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gigatector Guard Vent Card
+<img width="16" height="16" alt="giga_tector_vent" src="https://github.com/user-attachments/assets/821ce4b1-5bae-490e-b06d-e5d4d9a1e928" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">Kamen Rider Zolda's</a> Guard Vent Form.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Zolda
+    </ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Raia Cards
+<img width="16" height="16" alt="evildiver_advent" src="https://github.com/user-attachments/assets/10225180-0c34-4ee6-be7f-b005173a28a6" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Evildiver Advent Card
+<img width="16" height="16" alt="evildiver_advent" src="https://github.com/user-attachments/assets/6429d895-844f-4287-a774-b6284dd08e31" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">Kamen Rider Raia's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Raia)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Raia
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Evilwhip Swing Vent Card
+<img width="16" height="16" alt="evil_whip_vent" src="https://github.com/user-attachments/assets/af31dcbd-5956-4222-84d7-44f636397bf6" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Evilwhip</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Evilvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">Kamen Rider Raia.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Raia
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Evilvisorzwei Shoot Vent Card
+<img width="16" height="16" alt="evil_visor_zwei_vent" src="https://github.com/user-attachments/assets/26e61d68-b372-4702-91bf-163b83c42ec2" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Evilvisorzwei</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Evilvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">Kamen Rider Raia.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Raia
     </ul>
 </details>
 </details>
