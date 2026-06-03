@@ -1,0 +1,30 @@
+### This page goes over the effects for <b>Alternative Zero.</b>
+This debatable rider transforms with the
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">
+    <img width="16" height="16" alt="alternativebelt" src="https://github.com/user-attachments/assets/c6d79fea-9560-4970-b607-91bf2db6e6c5" />
+    <b>V Buckle Alternative (Alternative Zero)</b>.
+</a>
+
+<ul>
+    <img width="264" height="466" alt="Alternative Zero" src="https://github.com/user-attachments/assets/798bcd00-b1be-4c5c-9424-b7024fe84232" />
+    <br>
+    <br>
+    <b><h2>This Debatable Riders effects include:</h2></b>
+                <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/d2132a11-052b-4e32-a2ce-54ccd63ec53b" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength III
+            </li>
+                </ul>
+    <br>
+    This debatable rider appears in: <b>Kamen Rider Ryuki (2002, TV Show)</b>
+</ul>
+</details>
