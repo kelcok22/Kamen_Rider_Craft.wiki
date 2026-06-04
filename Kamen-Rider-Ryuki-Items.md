@@ -1046,3 +1046,101 @@
     </ul>
 </details>
 </details>
+<details>
+    <summary>
+        <h3>Advent Decks
+<img width="16" height="16" alt="advent_deck_ryuki" src="https://github.com/user-attachments/assets/25e021a5-54b6-4fde-a71c-b18be994233c" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Advent Deck (Blank)
+<img width="16" height="16" alt="advent_deck_blank" src="https://github.com/user-attachments/assets/12f900c5-00c9-43bd-a488-5b0c2eba065f" />
+</h3></summary>
+    <ul>
+           Used to Hold <b>6 Stacks of Advent Cards:</b>
+<br>
+<br>
+<img width="345" height="323" alt="image" src="https://github.com/user-attachments/assets/73584ca9-01b8-4b5e-8c02-f66b186ec141" />
+<br>
+<br>
+           Also used to Spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Mirror Riders</b></a> when breaking <b>Glass Blocks.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/745e462e-3d67-4d7c-9934-83956c034df6" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b></li>
+<br>
+Found in:
+<li> Ruined Portal Chests </li>
+<li> Dungeon Chests
+</details>
+<details>
+    <summary>
+        <h3>Advent Deck (Ryuki)
+<img width="16" height="16" alt="advent_deck_ryuki" src="https://github.com/user-attachments/assets/76b3d505-239e-46c3-9c77-90ddc1f5b5c3" />
+</h3></summary>
+    <ul>
+           Used to Hold <b>6 Stacks of Advent Cards:</b>
+<br>
+<br>
+<img width="345" height="326" alt="image" src="https://github.com/user-attachments/assets/0999195c-c0eb-4f60-a278-cf3af3bfc451" />
+<br>
+<br>
+           Also used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">V Buckle (Ryuki).</b></a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="245" height="123" alt="image" src="https://github.com/user-attachments/assets/e20a7cc8-4bc0-49c0-ab5f-3eeb7e382de3" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Blank)</b></li>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragreder Advent Card</b></li>
+</details>
+<details>
+    <summary>
+        <h3>Advent Deck (Knight)
+<img width="16" height="16" alt="advent_deck_knight" src="https://github.com/user-attachments/assets/f0a44338-9db3-47cb-b0f6-d92d1cce35e8" />
+</h3></summary>
+    <ul>
+           Used to Hold <b>6 Stacks of Advent Cards:</b>
+<br>
+<br>
+<img width="347" height="329" alt="image" src="https://github.com/user-attachments/assets/16093df3-9ba4-4b33-bd2b-3d860c932b4a" />
+<br>
+<br>
+           Also used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">V Buckle (Knight).</b></a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/0a7b0d10-16f5-4d6d-ae72-3e67d78883b6" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Blank)</b></li>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkwing Advent Card</b></li>
+</details>
+<details>
+    <summary>
+        <h3>Advent Deck (Zolda)
+<img width="16" height="16" alt="advent_deck_zolda" src="https://github.com/user-attachments/assets/599f5800-4ad7-44b5-8d4c-8dcf45df5cac" />
+</h3></summary>
+    <ul>
+           Used to Hold <b>6 Stacks of Advent Cards:</b>
+<br>
+<br>
+<img width="348" height="329" alt="image" src="https://github.com/user-attachments/assets/b80bf6d6-a4ce-4ac8-9247-0b4c9e04dbc4" />
+<br>
+<br>
+           Also used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">V Buckle (Zolda).</b></a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="245" height="121" alt="image" src="https://github.com/user-attachments/assets/c7ca25e9-943a-4f74-b2b9-a54b1a4bbc3b" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Blank)</b></li>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Magnugiga Advent Card</b></li>
+</details>
+</details>
