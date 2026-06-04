@@ -478,4 +478,221 @@
     </ul>
 </details>
 </details>
+<details>
+    <summary>
+        <h3>Gai Cards
+<img width="16" height="16" alt="metalgelas_advent" src="https://github.com/user-attachments/assets/277e093b-4c58-455e-b9db-553bb1708845" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Metalgelas Advent Card
+<img width="16" height="16" alt="metalgelas_advent" src="https://github.com/user-attachments/assets/4fc5ea2a-247f-4616-90a0-f32b5025ce17" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Gai)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Gai
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Metalhorn Strike Vent Card
+<img width="16" height="16" alt="metal_horn_vent" src="https://github.com/user-attachments/assets/92d70ed0-9095-46da-84ff-dfc0bd820685" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Metalhorn</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Metalvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gai">Kamen Rider Gai.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Gai
+    </ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Ouja Cards
+<img width="16" height="16" alt="venosnaker_advent" src="https://github.com/user-attachments/assets/471a32b7-7c1b-49a4-85b2-9ad2d8aac0ef" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Venosnaker Advent Card
+<img width="16" height="16" alt="venosnaker_advent" src="https://github.com/user-attachments/assets/471a32b7-7c1b-49a4-85b2-9ad2d8aac0ef" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">Kamen Rider Ouja's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Ouja)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Ouja
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Venosaber Sword Vent Card
+<img width="16" height="16" alt="veno_saber_vent" src="https://github.com/user-attachments/assets/54300109-1857-4310-b698-847f05772360" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Venosaber</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Venovisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">Kamen Rider Ouja.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Ouja
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Venovisorzwei Sword Vent Card
+<img width="16" height="16" alt="veno_visor_zwei_vent" src="https://github.com/user-attachments/assets/06a44ffb-6ec4-41b1-999d-533f39a5a18f" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Venovisorzwei</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Venovisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">Kamen Rider Ouja.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Ouja
+    </ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Odin Cards
+<img width="16" height="16" alt="goldphoenix_advent" src="https://github.com/user-attachments/assets/486f0c1e-93d6-4705-9943-a5fa69954180" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Goldphoenix Advent Card
+<img width="16" height="16" alt="goldphoenix_advent" src="https://github.com/user-attachments/assets/d9326a2e-b71e-4e68-97ce-1998b587bcfb" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">Kamen Rider Odin's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Odin)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin-(Mob)">Kamen Rider Odin
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Goldsaber Sword Vent Card
+<img width="16" height="16" alt="gold_saber_vent" src="https://github.com/user-attachments/assets/eb41756c-cc83-464e-92e7-43b97d83ab26" />
+</h3></summary>
+    <ul>
+           Summons 2 <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Goldsabers</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Goldvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin">Kamen Rider Odin.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin-(Mob)">Kamen Rider Odin
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Goldshield Guard Vent Card
+<img width="16" height="16" alt="gold_shield_vent" src="https://github.com/user-attachments/assets/1f1e81d4-9a10-4c26-ad97-b9a6ba8fe6c1" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Goldshield</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Goldvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin">Kamen Rider Odin.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin-(Mob)">Kamen Rider Odin
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Time Vent Card
+<img width="16" height="16" alt="time_vent" src="https://github.com/user-attachments/assets/6557b025-96ed-4afc-a400-44c9a96f4523" />
+</h3></summary>
+    <ul>
+           Applies the <b>Time</b> effect for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Goldvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin">Kamen Rider Odin.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin-(Mob)">Kamen Rider Odin
+    </ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Tiger Cards
+<img width="16" height="16" alt="destwilder_advent" src="https://github.com/user-attachments/assets/10e0820a-0d46-4168-a836-49b2daa341b5" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Destwilder Advent Card
+<img width="16" height="16" alt="destwilder_advent" src="https://github.com/user-attachments/assets/f46b587a-cbc9-4013-9214-1ed75fdbc970" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Tiger)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Tiger
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Destclaw Strike Vent Card
+<img width="16" height="16" alt="dest_claw_vent" src="https://github.com/user-attachments/assets/796afda6-fa9a-401c-b4b2-aa17883126aa" />
+</h3></summary>
+    <ul>
+           Summons 2 <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Destclaws</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Destvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Tiger">Kamen Rider Tiger.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Tiger
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Freeze Vent Card
+<img width="16" height="16" alt="freeze_vent" src="https://github.com/user-attachments/assets/12e3963f-0f66-4e68-8d64-96a9119f25f7" />
+</h3></summary>
+    <ul>
+           Applies the <b>Slow Falling</b>,<b> Mining Fatigue</b>, and <b>Slowness</b> effects to <b>nearby Mobs</b> for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Destvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Tiger">Kamen Rider Tiger.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Tiger
+    </ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Imperer Cards
+<img width="16" height="16" alt="gigazelle_advent" src="https://github.com/user-attachments/assets/5e5a5b34-a060-4654-ab8f-28936de32999" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Gigazelle Advent Card
+<img width="16" height="16" alt="gigazelle_advent" src="https://github.com/user-attachments/assets/8af7a1a6-80bc-4df1-adf5-ae7a292e2ed9" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Advent Deck (Imperer)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Imperer
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gazellestab Spin Vent Card
+<img width="16" height="16" alt="gazelle_stab_vent" src="https://github.com/user-attachments/assets/4c8a675f-d91e-449b-8bf3-d79719f47f14" />
+</h3></summary>
+    <ul>
+           Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Gazellestab</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Gazellevisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Imperer">Kamen Rider Imperer.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Imperer
+    </ul>
+</details>
+</details>
 </details>
