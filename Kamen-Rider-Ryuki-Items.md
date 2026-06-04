@@ -1035,7 +1035,7 @@
         <details>
     <summary>
         <h3>Survive Card (Black)
-<img width="16" height="16" alt="survive_mugen_advent" src="https://github.com/user-attachments/assets/0cdcf7e6-510c-466d-98c8-c06b19a76db9" />
+<img width="16" height="16" alt="survive_ryuki_advent_black" src="https://github.com/user-attachments/assets/f1c315aa-bc14-43ba-85b4-7a9d7e7e72a6" />
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki's</a> Survive Form (Black).</b>
