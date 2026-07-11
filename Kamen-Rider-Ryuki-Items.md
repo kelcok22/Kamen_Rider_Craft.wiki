@@ -1475,12 +1475,12 @@ Crafted with:
            Used to Hold <b>6 Stacks of Advent Cards:</b>
 <br>
 <br>
-<img width="518" height="488" alt="image" src="https://github.com/user-attachments/assets/5ad6b216-c95b-4100-b9ce-477dd448cda1" />
+<img width="347" height="327" alt="image" src="https://github.com/user-attachments/assets/5ad6b216-c95b-4100-b9ce-477dd448cda1" />
 <br>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
-<img width="247" height="124" alt="image" src="https://github.com/user-attachments/assets/ad2bd0e2-e8ad-4c7f-95fa-82c8b61f1ec1" />
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/ad2bd0e2-e8ad-4c7f-95fa-82c8b61f1ec1" />
 <br>
 Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Knight)</b></li>
@@ -1495,12 +1495,12 @@ Crafted with:
            Used to Hold <b>6 Stacks of Advent Cards:</b>
 <br>
 <br>
-<img width="517" height="492" alt="image" src="https://github.com/user-attachments/assets/5f448a81-71ab-45a5-9332-a4da81c32844" />
+<img width="347" height="327" alt="image" src="https://github.com/user-attachments/assets/5f448a81-71ab-45a5-9332-a4da81c32844" />
 <br>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
-<img width="366" height="182" alt="image" src="https://github.com/user-attachments/assets/4f7e6d19-d5c4-4deb-9992-699d0ed434a7" />
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/4f7e6d19-d5c4-4deb-9992-699d0ed434a7" />
 <br>
 Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Ouja)</b></li>
@@ -1515,12 +1515,12 @@ Crafted with:
            Used to Hold <b>6 Stacks of Advent Cards:</b>
 <br>
 <br>
-<img width="521" height="487" alt="image" src="https://github.com/user-attachments/assets/f0507add-cf47-4e54-b120-4c430a8b0a29" />
+<img width="347" height="327" alt="image" src="https://github.com/user-attachments/assets/f0507add-cf47-4e54-b120-4c430a8b0a29" />
 <br>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
-<img width="367" height="181" alt="image" src="https://github.com/user-attachments/assets/9ec98503-f081-45be-b445-1734d2d3ebde" />
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/9ec98503-f081-45be-b445-1734d2d3ebde" />
 <br>
 Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Raia)</b></li>
@@ -1535,12 +1535,12 @@ Crafted with:
            Used to Hold <b>6 Stacks of Advent Cards:</b>
 <br>
 <br>
-<img width="521" height="492" alt="image" src="https://github.com/user-attachments/assets/139ce80e-04e4-4fb0-bde2-4624eb56fdb4" />
+<img width="347" height="327" alt="image" src="https://github.com/user-attachments/assets/139ce80e-04e4-4fb0-bde2-4624eb56fdb4" />
 <br>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
-<img width="368" height="181" alt="image" src="https://github.com/user-attachments/assets/ec27c388-585b-463c-8504-00dc32590619" />
+<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/ec27c388-585b-463c-8504-00dc32590619" />
 <br>
 Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Ryuga)</b></li>
