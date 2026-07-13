@@ -327,5 +327,34 @@ Crafted with:
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Winglancer Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Darkblade
+<img width="16" height="16" alt="dark_blade" src="https://github.com/user-attachments/assets/0fdf4e48-d4b7-4e46-8bb2-1cc8fa146bfb" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">
+            <b>Kamen Rider Knight.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                15 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkblade Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
     </ul>
 </details>
