@@ -137,5 +137,195 @@ Crafted with:
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragsaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
     </ul>
 </details>
+
+<details>
+    <summary>
+        <h3>Dragclaw
+        </h3>
+    </summary>
+    <ul>
+<img width="283" height="329" alt="drag_claw" src="https://github.com/user-attachments/assets/0dd180ea-dab4-4308-9848-e4b935782fed" />
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
+            <b>Kamen Rider Ryuki.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragclaw Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Dragshield
+        </h3>
+    </summary>
+    <ul>
+<img width="250" height="507" alt="drag_shield" src="https://github.com/user-attachments/assets/728ca888-d6fc-4f7d-8ec6-b2c674fded56" />
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
+            <b>Kamen Rider Ryuki.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon functions as a Shield.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragshield Guard Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Dragvisorzwei
+<img width="16" height="16" alt="drag_visor_zwei" src="https://github.com/user-attachments/assets/18c724cc-8656-4368-917d-de24a443ce71" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
+            <b>Kamen Rider Ryuki.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                14 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragvisorzwei Shoot Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Dragblade
+<img width="16" height="16" alt="drag_blade" src="https://github.com/user-attachments/assets/629e0588-2a1a-4c5e-adb6-ac82bc4f784e" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
+            <b>Kamen Rider Ryuki.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                15 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragblade Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Knight Weapons
+<img width="16" height="16" alt="dark_visor" src="https://github.com/user-attachments/assets/e2ad55ad-2eec-4ccf-b299-bcc879b6d51c" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Darkvisor
+<img width="16" height="16" alt="dark_visor" src="https://github.com/user-attachments/assets/06f4027f-6681-465a-915d-604c7f124be1" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">
+            <b>Kamen Rider Knight.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <br>
+Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Knight Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Knight</b></a>.
+        <b><h2>How to obtain:</h2></b>
+<img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/b2092597-e49c-4418-b5f5-b8d703b9429d" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkwing Advent Card</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Winglancer
+        </h3>
+    </summary>
+<img width="256" height="256" alt="Winglancer" src="https://github.com/user-attachments/assets/287df04c-4a23-4942-8312-6e20e6fba9f9" />
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">
+            <b>Kamen Rider Knight.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Winglancer Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
     </ul>
 </details>
