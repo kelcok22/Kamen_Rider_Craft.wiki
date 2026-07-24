@@ -25,7 +25,7 @@ This rider transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
-                Speed II
+                Speed
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
@@ -35,12 +35,30 @@ This rider transforms with the
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
                 Strength II
             </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
-            </li>
         </ul>
-        <br>
+<details>
+    <summary>
+        <h3>Abilities
+</h3></summary>
+<ul>
+<details>
+    <summary>
+        <h3>Rider Punch
+</h3></summary>
+<b>Press C to activate.</b>
+<br>
+<img width="906" height="482" alt="Ichigo_Rider_Punch" src="https://github.com/user-attachments/assets/c832c754-7959-4930-97da-4027207c8304" />
+</details>
+<details>
+    <summary>
+        <h3>Rider Kick
+</h3></summary>
+<b>Press V to activate.</b>
+<br>
+<img width="906" height="482" alt="Ichigo_Rider_Kick" src="https://github.com/user-attachments/assets/2d292b6d-20e4-4d46-bb74-0076595303ac" />
+</details>
+</ul>
+</details>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
@@ -73,20 +91,12 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
-                Speed II
-            </li>
-            <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
-                Jump Boost III
+                Jump Boost
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength II
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
+                Strength
             </li>
         </ul>
         <br>
@@ -114,19 +124,15 @@ This rider transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
-                Speed II
+                Speed III
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
-                Jump Boost III
+                Jump Boost V
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength II
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
+                Strength III
             </li>
         </ul>
         <br>
@@ -153,20 +159,24 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
-                Speed II
+                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/86488985-cbca-4123-a058-e525365c7a77" />
+                Punch IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/0ee195df-ba4b-4215-9b37-c1e62ae86ffb" />
+                Slowness
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/653a835e-3482-4202-b567-675088e25b20" />
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/8f30048e-c1ec-4c26-8f64-4a1ef52d15ae" />
+                Haste III
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
-                Jump Boost III
-            </li>
-            <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength II
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
+                Jump Boost IV
             </li>
         </ul>
         <br>
@@ -403,5 +413,16 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>Tojima Wants to be a Kamen Rider (2025, Anime)</b>
+    </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="348" height="474" alt="ichigo_pose" src="https://github.com/user-attachments/assets/2a12fa2b-3f84-47c9-a4dd-dc5de0cb83ac" />
     </ul>
 </details>
