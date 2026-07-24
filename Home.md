@@ -28,6 +28,9 @@
     Q: How do I get the X item?
     A: Check the side of the wiki and drop down the "Pages" section, then search for the item you wish to acquire!
 
+    Q: How do I pose?
+    A: To pose, press the G key! (This can be changed under Keybinds)
+
     Q: Can you make this mod an add-on for Bedrock?
     A: No, add-ons function too differently from Java mods and would split the development focus.
 
