@@ -77,3 +77,48 @@
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon</a></li>
             </ul>
 </details>
+</details>
+<details>
+    <summary>
+        <h3>Bikes
+            <img width="16" height="16" alt="acrobatter_spawn_egg" src="https://github.com/user-attachments/assets/934fa77d-0d03-4be6-ada5-b19282eb426a" />
+        </h3>
+    </summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Acrobatter
+<img width="16" height="16" alt="acrobatter_spawn_egg" src="https://github.com/user-attachments/assets/4af7602e-df2f-4bc6-8cdb-e329e9fd3466" />
+</h3></summary>
+    <ul>
+           Spawns the<b> Acrobatter</b> when Right-Clicked.
+<br>
+<img width="398" height="430" alt="Acrobatter" src="https://github.com/user-attachments/assets/0bd77692-7d4e-44e8-9605-40a3e44073f0" />
+<br>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ridoron
+<img width="16" height="16" alt="ridoron_spawn_egg" src="https://github.com/user-attachments/assets/1e1d0237-ee3e-4b74-a00e-c8197484e055" />
+</h3></summary>
+    <ul>
+           Spawns the<b> Ridoron</b> when Right-Clicked.
+<br>
+<img width="521" height="370" alt="Ridoron" src="https://github.com/user-attachments/assets/eea0fa30-b892-49f5-a581-5ce24d2895db" />
+<br>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/71524b44-a6e0-46b4-96fc-cba7fde28bf1" />
+<br>
+Crafted with:
+<li> 6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX-Items"><b>Split Kingstone</b>
+<li> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Bikes</b>
+    </ul>
+</details>
+</details>
