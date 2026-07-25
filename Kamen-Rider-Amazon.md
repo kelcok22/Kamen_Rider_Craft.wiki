@@ -85,6 +85,8 @@ This rider transforms with the
         This form appears in: <b>Pre-Stage (2004, S.I.C. Hero Saga)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
 <details>
     <summary>
         <h3>Pose
