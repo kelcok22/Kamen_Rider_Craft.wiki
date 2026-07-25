@@ -31,3 +31,12 @@ This debatable rider transforms with the
     This debatable rider appears in: <b>Kamen Rider X (1974, TV Show)</b>
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="304" height="376" alt="20260725-1506-02 0446811" src="https://github.com/user-attachments/assets/7cb3143d-b233-4919-9499-d2132cddfabc" />
+    </ul>
+</details>
