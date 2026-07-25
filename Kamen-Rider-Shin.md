@@ -42,3 +42,14 @@ This rider transforms with the
                          When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
 <img width="219" height="540" alt="Shin SD" src="https://github.com/user-attachments/assets/35226102-6f11-4367-b327-f50ab762eb5b" />
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="602" height="532" alt="20260725-1944-01 4922292" src="https://github.com/user-attachments/assets/d44b7003-06f9-4b50-b5cc-76bea3340048" />
+    </ul>
+</details>
