@@ -31,6 +31,8 @@ This rider transforms with the
     <br>
     This rider appears in: <b>Pachinko Kamen Rider: Full Throttle (2015, Pachinko Game)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
 <details>
     <summary>
         <h3>Pose
