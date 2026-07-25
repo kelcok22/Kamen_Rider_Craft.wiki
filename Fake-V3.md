@@ -33,3 +33,14 @@ This debatable rider transforms with the
     <br>
     This debatable rider appears in: <b>Kamen Rider Fourze Special Event: Amanogawa High School Spring School Festival Special (2012, Stage Show)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="330" height="442" alt="20260725-1501-20 8925891" src="https://github.com/user-attachments/assets/570f583b-2573-475b-b71a-368badc46f4c" />
+    </ul>
+</details>
