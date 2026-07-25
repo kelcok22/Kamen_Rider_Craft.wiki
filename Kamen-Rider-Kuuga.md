@@ -198,18 +198,31 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VII (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch IV </li>
+                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed </li>
                     <li>
                         <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
                     <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="362" height="444" alt="20260725-2145-19 3855125" src="https://github.com/user-attachments/assets/5529c1b3-0521-4a9d-84ef-fa6c4215cfab" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
