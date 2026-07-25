@@ -37,9 +37,9 @@ This rider transforms with the
             </li>
         </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
 <br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
@@ -83,9 +83,9 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/K
             </li>
         </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
         <br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
@@ -342,9 +342,9 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
             </li>
         </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
         <br>
         This form appears in: <b>Ultraman vs. Kamen Rider (1993, TV special)</b>
@@ -395,9 +395,9 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/K
             </li>
         </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
         <br>
         This form appears in: <b>Tojima Wants to be a Kamen Rider (2025, Anime)</b>
