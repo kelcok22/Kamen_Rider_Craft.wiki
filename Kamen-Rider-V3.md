@@ -176,11 +176,7 @@ This rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
-                Strength VIII <b>(With empty hand)</b>
-            </li>
-            <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
-                Strength IV <b>(While holding an item)</b>
+                Strength IV
             </li>
         </ul>
         <br>
