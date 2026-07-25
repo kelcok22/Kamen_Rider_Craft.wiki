@@ -39,3 +39,14 @@ This rider transforms with the
                          When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
 <img width="219" height="539" alt="Super 1 SD" src="https://github.com/user-attachments/assets/f63cb78c-e82a-4cd7-94c1-a10112c6d65a" />
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="296" height="354" alt="20260725-1803-30 6620893" src="https://github.com/user-attachments/assets/3da3ea4d-a0ba-4a85-9bc9-d0965efce19e" />
+    </ul>
+</details>
