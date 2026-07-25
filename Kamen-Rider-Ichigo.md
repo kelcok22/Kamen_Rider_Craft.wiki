@@ -36,29 +36,12 @@ This rider transforms with the
                 Strength II
             </li>
         </ul>
-<details>
-    <summary>
-        <h3>Abilities
-</h3></summary>
-<ul>
-<details>
-    <summary>
-        <h3>Rider Punch
-</h3></summary>
-<b>Press C to activate.</b>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
 <br>
-<img width="906" height="482" alt="Ichigo_Rider_Punch" src="https://github.com/user-attachments/assets/c832c754-7959-4930-97da-4027207c8304" />
-</details>
-<details>
-    <summary>
-        <h3>Rider Kick
-</h3></summary>
-<b>Press V to activate.</b>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
-<img width="906" height="482" alt="Ichigo_Rider_Kick" src="https://github.com/user-attachments/assets/2d292b6d-20e4-4d46-bb74-0076595303ac" />
-</details>
-</ul>
-</details>
+<br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
     <summary>
@@ -99,6 +82,11 @@ This rider transforms with the
                 Strength
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
     </ul>
@@ -179,6 +167,9 @@ This rider transforms with the
                 Jump Boost IV
             </li>
         </ul>
+<hr>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
         <br>
         This form appears in: <b>Kamen Rider 1 (2016, Movie)</b>
     </ul>
@@ -220,6 +211,17 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>Kamen Rider (1971, Manga)</b>
+<br>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="314" height="424" alt="Ichigo_Manga_Pose" src="https://github.com/user-attachments/assets/729799dd-bd60-493a-8280-53ff44832f4d" />
+    </ul>
+</details>
     </ul>
 </details>
 
@@ -241,8 +243,16 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
+                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/3ef32f89-deb1-4348-aa92-29cccf9ad447"> 
+                Punch V
+            </li>
+            <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
                 Speed IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/58fb38e9-2acf-44e0-9d23-bad96ea4fc62"> 
+                Resistance IV
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
@@ -253,20 +263,8 @@ This rider transforms with the
                 Strength IV
             </li>
             <li>
-                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/58fb38e9-2acf-44e0-9d23-bad96ea4fc62"> 
-                Resistance IV
-            </li>
-            <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/3ef32f89-deb1-4348-aa92-29cccf9ad447"> 
-                Punch V
-            </li>
-            <li>
                 <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/5cd6eb25-7c3d-4e9c-b125-4059c3691525"> 
-                Flying II
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
+                Flying
             </li>
         </ul>
         <br>
@@ -303,10 +301,6 @@ This rider transforms with the
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
                 Strength II
             </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
-            </li>
         </ul>
         <br>
         This form appears in: <b>S.I.C. Takumi Damashii Vol. 2 (2003, Toyline)</b>
@@ -331,8 +325,12 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
+                <img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f"> 
+                Giant III
+            </li>
+            <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
-                Speed II
+                Speed 
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
@@ -342,19 +340,12 @@ This rider transforms with the
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
                 Strength II
             </li>
-            <li>
-                <img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f"> 
-                Giant III
-            </li>
-            <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/e6ab76f3-1600-434f-8caa-8b3f5e1db5ba">
-                Flying II
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
-            </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Ultraman vs. Kamen Rider (1993, TV special)</b>
     </ul>
@@ -378,10 +369,6 @@ This rider transforms with the
         <br>
         <b><h2>This form's effects include:</h2></b>
         <ul>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick
-            </li>
             <li>
                 <img width="18" height="18" alt="small" src="https://github.com/user-attachments/assets/996e6c08-cad2-4811-a9a2-eb378a65bbe5" /> 
                 Shrink VII
@@ -407,6 +394,11 @@ This rider transforms with the
                 Form Lock
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Tojima Wants to be a Kamen Rider (2025, Anime)</b>
     </ul>
