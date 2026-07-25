@@ -144,3 +144,14 @@ This rider transforms with the
         This form appears in: <b>S.I.C. Takumi Damashii Vol. 4 (2004, Toyline)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="292" height="406" alt="20260725-1746-14 5397512" src="https://github.com/user-attachments/assets/c7636b99-71c8-41f0-8f95-e3a9d916672b" />
+    </ul>
+</details>
