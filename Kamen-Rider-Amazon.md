@@ -50,7 +50,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="262" height="524" alt="amazonnewsd" src="https://github.com/user-attachments/assets/67b45976-b5b8-4348-b5dc-b9a589510266" />
+<img width="262" height="524" alt="amazonnewsd" src="https://github.com/user-attachments/assets/33846305-c5fe-4f22-8092-313f496cac8d" />
 </details>
     </ul>
 </details>
