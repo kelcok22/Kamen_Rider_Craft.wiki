@@ -11,3 +11,14 @@ This debatable rider transforms with the
     <br>
     This debatable rider appears in: <b>Kamen Rider (1979, TV Show)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="486" height="600" alt="20260725-1759-08 1607012" src="https://github.com/user-attachments/assets/8fbdebfc-4a08-4357-bd2c-a619160f4978" />
+    </ul>
+</details>
