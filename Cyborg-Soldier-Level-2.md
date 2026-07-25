@@ -12,11 +12,7 @@ This kaijin transforms with the
     <ul>
         <li>
             <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-            Strength II (While holding an item)
-        </li>
-        <li>
-            <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-            Strength V (With empty hand)
+            Strength II
         </li>
         <li>
             <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
