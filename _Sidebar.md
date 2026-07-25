@@ -45,13 +45,13 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
     <summary>Abilities</summary>
     <ul>
         <details>
-            <summary>Kicks</summary>
+            <summary><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities">Kicks</summary>
         </details>
         <details>
-            <summary>Punches</summary>
+            <summary><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities">Punches</summary>
         </details>
         <details>
-            <summary>Misc</summary>
+            <summary><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities">Misc</summary>
         </details>
     </ul>
 </details>
