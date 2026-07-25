@@ -29,9 +29,9 @@ This debatable rider transforms with the
             </li>
         </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
     <br>
     This debatable rider appears in: <b>Kamen Rider (1979, TV Show)</b>
