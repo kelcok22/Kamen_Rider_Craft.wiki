@@ -37,10 +37,15 @@ This rider transforms with the
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/ff01ec64-d2a1-4c88-a16c-a091120f2533" />
-                Flying V
+                <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/1c78abeb-17ca-42a7-b899-5165642e3a36" />
+                Glide
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Kamen Rider (1979, TV show)</b>
 <details>
@@ -85,12 +90,16 @@ This rider transforms with the
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
                 Strength II
-            </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/ff01ec64-d2a1-4c88-a16c-a091120f2533" />
-                Flying V
+                <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/1c78abeb-17ca-42a7-b899-5165642e3a36" />
+                Glide
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Kamen Rider (1979, TV show)</b>
 <details>
@@ -102,5 +111,16 @@ This rider transforms with the
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
 <img width="245" height="548" alt="Skyrider Original SD" src="https://github.com/user-attachments/assets/d0092b61-4ab5-4a77-b616-d6b5a74657a8" />
 </details>
+    </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="348" height="420" alt="20260725-1757-54 7433600" src="https://github.com/user-attachments/assets/3b2c8610-7f97-4bcc-9397-73eccc8eaf79" />
     </ul>
 </details>
