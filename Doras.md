@@ -26,11 +26,7 @@ This Kaijin transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength V (With empty hand) 
-            </li>
-            <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength II (While holding a weapon) 
+                Strength II
             </li>
             <li>
                 <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5eee3be5-f116-47b0-9f52-43241bcdc35c" /> 
@@ -75,11 +71,7 @@ This Kaijin transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength VII (With empty hand) 
-            </li>
-            <li>
-                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength II (While holding a weapon) 
+                Strength II 
             </li>
             <li>
                 <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5eee3be5-f116-47b0-9f52-43241bcdc35c" /> 
