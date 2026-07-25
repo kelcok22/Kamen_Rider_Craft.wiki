@@ -25,8 +25,11 @@ This rider transforms with the
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
                     <li>
-                        <img width="18" height="18" alt="weakness" src="https://github.com/user-attachments/assets/5265be74-2860-415d-bf9f-3ee81adebf51" /> Weakness III </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/f9101488-02ea-4449-904c-e30c8552fc06" /> Strength </li>
                 </ul>
+<hr>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
 </details>
@@ -63,12 +66,15 @@ This form appears in: <b>Kamen Rider Decade (2009, TV show)</b>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (With empty hand)</li> 
+                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch II </li>
                     <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
 </details>
@@ -90,10 +96,20 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
                     <li>
                         <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/41ae011d-76e8-4671-90df-6be3e5c80e7b" /> Haste </li>
                     <li>
-                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost III </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="670" height="466" alt="20260725-2127-39 5105098" src="https://github.com/user-attachments/assets/f5031dac-473a-428b-9f2b-a6a6c338d53c" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -111,10 +127,22 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
                     <li>
                         <img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/ea956d6c-c404-414c-ba4c-42196c7795c7" /> Radar </li>
                     <li>
+                        <img width="18" height="18" alt="shot_boost" src="https://github.com/user-attachments/assets/a9ba2bff-731b-43a6-ad48-285493a53822" /> Shot Boost II </li>
+                    <li>
                         <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/129c3e8d-4f15-4c63-ae8c-00470869213a" /> Night Vision </li>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="392" height="534" alt="20260725-2131-23 5957311" src="https://github.com/user-attachments/assets/4e651873-8b6a-4482-9567-765e16745f71" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -130,7 +158,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
                     <li>
-                        <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/82e24e55-5eff-4eee-a30f-d08d8fe41a0e" /> Slowness </li>
+                        <img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/5d53aaaf-565a-418e-ac9a-1d5b04134234" /> Slash II</li>
                     <li>
                         <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
                     <li>
@@ -138,6 +166,16 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="432" height="530" alt="20260725-2136-28 4308745" src="https://github.com/user-attachments/assets/e3358ba6-cdcd-4663-8e15-866205f17fd5" />
+    </ul>
+</details>
 </details>
 </details>
 <details>
@@ -637,4 +675,15 @@ This form appears in: <b>Kamen Rider Battle: Ganbaride (2008, Arcade Game)</b>
         <br>
 This form appears in: <b>HEROES VINYL ART Kamen Rider Kuuga -TOUMA- (2025, Toyline)</b>
 </details>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="374" height="502" alt="20260725-2114-01 2390058" src="https://github.com/user-attachments/assets/a2f55cf7-665e-4bda-a2bd-658ff21a1f13" />
+    </ul>
 </details>
