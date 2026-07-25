@@ -20,9 +20,6 @@ This rider transforms with the
         <li>
             <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> Strength II
         </li>
-        <li>
-            <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> Rider Kick
-        </li>
     </ul>
     <br>
     This rider appears in: <b>Kamen Rider Eve -Masked Rider Gaia- (2004, Novel)</b>
