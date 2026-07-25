@@ -23,3 +23,14 @@ This rider transforms with the
     <br>
     This rider appears in: <b>Kamen Rider Eins with Girls Remix (2025, TTFC Special)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="306" height="434" alt="20260725-1425-33 4111228" src="https://github.com/user-attachments/assets/3b50117a-4247-4708-826f-2067037d69c7" />
+    </ul>
+</details>
