@@ -21,7 +21,7 @@
 </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)">Shocker Combatman </a></b>(10%)
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)">Shocker Combatman </a></b>(20%)
 </blockquote>
 <br>
 This Mob appears in: <b>Kamen Rider (1971, TV show)</b>
