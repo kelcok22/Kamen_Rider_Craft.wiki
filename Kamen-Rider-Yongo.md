@@ -13,7 +13,11 @@ This rider transforms with the
     <ul>
         <li>
             <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
-            Speed II 
+            Speed
+        </li>
+        <li>
+            <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/48ea653e-8616-47ae-b91f-a9596c43ece7" />
+            Glide 
         </li>
         <li>
             <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
@@ -23,12 +27,24 @@ This rider transforms with the
             <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
             Strength II 
         </li>
-        <li>
-            <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-            Rider Kick 
-        </li>
     </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Flipped Rider Kick</b></a>
+<br>
     <br>
     This rider appears in: <b>D-Video Special: Kamen Rider 4 (2015, Web Series)</b>
 </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="304" height="438" alt="20260725-0239-56 7404617" src="https://github.com/user-attachments/assets/5bcbf3ba-00bf-40db-83bc-6de206eaadff" />
+    </ul>
 </details>
