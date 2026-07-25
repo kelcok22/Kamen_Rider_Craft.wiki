@@ -1,6 +1,6 @@
 ### This page goes over the stats for the <b>Shadow Moon Mob.</b>
 
-<img width="277" height="475" alt="Shadow Moon" src="https://github.com/user-attachments/assets/6cbc7bbf-7e77-4773-931e-fc82e805d0c4" />
+<img width="218" height="392" alt="Shadow Moon" src="https://github.com/user-attachments/assets/baa366c4-f1f1-4810-a2e6-c146e23b3fe8" />
 <ul>
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Weapons"><b>Satansaber</b></a>.
@@ -23,7 +23,7 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
 </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap </a></b>(10%)
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap </a></b>(20%)
 </blockquote>
 <br>
 This Mob appears in: <b>Kamen Rider Black (1987, TV show)</b>
