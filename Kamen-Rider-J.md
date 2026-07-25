@@ -42,6 +42,6 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/K
         </h3>
     </summary>
     <ul>
-<img width="378" height="494" alt="20260725-1945-23 4732320" src="https://github.com/user-attachments/assets/5a83cc4b-2be4-4184-8432-dc6ddf70c34f" />
+<img width="358" height="492" alt="20260725-2054-53 3973454" src="https://github.com/user-attachments/assets/e7922aaf-be59-4e3e-98ec-efd3d81040d6" />
     </ul>
 </details>
