@@ -187,3 +187,14 @@ This rider transforms with the
         This form appears in: <b>Card Warrior Kamen Riders (2009, Toyline/Manga)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="342" height="452" alt="20260725-1450-14 1216298" src="https://github.com/user-attachments/assets/91b609f4-a9f0-49b9-8971-de717ff10b3a" />
+    </ul>
+</details>
