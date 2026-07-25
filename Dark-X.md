@@ -31,3 +31,12 @@ This rider transforms with the
     This rider appears in: <b>Pachinko Kamen Rider: Full Throttle (2015, Pachinko Game)</b>
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="270" height="362" alt="20260725-1505-04 8273521" src="https://github.com/user-attachments/assets/98a0118a-9e53-46e2-b294-1a46de9f398b" />
+    </ul>
+</details>
