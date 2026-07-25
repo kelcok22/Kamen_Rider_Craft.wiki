@@ -3,7 +3,7 @@
 <details>
     <summary>
         <h3>Satansaber
-<img width="16" height="16" alt="satansaber" src="https://github.com/user-attachments/assets/ab6d6620-7e2e-4093-a8ba-6ecd521bcf28" />
+<img width="16" height="16" alt="satansaber" src="https://github.com/user-attachments/assets/ce8dc597-a09c-43f1-874f-92a00bd7e227" />
         </h3>
     </summary>
     <ul>
@@ -25,7 +25,7 @@
             </li>
         </ul>
         <b><h2>How to obtain:</h2></b>
-<img width="245" height="119" alt="image" src="https://github.com/user-attachments/assets/c1fe1a23-2128-4331-886f-489ef3303b90" />
+<img width="245" height="119" alt="image" src="https://github.com/user-attachments/assets/5572ae66-3e88-47b7-ba6d-7096bbfcf83f" />
 <br>
 Crafted with:
 <blockquote>
