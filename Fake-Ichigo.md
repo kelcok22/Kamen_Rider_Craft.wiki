@@ -25,9 +25,9 @@ This debatable rider transforms with the
             </li>
         </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
     <br>
     This debatable rider appears in: <b>Kamen Rider Super Live 2017 (2017, Stageshow)</b>
