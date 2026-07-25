@@ -37,6 +37,6 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-<img width="378" height="494" alt="20260725-1455-22 3583169" src="https://github.com/user-attachments/assets/d9154326-58ae-48a3-815b-b669c2935916" />
+<img width="392" height="564" alt="20260725-1500-29 3418911" src="https://github.com/user-attachments/assets/7739cd22-2fda-4a2c-92ce-60b966de7771" />
     </ul>
 </details>
