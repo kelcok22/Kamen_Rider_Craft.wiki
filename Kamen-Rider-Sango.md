@@ -38,9 +38,9 @@ This rider transforms with the
             </li>
         </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+C  Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
 <br>
         <br>
         This form appears in: <b>Super Hero Taisen GP: Kamen Rider 3 (2015, Movie)</b>
