@@ -91,3 +91,14 @@ This rider transforms with the
         This form appears in: <b>Kamen Rider Black (1987, TV show)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="410" height="528" alt="20260725-1826-19 0891405" src="https://github.com/user-attachments/assets/08406f3a-c747-4bfc-8197-3f5b2ce06817" />
+    </ul>
+</details>
