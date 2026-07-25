@@ -135,3 +135,14 @@ This debatable rider transforms with the
         This form appears in: <b>World of Stronger (2010, S.I.C. Hero Saga)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="280" height="372" alt="20260725-1747-39 5721603" src="https://github.com/user-attachments/assets/844881aa-15d2-4dd7-b58c-af10fd16f6d0" />
+    </ul>
+</details>
