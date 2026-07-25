@@ -57,6 +57,6 @@ Spawns in:
     </ul>
 </details>
 <br>
-Has a 10% chance to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Apollogeist-(Mob)">Apollogeist.</b>
+Has a 20% chance to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Apollogeist-(Mob)">Apollogeist.</b>
 <br>
 This Mob appears in: <b>Kamen Rider X (1974, TV show)</b>
