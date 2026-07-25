@@ -42,6 +42,20 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
     </ul>
 </details>
 <details>
+    <summary>Abilities</summary>
+    <ul>
+        <details>
+            <summary>Kicks</summary>
+        </details>
+        <details>
+            <summary>Punches</summary>
+        </details>
+        <details>
+            <summary>Misc</summary>
+        </details>
+    </ul>
+</details>
+<details>
     <summary>Extra Items</summary>
     <ul>
                         <li>
