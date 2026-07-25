@@ -134,3 +134,14 @@ This rider transforms with the
         This form appears in: <b>Kamen Rider Black RX (1988, TV Show)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="402" height="480" alt="20260725-1920-58 3294851" src="https://github.com/user-attachments/assets/32a86e9d-76bb-4c6d-b6d6-22046513a79d" />
+    </ul>
+</details>
