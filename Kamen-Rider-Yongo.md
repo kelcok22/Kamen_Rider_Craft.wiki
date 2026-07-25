@@ -29,9 +29,9 @@ This rider transforms with the
         </li>
     </ul>
 <hr>
-Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
 <br>
-Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Flipped Rider Kick</b></a>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Flipped Rider Kick</b></a>
 <br>
     <br>
     This rider appears in: <b>D-Video Special: Kamen Rider 4 (2015, Web Series)</b>
