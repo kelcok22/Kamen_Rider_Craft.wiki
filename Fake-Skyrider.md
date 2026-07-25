@@ -24,10 +24,26 @@ This debatable rider transforms with the
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/ff01ec64-d2a1-4c88-a16c-a091120f2533" />
-                Flying V
+                <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/1c78abeb-17ca-42a7-b899-5165642e3a36" />
+                Glide
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
     <br>
     This debatable rider appears in: <b>Kamen Rider (1979, TV Show)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="330" height="432" alt="20260725-1800-52 9618999" src="https://github.com/user-attachments/assets/77f07575-c6a7-4a70-8869-c16d14515d11" />
+    </ul>
+</details>
