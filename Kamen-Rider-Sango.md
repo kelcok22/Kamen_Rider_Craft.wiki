@@ -30,17 +30,18 @@ This rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
-                Jump Boost III 
+                Jump Boost II
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
-                Strength II 
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e"> 
-                Rider Kick 
+                Strength III
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Super Hero Taisen GP: Kamen Rider 3 (2015, Movie)</b>
     </ul>
@@ -77,12 +78,19 @@ This rider transforms with the
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
                 Strength II
             </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e">
-                Rider Kick
-            </li>
         </ul>
         <br>
         This form appears in: <b>Kamen Rider: Rider 3 vs. The Demon of General Black (1972, Manga)</b>
+    </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="326" height="422" alt="20260725-0234-50 2726539" src="https://github.com/user-attachments/assets/2e6ea58a-dc99-49c5-a4b7-00fa4373699b" />
     </ul>
 </details>
