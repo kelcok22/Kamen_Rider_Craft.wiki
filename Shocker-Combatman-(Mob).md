@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="277" height="476" alt="Shocker Combatman mob" src="https://github.com/user-attachments/assets/fdd33535-4597-42cc-bb47-425db1b50e52" />
+      <img width="219" height="375" alt="Shocker Combatman mob" src="https://github.com/user-attachments/assets/b13c160b-cbb9-4b2f-b792-f986f24343fd" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
@@ -54,7 +54,7 @@ Spawns in:
     </ul>
 </details>
 <br>
-Has a 10% chance to spawn a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider</b>
+Has a 20% chance to spawn a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider</b>
 <br>
 This Mob appears in: <b>Kamen Rider (1971, TV show)</b>
 
