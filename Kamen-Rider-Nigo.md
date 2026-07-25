@@ -26,21 +26,22 @@ This rider transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf">
-                Speed II
+                Speed
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116">
-                Jump Boost III
+                Jump Boost
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
-                Strength II
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e">
-                Rider Kick
+                Strength III
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Flipped Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
 <details>
@@ -75,23 +76,31 @@ This rider transforms with the
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf">
-                Speed II
-            </li>
-            <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116">
-                Jump Boost III
+                Jump Boost
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
-                Strength II
-            </li>
-            <li>
-                <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/76435501-344e-415d-a960-2d32f83e2a9e">
-                Rider Kick
+                Strength
             </li>
         </ul>
+<hr>
+Primary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Flipped Rider Kick</b></a>
+<br>
         <br>
         This form appears in: <b>Kamen Rider (1971, TV show)</b>
+    </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="288" height="440" alt="20260725-0219-25 9000209" src="https://github.com/user-attachments/assets/e7ca6c73-5240-4ad5-902b-b640301f4a65" />
     </ul>
 </details>
