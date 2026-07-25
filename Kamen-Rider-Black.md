@@ -26,7 +26,7 @@ This rider transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
-                Strength V
+                Strength II
             </li>
             <li>
                 <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/597dfc6b-6c1e-4719-85b3-2a2b9febaf92" />
