@@ -67,7 +67,7 @@ Spawns in:
     </ul>
 </details>
 <br>
-Has a 10% chance to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon</b>
+Has a 20% chance to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon</b>
 <br>
 <br>
 This Mob appears in: <b>Kamen Rider Black RX (1988, TV show)</b>
