@@ -29,3 +29,14 @@ This rider transforms with the
     <br>
     This rider appears in: <b>Pachinko Kamen Rider: Full Throttle (2015, Pachinko Game)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="378" height="494" alt="20260725-1455-22 3583169" src="https://github.com/user-attachments/assets/d9154326-58ae-48a3-815b-b669c2935916" />
+    </ul>
+</details>
