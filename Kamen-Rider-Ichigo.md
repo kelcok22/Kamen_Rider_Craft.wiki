@@ -147,8 +147,9 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/86488985-cbca-4123-a058-e525365c7a77" />
-                Punch IV
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch IV</b>
+        </a>
             </li>
             <li>
                 <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/0ee195df-ba4b-4215-9b37-c1e62ae86ffb" />
@@ -205,8 +206,9 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/bdf6003f-2ce5-4c85-b806-e0a43c1ecba8"> 
-                Flatten
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/747d51a7-ebac-45d0-a5d4-f7dd6fc45a80" />
+            <b>Flatten</b>
+        </a>
             </li>
         </ul>
         <br>
@@ -243,8 +245,9 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/3ef32f89-deb1-4348-aa92-29cccf9ad447"> 
-                Punch V
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch V</b>
+        </a>
             </li>
             <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
@@ -263,8 +266,9 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
                 Strength IV
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/5cd6eb25-7c3d-4e9c-b125-4059c3691525"> 
-                Flying
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/6377f6d1-d049-45a2-b776-6a6d3410dc05" />
+            <b>Flying II</b>
+        </a>
             </li>
         </ul>
         <br>
@@ -325,8 +329,9 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f"> 
-                Giant III
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f"> 
+            <b>Giant III</b>
+        </a>
             </li>
             <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
@@ -370,8 +375,9 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         <b><h2>This form's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="small" src="https://github.com/user-attachments/assets/996e6c08-cad2-4811-a9a2-eb378a65bbe5" /> 
-                Shrink VII
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="small" src="https://github.com/user-attachments/assets/996e6c08-cad2-4811-a9a2-eb378a65bbe5" />
+            <b>Shrink VII</b>
+        </a>
             </li>
             <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
@@ -390,8 +396,9 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
                 Jump Boost IV
             </li>
             <li>
-                <img width="18" height="18" alt="form_lock" src="https://github.com/user-attachments/assets/1aebe411-0ed1-496e-abc9-cbe05733cf76" /> 
-                Form Lock
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><img width="18" height="18" alt="form_lock" src="https://github.com/user-attachments/assets/1aebe411-0ed1-496e-abc9-cbe05733cf76" />
+            <b>Form Lock</b>
+        </a>
             </li>
         </ul>
 <hr>
