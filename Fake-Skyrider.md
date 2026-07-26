@@ -24,8 +24,9 @@ This debatable rider transforms with the
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/1c78abeb-17ca-42a7-b899-5165642e3a36" />
-                Glide
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/1c78abeb-17ca-42a7-b899-5165642e3a36" />
+            <b>Glide</b>
+        </a>
             </li>
         </ul>
 <hr>
