@@ -30,29 +30,41 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
 <details>
     <summary>Effects</summary>
     <ul>
-        <details>
-            <summary>Positive Effects</summary>
-        </details>
-        <details>
-            <summary>Neutral Effects</summary>
-        </details>
-        <details>
-            <summary>Negative Effects</summary>
-        </details>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects">
+                                Positive Effects
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">
+                                Neutral Effects
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects">
+                                Negative Effects
+                            </a>
+                        </li>
     </ul>
 </details>
 <details>
     <summary>Abilities</summary>
     <ul>
-        <details>
-            <summary><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities">Kicks</summary>
-        </details>
-        <details>
-            <summary><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities">Punches</summary>
-        </details>
-        <details>
-            <summary><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities">Misc</summary>
-        </details>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities">
+                                Kicks
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities">
+                                Punches
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities">
+                                Misc
+                            </a>
+                        </li>
     </ul>
 </details>
 <details>
