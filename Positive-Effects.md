@@ -34,3 +34,25 @@ Grants the player creative mode flight.
 <img width="430" height="432" alt="image" src="https://github.com/user-attachments/assets/f2ef2e46-161d-40c1-8ce4-464010aee40d" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Glide
+<img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/0ae8421d-3882-447d-91f9-24a5c35a4049" /></h3></summary>
+    <ul>
+Grants the player Elytra flight.
+<br>
+<br>
+<img width="642" height="466" alt="image" src="https://github.com/user-attachments/assets/5b208feb-d19c-4afe-b698-96be9f926202" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Flame Body
+<img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ac4f74e6-37a1-442c-a544-b61ef9c4b727" /></h3></summary>
+    <ul>
+Mobs that attack you are set on fire.
+<br>
+<br>
+<img width="752" height="553" alt="image" src="https://github.com/user-attachments/assets/63baf357-fa2b-484b-b754-0d4472ddbaaa" />
+</ul>
+</details>
