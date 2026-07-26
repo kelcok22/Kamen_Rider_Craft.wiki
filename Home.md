@@ -28,6 +28,9 @@
     Q: How do I get the X item?
     A: Check the side of the wiki and drop down the "Pages" section, then search for the item you wish to acquire!
 
+    Q: How do I use abilities?
+    A: Abilities can be activated by hitting the C or V key! Do note that not all riders have abilities at the moment. (This can be changed under Keybinds)
+
     Q: How do I pose?
     A: To pose, press the G key! (This can be changed under Keybinds)
 
