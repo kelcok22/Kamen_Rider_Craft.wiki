@@ -29,8 +29,9 @@ This Kaijin transforms with the
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5eee3be5-f116-47b0-9f52-43241bcdc35c" /> 
-                Punch II 
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
@@ -74,8 +75,9 @@ This Kaijin transforms with the
                 Strength II 
             </li>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5eee3be5-f116-47b0-9f52-43241bcdc35c" /> 
-                Punch IV
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch IV</b>
+        </a>
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
