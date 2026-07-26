@@ -37,8 +37,9 @@ This debatable rider transforms with the
                 Jump Boost II
             </li>
             <li>
-                <img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/078f0452-51ef-404f-81c0-fceb1a37f60d" />
-                Dark Aura
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/d752a43d-d1c5-44a4-9167-59b1e1d76ee1" />
+            <b>Dark Aura</b>
+        </a>
             </li>
         </ul>
         <br>
@@ -87,8 +88,9 @@ This debatable rider transforms with the
                 Jump Boost II
             </li>
             <li>
-                <img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/078f0452-51ef-404f-81c0-fceb1a37f60d" />
-                Dark Aura
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/d752a43d-d1c5-44a4-9167-59b1e1d76ee1" />
+            <b>Dark Aura</b>
+        </a>
             </li>
         </ul>
         <br>
@@ -234,8 +236,9 @@ This debatable rider transforms with the
                 Jump Boost II
             </li>
             <li>
-                <img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/078f0452-51ef-404f-81c0-fceb1a37f60d" />
-                Dark Aura
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/d752a43d-d1c5-44a4-9167-59b1e1d76ee1" />
+            <b>Dark Aura</b>
+        </a>
             </li>
         </ul>
         <br>
