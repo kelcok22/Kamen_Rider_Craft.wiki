@@ -93,8 +93,9 @@ This kaijin transforms with the
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/db6fc71d-d6bb-45bf-8bfb-30adaba4549a" /> 
-                Flame Body III
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/db6fc71d-d6bb-45bf-8bfb-30adaba4549a" />
+            <b>Flame Body III</b>
+        </a>
             </li>
         </ul>
         <br>
