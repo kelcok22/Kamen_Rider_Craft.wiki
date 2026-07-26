@@ -37,8 +37,9 @@ This rider transforms with the
                 Jump Boost II
             </li>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/597dfc6b-6c1e-4719-85b3-2a2b9febaf92" />
-                Punch II
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
             </li>
         </ul>
         <br>
@@ -126,8 +127,9 @@ This rider transforms with the
                 Water Breathing
             </li>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/597dfc6b-6c1e-4719-85b3-2a2b9febaf92" />
-                Punch II
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
             </li>
         </ul>
         <br>
