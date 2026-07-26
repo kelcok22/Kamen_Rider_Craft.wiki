@@ -38,3 +38,16 @@ Higher levels Decrease the size further.
 <img width="616" height="505" alt="image" src="https://github.com/user-attachments/assets/52abebe7-4bff-4ae2-8f9e-607526f6f50c" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Dark Aura
+<img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/d752a43d-d1c5-44a4-9167-59b1e1d76ee1" />
+</h3></summary>
+    <ul>
+Makes villagers run from the player, however also makes Kamen Rider Craft mobs not attack the player.
+<br>
+<br>
+<img width="792" height="538" alt="image" src="https://github.com/user-attachments/assets/02321741-8523-46d5-b9f3-b3ce6d7005af" />
+<img width="846" height="627" alt="image" src="https://github.com/user-attachments/assets/24504f9c-2a4b-4925-965c-d7911de43b14" />
+</ul>
+</details>
