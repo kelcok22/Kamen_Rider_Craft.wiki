@@ -15,10 +15,11 @@ This rider transforms with the
             <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
             Speed
         </li>
-        <li>
-            <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/48ea653e-8616-47ae-b91f-a9596c43ece7" />
-            Glide 
-        </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/48ea653e-8616-47ae-b91f-a9596c43ece7" />
+            <b>Glide</b>
+        </a>
+            </li>
         <li>
             <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
             Jump Boost III 
