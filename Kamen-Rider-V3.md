@@ -167,12 +167,14 @@ This rider transforms with the
                 Resistance IV
             </li>
             <li>
-                <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/3ef32f89-deb1-4348-aa92-29cccf9ad447">
-                Punch V
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch V</b>
+        </a>
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/5cd6eb25-7c3d-4e9c-b125-4059c3691525">
-                Flying II
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/6377f6d1-d049-45a2-b776-6a6d3410dc05" />
+            <b>Flying II</b>
+        </a>
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
