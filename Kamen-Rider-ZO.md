@@ -18,10 +18,11 @@ This rider transforms with the
             <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
             Jump Boost II
         </li>
-        <li>
-            <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/e711a354-a669-4e4a-9099-dff64aff3f7c" />
-            Punch II 
-        </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
         <li>
             <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/3a3b5701-8d2b-4d39-a36d-d153b813a9c6" />
             Haste
