@@ -18,3 +18,14 @@ This rider transforms with the
                 </ul>
     <br>
     This rider appears in: <b>Project G1 (2007, S.I.C. Hero Saga)</b>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="372" height="534" alt="20260727-1352-27 5060417" src="https://github.com/user-attachments/assets/dcf1fd97-bdb7-48a7-89fe-f571e3a0dca3" />
+    </ul>
+</details>
