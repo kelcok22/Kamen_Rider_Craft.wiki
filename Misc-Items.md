@@ -23,6 +23,7 @@ Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gray-Chap">Grey Chap
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
     </ul>
 </details>
 <details>
@@ -143,6 +144,9 @@ Traded from:
 <b>Electrer (Dark Stronger)</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
+<hr>
 Traded from:
 <li><b> Apprentice Shocker Villager</b>
 </details>
