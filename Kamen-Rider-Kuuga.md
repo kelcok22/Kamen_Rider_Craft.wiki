@@ -65,8 +65,11 @@ This form appears in: <b>Kamen Rider Decade (2009, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch II </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
                 </ul>
@@ -124,10 +127,16 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/ea956d6c-c404-414c-ba4c-42196c7795c7" /> Radar </li>
-                    <li>
-                        <img width="18" height="18" alt="shot_boost" src="https://github.com/user-attachments/assets/a9ba2bff-731b-43a6-ad48-285493a53822" /> Shot Boost II </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/ea956d6c-c404-414c-ba4c-42196c7795c7" />
+            <b>Radar</b>
+        </a>
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="shot_boost" src="https://github.com/user-attachments/assets/a9ba2bff-731b-43a6-ad48-285493a53822" />
+            <b>Shot Boost II</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/129c3e8d-4f15-4c63-ae8c-00470869213a" /> Night Vision </li>
                 </ul>
@@ -157,8 +166,11 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/5d53aaaf-565a-418e-ac9a-1d5b04134234" /> Slash II</li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/5d53aaaf-565a-418e-ac9a-1d5b04134234" />
+            <b>Slash II</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
                     <li>
@@ -197,8 +209,11 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch III</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed </li>
                     <li>
@@ -237,17 +252,23 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VII (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch IV </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch III</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed </li>
                     <li>
                         <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
                     <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>Televi-Kun (January 2001, Magazine)</b>
 </details>
@@ -267,14 +288,24 @@ This form appears in: <b>Televi-Kun (January 2001, Magazine)</b>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed II </li>
                     <li>
-                        <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/41ae011d-76e8-4671-90df-6be3e5c80e7b" /> Haste III </li>
+                        <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/41ae011d-76e8-4671-90df-6be3e5c80e7b" /> Haste </li>
                     <li>
-                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost V </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost III </li>
                     <li>
                         <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength </li>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="422" height="452" alt="20260727-0104-12 6559684" src="https://github.com/user-attachments/assets/13e4f9b9-69a6-4328-9cb5-fde00377d339" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -289,8 +320,11 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/ea956d6c-c404-414c-ba4c-42196c7795c7" /> Radar </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/ea956d6c-c404-414c-ba4c-42196c7795c7" />
+            <b>Radar</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed II </li>
                     <li>
@@ -300,6 +334,16 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="374" height="486" alt="20260727-0105-57 7073226" src="https://github.com/user-attachments/assets/5e914c81-61ce-4be0-9026-5db5fb9e01c4" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -314,15 +358,28 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/5d53aaaf-565a-418e-ac9a-1d5b04134234" />
+            <b>Slash IV</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/82e24e55-5eff-4eee-a30f-d08d8fe41a0e" /> Slowness </li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
                     <li>
-                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/f9101488-02ea-4449-904c-e30c8552fc06" /> Strength III </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/f9101488-02ea-4449-904c-e30c8552fc06" /> Strength </li>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="476" height="590" alt="20260727-0110-03 7263574" src="https://github.com/user-attachments/assets/45467207-49af-4ab4-8971-a7e4d7b61964" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -337,23 +394,37 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
+                                <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch III</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VIII (With empty hand)</li>
+                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch V </li>
-                    <li>
-                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
-                    <li>
-                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance II </li>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost II </li>
                     <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength </li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="412" height="480" alt="20260727-0114-22 3766833" src="https://github.com/user-attachments/assets/8e598051-d3a0-4d13-8a16-454c2acc7e01" />
+    </ul>
+</details>
 </details>
 </details>
 <details>
@@ -375,25 +446,39 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IX (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength V (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch VI </li>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch IV</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed IV </li>
                     <li>
-                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance IV </li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/4d03bf27-f5df-4516-8bd5-d6f32718f0d2" />
+            <b>Flame Body IV</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost IV </li>
                     <li>
-                        <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ca3b820c-f024-4a5e-b27f-7467d8cb9dfd" /> Flame Body VI </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III</li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="346" height="360" alt="20260727-0121-15 9466796" src="https://github.com/user-attachments/assets/55c2c8b6-4699-4718-b731-56cd7f28715f" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -408,23 +493,28 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IX (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength V (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch VI </li>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch IV</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed IV </li>
                     <li>
-                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance IV </li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/4d03bf27-f5df-4516-8bd5-d6f32718f0d2" />
+            <b>Flame Body IV</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost IV </li>
                     <li>
-                        <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ca3b820c-f024-4a5e-b27f-7467d8cb9dfd" /> Flame Body VI </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III</li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
 </details>
@@ -441,27 +531,41 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IX (With empty hand)</li>
+                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch VI </li>
-                    <li>
-                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed V </li>
-                    <li>
-                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance IV </li>
-                    <li>
-                        <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/129c3e8d-4f15-4c63-ae8c-00470869213a" /> Night Vision </li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/4d03bf27-f5df-4516-8bd5-d6f32718f0d2" />
+            <b>Flame Body IV</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost V </li>
                     <li>
-                        <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ca3b820c-f024-4a5e-b27f-7467d8cb9dfd" /> Flame Body VI </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IV</li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Movie)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="332" height="398" alt="20260727-0128-34 8332700" src="https://github.com/user-attachments/assets/260f153d-3a51-4c02-81a2-c4a55dc95081" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -476,27 +580,41 @@ This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Mo
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IX (With empty hand)</li>
+                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch VI </li>
-                    <li>
-                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed V </li>
-                    <li>
-                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance IV </li>
-                    <li>
-                        <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/129c3e8d-4f15-4c63-ae8c-00470869213a" /> Night Vision </li>
+                        <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance III </li>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/4d03bf27-f5df-4516-8bd5-d6f32718f0d2" />
+            <b>Flame Body IV</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost V </li>
                     <li>
-                        <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ca3b820c-f024-4a5e-b27f-7467d8cb9dfd" /> Flame Body VI </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IV</li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Movie)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="330" height="394" alt="20260727-0133-04 1520839" src="https://github.com/user-attachments/assets/da57e29a-7d32-4b1a-bf2b-6ffeb3b86496" />
+    </ul>
+</details>
 </details>
          <details>
     <summary>
@@ -511,25 +629,30 @@ This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Mo
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength X (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VIII (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch VII </li>
-                    <li>
-                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed VI </li>
+                        <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
                     <li>
                         <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance IV </li>
+                               <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/4d03bf27-f5df-4516-8bd5-d6f32718f0d2" />
+            <b>Flame Body IV</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/129c3e8d-4f15-4c63-ae8c-00470869213a" /> Night Vision </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost V </li>
                     <li>
-                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost VII </li>
-                    <li>
-                        <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ca3b820c-f024-4a5e-b27f-7467d8cb9dfd" /> Flame Body VI </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III</li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>World of OOO (2015, S.I.C. Hero Saga)</b>
 </details>
@@ -553,12 +676,11 @@ This form appears in: <b>World of OOO (2015, S.I.C. Hero Saga)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch IX </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch IX</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
                     <li>
@@ -566,7 +688,7 @@ This form appears in: <b>World of OOO (2015, S.I.C. Hero Saga)</b>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost II </li>
                     <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III </li>
                 </ul>
         <br>
 This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
@@ -584,12 +706,11 @@ This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VII (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch IV </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch IV</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed IV </li>
                     <li>
@@ -597,9 +718,12 @@ This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
                     <li>
                         <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/b6575a4c-f9b7-4ca5-86d2-c2000af00500" /> Haste IV </li>
                     <li>
-                        <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/af02b023-7993-4cf7-9221-4717a36a25d1" /> Flying </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/af02b023-7993-4cf7-9221-4717a36a25d1" />
+            <b>Flying</b>
+        </a>
+            </li>
                 </ul>
         <br>
 This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
@@ -617,12 +741,11 @@ This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VIII (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III (While holding a weapon)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch V </li>
+                                <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch V</b>
+        </a>
+            </li>
                     <li>
                         <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed III </li>
                     <li>
@@ -630,8 +753,13 @@ This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
                     <li>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost II </li>
                     <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III </li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>S.I.C. Takumi Damashii Vol. 5 (2005, Toyline)</b>
 </details>
@@ -657,12 +785,11 @@ This form appears in: <b>S.I.C. Takumi Damashii Vol. 5 (2005, Toyline)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
-                    <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch III</b>
+        </a>
+            </li>
                 </ul>
         <br>
 This form appears in: <b>Kamen Rider Battle: Ganbaride (2008, Arcade Game)</b>
@@ -680,11 +807,19 @@ This form appears in: <b>Kamen Rider Battle: Ganbaride (2008, Arcade Game)</b>
             <div></div>
                 <b><h2>This forms effects include:</h2></b>
                 <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (With empty hand)</li>
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
         <br>
 This form appears in: <b>HEROES VINYL ART Kamen Rider Kuuga -TOUMA- (2025, Toyline)</b>
 </details>
