@@ -32,3 +32,14 @@ This rider transforms with the
     This rider appears in: <b>Kamen Rider Kuuga (2015, Manga)</b>
 </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="418" height="466" alt="20260727-0233-14 1109908" src="https://github.com/user-attachments/assets/22322488-465b-4e41-a797-ec8754bf9a29" />
+    </ul>
+</details>
