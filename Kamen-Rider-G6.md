@@ -24,8 +24,9 @@ This rider transforms with the
                 Strength II
             </li>
             <li>
-                <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/bca07e0d-43c3-4b9b-954c-ee5afc04d8ca" /> 
-                Glide
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/bca07e0d-43c3-4b9b-954c-ee5afc04d8ca" /> 
+            <b>Glide II</b>
+        </a>
             </li>
                 </ul>
     <br>
@@ -38,4 +39,15 @@ This rider transforms with the
                     <li>
                          When gliding, this riders texture will change:</b></li>
 <img width="716" height="503" alt="G6 Wings" src="https://github.com/user-attachments/assets/dbe55d19-0146-4d86-92fa-d3d2decdc1f5" />
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="388" height="480" alt="20260727-1348-46 2210402" src="https://github.com/user-attachments/assets/8983edc6-11f7-4895-98c8-03699241c0cf" />
+    </ul>
 </details>
