@@ -77,5 +77,16 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>The Man that has Become a Kamen Rider (2012, S.I.C. Hero Saga)</b>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="440" height="552" alt="20260727-1355-37 4262859" src="https://github.com/user-attachments/assets/0a40b401-b606-461a-a9c7-10627680c85d" />
+    </ul>
+</details>
     </ul>
 </details>
