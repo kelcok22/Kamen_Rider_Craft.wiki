@@ -229,6 +229,7 @@ Item is currently unobtainable.
                 Drops from:
 <li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
 <br>
+<hr>
 Traded by:
 <li><b> Novice Librarian Villager</b>
     </ul>
