@@ -10,13 +10,24 @@ This rider transforms with the
     <br>
     <b><h2>This Riders effects include:</h2></b>
                 <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
                     <li>
-                        <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength VI (With empty hand)</li> 
-                    <li>
-                        <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/1c4bec1b-abe0-4ea8-90c6-2f7777b3880a" /> Punch III </li>
-                    <li>
-                        <img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/ab7d61fb-7345-4e29-bb43-fa82f2283d50" /> Rider Kick </li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/e9655021-fde0-4957-81f7-07dc5f30fbf8" />
+            <b>Flatten</b>
+        </a>
+            </li>
                 </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
     <br>
     This rider appears in: <b>Kamen Rider Kuuga (2015, Manga)</b>
 </ul>
