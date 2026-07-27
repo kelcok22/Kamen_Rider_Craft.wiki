@@ -66,6 +66,16 @@ This rider transforms with the
         <br>
         This form appears in: <b>Kamen Rider Agito (2001, TV show)</b>
     </ul>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="326" height="438" alt="20260727-0217-36 9043459" src="https://github.com/user-attachments/assets/9b27d523-98df-471a-96f7-5f50158ccbde" />
+    </ul>
+</details>
 </details>
 <details>
     <summary>
@@ -97,6 +107,16 @@ This rider transforms with the
         <br>
         This form appears in: <b>Kamen Rider Agito (2001, TV show)</b>
     </ul>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="334" height="456" alt="20260727-0221-46 7239361" src="https://github.com/user-attachments/assets/8ecd3493-5673-438a-b258-1e5ae1a72871" />
+    </ul>
+</details>
 </details>
 <details>
     <summary>
@@ -136,6 +156,16 @@ This rider transforms with the
         <br>
         This form appears in: <b>Kamen Rider Agito (2001, TV show)</b>
     </ul>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="342" height="432" alt="20260727-0223-01 9232441" src="https://github.com/user-attachments/assets/be12e757-543d-4a53-b630-bc12afc7bdc8" />
+    </ul>
+</details>
 </details>
 <details>
     <summary>
@@ -222,6 +252,15 @@ This rider transforms with the
         <br>
         This form appears in: <b>Kamen Rider Agito (2001, TV show)</b>
     </ul>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="314" height="366" alt="20260727-0226-29 6938428" src="https://github.com/user-attachments/assets/58f1921e-2876-4e2f-8296-918bf5a5c1e4" />
+    </ul>
+</details>
 </details>
 <details>
     <summary>
@@ -250,8 +289,9 @@ This rider transforms with the
                 Strength
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/6ee17ea8-7e36-4926-acdc-ca3e50d8e8dc" /> 
-                Flying II
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/6377f6d1-d049-45a2-b776-6a6d3410dc05" />
+            <b>Flying II</b>
+        </a>
             </li>
         </ul>
         <br>
@@ -287,5 +327,25 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>S.H. Figuarts (Shinkocchou Seihou) Iconga No Akai Agito (2026, Toyline)</b>
+    </ul>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="316" height="458" alt="20260727-0228-53 7098733" src="https://github.com/user-attachments/assets/598629d5-e58f-43df-87ba-e83f6f8d96ee" />
+    </ul>
+</details>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="402" height="462" alt="20260727-0215-18 5562350" src="https://github.com/user-attachments/assets/55154038-c321-4604-99b5-39977f045ce5" />
     </ul>
 </details>
