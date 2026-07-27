@@ -24,3 +24,14 @@ This rider transforms with the
     This rider appears in: <b>Kamen Rider Agito (2001, TV Show)</b>
 </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="392" height="480" alt="20260727-1337-27 6048110" src="https://github.com/user-attachments/assets/efc4c0de-c793-4cc0-a620-838156afd57a" />
+    </ul>
+</details>
