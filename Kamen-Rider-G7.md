@@ -30,3 +30,14 @@ This rider transforms with the
                 </ul>
     <br>
     This rider appears in: <b>Agito: Psychic War (2026, Movie)</b>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="334" height="388" alt="20260727-1350-18 8566114" src="https://github.com/user-attachments/assets/376bf41f-3290-4a63-b802-a0605edb8fca" />
+    </ul>
+</details>
