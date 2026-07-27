@@ -29,7 +29,7 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
 </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Pantherus-Luteus">Pantherus Luteus</a></b>(10%)
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Pantherus-Luteus">Pantherus Luteus</a></b>(20%)
 </blockquote>
 <br>
 This Mob appears in: <b>Kamen Rider Agito (2001, TV show)</b>
