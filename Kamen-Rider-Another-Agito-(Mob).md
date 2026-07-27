@@ -25,7 +25,7 @@
 </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Anguis Masculus </a></b>(10%)
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Anguis Masculus </a></b>(20%)
 </blockquote>
 <br>
 This Mob appears in: <b>Kamen Rider Agito (2001, TV show)</b>
