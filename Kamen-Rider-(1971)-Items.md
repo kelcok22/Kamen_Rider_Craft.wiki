@@ -67,7 +67,8 @@
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ichigo">Kamen Rider Ichigo's</a> Takoyaki Form.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                Drops from:
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
     </ul>
 </details>
 <details>
@@ -81,6 +82,7 @@ Item is currently unobtainable.
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
     </ul>
 </details>
 <details>
@@ -98,7 +100,7 @@ Item is currently unobtainable.
 </details>
 <details>
     <summary>
-        <h3>Typhoon Core (Power Up)
+        <h3>Power Up Typhoon Core
 <img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/f91a05a0-f1df-4fd9-8a55-75be9c16c820" />
 </h3></summary>
     <ul>
@@ -107,6 +109,7 @@ Item is currently unobtainable.
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
     </ul>
 </details>
 <details>
@@ -154,7 +157,8 @@ Item is currently unobtainable.
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor#wirbelwind">Wirbelwind</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                Drops from:
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
     </ul>
 </details>
 <details>
@@ -191,7 +195,7 @@ Item is currently unobtainable.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Traded by:
-<li><b> Journeyman Shocker Villager.</b>
+<li><b> Journeyman Shocker Villager</b>
     </ul>
 </details>
 </details>
@@ -222,8 +226,11 @@ Item is currently unobtainable.
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Sango">Kamen Rider Sango's</a> Base Form (Manga).</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
+<br>
 Traded by:
-<li><b> Novice Librarian Villager.</b>
+<li><b> Novice Librarian Villager</b>
     </ul>
 </details>
 </details>
