@@ -8,19 +8,47 @@
     <ul>
 Increases damage by 1 per level with an empty hand.
 <br>
-Level I: +1 Damage
-<br>
-Level II: +2 Damage
-<br>
-Level III: +3 Damage
-<br>
-Level IV: +4 Damage
-<br>
-Level V: +5 Damage
-<br>
 <br>
 <img width="487" height="606" alt="image" src="https://github.com/user-attachments/assets/5ca6f61a-94d1-4a80-a2a0-6e325b20acde" />
 <img width="487" height="606" alt="image" src="https://github.com/user-attachments/assets/483f7eb8-2ba0-4be2-acba-67c49160f98d" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Fire Fist
+<img width="18" height="18" alt="fire_punch" src="https://github.com/user-attachments/assets/f4f2e338-0d6f-48e8-87f5-93c035b052d5" />
+</h3></summary>
+    <ul>
+The player sets mobs on fire by punching them.
+<br>
+<br>
+<img width="668" height="541" alt="image" src="https://github.com/user-attachments/assets/29d75f08-2d3a-4975-83e7-3e73c018627d" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Slash
+<img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/a6f2d05d-90a7-4cd8-93d6-5720eebf76dc" />
+</h3></summary>
+    <ul>
+Increases damage by 1 per level while holding a weapon.
+<br>
+<br>
+<img width="540" height="606" alt="image" src="https://github.com/user-attachments/assets/2fd8a585-c34c-4916-a384-4b8c7b16732b" />
+<img width="540" height="606" alt="image" src="https://github.com/user-attachments/assets/05ac45ef-6db9-42a8-8fed-09477aa7433a" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Shot Boost
+<img width="18" height="18" alt="shot_boost" src="https://github.com/user-attachments/assets/d83bf30f-6249-4a37-ba2d-a1a35334abae" />
+</h3></summary>
+    <ul>
+Increases damage via Blaster type weapons.
+<br>
+<br>
+<img width="481" height="383" alt="image" src="https://github.com/user-attachments/assets/6d66391e-961b-4c31-9c98-844a9f3b23aa" />
+<img width="602" height="388" alt="image" src="https://github.com/user-attachments/assets/2195890c-d8d6-414f-87ae-17b77274d8ff" />
 </ul>
 </details>
 <details>
@@ -50,9 +78,20 @@ Grants the player Elytra flight.
         <h3>Flame Body
 <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ac4f74e6-37a1-442c-a544-b61ef9c4b727" /></h3></summary>
     <ul>
-Mobs that attack you are set on fire.
+Mobs that attack the player are set on fire.
 <br>
 <br>
 <img width="752" height="553" alt="image" src="https://github.com/user-attachments/assets/63baf357-fa2b-484b-b754-0d4472ddbaaa" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Radar
+<img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/60b8f7d6-4552-4db0-ac34-8d57275daac5" /></h3></summary>
+    <ul>
+Applies the <b>Glowing</b> effect to nearby mobs.
+<br>
+<br>
+<img width="832" height="552" alt="image" src="https://github.com/user-attachments/assets/a6637ae3-4631-4e22-84ac-25063cb8d894" />
 </ul>
 </details>
