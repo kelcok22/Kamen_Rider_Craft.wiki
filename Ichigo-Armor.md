@@ -391,6 +391,11 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Taki Vampire Core</b>
+</a>
+<br>
+<hr>
+                Drops from:
+<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
 </details>
         <details>
     <summary>
