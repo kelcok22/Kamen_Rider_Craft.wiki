@@ -83,3 +83,14 @@ This rider transforms with the
         This form appears in: <b>ICON: Tamotsu Shinohara Character Art Works (2006, Art Book)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="350" height="392" alt="20260727-1421-41 1031082" src="https://github.com/user-attachments/assets/e89a1b12-96a8-4364-89d5-2e79b33593fa" />
+    </ul>
+</details>
