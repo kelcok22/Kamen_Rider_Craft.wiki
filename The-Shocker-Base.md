@@ -32,10 +32,10 @@ Loot in this room:
         </details>
         <details>
             <summary><h4><b>Ichigo Room</b></h4></summary>
-<img width="669" height="338" alt="Shocker Base Platform Room" src="https://github.com/user-attachments/assets/65c05484-49a9-4ab3-abca-46227f700b89" />
+<img width="784" height="459" alt="image" src="https://github.com/user-attachments/assets/14166789-707f-4b9d-99fb-917c2371ada9" />
 <br>
 Loot in this room:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)"><b>Shocker Combatman</a> Spawner</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)"><b>Shocker Combatman</a> Trial Spawner</b>
         </details>
         <details>
             <summary><h4><b>Barracks Room</b></h4></summary>
@@ -76,17 +76,19 @@ Loot in this room:
         </details>
         <details>
             <summary><h4><b>Megabloks Room</b></h4></summary>
-<img width="671" height="339" alt="Shocker Base Ichigo Room" src="https://github.com/user-attachments/assets/fe632bac-e1a0-496b-a5c2-ff232fc76596" />
+<img width="829" height="483" alt="image" src="https://github.com/user-attachments/assets/f3d6b86f-d3f6-4ab0-a3a1-8d41358d5458" />
+
 <br>
 Loot in this room:
-<li>3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)"><b>Shocker Combatman</a> Spawners</b>
+<li>3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)"><b>Shocker Combatman</a> Trial Spawners</b>
         </details>
         <details>
             <summary><h4><b>Shin Kamen Rider Room</b></h4></summary>
-<img width="572" height="292" alt="Shocker Base Whatever this room is" src="https://github.com/user-attachments/assets/17f8fcaf-15c1-42cd-a5fb-48246beaf462" />
+<img width="553" height="327" alt="image" src="https://github.com/user-attachments/assets/2766c6d8-6ede-4ee9-a358-b4fa40959292" />
+
 <br>
 Loot in this room:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phase-Variation-Batta-Augment-(Mob)"><b>Phase Variation Batta Augment</a> Spawner</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phase-Variation-Batta-Augment-(Mob)"><b>Phase Variation Batta Augment</a> Trial Spawner</b>
         </details>
         <details>
             <summary><h4><b>Yongo Hangar Room</b></h4></summary>
@@ -134,5 +136,28 @@ Loot in this room:
     <ul>
         <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)"><b>Shocker Combatmen</a> (Throughout the Entire Structure)
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phase-Variation-Batta-Augment-(Mob)"><b>Phase Variation Batta Augment</a> (In the <b>Shin Kamen Rider Room</b>)
+    </ul>
+</details>
+<details>
+    <summary><h3><b>Trial Spawner Loot</b></h3></summary>
+    <ul>
+        <li> 8-16 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits </a><img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/4dc3d906-9123-4847-8dd1-2fa4d7850cde" />
+(21%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Power Up Typhoon Core </a><img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/6d64bacd-0797-42ed-9caf-bded1c2391b3" />
+(14%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core (Sango) </a><img width="16" height="16" alt="typhoon_core" src="https://github.com/user-attachments/assets/8d9983c6-23a8-484c-8397-9722e22601bb" />
+(14%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Wirbelwind Core </a><img width="16" height="16" alt="cyborg_super_energy_converter_core" src="https://github.com/user-attachments/assets/5f72298f-24de-4072-a5c0-071b4445cd7e" />
+(14%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Takoyaki Typhoon Core </a><img width="16" height="16" alt="takoyaki_typhoon_core" src="https://github.com/user-attachments/assets/ab62a1de-7d1c-43b3-871e-9dd2fad2b58a" />
+(7%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Rider 3 vs. The Demon of General Black Manga </a><img width="16" height="16" alt="rider3_vs_the_demon_of_general_black" src="https://github.com/user-attachments/assets/e6e5353e-591e-4b68-af9e-076829347250" />
+(7%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><b>Taki Rider Belt </a><img width="16" height="16" alt="taki_belt" src="https://github.com/user-attachments/assets/b8e27dec-25bc-4c3b-857b-613344f04469" />
+(7%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball </a><img width="16" height="16" alt="sinister_pachinko_ball" src="https://github.com/user-attachments/assets/6f0c859a-0d8c-49fd-9277-3284dff56472" />
+(7%)</li>
+        <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-W-Items"><b>Shinigami Hakase Memory </a><img width="16" height="16" alt="shinigami_hakase_dopant_memory" src="https://github.com/user-attachments/assets/848f0a5e-b9da-4b79-b023-395abbde4217" />
+(7%)</li>
     </ul>
 </details>
