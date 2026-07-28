@@ -350,6 +350,7 @@ Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Advent Deck (Alternative)</b>
 </details>
+<details>
     <summary>
         <h3>V Buckle (Blade)
 <img width="16" height="16" alt="v_buckle_blade" src="https://github.com/user-attachments/assets/38df62d9-b9b3-45de-a0fb-b5f1cc27e9d8" />
