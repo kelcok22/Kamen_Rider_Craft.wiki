@@ -87,11 +87,23 @@ This rider transforms with the
                 Strength VI
             </li>
             <li>
-                <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/9a9bf81f-11df-44d5-9064-3ad68d35f703" /> 
-                Glide
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/9a9bf81f-11df-44d5-9064-3ad68d35f703" /> 
+            <b>Glide</b>
+        </a>
             </li>
         </ul>
         <br>
         This form appears in: <b>Advent Calendar (2004, S.I.C. Hero Saga)</b>
+    </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="332" height="434" alt="20260728-0126-16 2362217" src="https://github.com/user-attachments/assets/03646387-560c-4cca-aa97-4cfda8db4d0c" />
     </ul>
 </details>
