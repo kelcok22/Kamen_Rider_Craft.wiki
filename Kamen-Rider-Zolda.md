@@ -82,7 +82,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="286" height="492" alt="Knight wingwall" src="https://github.com/user-attachments/assets/534ac951-efe6-4f24-a67d-dae088210cdd" />
+        <img width="265" height="478" alt="Zolda Gigatector" src="https://github.com/user-attachments/assets/585cb628-f7f1-4cb3-9b68-487bd7fdbd30" />
         <br>
         <br>
         Accessed with the
