@@ -31,3 +31,14 @@ This rider transforms with the
     <br>
     This rider appears in: <b>Kamen Rider Ryuki: Episode Final (2002, Movie)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="354" height="410" alt="20260728-0129-56 3693341" src="https://github.com/user-attachments/assets/184dd7ff-bc58-4930-a035-bbff574fa266" />
+    </ul>
+</details>
