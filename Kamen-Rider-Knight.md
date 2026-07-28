@@ -180,8 +180,9 @@ This rider transforms with the
                 Strength
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/abde3148-e79b-41c9-af97-7bf1ded6aaa2" /> 
-                Flying II
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/af02b023-7993-4cf7-9221-4717a36a25d1" />
+            <b>Flying II</b>
+        </a>
             </li>
         </ul>
         <br>
