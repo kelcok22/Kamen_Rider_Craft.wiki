@@ -374,7 +374,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         <b><h2>This weapon functions as a Shield.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
-Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkvisorzwei Guard Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkvisorzwei Guard Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
     </ul>
 </details>
 <details>
@@ -463,13 +463,13 @@ Crafted with:
         <h3>Scissorspinch
         </h3>
     </summary>
-<img width="256" height="256" alt="Winglancer" src="https://github.com/user-attachments/assets/287df04c-4a23-4942-8312-6e20e6fba9f9" />
+<img width="289" height="249" alt="scissors_pinch" src="https://github.com/user-attachments/assets/ef1b750f-d24c-4200-9b1c-bd9ccc0d18cd" />
     <ul>
         <br>
         <br>
         Primarily used by
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">
-            <b>Kamen Rider Knight.</b>
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors">
+            <b>Kamen Rider Scissors.</b>
         </a>
         <br>
         <br>
@@ -484,28 +484,259 @@ Crafted with:
         </ul>
         <b><h2>How to obtain:</h2></b>
 <br>
-Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Winglancer Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Scissorspinch Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors"><b>Kamen Rider Scissors</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Scissorsvisor</b></a> in your <b>Inventory.</b>
     </ul>
 </details>
 <details>
     <summary>
-        <h3>Darkvisorzwei
-<img width="16" height="16" alt="dark_visor_zwei" src="https://github.com/user-attachments/assets/9a1255f7-ff5f-4226-9bbf-05c6facef331" />
+        <h3>Shelldefense
+<img width="16" height="16" alt="shell_defense" src="https://github.com/user-attachments/assets/e01efe76-f7a5-4ad0-83b4-256912c6926a" />
         </h3>
     </summary>
     <ul>
         <br>
         <br>
         Primarily used by
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">
-            <b>Kamen Rider Knight.</b>
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors">
+            <b>Kamen Rider Scissors.</b>
         </a>
         <br>
         <br>
         <b><h2>This weapon functions as a Shield.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
-Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkvisorzwei Guard Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Shelldefense Guard Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors"><b>Kamen Rider Scissors</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Scissorsvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Zolda Weapons
+<img width="16" height="16" alt="magna_visor" src="https://github.com/user-attachments/assets/80a2d743-202a-4f0a-b9f3-179123df97b2" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Magnavisor
+<img width="16" height="16" alt="magna_visor" src="https://github.com/user-attachments/assets/95ede889-bb74-4d27-9e79-b39fcaa988d8" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">
+            <b>Kamen Rider Zolda.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <br>
+Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Zolda Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda"><b>Kamen Rider Zolda</b></a>.
+        <b><h2>How to obtain:</h2></b>
+<img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/7226e11a-6fe6-4608-bf39-4f441fa57227" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Magnugiga Advent Card</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Gigahorn
+        </h3>
+    </summary>
+<img width="460" height="316" alt="giga_horn" src="https://github.com/user-attachments/assets/12305f54-1986-431a-badf-e90c731efee5" />
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">
+            <b>Kamen Rider Zolda.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                8 Attack Damage
+            </li>
+            <li>
+                1 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gigahorn Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda"><b>Kamen Rider Zolda</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Magnavisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Gigalauncher
+        </h3>
+    </summary>
+<img width="619" height="343" alt="giga_launcher" src="https://github.com/user-attachments/assets/a632f640-0d9d-4b9e-8f7b-cc512a001d1f" />
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">
+            <b>Kamen Rider Zolda.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gigalauncher Shoot Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda"><b>Kamen Rider Zolda</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Magnavisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Gigaarmor
+<img width="16" height="16" alt="giga_armor" src="https://github.com/user-attachments/assets/af93a624-ddcf-4cc4-9c5c-0ae39d6459d7" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">
+            <b>Kamen Rider Zolda.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon functions as a Shield.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gigaarmor Guard Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda"><b>Kamen Rider Zolda</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Magnavisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Raia Weapons
+<img width="16" height="16" alt="evil_visor" src="https://github.com/user-attachments/assets/07e2c583-5353-4459-be0c-bf27914f13e7" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Evilvisor
+<img width="16" height="16" alt="evil_visor" src="https://github.com/user-attachments/assets/4a840536-3752-4729-b44e-8d105a8954fc" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">
+            <b>Kamen Rider Raia.</b>
+        </a>
+        <br>
+        <br>
+Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Raia Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia"><b>Kamen Rider Raia</b></a>.
+        <b><h2>How to obtain:</h2></b>
+<img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/d4cd2b62-b56f-4436-9f7c-f857bd49e326" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Evildiver Advent Card</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Evilwhip
+<img width="16" height="16" alt="evil_whip" src="https://github.com/user-attachments/assets/29fc5291-a0b2-4e90-8ece-6be8d1cb655e" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">
+            <b>Kamen Rider Raia.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                6 Attack Damage
+            </li>
+            <li>
+                2 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Evilwhip Swing Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia"><b>Kamen Rider Raia</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Evilvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Evilvisorzwei
+<img width="16" height="16" alt="evil_visor_zwei" src="https://github.com/user-attachments/assets/0be017d6-e3c8-42a0-85c7-ae5e3e13dbae" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia">
+            <b>Kamen Rider Raia.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                14 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Evilvisorzwei Shoot Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia"><b>Kamen Rider Raia</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Evilvisor</b></a> in your <b>Inventory.</b>
     </ul>
 </details>
     </ul>
