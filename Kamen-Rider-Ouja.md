@@ -149,3 +149,14 @@ This rider transforms with the
         This form appears in: <b>Advent Calendar (2004, S.I.C. Hero Saga)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="354" height="422" alt="20260728-0124-31 7837177" src="https://github.com/user-attachments/assets/d6806f25-fd33-4a03-85c0-95899b181c02" />
+    </ul>
+</details>
