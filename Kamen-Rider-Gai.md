@@ -24,3 +24,12 @@ This rider transforms with the
     This rider appears in: <b>Kamen Rider Ryuki (2002, TV Show)</b>
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="426" height="536" alt="20260728-0122-02 5346612" src="https://github.com/user-attachments/assets/b6aa7647-6d04-41f1-84a1-eed0ceb2caa4" />
+    </ul>
+</details>
