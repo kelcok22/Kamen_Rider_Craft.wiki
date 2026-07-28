@@ -741,3 +741,286 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
 </details>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Gai Weapons
+<img width="10" height="16" alt="image" src="https://github.com/user-attachments/assets/4e76c339-b40d-41ab-879f-03819f2c7e77" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Metalvisor
+        </h3>
+    </summary>
+<img width="178" height="272" alt="metal_visor" src="https://github.com/user-attachments/assets/ef8dc9ea-c6f1-4f8d-9338-06f4d2245fe8" />
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gai">
+            <b>Kamen Rider Gai.</b>
+        </a>
+        <br>
+        <br>
+Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gai Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gai"><b>Kamen Rider Gai</b></a>.
+        <b><h2>How to obtain:</h2></b>
+<img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/804a8f25-eb1f-46e9-9b4f-70911374b813" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Metalgelas Advent Card</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Metalhorn
+        </h3>
+    </summary>
+<img width="477" height="263" alt="metal_horn" src="https://github.com/user-attachments/assets/652bc68f-5e46-4e3c-8ff4-1213c7a09cf2" />
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gai">
+            <b>Kamen Rider Gai.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                12 Attack Damage
+            </li>
+            <li>
+                0.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Metalhorn Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gai"><b>Kamen Rider Gai</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Metalvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Ouja Weapons
+<img width="16" height="16" alt="veno_visor" src="https://github.com/user-attachments/assets/2a19d866-34ac-4acb-a5cd-10a80dafc1cd" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Venovisor
+<img width="16" height="16" alt="veno_visor" src="https://github.com/user-attachments/assets/b3f87c1c-1eb2-4308-82aa-aefb4d511378" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">
+            <b>Kamen Rider Ouja.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                8 Attack Damage
+            </li>
+            <li>
+                1 Attack Speed
+            </li>
+        </ul>
+        <br>
+Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Ouja Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja"><b>Kamen Rider Ouja</b></a>.
+        <b><h2>How to obtain:</h2></b>
+<img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/057cfb18-fad5-4e50-8f0e-c34d6bc13f28" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Venosnaker Advent Card</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Venosaber
+<img width="16" height="16" alt="veno_saber" src="https://github.com/user-attachments/assets/52a1cac8-9345-48b0-af59-2a686f105b87" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">
+            <b>Kamen Rider Ouja.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Venosaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja"><b>Kamen Rider Ouja</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Venovisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Venovisorzwei
+<img width="16" height="16" alt="veno_visor_zwei" src="https://github.com/user-attachments/assets/8e5ffda3-575a-455c-ac12-97fcc0efdc34" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">
+            <b>Kamen Rider Ouja.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                18 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Venovisorzwei Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja"><b>Kamen Rider Ouja</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Venovisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Odin Weapons
+<img width="16" height="16" alt="gold_visor" src="https://github.com/user-attachments/assets/f36f9b0d-f628-480c-b2e6-74db857053cf" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Goldvisor
+<img width="16" height="16" alt="gold_visor" src="https://github.com/user-attachments/assets/f36f9b0d-f628-480c-b2e6-74db857053cf" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin">
+            <b>Kamen Rider Odin.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                14 Attack Damage
+            </li>
+            <li>
+                1 Attack Speed
+            </li>
+        </ul>
+        <br>
+Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Odin Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin"><b>Kamen Rider Odin</b></a>.
+        <b><h2>How to obtain:</h2></b>
+<img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/48f68970-e885-46a3-8cb6-6a50909f7e11" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Contract Cards</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Goldphoenix Advent Card</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Goldsaber
+<img width="16" height="16" alt="gold_saber" src="https://github.com/user-attachments/assets/65784a27-33e1-4bce-811a-d6834a08d6c0" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin">
+            <b>Kamen Rider Odin.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                13 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Goldsaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin"><b>Kamen Rider Odin</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Goldvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Goldshield
+<img width="16" height="16" alt="gold_shield" src="https://github.com/user-attachments/assets/ca2d5a08-2e9b-4d6b-9bac-6bda74ab0588" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin">
+            <b>Kamen Rider Odin.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon functions as a Shield.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<br>
+Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Goldshield Guard Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin"><b>Kamen Rider Odin</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Goldvisor</b></a> in your <b>Inventory.</b>
+    </ul>
+</details>
+    </ul>
+</details>
