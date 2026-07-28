@@ -165,11 +165,23 @@ This rider transforms with the
                 Strength V
             </li>
             <li>
-                <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/abde3148-e79b-41c9-af97-7bf1ded6aaa2" /> 
-                Flying II
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/af02b023-7993-4cf7-9221-4717a36a25d1" />
+            <b>Flying II</b>
+        </a>
             </li>
         </ul>
         <br>
         This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
+    </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="310" height="452" alt="20260728-0130-55 2062199" src="https://github.com/user-attachments/assets/8263af03-7449-4f95-9208-99101ebee079" />
     </ul>
 </details>
