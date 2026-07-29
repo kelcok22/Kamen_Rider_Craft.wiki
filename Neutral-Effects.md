@@ -51,3 +51,30 @@ Makes villagers run from the player, however also makes Kamen Rider Craft mobs n
 <img width="846" height="627" alt="image" src="https://github.com/user-attachments/assets/24504f9c-2a4b-4925-965c-d7911de43b14" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Flatten
+<img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/b00cefd8-c76e-412b-b731-e786592d5e7f" />
+</h3></summary>
+    <ul>
+Flattens the player.
+<br>
+<br>
+<img width="227" height="407" alt="image" src="https://github.com/user-attachments/assets/3bc456b5-f5de-4d45-9fe3-77278417dd74" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Mirror Noises
+<img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/63c4515d-5820-4bc5-b47f-271f0e459b60" /></h3></summary>
+    <ul>
+Summons a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider"><b>Mirror Rider</a></b> when this effect runs out.
+<br>
+<br>
+Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
+<img width="16" height="16" alt="advent_deck_blank" src="https://github.com/user-attachments/assets/e0d9387f-3bda-4599-995f-1ee6439166c7" />Blank Deck</b></a>.
+<br>
+<br>
+<img width="529" height="304" alt="image" src="https://github.com/user-attachments/assets/4c13621b-da1a-4f3d-b827-a1b260f6f311" />
+</ul>
+</details>
