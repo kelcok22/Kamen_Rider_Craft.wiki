@@ -53,18 +53,6 @@ Makes villagers run from the player, however also makes Kamen Rider Craft mobs n
 </details>
 <details>
     <summary>
-        <h3>Flatten
-<img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/b00cefd8-c76e-412b-b731-e786592d5e7f" />
-</h3></summary>
-    <ul>
-Flattens the player.
-<br>
-<br>
-<img width="227" height="407" alt="image" src="https://github.com/user-attachments/assets/3bc456b5-f5de-4d45-9fe3-77278417dd74" />
-</ul>
-</details>
-<details>
-    <summary>
         <h3>Mirror Noises
 <img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/63c4515d-5820-4bc5-b47f-271f0e459b60" /></h3></summary>
     <ul>
