@@ -6,7 +6,7 @@ This rider transforms with the
 </a>
 
 <ul>
-    <img width="256" height="480" alt="Yongo 1 21 1" src="https://github.com/user-attachments/assets/22d6d72f-6638-4c8c-8a0e-ada75dbc30ef">
+    <img width="238" height="522" alt="Yongo 1 21 1" src="https://github.com/user-attachments/assets/e03f376b-f046-494a-a1e9-b73afd16e3e2" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
