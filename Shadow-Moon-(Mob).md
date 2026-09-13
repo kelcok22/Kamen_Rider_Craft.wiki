@@ -1,5 +1,8 @@
 ### This page goes over the stats for the <b>Shadow Moon Mob.</b>
-
+<br>
+This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon"><b>Shadow Moon</b></a> armor, and thus has this armors effects.
+<br>
+<br>
 <img width="218" height="392" alt="Shadow Moon" src="https://github.com/user-attachments/assets/baa366c4-f1f1-4810-a2e6-c146e23b3fe8" />
 <ul>
 <br>
