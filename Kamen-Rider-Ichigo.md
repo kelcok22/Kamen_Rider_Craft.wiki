@@ -50,7 +50,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="203" height="500" alt="Ichigo sd new" src="https://github.com/user-attachments/assets/8c0ea095-cee3-4e20-85d4-1a27f3993d73" />
+<img width="343" height="625" alt="Ichigo sd new" src="https://github.com/user-attachments/assets/a041bd9b-6661-4bbe-a6bf-fa0436d174bf" />
 </details>
     </ul>
 </details>
