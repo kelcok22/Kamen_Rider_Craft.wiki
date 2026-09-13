@@ -1,4 +1,4 @@
-### This page goes over the stats for the <b>N.Daguva.Zeba Mob.</b>
+### This page goes over the stats for the <b>N·Daguva·Zeba Mob.</b>
 <br>
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba"><b>N·Daguva·Zeba</b></a> armor, and thus has this armors effects.
 <br>
