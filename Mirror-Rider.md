@@ -3,7 +3,7 @@
 To find Mirror Riders, you must obtain the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects">
 <img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/59fa360c-4e98-4484-ba9f-a51ca61e5f72" />
 <b>Mirror Noises</b></a> Effect, by breaking <b>Glass Blocks</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
-<img width="16" height="16" alt="advent_deck_blank" src="https://github.com/user-attachments/assets/e0d9387f-3bda-4599-995f-1ee6439166c7" />Blank Deck</b></a>.
+<img width="16" height="16" alt="advent_deck_blank" src="https://github.com/user-attachments/assets/e0d9387f-3bda-4599-995f-1ee6439166c7" /><b>Blank Deck</b></a>.
 <br>
 <br>
 <b>Different Mirror Riders spawn depending on the biome, dimension, and time of day.
@@ -33,15 +33,25 @@ While fighting, this mob has a random chance to summon a <a href="https://github
 </h3></summary>
     <ul>
                     <li>
-                        <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/e1de6c16-950f-4ee4-9f96-3403a2db33ff" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragreder Advent Card</b> </li>
+                        <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/e1de6c16-950f-4ee4-9f96-3403a2db33ff" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragreder Advent Card</b> </li>
                     <li>
-                        <img width="16" height="16" alt="another_agito" src="https://github.com/user-attachments/assets/70cb04dc-739b-4454-9e7b-05c690aa5977" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Another Agito Philosopher's Stone</b> </li>
+                        <img width="16" height="16" alt="ride_saber_vent" src="https://github.com/user-attachments/assets/fa5eb7cf-9c57-495a-a1cf-31fd686a09aa" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Ridesaber Sword Vent Card</b></a> (33%) </li>
+                    <li>
+                        <img width="16" height="16" alt="drag_saber_vent" src="https://github.com/user-attachments/assets/2761e337-4fdf-418f-95be-d3402be35f06" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragsaber Sword Vent Card</b></a> (17%) </li>
+                    <li>
+                        <img width="16" height="16" alt="drag_claw_vent" src="https://github.com/user-attachments/assets/cf32487a-5c16-4840-8e98-ecf94a7d7e27" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragclaw Strike Vent Card</b></a> (17%) </li>
+                    <li>
+                        <img width="16" height="16" alt="drag_shield_vent" src="https://github.com/user-attachments/assets/6ef909af-3cb6-487f-bc5e-3b9b91abbf66" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragshield Guard Vent Card</b></a> (17%) </li>
+                    <li>
+                        <img width="16" height="16" alt="drag_shield_vent_form" src="https://github.com/user-attachments/assets/691e477e-c3cd-4c3f-b547-d35b8f51b89b" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragshield Guard Vent Card (Form)</b></a> (17%) </li>
                 </ul>
     </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Anguis Masculus </a></b>(20%)
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">Mirror Noises Effect. </a></b>
 </blockquote>
+The biome this rider is found in: <b>Any biome that does not have a designated rider during the day, Plains are recommended.</b>
+<br>
 <br>
 This Mob appears in: <b>Kamen Rider Agito (2001, TV show)</b>
 </ul>
