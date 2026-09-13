@@ -5,7 +5,7 @@ This rider transforms with the
     <b>Wirbelwind.</b>
 </a>
 <ul>
-    <img width="238" height="461" alt="eins" src="https://github.com/user-attachments/assets/02786fbb-f9f5-4050-a2d2-031d873c8018">
+    <img width="256" height="540" alt="eins" src="https://github.com/user-attachments/assets/7d021422-5b4a-4c31-85bd-f3cf1a7c1a6c" />
     <br>
     <br>
     <b><h2>This rider's effects include:</h2></b>
