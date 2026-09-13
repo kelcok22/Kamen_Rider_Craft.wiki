@@ -1,5 +1,8 @@
 ### This page goes over the stats for the <b>N.Daguva.Zeba Mob.</b>
-
+<br>
+This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba"><b>N·Daguva·Zeba</b></a> armor, and thus has this armors effects.
+<br>
+<br>
 <img width="320" height="511" alt="Daguva" src="https://github.com/user-attachments/assets/148e6d0d-1a46-4b31-adfb-6865a1a59e5f" />
 <ul>
 <br>   
@@ -31,7 +34,7 @@
 </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">N.Daguva.Zeba Boss Block </a></b>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">N·Daguva·Zeba Boss Block </a></b>
 </blockquote>
 <br>
 This Mob appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
