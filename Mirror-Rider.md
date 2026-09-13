@@ -21,6 +21,10 @@ To find Mirror Riders, you must obtain the <a href="https://github.com/kelcok22/
         <h3>Ryuki
 <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/61babc14-6b4c-4b88-9d63-208041913b58" />
 </h3></summary>
+<br>
+This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki"><b>Ryuki</b></a> armor, and thus has this armors effects.
+<br>
+<br>
 <img width="265" height="445" alt="Ryuki" src="https://github.com/user-attachments/assets/9fd4b81a-2143-47bc-940e-a13ba7cfa111" />
 <ul>
 <br>
