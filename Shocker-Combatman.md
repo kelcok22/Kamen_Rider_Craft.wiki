@@ -12,7 +12,7 @@ This henchman transforms with the
         </h3>
     </summary>
 <ul>
-    <img width="220" height="378" alt="shocker combatman" src="https://github.com/user-attachments/assets/5a77ad6d-7ad6-4e1b-948f-fbac79ad5eb6">
+    <img width="237" height="522" alt="shocker combatman" src="https://github.com/user-attachments/assets/b4a23fa2-4006-4eee-9226-a9359b2a559f" />
     <br>
     <br>
         Accessed with the
@@ -38,7 +38,7 @@ This henchman transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this henchmens suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="436" alt="Shocker Combatman SD" src="https://github.com/user-attachments/assets/a1dfb4de-d461-45e2-a2c8-d3d82b3eb308" />
+<img width="287" height="537" alt="Shocker Combatman SD" src="https://github.com/user-attachments/assets/655c4801-7d17-43f7-99d2-59a9e11b4d95" />
 </details>
 </ul>
 </details>
@@ -50,7 +50,7 @@ This henchman transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="518" alt="chinese grasshopperman" src="https://github.com/user-attachments/assets/36dcadfc-5be7-4a37-b747-90204caaa6ab" />
+        <img width="251" height="534" alt="chinese grasshopperman" src="https://github.com/user-attachments/assets/d12fddb5-8373-4663-8659-76f00ad86e35" />
         <br>
         <br>
         Accessed with the
