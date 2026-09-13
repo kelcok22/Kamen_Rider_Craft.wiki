@@ -3,7 +3,7 @@
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders"><b>Shocker Rider</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-![Shocker Riders](https://github.com/user-attachments/assets/78d75d25-5d47-42c2-96ea-0bff931efe0f)
+<img width="237" height="444" alt="Shocker Riders" src="https://github.com/user-attachments/assets/6e96ed21-b96f-41df-ba35-5584d3564dec" />
 <ul>
     <b><h2>This Mobs stats are:</h2></b>
     <ul>           
