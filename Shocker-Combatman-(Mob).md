@@ -1,6 +1,8 @@
 ### This page goes over the stats for the <b>Shocker Combatman Mob.</b>
-
-
+<br>
+This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman"><b>Shocker Combatman</b></a> armor, and thus has this armors effects.
+<br>
+<br>
 <ul>
       <img width="219" height="375" alt="Shocker Combatman mob" src="https://github.com/user-attachments/assets/b13c160b-cbb9-4b2f-b792-f986f24343fd" />
         <div></div>
