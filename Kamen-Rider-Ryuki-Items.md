@@ -1068,6 +1068,9 @@ This card is consumed upon use.
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Slashdagger</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Slashvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Alternative">Alternative</a> or <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Alternative-Zero">Alternative Zero.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -1082,6 +1085,9 @@ This card is consumed upon use.
 </h3></summary>
     <ul>
            Applies the <b>Speed</b> effect for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Biovisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Alternative">Alternative</a> or <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Alternative-Zero">Alternative Zero.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
