@@ -14,6 +14,8 @@
         * Rider suits will appear as diamond armor. Recommended to use Better Combat instead.
     * Apotheosis
         * Mobs that spawn with Rider armor may have their armor/weapons overridden with affixed items.
+    * Certain Bed Mods
+        * Certain Mods that change beds will interfere with Zeztz Content. Examples include: Inverted Beds, Healing Beds.
 
 ## FAQ:
     Q: How do I transform?
