@@ -18,7 +18,7 @@ This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
                     <li>
                         <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/d06aa9c6-0146-4b4f-b5b9-f789301459f9" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Growing Amadam</b> </li>
                     <li>
-                        <img width="16" height="16" alt="n_daguva_zeba_ultimate" src="https://github.com/user-attachments/assets/a9267448-bde3-42c9-a663-fd4b5f916e43" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>N.Daguva.Zeba Ultimate Amadam</b></a> </li>
+                        <img width="16" height="16" alt="n_daguva_zeba_ultimate" src="https://github.com/user-attachments/assets/a9267448-bde3-42c9-a663-fd4b5f916e43" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>N·Daguva·Zeba Ultimate Amadam</b></a> </li>
                     <li>
                         <img width="16" height="16" alt="kuuga_rising_mighty" src="https://github.com/user-attachments/assets/fa69ccf1-8526-4597-8b15-7b55122508e4" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Rising Mighty Amadam</b></a> (20%) </li>
                     <li>
