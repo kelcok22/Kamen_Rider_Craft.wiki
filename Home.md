@@ -37,7 +37,7 @@
 
     Q: How do I spawn bosses?
     A: To spawn bosses, you must be wearing a full set of Rider, Sentai, or Ultra Armor. This will be ignored if the difficulty is set to hard, or if the
-       gamerule "bossRequiresTransformation" is set to false. *This does not affect the <b>Mirror Rider</b> Mob.
+       gamerule "bossRequiresTransformation" is set to false. *This does not affect the Mirror Rider Mob.
 
     Q: Can you make this mod an add-on for Bedrock?
     A: No, add-ons function too differently from Java mods and would split the development focus.
