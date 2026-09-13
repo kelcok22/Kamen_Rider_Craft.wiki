@@ -1,5 +1,8 @@
 ### This page goes over the stats for the <b>Shocker Rider Mob.</b>
-
+<br>
+This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders"><b>Shocker Rider</b></a> armor, and thus has this armors effects.
+<br>
+<br>
 ![Shocker Riders](https://github.com/user-attachments/assets/78d75d25-5d47-42c2-96ea-0bff931efe0f)
 <ul>
     <b><h2>This Mobs stats are:</h2></b>
