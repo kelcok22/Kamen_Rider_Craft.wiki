@@ -102,7 +102,7 @@ Crafted with:
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba">N.Daguva.Zeba.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba">N·Daguva·Zeba.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
@@ -110,5 +110,5 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Growing Amadams</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>N.Daguva.Zeba Ultimate Amadam</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>N·Daguva·Zeba Ultimate Amadam</b>
 </details>
