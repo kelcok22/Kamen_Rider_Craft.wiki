@@ -104,7 +104,7 @@ Crafted with:
 <li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Mighty Amadams.</b></a>
 <br>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N.Daguva.Zeba</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N·Daguva·Zeba</b>
 </ul>
 </details>
         <details>
@@ -123,7 +123,7 @@ Crafted with:
 <li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Dragon Amadams.</b></a>
 <br>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N.Daguva.Zeba</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N·Daguva·Zeba</b>
 </ul>
 </details>
         <details>
@@ -142,7 +142,7 @@ Crafted with:
 <li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Pegasus Amadams.</b></a>
 <br>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N.Daguva.Zeba</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N·Daguva·Zeba</b>
 </ul>
 </details>
         <details>
@@ -161,7 +161,7 @@ Crafted with:
 <li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Titan Amadams.</b></a>
 <br>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N.Daguva.Zeba</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>>N·Daguva·Zeba</b>
 </ul>
 </details>
         <details>
@@ -302,7 +302,7 @@ Crafted with:
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>N.Daguva.Zeba</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>N·Daguva·Zeba</b>
 </ul>
 </details>
         <details>
@@ -319,7 +319,7 @@ Item is currently unobtainable.
 </details>
         <details>
     <summary>
-        <h3>N.Daguva.Zeba Amadam
+        <h3>N·Daguva·Zeba Amadam
 <img width="16" height="16" alt="n_daguva_zeba_ultimate" src="https://github.com/user-attachments/assets/ba6a05e1-957e-4b34-a788-909be6f453f8" />
 </h3></summary>
     <ul>
@@ -328,7 +328,7 @@ Item is currently unobtainable.
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>N.Daguva.Zeba</b>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>N·Daguva·Zeba</b>
 </ul>
 </details>
 </details>
