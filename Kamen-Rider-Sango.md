@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Sango new" src="https://github.com/user-attachments/assets/dcc0856b-9904-46c5-ac55-8b179bf5df3b" />
+        <img width="272" height="563" alt="Sango new" src="https://github.com/user-attachments/assets/482ea465-2f7f-46eb-b920-48fdd4331fd4" />
         <br>
         <br>
         Accessed with the
@@ -54,7 +54,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="sango manga new" src="https://github.com/user-attachments/assets/b44434ee-4f79-4f58-b047-38497ea3ac1d" />
+        <img width="256" height="563" alt="sango manga new" src="https://github.com/user-attachments/assets/9c9fc1c5-6c0d-42f6-a355-c8cbc4cdde7a" />
         <br>
         <br>
         Accessed with the
