@@ -22,7 +22,7 @@ To find Mirror Riders, you must obtain the <a href="https://github.com/kelcok22/
 <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/61babc14-6b4c-4b88-9d63-208041913b58" />
 </h3></summary>
 <br>
-This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki"><b>Ryuki</b></a> armor, and thus has this armors effects.
+This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>'s <b>Base Form</b>, and thus has this forms effects.
 <br>
 <br>
 <img width="265" height="445" alt="Ryuki" src="https://github.com/user-attachments/assets/9fd4b81a-2143-47bc-940e-a13ba7cfa111" />
@@ -52,7 +52,7 @@ While fighting, this mob has a random chance to summon a <a href="https://github
     </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">Mirror Noises Effect. </a></b>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">Mirror Noises Effect </a></b>
 </blockquote>
 The biome this rider is found in: <b>Any biome that does not have a designated rider during the day, Plains are recommended.</b>
 <br>
@@ -65,7 +65,7 @@ This Mob appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
 <img width="16" height="16" alt="survive_advent" src="https://github.com/user-attachments/assets/07fe9826-560e-4bf5-9108-c68e0a218dd9" />
 </h3></summary>
 <br>
-This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki#survive--------------------"><b>Ryuki Survive</b></a> armor, and thus has this armors effects.
+This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>'s <b>Survive</b> form, and thus has this forms effects.
 <br>
 <br>
 Fighting <b>Ryuki</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card</b></a> in your inventory will transform this mob into <b>Ryuki Survive</b>.
