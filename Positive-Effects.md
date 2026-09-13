@@ -19,7 +19,7 @@ Increases damage by 1 per level with an empty hand.
 <img width="18" height="18" alt="fire_punch" src="https://github.com/user-attachments/assets/f4f2e338-0d6f-48e8-87f5-93c035b052d5" />
 </h3></summary>
     <ul>
-The player sets mobs on fire by punching them.
+The user sets entities on fire by punching them.
 <br>
 <br>
 <img width="668" height="541" alt="image" src="https://github.com/user-attachments/assets/29d75f08-2d3a-4975-83e7-3e73c018627d" />
@@ -56,7 +56,7 @@ Increases damage via Blaster type weapons.
         <h3>Flying
 <img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/4327708c-cf5b-4ae7-af5b-ed8ce6a3f179" /></h3></summary>
     <ul>
-Grants the player creative mode flight.
+Grants the user creative mode flight.
 <br>
 <br>
 <img width="430" height="432" alt="image" src="https://github.com/user-attachments/assets/f2ef2e46-161d-40c1-8ce4-464010aee40d" />
@@ -67,7 +67,7 @@ Grants the player creative mode flight.
         <h3>Glide
 <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/0ae8421d-3882-447d-91f9-24a5c35a4049" /></h3></summary>
     <ul>
-Grants the player Elytra flight.
+Grants the user Elytra flight.
 <br>
 <br>
 <img width="642" height="466" alt="image" src="https://github.com/user-attachments/assets/5b208feb-d19c-4afe-b698-96be9f926202" />
@@ -78,7 +78,7 @@ Grants the player Elytra flight.
         <h3>Flame Body
 <img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ac4f74e6-37a1-442c-a544-b61ef9c4b727" /></h3></summary>
     <ul>
-Mobs that attack the player are set on fire.
+Entities that attack the user are set on fire.
 <br>
 <br>
 <img width="752" height="553" alt="image" src="https://github.com/user-attachments/assets/63baf357-fa2b-484b-b754-0d4472ddbaaa" />
@@ -89,7 +89,7 @@ Mobs that attack the player are set on fire.
         <h3>Radar
 <img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/60b8f7d6-4552-4db0-ac34-8d57275daac5" /></h3></summary>
     <ul>
-Applies the <b>Glowing</b> effect to nearby mobs.
+Applies the <b>Glowing</b> effect to nearby entities.
 <br>
 <br>
 <img width="832" height="552" alt="image" src="https://github.com/user-attachments/assets/a6637ae3-4631-4e22-84ac-25063cb8d894" />
