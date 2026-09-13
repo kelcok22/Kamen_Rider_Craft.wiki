@@ -33,6 +33,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Ridesaber</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Ridevisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -66,6 +69,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragsaber</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -79,6 +85,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragclaw</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -92,6 +101,9 @@
 </h3></summary>
     <ul>
            Summons 2 <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragshields</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -118,6 +130,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisorzwei</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -131,6 +146,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragblade</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -144,6 +162,9 @@
 </h3></summary>
     <ul>
            Summons 5 <b>Ryuki Clones</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -157,6 +178,9 @@
 </h3></summary>
     <ul>
            Applies the <b>Flame Body</b> effect for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -170,6 +194,9 @@
 </h3></summary>
     <ul>
            Applies the <b>Cannon</b> effect for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Dragvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -203,6 +230,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Winglancer</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -229,6 +259,9 @@
 </h3></summary>
     <ul>
            Summons 5 <b>Knight Clones</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -241,7 +274,10 @@
 <img width="16" height="16" alt="nasty_vent" src="https://github.com/user-attachments/assets/ae293e45-996f-4ecc-9a46-ab9bedf7b2b5" />
 </h3></summary>
     <ul>
-           Applies the <b>Nausea</b> and <b>Blindness</b> effects to <b>nearby Mobs</b> for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+           Applies the <b>Nausea</b> and <b>Blindness</b> effects to <b>nearby Entities</b> for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -255,6 +291,9 @@
 </h3></summary>
     <ul>
            Applies the <b>Pull III</b> effect for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -268,6 +307,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkblade</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -281,6 +323,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisorzwei</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -294,6 +339,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkarrow</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Darkvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -327,6 +375,9 @@
 </h3></summary>
     <ul>
            Summons the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Scissorspinch</a></b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Scissorsvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors">Kamen Rider Scissors.</a>
+<br>
+<br>
+This card is consumed upon use.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -654,7 +705,7 @@
 <img width="16" height="16" alt="freeze_vent" src="https://github.com/user-attachments/assets/12e3963f-0f66-4e68-8d64-96a9119f25f7" />
 </h3></summary>
     <ul>
-           Applies the <b>Slow Falling</b>,<b> Mining Fatigue</b>, and <b>Slowness</b> effects to <b>nearby Mobs</b> for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Destvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Tiger">Kamen Rider Tiger.</a>
+           Applies the <b>Slow Falling</b>,<b> Mining Fatigue</b>, and <b>Slowness</b> effects to <b>nearby Entities</b> for <b>10 seconds</b> if Right-Clicked with the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons">Destvisor</a></b> in your inventory, and while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Tiger">Kamen Rider Tiger.</a>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
