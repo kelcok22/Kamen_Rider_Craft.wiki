@@ -904,7 +904,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                         </li>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba">
-                                N.Daguva.Zeba
+                                N·Daguva·Zeba
                                 <img width="16" height="16" alt="n_daguva_zeba_belt" src="https://github.com/user-attachments/assets/da246c43-1083-4d85-abf4-6aa57e368975" />
                             </a>
                         </li>
@@ -920,7 +920,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                         </li>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)">
-                                N.Daguva.Zeba
+                                N·Daguva·Zeba
                                 <img width="16" height="16" alt="n_daguva_zeba_belt" src="https://github.com/user-attachments/assets/da246c43-1083-4d85-abf4-6aa57e368975" />
                             </a>
                         </li>
