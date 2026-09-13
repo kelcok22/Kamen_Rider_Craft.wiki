@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo new" src="https://github.com/user-attachments/assets/e6ed5469-8b09-492c-b25f-9c545d1943a1" />
+        <img width="238" height="521" alt="Ichigo new" src="https://github.com/user-attachments/assets/bcde71c4-bb7a-45ae-8729-a7df5f06a9c8" />
         <br>
         <br>
         Accessed with the
@@ -62,7 +62,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo Original new" src="https://github.com/user-attachments/assets/9bee2978-1f06-4b85-b3c9-4df9fd6ddf02" />
+        <img width="238" height="521" alt="Ichigo Original new" src="https://github.com/user-attachments/assets/2e1469a6-1c94-4e57-b1e7-c7352b361681" />
         <br>
         <br>
         Accessed with the
@@ -95,11 +95,11 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
 <details>
     <summary>
         <h3>Sakurajima Edition
-            <img width="16" height="16" alt="sakurajima_typhoon_core" src="https://github.com/user-attachments/assets/8f121c69-fbe5-42a5-b243-de32638fc963">
+            <img width="16" height="16" alt="sakurajima_typhoon_core" src="https://github.com/user-attachments/assets/c31e7015-3321-4324-87da-182546107fd4" />
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo Sakurajima new" src="https://github.com/user-attachments/assets/a9c3c11a-11b4-4e81-9eb7-3ec5c5652a32" />
+        <img width="238" height="521" alt="Ichigo Sakurajima new" src="https://github.com/user-attachments/assets/c14b651d-1942-47c6-b0fe-8922be132aeb" />
         <br>
         <br>
         Accessed with the
@@ -135,7 +135,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="286" height="518" alt="Ichigo Power UP new" src="https://github.com/user-attachments/assets/7fe6acbd-cff5-40de-9a4e-da74d476035b" />
+        <img width="255" height="521" alt="Ichigo Power UP new" src="https://github.com/user-attachments/assets/e98e6ef5-a48d-4212-8a38-487472932efd" />
         <br>
         <br>
         Accessed with the
@@ -183,7 +183,7 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo Manga new" src="https://github.com/user-attachments/assets/ef7d866a-f727-4af5-9f69-9d65c8b99c77" />
+        <img width="238" height="521" alt="Ichigo Manga new" src="https://github.com/user-attachments/assets/a08d455e-6b2d-4a0a-9e55-4db7537a32b5" />
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/7efbb5af-3abf-46e2-86fc-96d53d75747c">
@@ -234,7 +234,7 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         </h3>
     </summary>
     <ul>
-        <img width="531" height="464" alt="Ichigo Super Mode 1 21 1" src="https://github.com/user-attachments/assets/e97476eb-4988-46a2-af16-344c8e5e0605">
+        <img width="434" height="542" alt="Ichigo Super Mode 1 21 1" src="https://github.com/user-attachments/assets/080a940d-be53-42a6-92aa-388c9147731b" />
         <br>
         <br>
         Accessed with the
@@ -279,11 +279,11 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
 <details>
     <summary>
         <h3>Base form (S.I.C. Artist Series)
-            <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/e2e07004-fa04-4378-b76d-30e9249ef4db">
+            <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/a8d9e2c5-f34a-46a8-b087-52cbf065cd81" />
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo artist new" src="https://github.com/user-attachments/assets/ad42a807-961f-4a78-a78c-81233600a11d" />
+        <img width="256" height="563" alt="Ichigo artist new" src="https://github.com/user-attachments/assets/c98f3f85-96f9-4123-919c-f15a808bd447" />
         <br>
         <br>
         Accessed with the
@@ -313,11 +313,11 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
 <details>
     <summary>
         <h3>Giant Form
-            <img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/4dab243b-c916-4cbd-90b9-5e17cc079791" />
+            <img width="16" height="16" alt="Ultraman Typhoon Core" src="https://github.com/user-attachments/assets/65353f18-c329-4d68-b15f-12d37004e507" />
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Ichigo new" src="https://github.com/user-attachments/assets/e5455766-fdfe-46a2-843e-2ce4d25f90a4" />
+        <img width="238" height="521" alt="Ichigo new" src="https://github.com/user-attachments/assets/62baaca0-e3a4-41c9-b192-85fc5cb47345" />
         <br>
         <br>
         Accessed with the
@@ -363,7 +363,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="118" height="137" alt="Ichigo Takoyaki" src="https://github.com/user-attachments/assets/5073b4d8-8c0b-4f44-9246-1eb9487bb81c" />
+        <img width="179" height="230" alt="Ichigo Takoyaki" src="https://github.com/user-attachments/assets/bc77fb13-a79b-4958-bc62-758432a8a988" />
         <br>
         <br>
         Accessed with the
