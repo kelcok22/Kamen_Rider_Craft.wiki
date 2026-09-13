@@ -27,7 +27,7 @@
                     <li>
                         <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/d06aa9c6-0146-4b4f-b5b9-f789301459f9" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Growing Amadam</b></a> (20%) </li>
                     <li>
-                        <img width="16" height="16" alt="kuuga_mighty" src="https://github.com/user-attachments/assets/94cd8c75-5dbe-41d6-96e7-cad88cdbbeaa" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Mighty Amadam</b></a> (20%) </li>
+                        <img width="16" height="16" alt="kuuga_mighty" src="https://github.com/user-attachments/assets/94cd8c75-5dbe-41d6-96e7-cad88cdbbeaa" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items#kuuga-mighty-amadam"><b>Kuuga Mighty Amadam</b></a> (20%) </li>
                     <li>
                         <img width="16" height="16" alt="kuuga_dragon" src="https://github.com/user-attachments/assets/9f51f356-e615-498f-b06f-7270750dc67c" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Dragon Amadam</b></a> (20%) </li>
                     <li>
