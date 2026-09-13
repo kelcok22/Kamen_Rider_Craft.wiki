@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="nigo new" src="https://github.com/user-attachments/assets/9bb7231d-f5fe-4b03-967e-b96cfed90467" />
+        <img width="256" height="563" alt="nigo new" src="https://github.com/user-attachments/assets/8a0f17cf-6f09-42cb-904a-d7c0786e3f1b" />
         <br>
         <br>
         Accessed with the
@@ -51,7 +51,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="189" height="463" alt="nigo sd new" src="https://github.com/user-attachments/assets/18999a93-83bb-412b-8871-488058be793b" />
+<img width="343" height="625" alt="nigo sd new" src="https://github.com/user-attachments/assets/eb75fd66-67c6-44a6-a851-76045e44ec76" />
 </details>
     </ul>
 </details>
@@ -63,7 +63,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="nigo original new" src="https://github.com/user-attachments/assets/0d92687c-f887-4afb-9c50-b9fce40b8fe9" />
+        <img width="256" height="563" alt="nigo original new" src="https://github.com/user-attachments/assets/fcbb560b-a8b3-4462-b8b5-f1f39ad90879" />
         <br>
         <br>
         Accessed with the
