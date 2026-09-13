@@ -4,7 +4,7 @@ This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <br>
 <br>
 <ul>
-      <img width="219" height="375" alt="Shocker Combatman mob" src="https://github.com/user-attachments/assets/b13c160b-cbb9-4b2f-b792-f986f24343fd" />
+      <img width="237" height="522" alt="Shocker Combatman mob" src="https://github.com/user-attachments/assets/4d16e453-c2c6-44e7-97e7-3d516c42c153" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
@@ -59,13 +59,3 @@ Spawns in:
 Has a 20% chance to spawn a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider</b>
 <br>
 This Mob appears in: <b>Kamen Rider (1971, TV show)</b>
-
-<details>
-    <summary>
-        <h3>Special Features
-</h3></summary>
-    <ul>
-                    <li>
-                         Between <b>December 22nd</b> and <b>December 28th</b>, Shocker Combatmen will be in their Christmas Variant, and drop a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/e3ac2ca5-3fa7-416f-bca5-c0dfde645992" /><b>Gift</b></a> on defeat. </li>
-<img width="277" height="476" alt="Shocker Combatman Christmas" src="https://github.com/user-attachments/assets/16331b19-9fb2-483b-bf7f-3f7f45011fba" />
-</details>
