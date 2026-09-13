@@ -64,6 +64,10 @@ This Mob appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
         <h3>Ryuki Survive
 <img width="16" height="16" alt="survive_advent" src="https://github.com/user-attachments/assets/07fe9826-560e-4bf5-9108-c68e0a218dd9" />
 </h3></summary>
+<br>
+This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki#survive--------------------"><b>Ryuki Survive</b></a> armor, and thus has this armors effects.
+<br>
+<br>
 Fighting <b>Ryuki</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card</b></a> in your inventory will transform this mob into <b>Ryuki Survive</b>.
 <br>
 <br>
