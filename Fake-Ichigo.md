@@ -6,7 +6,7 @@ This debatable rider transforms with the
 </a>
 
 <ul>
-    <img width="276" height="518" alt="Fake Ichigo new" src="https://github.com/user-attachments/assets/4110af10-3032-4be2-8fbe-f5b94ebf1516" />
+    <img width="256" height="563" alt="Fake Ichigo new" src="https://github.com/user-attachments/assets/dac0a613-584e-48e4-b6e3-0a6c58c9cd32" />
     <br>
     <br>
     <b><h2>This debatable rider's effects include:</h2></b>
