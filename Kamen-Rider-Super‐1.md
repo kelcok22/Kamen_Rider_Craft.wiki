@@ -5,7 +5,7 @@ This rider transforms with the
 
 <ul>
     
-<img width="256" height="480" alt="Super 1" src="https://github.com/user-attachments/assets/8caeadde-8115-41c7-8c0c-8f2915d374b4" />
+<img width="238" height="521" alt="Super 1" src="https://github.com/user-attachments/assets/01f26bc3-2822-44cf-a27a-2ca65c504b43" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
@@ -37,7 +37,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
-<img width="219" height="539" alt="Super 1 SD" src="https://github.com/user-attachments/assets/f63cb78c-e82a-4cd7-94c1-a10112c6d65a" />
+<img width="329" height="581" alt="Super 1 SD" src="https://github.com/user-attachments/assets/91f9248d-6dec-4a60-b586-ef292d96fcc5" />
 </details>
 <h2> Extra</h2>
 <hr>
