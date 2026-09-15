@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="237" height="488" alt="Stronger" src="https://github.com/user-attachments/assets/4b2cd558-d4a2-48fc-bed2-cf574c532248" />
+        <img width="229" height="528" alt="Stronger" src="https://github.com/user-attachments/assets/8400858d-a1ce-4ffd-a09e-81a54dc5fe19" />
         <br>
         <br>
         Accessed with the
@@ -50,7 +50,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="282" height="528" alt="Stronger SD" src="https://github.com/user-attachments/assets/502c9b66-268e-4782-a821-1b440a11af8c" />
+<img width="305" height="522" alt="Stronger SD" src="https://github.com/user-attachments/assets/bd6116b8-0d6c-4623-8c3e-baee0c6da3da" />
 </details>
     </ul>
 </details>
@@ -62,7 +62,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="237" height="488" alt="Stronger Charge Up" src="https://github.com/user-attachments/assets/738547cf-fd87-4bd1-bb0b-7375cbee2c31" />
+        <img width="229" height="528" alt="Stronger Charge Up" src="https://github.com/user-attachments/assets/5fd46c9a-46ba-48e2-98fe-d61b30e44a35" />
         <br>
         <br>
         Accessed with the
@@ -100,7 +100,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="304" height="567" alt="Stronger Charge Up SD" src="https://github.com/user-attachments/assets/8ddeaefb-d61e-48ed-ad26-b43c4c47d07e" />
+<img width="305" height="522" alt="Stronger Charge Up SD" src="https://github.com/user-attachments/assets/6fc7aed5-ff47-49b9-9736-2c994b895b81" />
 </details>
     </ul>
 </details>
@@ -112,7 +112,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="237" height="488" alt="Stronger Artist" src="https://github.com/user-attachments/assets/7e57a544-149e-4cea-8408-1e27e403fd9d" />
+        <img width="229" height="528" alt="Stronger Artist" src="https://github.com/user-attachments/assets/fcec2593-5a1b-4842-9cba-c76702a95e55" />
         <br>
         <br>
         Accessed with the
