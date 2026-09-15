@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="277" height="482" alt="Ari Commando" src="https://github.com/user-attachments/assets/c8dc970a-ca72-4fb5-94ad-e5a5d68224c6" />
+      <img width="238" height="522" alt="Ari Commando" src="https://github.com/user-attachments/assets/608127b8-eb8d-4863-a0ae-b73dfbc11bcd" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
