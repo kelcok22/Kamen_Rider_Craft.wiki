@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="511" alt="amazon new" src="https://github.com/user-attachments/assets/9cb3b231-31b8-462b-8447-1a56418a756d" />
+        <img width="253" height="531" alt="Amazon" src="https://github.com/user-attachments/assets/061bfd1b-74da-44cf-8a55-3a47ceee5767" />
         <br>
         <br>
         Accessed with the
@@ -50,7 +50,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="262" height="524" alt="amazonnewsd" src="https://github.com/user-attachments/assets/33846305-c5fe-4f22-8092-313f496cac8d" />
+<img width="434" height="645" alt="Amazon SD" src="https://github.com/user-attachments/assets/64dbcb69-6ce2-4a1b-8cf2-10b50531d25f" />
 </details>
     </ul>
 </details>
@@ -62,7 +62,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="511" alt="Pre Amazon" src="https://github.com/user-attachments/assets/d498477f-b969-41e3-a436-529152d0bf64" />
+        <img width="253" height="531" alt="Pre Amazon" src="https://github.com/user-attachments/assets/c05ff087-397a-49b5-8816-41a2f1ffd074" />
         <br>
         <br>
         Accessed with the
