@@ -7,7 +7,7 @@ This rider transforms with the
 
 
 <ul>
-    <img width="256" height="479" alt="Dark V3" src="https://github.com/user-attachments/assets/0961665d-c766-4fbe-8a99-c3a410734380">
+    <img width="249" height="521" alt="Dark V3" src="https://github.com/user-attachments/assets/c6eec928-c284-4d25-af24-4c256f24b9e6" />
     <br>
         <br>
         <br>
@@ -19,7 +19,7 @@ This rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
-                Jump Boost III 
+                Jump Boost II 
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
@@ -27,7 +27,7 @@ This rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/36dc139a-1b5a-41e5-b167-342a2ce93002"> 
-                Resistance II
+                Resistance
             </li>
         </ul>
     <br>
