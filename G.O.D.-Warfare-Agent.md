@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="322" height="561" alt="G O D  Warfare Agent" src="https://github.com/user-attachments/assets/370e25c8-3f6a-4b6c-b0d1-c1e8b2dbe219"
+      <img width="238" height="531" alt="G O D  Warfare Agent" src="https://github.com/user-attachments/assets/08e4ef7f-c7be-48c5-a3bb-47364de75286" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
