@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="257" height="440" alt="Destron Combatman" src="https://github.com/user-attachments/assets/2d240155-0cc2-48a4-96d5-06c0b5cd336c"
+      <img width="237" height="521" alt="Destron Combatman" src="https://github.com/user-attachments/assets/eb991354-1af2-4cbe-a16e-f47e60345e20" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
