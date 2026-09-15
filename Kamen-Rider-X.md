@@ -37,7 +37,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="487" alt="X SD" src="https://github.com/user-attachments/assets/340b51dd-4279-4af0-a127-eede8ab0944c" />
+<img width="343" height="625" alt="X SD" src="https://github.com/user-attachments/assets/db66f721-5186-47b6-a027-ce08d9346ce3" />
 </details>
 <h2> Extra</h2>
 <hr>
