@@ -3,7 +3,7 @@
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Apollogeist"><b>Apollogeist</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-<img width="277" height="532" alt="Apollogeist" src="https://github.com/user-attachments/assets/c02f34ea-0201-4114-9c70-1280717cc1a3" />
+<img width="325" height="532" alt="Apollogeist" src="https://github.com/user-attachments/assets/0c76e92c-dc18-4ea2-a257-61dafa546d4f" />
 <ul>
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Weapons"><b>Apollo Shot</b></a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Weapons"><b>Geist Cutter</b></a>.
