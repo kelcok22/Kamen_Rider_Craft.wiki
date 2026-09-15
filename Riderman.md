@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="517" alt="riderman new" src="https://github.com/user-attachments/assets/cf50c70d-abe5-4209-9452-bc31146ee9bd" />
+        <img width="238" height="522" alt="riderman" src="https://github.com/user-attachments/assets/d066ff7e-91cc-4812-ad10-cd01b2969b3d" />
         <br>
         <br>
         Accessed with the
@@ -46,7 +46,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="220" height="540" alt="ridermansd" src="https://github.com/user-attachments/assets/8e7f0780-593a-46d5-92c1-954dd952ad51" />
+<img width="343" height="625" alt="ridermansd" src="https://github.com/user-attachments/assets/f7b5cfe5-55a1-463f-acb9-a86f67a4e51a" />
 </details>
     </ul>
 </details>
@@ -58,7 +58,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="517" alt="riderman perfectnew" src="https://github.com/user-attachments/assets/8184c8a0-3793-4f5c-bd8e-ccbd2f8484b7" />
+        <img width="238" height="522" alt="riderman perfectnew" src="https://github.com/user-attachments/assets/620c1618-ddc0-4292-b125-dff08e0b0a79" />
         <br>
         <br>
         Accessed with the
@@ -99,7 +99,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="517" alt="riderman artist new" src="https://github.com/user-attachments/assets/ba627231-9125-450a-9286-131cc28fdaff" />
+        <img width="238" height="521" alt="riderman artist new" src="https://github.com/user-attachments/assets/a32be47d-6d88-4045-b28c-f6439748272d" />
         <br>
         <br>
         Accessed with the
