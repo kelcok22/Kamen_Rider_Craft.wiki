@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="277" height="475" alt="Red Follower" src="https://github.com/user-attachments/assets/acb3d855-45aa-489f-939f-f13675dc09f5" />
+      <img width="237" height="522" alt="Red Follower" src="https://github.com/user-attachments/assets/3985e6fd-64d2-4640-aa55-b7aeb3fda05c" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
