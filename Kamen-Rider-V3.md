@@ -12,8 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="238" height="444" alt="V3"
-             src="https://github.com/user-attachments/assets/feb7ac24-fc43-4327-a34b-deee23625cbe">
+        <img width="237" height="522" alt="V3" src="https://github.com/user-attachments/assets/e3617e7c-8b9a-49e6-b61f-41ab3ecb6d02" />
         <br>
         <br>
         Accessed with the
@@ -39,7 +38,7 @@ This rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/36dc139a-1b5a-41e5-b167-342a2ce93002"> 
-                Resistance II
+                Resistance
             </li>
         </ul>
         <br>
@@ -51,7 +50,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="204" height="499" alt="V3 SD" src="https://github.com/user-attachments/assets/5e755fb6-6da1-4c42-8174-747621d83764" />
+<img width="349" height="626" alt="V3 SD" src="https://github.com/user-attachments/assets/cd3622d3-f783-4ab0-8c6b-79455e89ce2a" />
 </details>
     </ul>
 </details>
@@ -63,7 +62,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="238" height="444" alt="V3_blue" src="https://github.com/user-attachments/assets/e0a024d4-a792-4258-999c-7096fd56c5e7">
+        <img width="237" height="522" alt="V3_blue" src="https://github.com/user-attachments/assets/d9649f83-6caf-42f2-9cbc-d7baf5d5c24b" />
         <br>
         <br>
         Accessed with the
@@ -77,11 +76,11 @@ This rider transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf">
-                Speed III
+                Speed II
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116">
-                Jump Boost III
+                Jump Boost II
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
@@ -89,7 +88,7 @@ This rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/36dc139a-1b5a-41e5-b167-342a2ce93002">
-                Resistance III
+                Resistance
             </li>
         </ul>
         <br>
@@ -104,7 +103,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="238" height="444" alt="V3_artist" src="https://github.com/user-attachments/assets/c616ceed-c6f6-46ef-a6b4-5ef2da746414">
+        <img width="237" height="522" alt="V3_artist" src="https://github.com/user-attachments/assets/e8b23fcd-3a45-4811-aab0-2b7262c56e7f" />
         <br>
         <br>
         Accessed with the
@@ -143,8 +142,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="341" height="345" alt="V3 firesalamander"
-             src="https://github.com/user-attachments/assets/c1d4f445-c3b9-4d96-b31f-5b10b30ad86a">
+        <img width="352" height="572" alt="V3 firesalamander" src="https://github.com/user-attachments/assets/b8336a8c-0b06-42ee-a57d-d2e949ed9472" />
         <br>
         <br>
         Accessed with the
