@@ -49,7 +49,9 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="305" height="522" alt="Stronger SD" src="https://github.com/user-attachments/assets/bd6116b8-0d6c-4623-8c3e-baee0c6da3da" />
 </details>
     </ul>
@@ -99,7 +101,9 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="305" height="522" alt="Stronger Charge Up SD" src="https://github.com/user-attachments/assets/6fc7aed5-ff47-49b9-9736-2c994b895b81" />
 </details>
     </ul>
