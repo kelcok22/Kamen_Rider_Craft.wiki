@@ -5,7 +5,7 @@ This rider transforms with the
 
 <ul>
     
-<img width="320" height="554" alt="X" src="https://github.com/user-attachments/assets/f2a3f418-6f7d-40f0-abbf-2bf25d81cc5a" />
+<img width="238" height="521" alt="X" src="https://github.com/user-attachments/assets/9123b90f-85ad-4408-9790-ff9dc2bce95b" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
