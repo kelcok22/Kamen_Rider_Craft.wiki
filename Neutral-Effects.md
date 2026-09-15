@@ -2,6 +2,21 @@
 
 <details>
     <summary>
+        <h3>SD
+<img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/487df64c-c059-4085-b517-6babe6f2d5d0" /></h3></summary>
+    <ul>
+Increases the head size of the user.
+<br>
+Higher levels increases the size further.
+<br>
+This effect is applied automatically on <b>April 1st</b>.
+<br>
+<br>
+<img width="742" height="690" alt="image" src="https://github.com/user-attachments/assets/586c63d8-288f-4960-be67-1e273135f836" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Flatten
 <img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/b00cefd8-c76e-412b-b731-e786592d5e7f" />
 </h3></summary>
