@@ -5,7 +5,7 @@ This debatable rider transforms with the
 
 <ul>
     
-<img width="320" height="554" alt="Fake X" src="https://github.com/user-attachments/assets/13cc2712-e13d-4f5f-921d-b69a572754ec" />
+<img width="238" height="521" alt="Fake X" src="https://github.com/user-attachments/assets/725e064f-288d-47ac-aa2b-2d2522fe4f15" />
     <br>
     <br>
     <b><h2>This debatable riders effects include:</h2></b>
