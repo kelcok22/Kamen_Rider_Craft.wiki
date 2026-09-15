@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="276" height="475" alt="Dogma Fighter" src="https://github.com/user-attachments/assets/0e883501-7ecd-4b93-9845-2c818afd6d70" />
+      <img width="238" height="522" alt="Dogma Fighter" src="https://github.com/user-attachments/assets/cebf72c4-f068-444d-8ebc-05195bc6693d" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
