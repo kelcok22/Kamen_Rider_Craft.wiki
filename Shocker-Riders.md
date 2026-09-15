@@ -36,7 +36,9 @@ This form appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="343" height="625" alt="shocker 1 sd" src="https://github.com/user-attachments/assets/5d1d3ff8-1eb4-49b8-a123-5f36f455c777" />
 </details>
 </details>
@@ -94,7 +96,9 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="343" height="625" alt="shocker 2 sd" src="https://github.com/user-attachments/assets/ac8105c4-394d-4aad-9546-3d66b356affb" />
 </details>
     </ul>
@@ -129,7 +133,9 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="343" height="625" alt="shocker 3 sd" src="https://github.com/user-attachments/assets/392ff2d3-6475-4b43-852f-bf9570bce1b7" />
 </details>
     </ul>
@@ -164,7 +170,9 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="343" height="625" alt="shocker 4 sd" src="https://github.com/user-attachments/assets/333aae4e-652c-46b8-a26d-8efc1528f364" />
 </details>
     </ul>
@@ -199,7 +207,9 @@ This debatable rider appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="343" height="625" alt="shocker 5 sd" src="https://github.com/user-attachments/assets/f2dc824e-4c84-456e-90cc-7cb1299e8671" />
 </details>
     </ul>
@@ -234,7 +244,9 @@ This debatable appears in: <b>Kamen Rider (1971, TV show)</b>
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this debatable riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="343" height="625" alt="shocker 6 sd" src="https://github.com/user-attachments/assets/8f69079e-bf45-4e5d-a2d9-c2045951c637" />
 </details>
     </ul>
