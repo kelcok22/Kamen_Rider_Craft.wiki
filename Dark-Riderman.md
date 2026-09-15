@@ -7,7 +7,7 @@ This rider transforms with the
 
 
 <ul>
-    <img width="283" height="518" alt="Dark Riderman" src="https://github.com/user-attachments/assets/5b0ecf56-d935-4d84-bf46-a251521f87ff">
+    <img width="251" height="521" alt="Dark Riderman" src="https://github.com/user-attachments/assets/76f148ef-1907-4aff-a7d3-c8e2ad494a7b" />
     <br>
         <br>
         <br>
