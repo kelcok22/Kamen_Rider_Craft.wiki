@@ -12,7 +12,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="238" height="418" alt="Tackle" src="https://github.com/user-attachments/assets/54dfa95a-fd63-4685-b548-4d3e0581cf3d" />
+        <img width="249" height="535" alt="Tackle" src="https://github.com/user-attachments/assets/5f4e00a5-65c9-4f11-a7d3-64581cf6ef8c" />
         <br>
         <br>
         Accessed with the
@@ -50,7 +50,7 @@ This debatable rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="262" height="471" alt="Tackle SD" src="https://github.com/user-attachments/assets/7a7dd4bd-abe8-4a4a-a23f-e9d69f5f52b7" />
+<img width="333" height="539" alt="Tackle SD" src="https://github.com/user-attachments/assets/8ae03cf3-bacf-43e7-a7d6-920f0aa48373" />
 </details>
     </ul>
 </details>
@@ -62,7 +62,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="451" alt="Tackle Artist" src="https://github.com/user-attachments/assets/18d2db2a-d367-4e6e-a935-badd304a0f97" />
+        <img width="249" height="535" alt="Tackle Artist" src="https://github.com/user-attachments/assets/dbe63ee2-a358-4257-b5ea-f0e13abfd9fc" />
         <br>
         <br>
         Accessed with the
@@ -102,7 +102,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="451" alt="Tackle Perfector" src="https://github.com/user-attachments/assets/b72c0a3f-47f1-4ffc-ad27-8b3ef7b18c62" />
+        <img width="249" height="535" alt="Tackle Perfector" src="https://github.com/user-attachments/assets/3786f3c4-093a-4949-ac53-d4be46e2e077" />
         <br>
         <br>
         Accessed with the
