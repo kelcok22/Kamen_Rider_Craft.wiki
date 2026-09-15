@@ -6,7 +6,7 @@ This debatable rider transforms with the
 </a>
 
 <ul>
-    <img width="256" height="480" alt="Robot Super 1" src="https://github.com/user-attachments/assets/232f19ab-6a84-4287-aada-bb82fe0ede3c" />
+    <img width="238" height="521" alt="Robot Super 1" src="https://github.com/user-attachments/assets/2818b9be-67bd-41b8-9e6a-072d65aa18a2" />
     <br>
     <br>
     <b><h2>This debatable rider's effects include:</h2></b>
