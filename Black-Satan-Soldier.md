@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="277" height="476" alt="Black Satan Soldier" src="https://github.com/user-attachments/assets/976e69ae-e58f-4dca-a777-6ac5d3af4500" />
+      <img width="238" height="522" alt="Black Satan Soldier" src="https://github.com/user-attachments/assets/fa5f8d5d-51bf-4e0f-9db5-560d03c9602e" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
