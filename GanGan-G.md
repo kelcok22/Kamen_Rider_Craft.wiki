@@ -6,7 +6,7 @@ This debatable rider transforms with the
 </a>
 
 <ul>
-    <img width="243" height="557" alt="Gan Gan G" src="https://github.com/user-attachments/assets/861c3198-fdd5-4508-a92a-4747a98c19e4" />
+    <img width="262" height="624" alt="Gan Gan G" src="https://github.com/user-attachments/assets/aada195b-49cd-4f10-ab70-fd2b13aad4a7" />
     <br>
     <br>
     This debatable rider appears in: <b>Kamen Rider (1979, TV Show)</b>
