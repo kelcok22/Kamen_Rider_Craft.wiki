@@ -6,7 +6,7 @@ This debatable rider transforms with the
 </a>
 
 <ul>
-    <img width="277" height="487" alt="Black Tackle" src="https://github.com/user-attachments/assets/e439c990-7aeb-4d4e-9afa-2883b855a70a" />
+    <img width="251" height="535" alt="Black Tackle" src="https://github.com/user-attachments/assets/30cc6915-2413-45a3-aa5e-7984b0f47ea2" />
     <br>
     <br>
     <b><h2>This debatable rider's effects include:</h2></b>
