@@ -36,7 +36,9 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="329" height="581" alt="Super 1 SD" src="https://github.com/user-attachments/assets/91f9248d-6dec-4a60-b586-ef292d96fcc5" />
 </details>
 <h2> Extra</h2>
