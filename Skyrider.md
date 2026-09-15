@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="285" height="502" alt="Skyrider" src="https://github.com/user-attachments/assets/68b70080-570f-4d93-8b2a-a7a3d5262c23" />
+        <img width="255" height="532" alt="Skyrider" src="https://github.com/user-attachments/assets/23424db8-8ca8-47fe-9746-99ce33176f0c" />
         <br>
         <br>
         Accessed with the
@@ -56,7 +56,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="227" height="509" alt="Skyrider SD" src="https://github.com/user-attachments/assets/2f537181-2a03-4f12-baf8-5d65debbbabd" />
+<img width="305" height="546" alt="Skyrider SD" src="https://github.com/user-attachments/assets/7823dcbe-5f66-4a4d-ab30-f857d6fc18b4" />
 </details>
     </ul>
 </details>
@@ -68,7 +68,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="285" height="502" alt="Skyrider Original" src="https://github.com/user-attachments/assets/daabbe3b-5d15-40dd-8d68-1cc9213375a0" />
+        <img width="255" height="531" alt="Skyrider Original" src="https://github.com/user-attachments/assets/67c3e0fd-7807-46f2-be9a-3b413d443f98" />
         <br>
         <br>
         Accessed with the
@@ -112,7 +112,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="245" height="548" alt="Skyrider Original SD" src="https://github.com/user-attachments/assets/d0092b61-4ab5-4a77-b616-d6b5a74657a8" />
+<img width="305" height="546" alt="Skyrider Original SD" src="https://github.com/user-attachments/assets/34199407-79b8-437e-9700-13263f51c9f2" />
 </details>
     </ul>
 </details>
