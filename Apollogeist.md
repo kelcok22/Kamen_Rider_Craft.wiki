@@ -10,7 +10,7 @@ This kaijin transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="532" alt="Apollogeist" src="https://github.com/user-attachments/assets/fb67c912-e684-415d-8a0e-a06f7d30f210" />
+        <img width="238" height="532" alt="Apollogeist" src="https://github.com/user-attachments/assets/64fc9316-ef6f-49f1-af79-c95683094ae5" />
         <br>
         <br>
         Accessed with the
@@ -48,7 +48,7 @@ This kaijin transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="332" height="511" alt="Apollogeist SD" src="https://github.com/user-attachments/assets/960f918f-415a-4552-a7f1-ecced9b1e166" />
+<img width="301" height="613" alt="Apollogeist SD" src="https://github.com/user-attachments/assets/d771b0b5-a33e-463b-a11c-4c15865ad061" />
 </details>
     </ul>
 </details>
@@ -60,7 +60,7 @@ This kaijin transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="533" alt="Apollogeist Reborn" src="https://github.com/user-attachments/assets/1e88be1e-6091-4a70-8e7e-4fd4f8ce2f4e" />
+        <img width="238" height="532" alt="Apollogeist Reborn" src="https://github.com/user-attachments/assets/bdbfd689-a45e-4c28-9246-d1eeedfbe221" />
         <br>
         <br>
         Accessed with the
