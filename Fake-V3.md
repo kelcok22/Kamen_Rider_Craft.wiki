@@ -7,7 +7,7 @@ This debatable rider transforms with the
 
 
 <ul>
-    <img width="256" height="479" alt="Fake V3" src="https://github.com/user-attachments/assets/1748fcf6-8b08-443a-8692-547ec48f85a0">
+    <img width="237" height="522" alt="Fake V3" src="https://github.com/user-attachments/assets/0718abba-e050-4202-a890-d174aec88295" />
     <br>
         <br>
         <br>
@@ -19,7 +19,7 @@ This debatable rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/867ad52e-0f83-4df4-b93f-d1aa6d501116"> 
-                Jump Boost III 
+                Jump Boost II
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
@@ -27,7 +27,7 @@ This debatable rider transforms with the
             </li>
             <li>
                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/36dc139a-1b5a-41e5-b167-342a2ce93002"> 
-                Resistance II
+                Resistance 
             </li>
         </ul>
     <br>
