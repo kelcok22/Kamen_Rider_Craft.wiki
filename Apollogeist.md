@@ -47,7 +47,9 @@ This kaijin transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
 <img width="301" height="613" alt="Apollogeist SD" src="https://github.com/user-attachments/assets/d771b0b5-a33e-463b-a11c-4c15865ad061" />
 </details>
     </ul>
