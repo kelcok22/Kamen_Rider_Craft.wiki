@@ -5,7 +5,7 @@ This rider transforms with the
     <b>Grasshopper DNA</b>.
 </a>
     
-<img width="278" height="524" alt="Shin" src="https://github.com/user-attachments/assets/568d0b90-8daa-49b2-acd0-648d27bdacc9" />
+<img width="254" height="531" alt="Shin" src="https://github.com/user-attachments/assets/432cca7a-dd54-4f67-b924-6a3c451e7236" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
@@ -36,8 +36,10 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
-<img width="219" height="540" alt="Shin SD" src="https://github.com/user-attachments/assets/35226102-6f11-4367-b327-f50ab762eb5b" />
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
+<img width="283" height="499" alt="Shin SD" src="https://github.com/user-attachments/assets/eab0e550-4aeb-4142-8641-31b0d13218aa" />
 </details>
 <h2> Extra</h2>
 <hr>
