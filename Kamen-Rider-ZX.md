@@ -5,7 +5,7 @@ This rider transforms with the
 
 <ul>
     
-<img width="276" height="519" alt="ZX" src="https://github.com/user-attachments/assets/718e61c2-433e-4b1a-a17d-c836a227acc8" />
+<img width="238" height="522" alt="ZX" src="https://github.com/user-attachments/assets/e57bede5-a21b-4a36-a69c-689ca7073eca" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
@@ -36,8 +36,10 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
-<img width="220" height="542" alt="ZX sd" src="https://github.com/user-attachments/assets/acfa1c78-c900-46a6-b42c-ab91cfed188c" />
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this riders suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
+<img width="282" height="498" alt="ZX sd" src="https://github.com/user-attachments/assets/1b87f0bb-30e9-4da0-a941-a4b5a173a89d" />
 </details>
 <h2> Extra</h2>
 <hr>
