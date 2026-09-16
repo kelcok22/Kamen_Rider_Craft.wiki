@@ -676,6 +676,11 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <summary>Mobs</summary>
                     <ul>
                         <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap</a>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon</a>
                         </li>
                     </ul>
@@ -726,11 +731,6 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
                 <details>
                     <summary>Mobs</summary>
-                    <ul>
-                        <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap</a>
-                        </li>
-                    </ul>
                     <ul>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gray-Chap">Grey Chap</a>
