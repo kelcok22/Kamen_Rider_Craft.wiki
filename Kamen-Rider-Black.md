@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Black" src="https://github.com/user-attachments/assets/55f3f06a-ba4d-490d-908c-da557808f2b5" />
+        <img width="248" height="522" alt="Black" src="https://github.com/user-attachments/assets/7c626b78-2f66-43e1-9f13-5cb15f2bbba6" />
         <br>
         <br>
         Accessed with the
@@ -50,8 +50,10 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="220" height="540" alt="Black SD" src="https://github.com/user-attachments/assets/d605605b-604d-4742-8679-ea06e424b560" />
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
+<img width="282" height="499" alt="Black SD" src="https://github.com/user-attachments/assets/2f63e8f9-89fd-4b3c-a13f-e154ce907212" />
 </details>
     </ul>
 </details>
@@ -63,7 +65,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="276" height="518" alt="Black Batta Man" src="https://github.com/user-attachments/assets/059aae3a-5959-4980-a972-bfb2a141eb3b" />
+        <img width="247" height="522" alt="Black Batta Man" src="https://github.com/user-attachments/assets/8605eeb2-0e66-4e37-869f-8d947be7801f" />
         <br>
         <br>
         Accessed with the
