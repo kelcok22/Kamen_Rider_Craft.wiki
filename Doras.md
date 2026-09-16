@@ -12,7 +12,7 @@ This Kaijin transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="278" height="445" alt="Doras" src="https://github.com/user-attachments/assets/c163280f-b597-4ebd-8ba6-2a5f44b7b0d3" />
+        <img width="235" height="591" alt="Doras" src="https://github.com/user-attachments/assets/b3291e01-fa2f-482d-923f-975af17c175d" />
         <br>
         <br>
         Accessed with the
@@ -58,7 +58,7 @@ This Kaijin transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="281" height="480" alt="Red doras" src="https://github.com/user-attachments/assets/dadaed11-581b-483e-bf3b-b84ff81d3f35" />
+        <img width="254" height="531" alt="Red doras" src="https://github.com/user-attachments/assets/4d45421f-60fa-4568-8847-66d0542663fc" />
         <br>
         <br>
         Accessed with the
