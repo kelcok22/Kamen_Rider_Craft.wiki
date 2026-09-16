@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="518" alt="Black RX" src="https://github.com/user-attachments/assets/2f9a4177-7da1-46f0-a6f4-06ac4c59c49a" />
+        <img width="247" height="522" alt="Black RX" src="https://github.com/user-attachments/assets/9f0f3f34-2b23-4f07-b4cc-bb5f8d742793" />
         <br>
         <br>
         Accessed with the
@@ -50,8 +50,10 @@ This rider transforms with the
 </h3></summary>
     <ul>
                     <li>
-                         When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="238" height="583" alt="Black RX SD" src="https://github.com/user-attachments/assets/6d1d6e25-b612-45e8-8a56-8f972b2b6eb7" />
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
+<br>
+<br>
+<img width="283" height="499" alt="Black RX SD" src="https://github.com/user-attachments/assets/de23e537-dc19-449c-8923-7e7d18eba954" />
 </details>
     </ul>
 </details>
@@ -63,7 +65,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="496" alt="Roborider" src="https://github.com/user-attachments/assets/facbaa13-397f-4a49-89c9-434f81e3b5ba" />
+        <img width="246" height="521" alt="Roborider" src="https://github.com/user-attachments/assets/66752174-b7d5-43a8-b280-bc2d5fcb1a38" />
         <br>
         <br>
         Accessed with the
@@ -103,7 +105,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="496" alt="Biorider" src="https://github.com/user-attachments/assets/daeb8491-9486-4086-80e3-2a75e38491cd" />
+        <img width="246" height="521" alt="Biorider" src="https://github.com/user-attachments/assets/a5989dcc-e637-44f1-9aad-693c771e0a86" />
         <br>
         <br>
         Accessed with the
