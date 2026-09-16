@@ -4,7 +4,7 @@ This Debatable Rider transforms with the
 <b>Tsukuyomi Belt</b>.
 <ul>
 
-<img width="276" height="519" alt="Tsukuyomi ZX updated" src="https://github.com/user-attachments/assets/88d90994-19eb-41a7-8478-240a0ccf15a1" />
+<img width="238" height="522" alt="Tsukuyomi ZX updated" src="https://github.com/user-attachments/assets/baab2a21-0030-4dd4-b23c-12b7806830d6" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
