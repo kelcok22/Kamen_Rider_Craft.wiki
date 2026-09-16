@@ -5,7 +5,7 @@ This rider transforms with the
     <b>J Spirit</b>.
 </a>
     
-<img width="277" height="518" alt="J" src="https://github.com/user-attachments/assets/594955fe-838b-44bd-a1a6-33e2eed12a84" />
+<img width="247" height="522" alt="J" src="https://github.com/user-attachments/assets/9ac8f4b0-ed1e-4e7f-b5cf-b4ac4474ac7b" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
