@@ -4,7 +4,7 @@ This Debatable Rider transforms with the
 <b>Amaterasu Belt</b>.
 <ul>
 
-<img width="276" height="519" alt="Amaterasu ZX updated" src="https://github.com/user-attachments/assets/aa57d791-db65-4357-9a1c-23c1addb2e88" />
+<img width="238" height="522" alt="Amaterasu ZX updated" src="https://github.com/user-attachments/assets/a0b9f94e-d194-4058-8a63-794c9405a043" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
