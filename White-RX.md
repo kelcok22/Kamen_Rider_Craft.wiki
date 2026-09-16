@@ -7,7 +7,7 @@ This Debatable Rider transforms with the
 
 <ul>
     
-<img width="277" height="518" alt="Another RX" src="https://github.com/user-attachments/assets/40be269d-12e8-4450-bc0a-610c0e2cd77f" />
+<img width="247" height="522" alt="Another RX" src="https://github.com/user-attachments/assets/54283d86-912f-43e7-b185-0a723e1b25c4" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
