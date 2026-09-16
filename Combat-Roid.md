@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="277" height="475" alt="Combat Roid" src="https://github.com/user-attachments/assets/c7e9eccd-f18f-4c97-a0a7-a87449ff13f3" />
+      <img width="238" height="522" alt="Combat Roid" src="https://github.com/user-attachments/assets/09e0177c-00ac-40c2-af8a-e1a599f92579" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
