@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="277" height="475" alt="Chap" src="https://github.com/user-attachments/assets/82b7e947-95d6-47ae-b1de-10075e440d4f" />
+      <img width="238" height="522" alt="Chap" src="https://github.com/user-attachments/assets/cb59f4a9-b58f-419b-aae0-8c74659dfa66" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
