@@ -5,7 +5,7 @@ This kaijin transforms with the
     <b>Cyborg Soldier Level 3 DNA</b>.
 </a>
     
-<img width="280" height="524" alt="Cyborg Soldier lvl3" src="https://github.com/user-attachments/assets/34375498-b3bc-4354-bc71-fa634a0f5d81" />
+<img width="254" height="531" alt="Cyborg Soldier lvl3" src="https://github.com/user-attachments/assets/bda72cd6-ada6-44e2-bcf5-5abf68902cc2" />
     <br>
     <br>
     <b><h2>This Kaijins effects include:</h2></b>
