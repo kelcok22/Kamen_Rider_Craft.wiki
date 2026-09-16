@@ -97,7 +97,13 @@
 <br>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/424aa06d-aaca-46cc-a9f0-12a7cca23aab" />
+<br>
+Crafted with:
+<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-RX-Items"><b>Split Kingstone</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Bike</b>
     </ul>
 </details>
         <details>
