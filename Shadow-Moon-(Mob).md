@@ -3,7 +3,7 @@
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon"><b>Shadow Moon</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-<img width="218" height="392" alt="Shadow Moon" src="https://github.com/user-attachments/assets/baa366c4-f1f1-4810-a2e6-c146e23b3fe8" />
+<img width="395" height="521" alt="Shadow Moon" src="https://github.com/user-attachments/assets/a1c12c2f-d336-4455-8ee5-e1051bb92b83" />
 <ul>
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Weapons"><b>Satansaber</b></a>.
