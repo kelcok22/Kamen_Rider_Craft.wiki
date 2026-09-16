@@ -12,7 +12,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="218" height="392" alt="Shadow Moon" src="https://github.com/user-attachments/assets/20320c99-5b93-487a-9694-1999a2796f57" />
+        <img width="271" height="522" alt="Shadow Moon" src="https://github.com/user-attachments/assets/b5814ad8-fa72-4ef1-9b68-4312a1eb44d0" />
         <br>
         <br>
         Accessed with the
@@ -51,7 +51,7 @@ This debatable rider transforms with the
     <ul>
                     <li>
                          When the <b>SD Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
-<img width="238" height="509" alt="Shadow Moon SD" src="https://github.com/user-attachments/assets/83cf078b-4fe1-4f6d-b10a-c51b20ffcb77" />
+<img width="282" height="498" alt="Shadow Moon SD" src="https://github.com/user-attachments/assets/755ac610-5025-4df5-9b2b-34a8ac25cc5c" />
 </details>
     </ul>
 </details>
@@ -63,7 +63,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="218" height="392" alt="Shadow Moon Revived" src="https://github.com/user-attachments/assets/e660bbda-7e56-412b-aa4e-ffdf17fa6222" />
+        <img width="271" height="521" alt="Shadow Moon Revived" src="https://github.com/user-attachments/assets/03bc8552-355f-4662-be4b-ab74eeeb2385" />
         <br>
         <br>
         Accessed with the
@@ -105,7 +105,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="218" height="392" alt="shadowmoon red" src="https://github.com/user-attachments/assets/9685737a-3b21-4f78-a58b-922ff0585939" />
+        <img width="271" height="521" alt="shadowmoon red" src="https://github.com/user-attachments/assets/9a7e1616-2c19-461f-b108-0c314bc63de7" />
         <br>
         <br>
         Accessed with the
@@ -141,7 +141,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="219" height="433" alt="Another ShadowMoon" src="https://github.com/user-attachments/assets/89845e0c-f0c8-461e-8c61-ebde483579d2" />
+        <img width="271" height="538" alt="Another ShadowMoon" src="https://github.com/user-attachments/assets/8bc8fa30-9d2e-4032-89f7-f4ac1174952b" />
         <br>
         <br>
         Accessed with the
@@ -177,7 +177,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="218" height="426" alt="ShadowMoon Hajime" src="https://github.com/user-attachments/assets/1875897f-7714-4e12-80c8-288bed585ca6" />
+        <img width="270" height="538" alt="ShadowMoon Hajime" src="https://github.com/user-attachments/assets/982f972c-1438-4172-9b25-faa8a69ee5e9" />
         <br>
         <br>
         Accessed with the
@@ -212,7 +212,7 @@ This debatable rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="218" height="392" alt="Shadow Moon Artist" src="https://github.com/user-attachments/assets/b90c2a5b-59bf-4ff3-b3b4-e0c80d999c81" />
+        <img width="271" height="521" alt="Shadow Moon Artist" src="https://github.com/user-attachments/assets/d2377596-e392-41ba-889b-876202c76a2e" />
         <br>
         <br>
         Accessed with the
