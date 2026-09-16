@@ -682,6 +682,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <ul>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon</a>
+<img width="16" height="16" alt="shadow_charger" src="https://github.com/user-attachments/assets/ed08145f-868c-434f-80f3-902e06817345" />
                         </li>
                     </ul>
                 </details>
