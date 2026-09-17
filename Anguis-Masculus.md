@@ -2,7 +2,7 @@
 
 
 <ul>
-<img width="276" height="481" alt="The weird fish nether one" src="https://github.com/user-attachments/assets/71e7fbce-afba-4df4-95d6-3b9fad6e873c" />
+<img width="416" height="531" alt="The weird fish nether one" src="https://github.com/user-attachments/assets/c2739750-8c9a-4b04-8339-6c906169a796" />
 <ul>
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons><b>Judgement Staff</b></a>.
