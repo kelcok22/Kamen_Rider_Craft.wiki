@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="480" alt="Agito" src="https://github.com/user-attachments/assets/e012ee1d-cbe8-428c-bc6f-bcb1a06ceca3" />
+        <img width="246" height="521" alt="Agito" src="https://github.com/user-attachments/assets/8e2f64c8-cd3d-441f-9ee9-97218a6b8b18" />
         <br>
         <br>
         Accessed with the
@@ -43,7 +43,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="518" alt="Agito Storm" src="https://github.com/user-attachments/assets/b642df8b-df40-4098-bbe4-a9e8555f804a" />
+        <img width="247" height="521" alt="Agito Storm" src="https://github.com/user-attachments/assets/19f67336-79dc-4dc2-b484-10a0fccb02dd" />
         <br>
         <br>
         Accessed with the
@@ -84,7 +84,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="518" alt="Agito Flame" src="https://github.com/user-attachments/assets/42edd40c-bb85-4648-9d74-9fb3c8457b99" />
+        <img width="247" height="521" alt="Agito Flame" src="https://github.com/user-attachments/assets/429be94f-486d-40e0-9cd6-3b4faafd5141" />
         <br>
         <br>
         Accessed with the
@@ -125,7 +125,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="518" alt="Agito Trinity" src="https://github.com/user-attachments/assets/b97b5ee9-a254-4618-ab53-452af111c2fc" />
+        <img width="248" height="521" alt="Agito Trinity" src="https://github.com/user-attachments/assets/9a256886-1ebc-4d5a-89a9-1112d75ff700" />
         <br>
         <br>
         Accessed with the
@@ -174,7 +174,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="341" height="518" alt="Agito Burning" src="https://github.com/user-attachments/assets/ae0dada7-f1f7-489c-8e86-0590fe38173f" />
+        <img width="250" height="521" alt="Agito Burning" src="https://github.com/user-attachments/assets/68aa935f-099c-4374-a964-3de5a1462f9c" />
         <br>
         <br>
         Accessed with the
@@ -217,7 +217,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="518" alt="Agito Shining" src="https://github.com/user-attachments/assets/9ded6405-9fee-4914-bb15-b826ff6bb082" />
+        <img width="246" height="521" alt="Agito Shining" src="https://github.com/user-attachments/assets/00022415-b3aa-4a28-859f-d2a7dabd4d36" />
         <br>
         <br>
         Accessed with the
@@ -269,7 +269,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="353" height="508" alt="Agito stagtornador" src="https://github.com/user-attachments/assets/a603af34-9b24-4622-8fe3-49d7e5b0e3ed" />
+        <img width="329" height="531" alt="Agito stagtornador" src="https://github.com/user-attachments/assets/4357e651-d65b-4655-b971-8c46053ee649" />
         <br>
         <br>
         Accessed with the
@@ -305,7 +305,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="518" alt="Agito red or smth idk man" src="https://github.com/user-attachments/assets/fb3d9c38-c3b7-438f-916a-50fe0063b7c6" />
+        <img width="246" height="521" alt="Agito red or smth idk man" src="https://github.com/user-attachments/assets/b94321ad-a73c-4588-8dca-387e2a3cfa45" />
         <br>
         <br>
         Accessed with the
