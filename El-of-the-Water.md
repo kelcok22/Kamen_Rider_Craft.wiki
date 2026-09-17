@@ -1,6 +1,6 @@
 ### This page goes over the stats for the <b>El of the Water Mob.</b>
 
-<img width="276" height="475" alt="El of the water" src="https://github.com/user-attachments/assets/cac150a7-5493-48d0-8c6d-669b556eeee5" />
+<img width="423" height="521" alt="El of the water" src="https://github.com/user-attachments/assets/1587ab9a-4557-4fc0-84f2-0569105858f6" />
 <ul>
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons#resentment-of-du-sanga--------"><b>Resentment of Du Sanga</b></a>.
