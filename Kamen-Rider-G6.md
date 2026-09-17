@@ -6,7 +6,7 @@ This rider transforms with the
 </a>
 
 <ul>
-    <img width="277" height="503" alt="G6" src="https://github.com/user-attachments/assets/56069d5e-e6c9-4fb1-9e56-c2dfb3651d4a" />
+    <img width="264" height="522" alt="G6" src="https://github.com/user-attachments/assets/1affde10-d733-4f35-8211-cd1425fedf84" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
@@ -38,7 +38,7 @@ This rider transforms with the
     <ul>
                     <li>
                          When gliding, this riders texture will change:</b></li>
-<img width="716" height="503" alt="G6 Wings" src="https://github.com/user-attachments/assets/dbe55d19-0146-4d86-92fa-d3d2decdc1f5" />
+<img width="542" height="522" alt="G6 Wings" src="https://github.com/user-attachments/assets/1cd81b8d-6a59-415c-8c6b-8adf4085d10a" />
 </details>
 <h2> Extra</h2>
 <hr>
