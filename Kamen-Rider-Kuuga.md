@@ -16,7 +16,7 @@ This rider transforms with the
         <h3>Growing Form
 <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/ac685654-cc06-44fe-b6e8-54a1a1c2b3fe" />
 </h3></summary>
-        <img width="277" height="475" alt="Kuuga Growing" src="https://github.com/user-attachments/assets/63be6e8c-360b-43fb-a3a8-ac42d018406b" />
+        <img width="246" height="522" alt="Kuuga Growing" src="https://github.com/user-attachments/assets/5e4e02b7-a0c9-4a90-b291-0e300e4e4987" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/215362dd-91c0-42c3-86c6-c172fe9b3f2e" />
@@ -38,7 +38,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Growing Form (Onodera)
 <img width="16" height="16" alt="kuuga_growing_card" src="https://github.com/user-attachments/assets/d4619a36-5589-4aab-be48-894841969be2" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Growing AR" src="https://github.com/user-attachments/assets/c23099c6-9733-4a37-b24b-4412b0279278" />
+        <img width="246" height="522" alt="Kuuga Growing AR" src="https://github.com/user-attachments/assets/bbebf0d8-48b5-4311-b8c4-0d5d292f8f6e" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items"><img width="16" height="16" alt="kuuga_growing_card" src="https://github.com/user-attachments/assets/a7b78e59-f70b-4397-a9f9-266801af7e6a" />
@@ -57,7 +57,7 @@ This form appears in: <b>Kamen Rider Decade (2009, TV show)</b>
         <h3>Mighty Form
 <img width="16" height="16" alt="kuuga_mighty" src="https://github.com/user-attachments/assets/b6390a2f-976e-4aef-aeba-a4bd450d39f4" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga" src="https://github.com/user-attachments/assets/cc08044d-b48a-47ed-81ce-1ff52912137d" />
+        <img width="246" height="522" alt="Kuuga" src="https://github.com/user-attachments/assets/a67dc62d-992d-4f93-bdb9-f1a7db36b573" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_mighty" src="https://github.com/user-attachments/assets/f6ae57cf-ae28-4000-b85f-9f5bb691df07" />
@@ -86,7 +86,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Dragon Form
 <img width="16" height="16" alt="kuuga_dragon" src="https://github.com/user-attachments/assets/29c2a35a-f822-436e-bbec-ae00967755e5" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Dragon" src="https://github.com/user-attachments/assets/41080223-d5bc-4295-94a2-6851c24e33c0" />
+        <img width="246" height="522" alt="Kuuga Dragon" src="https://github.com/user-attachments/assets/df64f5af-a42a-495f-8809-38232239160f" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_dragon" src="https://github.com/user-attachments/assets/06151215-f77d-4a80-9d54-d2f3e1422593" />
@@ -119,7 +119,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Pegasus Form
 <img width="16" height="16" alt="kuuga_pegasus" src="https://github.com/user-attachments/assets/51d43203-05e0-4f27-9967-2149cc370b5a" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Pegasus" src="https://github.com/user-attachments/assets/d5180191-af04-4bba-81b5-54c547c917e1" />
+        <img width="245" height="522" alt="Kuuga Pegasus" src="https://github.com/user-attachments/assets/5775f00c-9c7e-43be-85dd-9cf04ef0ef89" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_pegasus" src="https://github.com/user-attachments/assets/fc1ba403-beaf-407d-9536-9c64c7e0262d" />
@@ -158,7 +158,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Titan Form
 <img width="16" height="16" alt="kuuga_titan" src="https://github.com/user-attachments/assets/738e7d35-c2ee-46d1-922a-6b6e3d5844df" />
 </h3></summary>
-        <img width="302" height="504" alt="Kuuga Titan" src="https://github.com/user-attachments/assets/6baf89a7-ee2e-4203-bd97-95eb9d66729e" />
+        <img width="289" height="521" alt="Kuuga Titan" src="https://github.com/user-attachments/assets/3a59197e-cc78-409e-b2d4-d9d6c73dfdcb" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_titan" src="https://github.com/user-attachments/assets/70cf85e2-db82-448e-8281-a264271e9f6e" />
@@ -201,7 +201,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Rising Mighty Form
 <img width="16" height="16" alt="kuuga_rising_mighty" src="https://github.com/user-attachments/assets/a5e7daea-11aa-48f0-81f0-a48d12741a6b" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Rising Mighty" src="https://github.com/user-attachments/assets/ba84c739-9ba8-41f0-ac52-4eea6a865cf5" />
+        <img width="246" height="522" alt="Kuuga Rising Mighty" src="https://github.com/user-attachments/assets/7440d4bd-8d7e-4a52-9d4b-1604ec68d1f8" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_mighty" src="https://github.com/user-attachments/assets/824aad55-4f11-436a-ae7c-e486c9714444" />
@@ -244,7 +244,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Black Rising Mighty Form
 <img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/37a630ca-ea5e-462b-a5ad-c8cb38536f5e" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Black Rising Mighty" src="https://github.com/user-attachments/assets/32907e5b-adeb-4c28-b28a-97b7cb5db732" />
+        <img width="246" height="522" alt="Kuuga Black Rising Mighty" src="https://github.com/user-attachments/assets/a8b9aeef-3f4d-4599-9ec6-241d0d09b2ca" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/f649f611-13d4-409c-8ee4-4a478a3f245a" />
@@ -277,7 +277,7 @@ This form appears in: <b>Televi-Kun (January 2001, Magazine)</b>
         <h3>Rising Dragon Form
 <img width="16" height="16" alt="kuuga_rising_dragon" src="https://github.com/user-attachments/assets/f631d60e-5681-466c-92c1-0676b74f079c" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Rising Dragon" src="https://github.com/user-attachments/assets/a9b32be8-f4cb-4177-968b-ac3f3c6939fc" />
+        <img width="246" height="522" alt="Kuuga Rising Dragon" src="https://github.com/user-attachments/assets/02421dd5-f017-431f-b185-f354d1df7711" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_dragon" src="https://github.com/user-attachments/assets/a6ab6cc6-ee40-4638-a07f-a8ceedf53c5d" />
@@ -312,7 +312,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Rising Pegasus Form
 <img width="16" height="16" alt="kuuga_rising_pegasus" src="https://github.com/user-attachments/assets/f5960628-0f62-462a-bb52-35ac6cfd86b5" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Rising Pegasus" src="https://github.com/user-attachments/assets/6f6460e7-6f2b-4430-9ae4-c1306925f5eb" />
+        <img width="245" height="522" alt="Kuuga Rising Pegasus" src="https://github.com/user-attachments/assets/efddf8c6-7618-4d6f-bb1b-f3deb1298455" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_pegasus" src="https://github.com/user-attachments/assets/5c670e79-580b-49c5-b176-f9b67e0cfa54" />
@@ -350,7 +350,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Rising Titan Form
 <img width="16" height="16" alt="kuuga_rising_titan" src="https://github.com/user-attachments/assets/6432c868-217f-4537-b969-0253632fefd5" />
 </h3></summary>
-        <img width="302" height="504" alt="Kuuga Rising Titan" src="https://github.com/user-attachments/assets/71298268-f858-483e-93b2-e5f58851dc32" />
+        <img width="289" height="521" alt="Kuuga Rising Titan" src="https://github.com/user-attachments/assets/77690589-f754-4874-9e6c-b9485ee5c3ea" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_titan" src="https://github.com/user-attachments/assets/b4a6bf85-6a3a-4c91-8351-c5974751b1f0" />
@@ -386,7 +386,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Amazing Mighty Form
 <img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/ac0cdbc2-629c-4505-8f27-fa27e7c48426" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Amazing Mighty" src="https://github.com/user-attachments/assets/07dd89a8-c4a1-4afc-9eb9-ca0530658419" />
+        <img width="246" height="522" alt="Kuuga Amazing Mighty" src="https://github.com/user-attachments/assets/3a9db5dd-b733-4979-869e-580112941bcc" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/f2e124da-6d2d-4f96-afb1-9de1c7323516" />
@@ -438,7 +438,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Ultimate Form
 <img width="16" height="16" alt="kuuga_ultimate" src="https://github.com/user-attachments/assets/b0dbf4ea-535e-42e6-83bd-d45c8486b0c4" />
 </h3></summary>
-        <img width="320" height="504" alt="Kuuga Ultimate" src="https://github.com/user-attachments/assets/58ddf295-8c47-4429-bb4f-da5581f98c17" />
+        <img width="284" height="521" alt="Kuuga Ultimate" src="https://github.com/user-attachments/assets/5d83bc39-c2fe-43b2-b41f-bc0539bcb704" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_ultimate" src="https://github.com/user-attachments/assets/77c07253-e6fb-4b3d-af57-27ed60130652" />
@@ -485,7 +485,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Ultimate Form (Dark Eye)
 <img width="16" height="16" alt="kuuga_ultimate_black_eyes" src="https://github.com/user-attachments/assets/5a73f1be-cfd0-4345-9ec1-bead3f59f983" />
 </h3></summary>
-        <img width="320" height="504" alt="Kuuga Ultimate Black Eyes" src="https://github.com/user-attachments/assets/1be2af99-f65c-4004-9292-51bddada8a86" />
+        <img width="307" height="563" alt="Kuuga Ultimate Black Eyes" src="https://github.com/user-attachments/assets/c0b4561f-f626-4ddf-a97b-5825598f600f" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_ultimate_black_eyes" src="https://github.com/user-attachments/assets/c5deb9a6-4343-4c8e-a82f-3d82fd3bcf9d" />
@@ -523,7 +523,7 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
         <h3>Rising Ultimate Form
 <img width="16" height="16" alt="kuuga_rising_ultimate" src="https://github.com/user-attachments/assets/3896b27a-da3d-49e8-9fa9-b8fed43d20a7" />
 </h3></summary>
-        <img width="288" height="533" alt="Kuuga Rising Ultimate" src="https://github.com/user-attachments/assets/43365a2d-185f-45c1-a51c-36899d7d156c" />
+        <img width="274" height="532" alt="Kuuga Rising Ultimate" src="https://github.com/user-attachments/assets/bf44fa01-c3e0-4161-8350-99363adc1aba" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_ultimate" src="https://github.com/user-attachments/assets/4a35711c-a68f-46d2-9346-f8597a36f4a5" />
@@ -572,7 +572,7 @@ This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Mo
         <h3>Rising Ultimate Form (Dark Eye)
 <img width="16" height="16" alt="kuuga_rising_ultimate_black_eyes" src="https://github.com/user-attachments/assets/e19316c7-1605-4fce-a637-9f26f202d9e3" />
 </h3></summary>
-        <img width="288" height="533" alt="Kuuga Rising Ultimate Dark Eyes" src="https://github.com/user-attachments/assets/8ab6bc15-abcc-4059-a7da-7ee3387c9248" />
+        <img width="274" height="532" alt="Kuuga Rising Ultimate Dark Eyes" src="https://github.com/user-attachments/assets/9512d838-24a8-47c1-a5e8-b54478858044" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_ultimate_black_eyes" src="https://github.com/user-attachments/assets/fba592ba-5fb0-49ea-b5fa-f9d89f3b80f1" />
@@ -621,7 +621,7 @@ This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Mo
         <h3>Super Rising Ultimate Form
 <img width="16" height="16" alt="kuuga_super_rising_ultimate" src="https://github.com/user-attachments/assets/e7169077-e8fc-4f3c-b07e-3524a486e1dd" />
 </h3></summary>
-        <img width="288" height="533" alt="Kuuga Super Rising Ultimate" src="https://github.com/user-attachments/assets/6c8c5213-1b4e-4238-b989-dd477838b0cb" />
+        <img width="273" height="532" alt="Kuuga Super Rising Ultimate" src="https://github.com/user-attachments/assets/d38b9883-91fc-47cc-bfb2-e01d4d369603" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_super_rising_ultimate" src="https://github.com/user-attachments/assets/af7ea1b8-83b2-402d-ae89-d25412f385a2" />
@@ -668,7 +668,7 @@ This form appears in: <b>World of OOO (2015, S.I.C. Hero Saga)</b>
         <h3>Super Mode
 <img width="16" height="16" alt="grand_gouram" src="https://github.com/user-attachments/assets/375b8c7a-9cbe-4fc7-9b2a-661513d80ccb" />
 </h3></summary>
-        <img width="392" height="521" alt="Kuuga Grand Gouram" src="https://github.com/user-attachments/assets/520f8d69-f8b8-4417-8bf1-ee623d482d29" />
+        <img width="331" height="557" alt="Kuuga Grand Gouram" src="https://github.com/user-attachments/assets/a3488540-03bc-4cb6-a914-74f86188f230" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><img width="16" height="16" alt="grand_gouram" src="https://github.com/user-attachments/assets/9eae4c1d-42e1-4bd1-a251-549624d0d72e" />
@@ -698,7 +698,7 @@ This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
         <h3>Jinrai no Warrior
 <img width="16" height="16" alt="jinrai_no_senshi" src="https://github.com/user-attachments/assets/ca71c565-bfed-46d8-9f0c-9e1806314139" />
 </h3></summary>
-        <img width="524" height="480" alt="Kuuga Jinrai No Senshi" src="https://github.com/user-attachments/assets/a0d6e2db-43e8-4c0f-ace6-d11483a459f1" />
+        <img width="399" height="483" alt="Kuuga Jinrai No Senshi" src="https://github.com/user-attachments/assets/482480bd-4245-4ea4-bb23-9ec6bcfbcea5" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><img width="16" height="16" alt="jinrai_no_senshi" src="https://github.com/user-attachments/assets/bbc6365c-5070-4576-8102-643051f591dd" />
@@ -733,7 +733,7 @@ This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
         <h3>Amazing Mighty Form (S.I.C. Artist Series)
 <img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/8c1b2432-36c2-405a-9988-397d5519657e" />
 </h3></summary>
-       <img width="277" height="503" alt="Kuuga Artist" src="https://github.com/user-attachments/assets/271113d3-47e9-473c-b006-f411f497b40d" />
+       <img width="246" height="522" alt="Kuuga Artist" src="https://github.com/user-attachments/assets/435e4c39-b711-44ab-8c3a-5732df78279c" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/131e05f5-c578-4b43-aa59-1dc002f7fbf2" />
@@ -777,7 +777,7 @@ This form appears in: <b>S.I.C. Takumi Damashii Vol. 5 (2005, Toyline)</b>
                          Due to complications while taking the screenshot, the main form image has been edited slighty. Here is an image of the form in game to apologize:</b></li>
 <img width="637" height="469" alt="image" src="https://github.com/user-attachments/assets/2ce9cadd-7e3e-45e2-ba35-e63c9ecb6d07" />
 </details>
-        <img width="369" height="373" alt="Kuuga Ball" src="https://github.com/user-attachments/assets/0e0b98aa-0556-4477-94e4-1aa8983fc0a7" />
+        <img width="482" height="536" alt="Kuuga Ball" src="https://github.com/user-attachments/assets/2288a3e3-081b-4438-8195-1f549355683e" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items"><img width="16" height="16" alt="kuuga_ball" src="https://github.com/user-attachments/assets/30a2d35a-8428-4d0e-8457-7938cf423237" />
@@ -799,7 +799,7 @@ This form appears in: <b>Kamen Rider Battle: Ganbaride (2008, Arcade Game)</b>
         <h3>Mighty Form (-TOUMA- Ver.)
 <img width="16" height="16" alt="kuuga_touma" src="https://github.com/user-attachments/assets/51a7ad28-1000-43da-bfa8-db42da9fea54" />
 </h3></summary>
-        <img width="277" height="503" alt="Kuuga Touma" src="https://github.com/user-attachments/assets/9fb9fe77-f402-4371-b9fb-fc5945d4f47f" />
+        <img width="246" height="522" alt="Kuuga Touma" src="https://github.com/user-attachments/assets/e63b5392-2b30-4fc2-9d46-2f8e6a3f6b9a" />
         <div></div>
             Accessed with the
             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_touma" src="https://github.com/user-attachments/assets/fb7e1940-34fd-47cc-afef-8d6b7d3d673c" />
