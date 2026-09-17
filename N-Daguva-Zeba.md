@@ -5,7 +5,7 @@ This kaijin transforms with the
     <b>Gedorudo</b>.
 </a>
     
-<img width="320" height="511" alt="Daguva" src="https://github.com/user-attachments/assets/c2fe1b0e-90d4-45a9-940f-54d78ebebf09" />
+<img width="284" height="522" alt="Daguva" src="https://github.com/user-attachments/assets/5b25278f-7ed8-48b7-8cd9-633caf27db68" />
     <br>
     <br>
     <b><h2>This Kaijins effects include:</h2></b>
