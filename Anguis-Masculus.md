@@ -5,21 +5,15 @@
 <img width="416" height="531" alt="The weird fish nether one" src="https://github.com/user-attachments/assets/c2739750-8c9a-4b04-8339-6c906169a796" />
 <ul>
 <br>
-This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons><b>Judgement Staff</b></a>.
+This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons#resentment-of-du-sanga--------"><b>Judgement Staff</b></a>.
 <br>   
 </ul>
-                <b><h2>This Mobs stats are:</h2></b>
-                <ul>
-                    <li>
-                        Health: 45 </li>
-<li>
-                        Attack Damage: 4 </li>
-<li>
-                        Armor: 3 </li>
-
-             
-</details>
-
+    <b><h2>This Mobs stats are:</h2></b>
+    <ul>           
+        <li>                    Health: 45
+        <li>                    Attack Damage: 4
+        <li>                    Armor: 3 
+    </ul>         
 <details>
     <summary>
         <h3>Drops
