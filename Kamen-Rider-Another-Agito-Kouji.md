@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="513" alt="Another Agito koji new" src="https://github.com/user-attachments/assets/ff4dde66-9cd3-48ff-b54e-430fe3ac4181" />
+        <img width="250" height="521" alt="Another Agito koji new" src="https://github.com/user-attachments/assets/923fbb04-133b-4422-a687-0cf4c928e1b3" />
         <br>
         <br>
         Accessed with the
@@ -47,7 +47,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="542" alt="Another Agito Koji Burning new" src="https://github.com/user-attachments/assets/7cef4edf-326e-474b-bf34-614b78b1aadb" />
+        <img width="260" height="536" alt="Another Agito Koji Burning new" src="https://github.com/user-attachments/assets/58206009-6c81-4f6f-a072-6aa36c7b0680" />
         <br>
         <br>
         Accessed with the
