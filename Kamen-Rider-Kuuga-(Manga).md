@@ -5,7 +5,7 @@ This rider transforms with the
     <b>Arcle (Manga)</b>.
 </a>
 <ul>
-    <img width="277" height="503" alt="Manga Kuuga" src="https://github.com/user-attachments/assets/ea05054a-9aec-4938-b6ce-863614dd3fe0" />
+    <img width="246" height="522" alt="Manga Kuuga" src="https://github.com/user-attachments/assets/49b07d7f-07b6-4a37-8f11-090aa8c61e8f" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
