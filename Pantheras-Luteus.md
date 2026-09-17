@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="276" height="475" alt="Panther Agito Mob" src="https://github.com/user-attachments/assets/3a9f58be-9024-4a36-ad0e-e9e02d71eb6a" />
+      <img width="238" height="522" alt="Panther Agito Mob" src="https://github.com/user-attachments/assets/0dfa05d1-8abf-4e21-bd21-37b278cb64e6" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
