@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="277" height="503" alt="Gills" src="https://github.com/user-attachments/assets/7aa3f926-6271-4129-ab8f-c85881c4e989" />
+        <img width="247" height="522" alt="Gills" src="https://github.com/user-attachments/assets/2dc1d7ea-e501-41ef-97e4-af2e6b416b1e" />
         <br>
         <br>
         Accessed with the
@@ -47,7 +47,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="438" height="503" alt="Gills Exceed" src="https://github.com/user-attachments/assets/cc255d0c-fa4d-4f74-bf47-afde3f12e28c" />
+        <img width="304" height="522" alt="Gills Exceed" src="https://github.com/user-attachments/assets/9c4bf322-6551-4239-9ea3-83e3f4e8141c" />
         <br>
         <br>
         Accessed with the
@@ -86,7 +86,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="438" height="503" alt="Gills Gold Exceed" src="https://github.com/user-attachments/assets/e0bf9014-5f4f-4362-8d3e-1287011d1e7b" />
+        <img width="304" height="522" alt="Gills Gold Exceed" src="https://github.com/user-attachments/assets/bcbba7c0-49b0-43c1-97c5-66f7467d2a6f" />
         <br>
         <br>
         Accessed with the
@@ -125,7 +125,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="407" height="562" alt="Gills Leatheraider" src="https://github.com/user-attachments/assets/bb81ac05-08e7-4478-80e7-df3fbf4a31e3" />
+        <img width="296" height="556" alt="Gills Leatheraider" src="https://github.com/user-attachments/assets/9e0a507a-5027-41d5-95b1-6a7c78c0f977" />
         <br>
         <br>
         Accessed with the
