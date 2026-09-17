@@ -6,7 +6,7 @@ This rider transforms with the
 </a>
 
 <ul>
-    <img width="265" height="475" alt="Another Agito new" src="https://github.com/user-attachments/assets/921c6902-60a4-4ed3-a7f4-4813e5ec6972" />
+    <img width="255" height="522" alt="Another Agito new" src="https://github.com/user-attachments/assets/2ad4bde8-3b8a-47e0-988e-570f84107f1b" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
