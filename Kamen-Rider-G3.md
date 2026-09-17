@@ -6,7 +6,7 @@ This rider transforms with the
 </a>
 
 <ul>
-    <img width="238" height="443" alt="G3" src="https://github.com/user-attachments/assets/55c5056f-6545-438c-a5be-1de6f3805044" />
+    <img width="245" height="522" alt="G3" src="https://github.com/user-attachments/assets/59d49104-c3cb-4fbb-877e-83313fa4792c" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
