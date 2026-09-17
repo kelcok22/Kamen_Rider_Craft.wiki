@@ -2,7 +2,7 @@
 
 
 <ul>
-      <img width="277" height="481" alt="Zugumunba" src="https://github.com/user-attachments/assets/d2bd9548-65ad-4532-a32d-8e9c2e9882ba" />
+      <img width="238" height="532" alt="Zugumunba" src="https://github.com/user-attachments/assets/f19d7a1c-3e34-4f18-ba29-8e9ec77b9d7c" />
         <div></div>
             <div></div>
                 <b><h2>This Mobs stats are:</h2></b>
