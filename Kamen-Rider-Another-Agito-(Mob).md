@@ -3,7 +3,7 @@
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Another-Agito"><b>Another Agito</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-<img width="265" height="475" alt="Another Agito new" src="https://github.com/user-attachments/assets/5c3fe9e1-9396-47f3-bfc0-0077ca8fc3c3" />
+<img width="255" height="522" alt="Another Agito new" src="https://github.com/user-attachments/assets/dfcd4174-e3a5-464c-ab92-f9e197f61357" />
 <ul>
 <br>
 </ul>
