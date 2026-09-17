@@ -3,7 +3,7 @@
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba"><b>N·Daguva·Zeba</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-<img width="320" height="511" alt="Daguva" src="https://github.com/user-attachments/assets/148e6d0d-1a46-4b31-adfb-6865a1a59e5f" />
+<img width="284" height="522" alt="Daguva" src="https://github.com/user-attachments/assets/7763ce97-00c1-40ae-966d-b143713f9ecc" />
 <ul>
 <br>   
     <b><h2>This Mobs stats are:</h2></b>
