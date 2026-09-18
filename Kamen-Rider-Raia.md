@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="445" alt="Raia" src="https://github.com/user-attachments/assets/46c8eafc-844c-46bf-9e89-a57e3833313c" />
+        <img width="256" height="522" alt="Raia" src="https://github.com/user-attachments/assets/332b3bc8-cff0-4854-8787-1b17dd980a67" />
         <br>
         <br>
         Accessed with the
@@ -47,7 +47,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="264" height="475" alt="Raia Survive" src="https://github.com/user-attachments/assets/05b6d24f-7c8c-4975-96b2-90c909868390" />
+        <img width="261" height="521" alt="Raia Survive" src="https://github.com/user-attachments/assets/5b301cbd-d123-4a2b-a817-a85bfd0256f1" />
         <br>
         <br>
         Accessed with the
