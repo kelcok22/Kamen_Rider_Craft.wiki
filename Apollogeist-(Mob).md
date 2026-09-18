@@ -17,7 +17,12 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
     <details>
         <summary><h3>Drops</h3></summary>
         <ul>
-            <li><img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 4-6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+            <li><img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/2761db55-d4e8-43dc-95dd-4f0fe741669c" /> 4-6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b></li>
+
+<h6> Drop 2:</h6>
             <li><img width="16" height="16" alt="apollogeist_core" src="https://github.com/user-attachments/assets/9b22c22d-e1b7-43b6-9b4a-e7bd9dc1d97b" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Apollogeist Core</b></a> (83.3%)
             <li><img width="16" height="16" alt="apollogeist_reborn_core" src="https://github.com/user-attachments/assets/5946fab5-d6c9-4742-a0c3-16075b78b437" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Apollogeist Reborn Core</b></a> (16.6%)
         </ul>
