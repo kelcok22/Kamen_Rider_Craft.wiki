@@ -24,3 +24,15 @@ Grants the <b>Giant III</b> effect for <b>15 seconds.</b>
 <img width="906" height="482" alt="Grow (1)" src="https://github.com/user-attachments/assets/96b42646-28f7-48fa-b67e-503b66bad7af" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Gatling
+<img width="18" height="18" alt="gatling" src="https://github.com/user-attachments/assets/438d89f7-a005-46ee-9e38-8dc6d1b5e365" />
+</h3></summary>
+    <ul>
+Fires multiple projectiles in the direction the user is looking.
+<br>
+<br>
+<img width="641" height="351" alt="image" src="https://github.com/user-attachments/assets/d8f9ff45-5d47-4c6d-ade3-e149d1abf989" />
+</ul>
+</details>
