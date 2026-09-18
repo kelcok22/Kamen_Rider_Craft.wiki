@@ -33,6 +33,6 @@ Grants the <b>Giant III</b> effect for <b>15 seconds.</b>
 Fires multiple projectiles in the direction the user is looking.
 <br>
 <br>
-<img width="641" height="351" alt="image" src="https://github.com/user-attachments/assets/d8f9ff45-5d47-4c6d-ade3-e149d1abf989" />
+<img width="998" height="740" alt="20260918-2352-56 6502636" src="https://github.com/user-attachments/assets/0a4e8567-5053-45a2-93b5-5cd6305d6a6e" />
 </ul>
 </details>
