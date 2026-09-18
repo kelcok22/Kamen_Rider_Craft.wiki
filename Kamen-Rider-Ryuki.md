@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="445" alt="Ryuki Blank" src="https://github.com/user-attachments/assets/6b60822f-e28c-4687-bb20-9d2216ff811a" />
+        <img width="256" height="531" alt="Ryuki Blank" src="https://github.com/user-attachments/assets/3eef1cdf-8b1b-474a-bd42-eee080ea18ab" />
         <br>
         <br>
         Accessed with the
@@ -39,7 +39,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="445" alt="Ryuki" src="https://github.com/user-attachments/assets/e429726f-4096-4654-beee-18c1fbd81f7f" />
+        <img width="254" height="531" alt="Ryuki" src="https://github.com/user-attachments/assets/383fc48c-184f-463e-ac10-b4ae9f969f54" />
         <br>
         <br>
         Accessed with the
@@ -74,7 +74,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="362" height="445" alt="Ryuki Dragshield" src="https://github.com/user-attachments/assets/05f698e1-da53-4fcb-a9ec-cbcee8644f75" />
+        <img width="419" height="536" alt="Ryuki Dragshield" src="https://github.com/user-attachments/assets/b0c2cbc1-a09e-46ce-8225-35a221bd8159" />
         <br>
         <br>
         Accessed with the
@@ -113,7 +113,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="494" alt="Ryuki Survive" src="https://github.com/user-attachments/assets/f2131e0b-3fcf-4116-b1fb-b2ad7db251aa" />
+        <img width="272" height="532" alt="Ryuki Survive" src="https://github.com/user-attachments/assets/2cb3514b-2821-4b99-b28b-2255577352e9" />
         <br>
         <br>
         Accessed with the
@@ -156,7 +156,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="494" alt="Ryuki Survive Black" src="https://github.com/user-attachments/assets/50faee41-4a2d-43f3-bafe-81565f4fd17f" />
+        <img width="272" height="531" alt="Ryuki Survive Black" src="https://github.com/user-attachments/assets/a8e12a7f-f3ec-459c-ac4b-dd8a082b4250" />
         <br>
         <br>
         Accessed with the
@@ -199,7 +199,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="552" height="462" alt="Ryuki Dragreder" src="https://github.com/user-attachments/assets/56e3401d-79c7-4b59-894b-231182b9768e" />
+        <img width="451" height="551" alt="Ryuki Dragreder" src="https://github.com/user-attachments/assets/aa3436ac-49a0-46c6-86e3-6b0cdaf46b6c" />
         <br>
         <br>
         Accessed with the
@@ -239,7 +239,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="552" height="500" alt="Ryuki Dragranzer" src="https://github.com/user-attachments/assets/66dea99c-0e2c-46e1-b5ab-232ef859efde" />
+        <img width="401" height="544" alt="Ryuki Dragranzer" src="https://github.com/user-attachments/assets/44c91837-5f7a-4d2b-a94c-268cc7ada280" />
         <br>
         <br>
         Accessed with the
