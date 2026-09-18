@@ -1273,3 +1273,164 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+        <details>
+            <summary>
+                Kamen Rider Faiz (2003)            
+<img width="16" height="16" alt="faizhead" src="https://github.com/user-attachments/assets/28d3876b-f878-4934-904a-55b88075fc89" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">
+                                Kamen Rider Faiz
+                                <img width="16" height="16" alt="faizdriver" src="https://github.com/user-attachments/assets/4daca70b-12cb-491a-941e-003c062a71f7" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kaixa">
+                                Kamen Rider Kaixa
+                                <img width="16" height="16" alt="kaixadriver" src="https://github.com/user-attachments/assets/335c7498-b35e-4dbb-989f-d85f4efc483b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Delta">
+                                Kamen Rider Delta
+                                <img width="16" height="16" alt="deltadriver" src="https://github.com/user-attachments/assets/1007b4f4-e416-4d25-834f-02ae9c0c0f52" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Psyga">
+                                Kamen Rider Psyga
+                                <img width="16" height="16" alt="psygadriver" src="https://github.com/user-attachments/assets/17098319-1253-435a-8d44-a835c262ba07" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Orga">
+                                Kamen Rider Orga
+                                <img width="16" height="16" alt="orgadriver" src="https://github.com/user-attachments/assets/b74d0de8-8692-436c-a8f1-d1828d0afebd" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Riotrooper">
+                                Riotrooper
+                                <img width="16" height="16" alt="smartbulke" src="https://github.com/user-attachments/assets/9423d018-15c7-47d0-8de0-004c1528913e" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Riotrooper-V2">
+                                Riotrooper V2
+                                <img width="16" height="16" alt="smartbulke" src="https://github.com/user-attachments/assets/00f61a32-5c26-4129-8b87-b4921e7ea034" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Next-Faiz">
+                                Kamen Rider Next Faiz
+                                <img width="16" height="16" alt="faiz_driver_next" src="https://github.com/user-attachments/assets/57b03d75-9660-4a26-8fcd-f6c52e4c7803" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Next-Kaixa">
+                                Kamen Rider Next Kaixa
+                                <img width="16" height="16" alt="next_kaixa_driver" src="https://github.com/user-attachments/assets/a2f281f8-9548-4355-a3dc-4be76286eadd" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Muez">
+                                Kamen Rider Muez
+                                <img width="16" height="16" alt="muez_driver" src="https://github.com/user-attachments/assets/393f4692-7c1e-4336-9f04-632221ad2290" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Neo-Alpa">
+                                Kamen Rider Neo-Alpa
+                                <img width="16" height="16" alt="neo_alpa_driver" src="https://github.com/user-attachments/assets/3d891305-b2ac-41f2-adf5-551fcf58e454" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Pyron">
+                                Kamen Rider Pyron
+                                <img width="16" height="16" alt="pyron_driver" src="https://github.com/user-attachments/assets/599f10d2-dfba-4350-9b93-aed14744398e" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Seeda">
+                                Kamen Rider Seeda
+                                <img width="16" height="16" alt="seeda_driver" src="https://github.com/user-attachments/assets/fbf9ae74-040b-4ca6-b0aa-1f6eafec2b4c" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Alpha">
+                                Kamen Rider Alpha
+                                <img width="16" height="16" alt="alpha_driver" src="https://github.com/user-attachments/assets/13d30ac6-dbc8-4a22-9d9a-a3163a7314b0" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Beta">
+                                Kamen Rider Beta
+                                <img width="16" height="16" alt="beta_driver" src="https://github.com/user-attachments/assets/ef5abc5b-1cad-49c5-97dc-a1fe7e446c30" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Riotrooper-(Mob)">
+                                Riotrooper
+                                <img width="16" height="16" alt="smartbulke" src="https://github.com/user-attachments/assets/9423d018-15c7-47d0-8de0-004c1528913e" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Orga-(Mob)">
+                                Kamen Rider Orga
+                                <img width="16" height="16" alt="orgadriver" src="https://github.com/user-attachments/assets/b74d0de8-8692-436c-a8f1-d1828d0afebd" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Muez-(Mob)">
+                                Kamen Rider Muez
+                                <img width="16" height="16" alt="muez_driver" src="https://github.com/user-attachments/assets/393f4692-7c1e-4336-9f04-632221ad2290" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-(Mob)">
+                                Kamen Rider Faiz
+                                <img width="16" height="16" alt="faizdriver" src="https://github.com/user-attachments/assets/4daca70b-12cb-491a-941e-003c062a71f7" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Faiz-Logo">Faiz Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Faiz-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Weapons">
+                                Weapons
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Structures</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kikuchi-Dry-Cleaners">
+                                Kikuchi Dry Cleaners
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
