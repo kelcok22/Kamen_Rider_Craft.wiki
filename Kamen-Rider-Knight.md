@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="264" height="456" alt="Knight Blank" src="https://github.com/user-attachments/assets/bdac8132-aad9-422e-b4a6-c752969704db" />
+        <img width="255" height="540" alt="Knight Blank" src="https://github.com/user-attachments/assets/7a4beaff-11e5-43d0-9d55-0114d9e42fee" />
         <br>
         <br>
         Accessed with the
@@ -39,7 +39,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="286" height="492" alt="Knight" src="https://github.com/user-attachments/assets/c3f12e9a-6296-4ef9-b4d0-98d9254f7940" />
+        <img width="255" height="539" alt="Knight" src="https://github.com/user-attachments/assets/0d5ee470-cf62-4d22-9c56-d040e35368f7" />
         <br>
         <br>
         Accessed with the
@@ -74,7 +74,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="286" height="492" alt="Knight wingwall" src="https://github.com/user-attachments/assets/534ac951-efe6-4f24-a67d-dae088210cdd" />
+        <img width="284" height="540" alt="Knight wingwall" src="https://github.com/user-attachments/assets/bddc78a8-6e85-47cd-b952-48aa38b6ff52" />
         <br>
         <br>
         Accessed with the
@@ -113,7 +113,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="340" height="492" alt="Knight Survive" src="https://github.com/user-attachments/assets/8d516d65-8256-48da-b245-13efc7a637d5" />
+        <img width="331" height="539" alt="Knight Survive" src="https://github.com/user-attachments/assets/25f32bcb-8323-44a3-9854-120b62600f31" />
         <br>
         <br>
         Accessed with the
@@ -156,7 +156,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="574" height="526" alt="Knight Darkwing" src="https://github.com/user-attachments/assets/493739fb-acd3-4f56-a001-f118fd8e6fbc" />
+        <img width="469" height="543" alt="Knight Darkwing" src="https://github.com/user-attachments/assets/cb1ae03a-c73a-48d4-bacc-0e28be62e6ca" />
         <br>
         <br>
         Accessed with the
