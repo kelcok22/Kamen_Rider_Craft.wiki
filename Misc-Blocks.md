@@ -79,7 +79,7 @@ Crafted with:
 </h3></summary>
 <img width="265" height="294" alt="Daguva Boss Block" src="https://github.com/user-attachments/assets/47070df9-3797-4b01-966e-ffccd5a74a7b" />
     <ul>
-           Spawns <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"><b>N.Daguva.Zeba</b></a> when mined.
+           Spawns <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"><b>N.Daguva.Zeba</b></a> when mined while transformed.
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
@@ -88,6 +88,30 @@ Crafted with:
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Rinto Stone</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Ultimate Amadam</b>
+</details>
+<details>
+    <summary>
+        <h3>Kamen Rider Odin Boss Block
+<img width="16" height="16" alt="odin_boss_block" src="https://github.com/user-attachments/assets/44b190db-e853-4bad-80c2-6c934fcd9fdc" />
+</h3></summary>
+<img width="265" height="294" alt="Odin Boss Block" src="https://github.com/user-attachments/assets/6a86f4c5-6b31-4a8f-8b20-74855c9733c1" />
+    <ul>
+           Spawns <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin-(Mob)"><b>Kamen Rider Odin</b></a> when mined while transformed.
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="366" height="180" alt="image" src="https://github.com/user-attachments/assets/5c398346-61e4-4d1a-bad2-0cb0738522a0" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragreder Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkwing Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Magnugiga Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Venosnaker Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Volcancer Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Evildiver Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Metalgelas Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Destwilder Advent Card</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gigazelle Advent Card</b>
 </details>
 </ul>
 </details>
@@ -227,6 +251,38 @@ Found in:
                 <b><h2>How to obtain:</h2></b>
 Found in:
 <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Ruin">Kuuga Ruin</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Advent Glass
+<img width="16" height="16" alt="glass_ryuki" src="https://github.com/user-attachments/assets/9cc7f46e-3b56-4b01-9aea-aff797f807eb" />
+</h3></summary>
+<img width="265" height="294" alt="Ryuki Stone" src="https://github.com/user-attachments/assets/36cad8a0-fb26-4685-b379-01c9003ee2cc" />
+    <ul>
+           Used for <b>Decoration.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="268" height="182" alt="image" src="https://github.com/user-attachments/assets/3d406a77-261b-41fb-938f-9e6062df2c1a" />
+<br>
+Smelted from:
+<li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Contract Card</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Black Advent Glass
+<img width="16" height="16" alt="deepslate_glass_ryuki" src="https://github.com/user-attachments/assets/1d8dea86-944b-49ae-a0e6-b7247149f58a" />
+</h3></summary>
+<img width="265" height="294" alt="Ryuki Deepslate" src="https://github.com/user-attachments/assets/c45bc513-2d08-4898-b6cb-0f1d9caa024d" />
+    <ul>
+           Used for <b>Decoration.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="267" height="180" alt="image" src="https://github.com/user-attachments/assets/496ef532-97fa-4f3a-9be3-64db902ec36f" />
+<br>
+Smelted from:
+<li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Advent Glass</b>
     </ul>
 </details>
 </details>
