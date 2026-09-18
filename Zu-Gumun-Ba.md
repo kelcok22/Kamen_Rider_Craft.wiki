@@ -22,8 +22,13 @@
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
-                        <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/d06aa9c6-0146-4b4f-b5b9-f789301459f9" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Growing Amadam</b> </li>
+                        <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/d06aa9c6-0146-4b4f-b5b9-f789301459f9" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Growing Amadams</b> </li>
+
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/d06aa9c6-0146-4b4f-b5b9-f789301459f9" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Growing Amadam</b></a> (20%) </li>
                     <li>
