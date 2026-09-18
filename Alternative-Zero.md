@@ -6,7 +6,7 @@ This debatable rider transforms with the
 </a>
 
 <ul>
-    <img width="264" height="466" alt="Alternative Zero" src="https://github.com/user-attachments/assets/798bcd00-b1be-4c5c-9424-b7024fe84232" />
+    <img width="255" height="522" alt="Alternative Zero" src="https://github.com/user-attachments/assets/aa432baf-be33-4cfa-915a-0773f4ccdc01" />
     <br>
     <br>
     <b><h2>This Debatable Riders effects include:</h2></b>
