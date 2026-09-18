@@ -18,6 +18,11 @@ To find Mirror Riders, you must obtain the <a href="https://github.com/kelcok22/
 <br>
 <br>
 By default, all <b>Mirror Riders</b> will drop <b>2-4 <img width="16" height="16" alt="contract_advent" src="https://github.com/user-attachments/assets/64050daa-84da-4ffa-b47e-c73653217c81" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">Contract Cards</b>.</li>
+<br>
+<br>
+Fighting a <b>Mirror Rider</b> using the same rider as the mob will drop the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Music-Discs">
+<img width="16" height="16" alt="alive_a_life_music_disc" src="https://github.com/user-attachments/assets/85920160-01ee-4926-8fba-75973c2cd736" />
+ <b>Alive a Life Music Disc</b></a>. (For example, Fighting <b>Ryuki</b> while transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki</b></a>.)</li>
 <details>
     <summary>
         <h3>Ryuki
@@ -38,8 +43,13 @@ While fighting, this mob has a random chance to summon a <a href="https://github
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="dragreder_advent" src="https://github.com/user-attachments/assets/e1de6c16-950f-4ee4-9f96-3403a2db33ff" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragreder Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="ride_saber_vent" src="https://github.com/user-attachments/assets/fa5eb7cf-9c57-495a-a1cf-31fd686a09aa" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Ridesaber Sword Vent Card</b></a> (33%) </li>
                     <li>
@@ -84,6 +94,9 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drops 1 and 2:</h6>
                     <li>
                         <img width="16" height="16" alt="drag_visor_zwei_vent" src="https://github.com/user-attachments/assets/9e4c4c37-9faa-484c-99a8-e1928f8c6535" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragvisorzwei Shoot Vent Card</b></a> (20%) </li>
                     <li>
@@ -121,8 +134,13 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="darkwing_advent" src="https://github.com/user-attachments/assets/80c1b2c8-967b-4c56-88bf-bc1cf495fb86" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Darkwing Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="wing_lancer_vent" src="https://github.com/user-attachments/assets/c3864d55-970d-40e5-8368-c9c6ea3cfacb" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Winglancer Sword Vent Card</b></a> (25%) </li>
                     <li>
@@ -164,6 +182,9 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drops 1 and 2:</h6>
                     <li>
                         <img width="16" height="16" alt="dark_visor_zwei_vent" src="https://github.com/user-attachments/assets/ba689e95-633a-45ec-ac8c-e3e5cf96bb15" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Darkvisorzwei Guard Vent Card</b></a> (25%) </li>
                     <li>
@@ -199,8 +220,13 @@ While fighting, this mob has a random chance to summon a <a href="https://github
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="volcancer_advent" src="https://github.com/user-attachments/assets/40afc94a-a0f8-42d7-b91a-3e01977c5a34" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Volcancer Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="scissors_pinch_vent" src="https://github.com/user-attachments/assets/deb85475-d4b5-4cfc-bad9-956821dab68b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Scissorspinch Strike Vent Card</b></a> (50%) </li>
                     <li>
@@ -244,8 +270,13 @@ While fighting, this mob has a random chance to summon a <a href="https://github
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="magnugiga_advent" src="https://github.com/user-attachments/assets/83d57e25-c2b8-4061-ab74-71ffd45fb619" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Magnugiga Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="giga_horn_vent" src="https://github.com/user-attachments/assets/13899597-4f63-425a-89b1-cbd96957af15" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Gigahorn Strike Vent Card</b></a> (20%) </li>
                     <li>
@@ -293,10 +324,15 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="evildiver_advent" src="https://github.com/user-attachments/assets/b3673e8f-8817-409d-80ee-07b1d7662fc8" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Evildiver Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
-                        <img width="16" height="16" alt="evil_whip_vent" src="https://github.com/user-attachments/assets/a8c5f7cd-de6b-4138-b6e6-103e73bc98af" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Evilwhip Swing Vent Cards</b></a></li>
+                        <img width="16" height="16" alt="evil_whip_vent" src="https://github.com/user-attachments/assets/a8c5f7cd-de6b-4138-b6e6-103e73bc98af" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Evilwhip Swing Vent Card</b></a></li>
                 </ul>
     </ul>
 Spawns from:
@@ -326,7 +362,7 @@ This Mob appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
 This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia"><b>Kamen Rider Raia</b></a>'s <b>Survive</b> form, and thus has this forms effects.
 <br>
 <br>
-Fighting <b>Raia</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card</b></a> in your inventory will transform this mob into <b>Ouja Survive</b>.
+Fighting <b>Raia</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card</b></a> in your inventory will transform this mob into <b>Raia Survive</b>.
 <br>
 <br>
 <img width="381" height="521" alt="Raia Survive" src="https://github.com/user-attachments/assets/6aa920c3-cb03-49ab-b3fa-24cc231f4983" />
@@ -339,6 +375,9 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drops 1 and 2:</h6>
                     <li>
                         <img width="16" height="16" alt="evil_visor_zwei_vent" src="https://github.com/user-attachments/assets/4840f7cf-9e88-4562-affc-33040d4b8ec9" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Evilvisorzwei Shoot Vent Cards</b></a></li>
                 </ul>
@@ -366,10 +405,15 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="metalgelas_advent" src="https://github.com/user-attachments/assets/b8baaa8a-0c23-4adf-ba0a-6ef8e6d13ab9" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Metalgelas Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
-                        <img width="16" height="16" alt="metal_horn_vent" src="https://github.com/user-attachments/assets/e360d442-d31f-4ddd-a5b1-c0a1905ef044" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Metalhorn Strike Vent Cards</b></a></li>
+                        <img width="16" height="16" alt="metal_horn_vent" src="https://github.com/user-attachments/assets/e360d442-d31f-4ddd-a5b1-c0a1905ef044" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Metalhorn Strike Vent Card</b></a></li>
                 </ul>
     </ul>
 Spawns from:
@@ -405,8 +449,13 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="venosnaker_advent" src="https://github.com/user-attachments/assets/fcf3e3cd-11bc-4a83-8530-bc322e8dbfbe" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Venosnaker Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="veno_saber_vent" src="https://github.com/user-attachments/assets/965c58dd-36aa-4ed3-b0de-81741c8b249f" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Venosaber Sword Vent Cards</b></a></li>
                 </ul>
@@ -444,6 +493,9 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drops 1 and 2:</h6>
                     <li>
                         <img width="16" height="16" alt="veno_visor_zwei_vent" src="https://github.com/user-attachments/assets/ff44e7e0-731c-4b7c-873c-0c7e91920309" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Venovisorzwei Sword Vent Cards</b></a></li>
                 </ul>
@@ -473,8 +525,13 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="destwilder_advent" src="https://github.com/user-attachments/assets/eb54d9ec-79ae-47f3-874f-a8b062caea54" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Destwilder Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="dest_claw_vent" src="https://github.com/user-attachments/assets/ddb49eeb-7a0e-47b9-9256-18437b3691cf" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Destclaw Strike Vent Card</b></a> (50%) </li>
                     <li>
@@ -512,10 +569,15 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="gigazelle_advent" src="https://github.com/user-attachments/assets/f82dab92-dcd8-4034-9bb2-bf6056011f32" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Gigazelle Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
-                        <img width="16" height="16" alt="gazelle_stab_vent" src="https://github.com/user-attachments/assets/3adcf52e-0713-4110-ae73-5d313e5d1892" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Gazellestab Spin Vent Cards</b></a></li>
+                        <img width="16" height="16" alt="gazelle_stab_vent" src="https://github.com/user-attachments/assets/3adcf52e-0713-4110-ae73-5d313e5d1892" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Gazellestab Spin Vent Cards</b></a></li>
                 </ul>
     </ul>
 Spawns from:
@@ -550,8 +612,13 @@ While fighting, this mob has a random chance to summon a <a href="https://github
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="blancwing_advent" src="https://github.com/user-attachments/assets/8c7efd30-790d-4e19-ba8f-bf38320f31bf" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Blancwing Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="wing_slasher_vent" src="https://github.com/user-attachments/assets/54362837-1732-4cbf-b2f0-0ed67801667a" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Wingslasher Sword Vent Card</b></a> (50%) </li>
                     <li>
@@ -588,8 +655,13 @@ While fighting, this mob has a random chance to summon a <a href="https://github
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="dragblacker_advent" src="https://github.com/user-attachments/assets/6a4de66d-d7b7-4f70-a816-107edfea8591" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragblacker Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="drag_saber_vent_ryuga" src="https://github.com/user-attachments/assets/05613036-8559-4ef4-bd3e-3f2930a81af8" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Dragsaber Sword Vent Card (Ryuga)</b></a> (25%) </li>
                     <li>
@@ -632,6 +704,9 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drops 1 and 2:</h6>
                     <li>
                         <img width="16" height="16" alt="black_drag_visor_zwei_vent" src="https://github.com/user-attachments/assets/cc1dfd94-05e8-4623-ada6-4df12c3ca97d" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Blackdragvisorzwei Sword Vent Cards</b></a> (20%) </li>
                 </ul>
@@ -659,8 +734,13 @@ While fighting, this mob has a random chance to summon the <a href="https://gith
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="biogreeza_advent" src="https://github.com/user-attachments/assets/31a22b0d-bb4e-47d0-88c0-669c195c6a8f" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Biogreeza Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="bio_winder_vent" src="https://github.com/user-attachments/assets/81dcbf0c-bbc5-491f-8a81-b9fbd3548351" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Biowinder Hold Vent Card</b></a> (50%) </li>
                     <li>
@@ -697,8 +777,13 @@ While fighting, this mob has a random chance to summon an <a href="https://githu
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="abysslasher_advent" src="https://github.com/user-attachments/assets/6f6404f9-f22a-44aa-9f19-4ec93e0a9432" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Abysslasher Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="abyss_saber_vent" src="https://github.com/user-attachments/assets/67537351-04c8-4913-92f8-3c761db5f3d6" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Abysssaber Sword Vent Card</b></a> (50%) </li>
                     <li>
@@ -734,8 +819,13 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="zi_o_mirror_ridewatch" src="https://github.com/user-attachments/assets/4d3256f3-ffef-4c21-9d44-8c80dd961e0f" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><b> Mirror Zi-O Ridewatch</b> </li>
+
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="blank_watch" src="https://github.com/user-attachments/assets/eba83e7d-7a7e-4396-8a67-294e3dd85b3f" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><b> Blank Ridewatches</b></a></li>
                 </ul>
@@ -770,8 +860,13 @@ While fighting, this mob has a random chance to summon a <a href="https://github
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="psycorogue_advent" src="https://github.com/user-attachments/assets/48808e71-31a2-401b-b02b-0f1e5d9a6df3" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Psycorogue Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
                         <img width="16" height="16" alt="slash_dagger_vent" src="https://github.com/user-attachments/assets/e18d927c-f5ad-49fd-8ce6-9761b493d05d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Slashdagger Sword Vent Card</b></a> (50%) </li>
                     <li>
@@ -808,10 +903,15 @@ While fighting, this mob has a random chance to summon a <a href="https://github
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 3 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="psycorogue_advent" src="https://github.com/user-attachments/assets/48808e71-31a2-401b-b02b-0f1e5d9a6df3" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Psycorogue Advent Card</b> </li>
+
+<h6> Drops 2 and 3:</h6>
                     <li>
-                        <img width="16" height="16" alt="slash_dagger_vent" src="https://github.com/user-attachments/assets/e18d927c-f5ad-49fd-8ce6-9761b493d05d" /> 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Slashdagger Sword Vent Cards</b></a></li>
+                        <img width="16" height="16" alt="slash_dagger_vent" src="https://github.com/user-attachments/assets/e18d927c-f5ad-49fd-8ce6-9761b493d05d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Slashdagger Sword Vent Card</b></a></li>
                 </ul>
     </ul>
 Spawns from:
@@ -843,6 +943,9 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 1 item. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="guldthunder_advent" src="https://github.com/user-attachments/assets/7c00ece9-8137-4f90-9781-d7f3800223df" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b> Guldthunder Advent Card</b> </li>
                 </ul>
