@@ -710,7 +710,7 @@ Spawns from:
     <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">Mirror Noises Effect. </a></b>
 </blockquote>
 The biomes this rider is found in:
-<li><b>The City Dimension</b></li>
+<li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a></b></li>
 <br>
 <br>
 This Mob appears in: <b>Kamen Rider Decade (2009, TV Show)</b>
@@ -745,7 +745,7 @@ Spawns from:
     <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">Mirror Noises Effect. </a></b>
 </blockquote>
 The biomes this rider is found in:
-<li><b>The City Dimension</b></li>
+<li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a></b></li>
 <br>
 <br>
 This Mob appears in: <b>Kamen Rider Zi-O (2018, TV Show)</b>
