@@ -2,6 +2,19 @@
 
 <details>
     <summary>
+        <h3>Form Timeout
+<img width="18" height="18" alt="form_timeout" src="https://github.com/user-attachments/assets/d3db1c28-f823-4e26-ad42-11c5f0866d02" />
+</h3></summary>
+    <ul>
+Reverts the user to a previous form upon the time running out.
+<br>
+Also applies <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><img width="18" height="18" alt="form_lock" src="https://github.com/user-attachments/assets/c1e4db4d-73d7-4886-a46d-c0355fe70a87" /><b>Form Lock</b></a> for <b>60 seconds</b> upon time running out.
+<br>
+<img width="350" height="405" alt="image" src="https://github.com/user-attachments/assets/0c4bf0d4-2604-48df-b211-723609dab8f2" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Form Lock
 <img width="18" height="18" alt="form_lock" src="https://github.com/user-attachments/assets/af8647dc-7609-44ca-917a-f97c553f974a" />
 </h3></summary>
