@@ -17,8 +17,13 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/f3de56f7-e908-409d-8158-3b1237f2ff8d" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Seed of Agitos</b> </li>
+
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/460ceff6-3345-4bd2-8ab5-552ba02551e3" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Seed of Agito</b></a> (80%) </li>
                     <li>
