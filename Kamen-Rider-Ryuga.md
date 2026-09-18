@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="445" alt="Ryuga" src="https://github.com/user-attachments/assets/65373a05-0034-4804-bf57-1e910f0aa3a0" />
+        <img width="256" height="531" alt="Ryuga" src="https://github.com/user-attachments/assets/057071d9-bbe0-40ed-a249-4f3092e60648" />
         <br>
         <br>
         Accessed with the
@@ -47,7 +47,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="362" height="445" alt="Ryuga Dragshield" src="https://github.com/user-attachments/assets/d83b7fef-9edd-4675-8a24-19ac63cfffa6" />
+        <img width="419" height="536" alt="Ryuga Dragshield" src="https://github.com/user-attachments/assets/abaac17b-6aae-43ac-8ec2-d99fe7a8312e" />
         <br>
         <br>
         Accessed with the
@@ -86,7 +86,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="494" alt="Ryuga Survive" src="https://github.com/user-attachments/assets/d5b3010b-b203-42ca-b5ff-ba1b97b123b2" />
+        <img width="272" height="531" alt="Ryuga Survive" src="https://github.com/user-attachments/assets/4046654a-8b6e-44df-bef7-efef348152e5" />
         <br>
         <br>
         Accessed with the
@@ -129,7 +129,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="525" height="472" alt="Ryuga Super" src="https://github.com/user-attachments/assets/4d3bdd09-c23e-48e6-8f53-8a0a67aa5eac" />
+        <img width="367" height="464" alt="Ryuga Super" src="https://github.com/user-attachments/assets/9fb02564-da25-45ad-82c5-60ae0ecba360" />
         <br>
         <br>
         Accessed with the
