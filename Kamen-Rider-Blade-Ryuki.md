@@ -6,7 +6,7 @@ This rider transforms with the
 </a>
 
 <ul>
-    <img width="264" height="517" alt="Blade Ryuki" src="https://github.com/user-attachments/assets/2d2f5e0d-6aa3-4596-af69-3dc0c343d176" />
+    <img width="254" height="567" alt="Blade Ryuki" src="https://github.com/user-attachments/assets/7f3e6f33-34df-490c-b035-f95f129efcd6" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
