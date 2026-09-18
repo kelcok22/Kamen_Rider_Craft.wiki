@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="300" height="448" alt="Odin" src="https://github.com/user-attachments/assets/74e6f2d8-e4ee-4ca9-a40f-7e3aefad668c" />
+        <img width="336" height="522" alt="Odin" src="https://github.com/user-attachments/assets/c6181d18-4e14-47ca-8224-715c56007268" />
         <br>
         <br>
         Accessed with the
@@ -55,7 +55,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="732" height="448" alt="Odin SIC" src="https://github.com/user-attachments/assets/a6241564-0f01-4100-a8c1-a0d366180ff0" />
+        <img width="652" height="744" alt="Odin SIC" src="https://github.com/user-attachments/assets/b2609ed7-c83d-48d4-a97b-a032fbffa244" />
         <br>
         <br>
         Accessed with the
