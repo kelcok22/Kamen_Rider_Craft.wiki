@@ -19,14 +19,19 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
                     <li>
                         <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/f3de56f7-e908-409d-8158-3b1237f2ff8d" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Seed of Agitos</b> </li>
+
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/460ceff6-3345-4bd2-8ab5-552ba02551e3" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Seed of Agito</b></a> (20%) </li>
                     <li>
                         <img width="16" height="16" alt="gills" src="https://github.com/user-attachments/assets/e9b13458-e972-4542-b6d6-9ce12e1fb92e" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Gills Philosopher's Stone</b></a> (60%) </li>
 <li>
-                        <img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/03fcca17-1c34-4ee4-a6a1-a15f7e6d5267" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Blank G-System Chip</b></a> (20%) </li>
+                        <img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/03fcca17-1c34-4ee4-a6a1-a15f7e6d5267" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Blank G-System Chips</b></a> (20%) </li>
                 </ul>
     </ul>
 </details>
