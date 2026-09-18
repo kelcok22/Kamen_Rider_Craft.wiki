@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="440" alt="Ouja Blank" src="https://github.com/user-attachments/assets/e092f19d-c2ee-4416-aaff-805bc6c31a4d" />
+        <img width="255" height="532" alt="Ouja Blank" src="https://github.com/user-attachments/assets/4ec193d4-234d-4b5c-b188-3c40182f83d7" />
         <br>
         <br>
         Accessed with the
@@ -39,7 +39,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="440" alt="Ouja" src="https://github.com/user-attachments/assets/a2e1a2bf-1887-4906-8d91-953939f88025" />
+        <img width="255" height="531" alt="Ouja" src="https://github.com/user-attachments/assets/9b33f1ea-2eac-4288-ab25-2894b35dad27" />
         <br>
         <br>
         Accessed with the
@@ -70,7 +70,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="412" alt="Ouja Survive Mugen" src="https://github.com/user-attachments/assets/4bc4d857-626f-4093-8ed0-345ce5ea4c5c" />
+        <img width="295" height="532" alt="Ouja Survive Mugen" src="https://github.com/user-attachments/assets/403b4b25-113b-499f-af67-b4435ff6ff91" />
         <br>
         <br>
         Accessed with the
@@ -113,7 +113,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="445" alt="Ouja Survive" src="https://github.com/user-attachments/assets/42030d13-9390-4858-a469-3ec293248981" />
+        <img width="287" height="532" alt="Ouja Survive" src="https://github.com/user-attachments/assets/edc64d51-8846-41d6-9268-c5c29c4ce24f" />
         <br>
         <br>
         Accessed with the
