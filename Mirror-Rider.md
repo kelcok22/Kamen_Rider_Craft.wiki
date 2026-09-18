@@ -1,4 +1,4 @@
-### This page goes over the stats for the <b>Mirror Rider Mob.</b> WIP
+### This page goes over the stats for the <b>Mirror Rider Mob.</b>
 <br>
 To find Mirror Riders, you must obtain the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects">
 <img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/59fa360c-4e98-4484-ba9f-a51ca61e5f72" />
