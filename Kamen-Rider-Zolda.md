@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="478" alt="Zolda" src="https://github.com/user-attachments/assets/2b8d05ef-2a70-4b6e-aa6a-8f03334ca1e0" />
+        <img width="255" height="522" alt="Zolda" src="https://github.com/user-attachments/assets/69749901-d7d9-4946-8c43-644ff16b88b2" />
         <br>
         <br>
         Accessed with the
@@ -47,7 +47,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="397" height="480" alt="Zolda Gigacannon" src="https://github.com/user-attachments/assets/634a3904-8496-49da-8825-8c6f0647990d" />
+        <img width="566" height="597" alt="Zolda Gigacannon" src="https://github.com/user-attachments/assets/0d23d9c3-a63a-4cc7-a1f5-dbf8cd364b2d" />
         <br>
         <br>
         Accessed with the
@@ -82,7 +82,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="265" height="478" alt="Zolda Gigatector" src="https://github.com/user-attachments/assets/585cb628-f7f1-4cb3-9b68-487bd7fdbd30" />
+        <img width="255" height="522" alt="Zolda Gigatector" src="https://github.com/user-attachments/assets/44e06c78-4fc0-4606-acf0-c13ea391d641" />
         <br>
         <br>
         Accessed with the
