@@ -10,6 +10,8 @@ Reverts the user to a previous form upon the time running out.
 <br>
 Also applies <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><img width="18" height="18" alt="form_lock" src="https://github.com/user-attachments/assets/c1e4db4d-73d7-4886-a46d-c0355fe70a87" /><b>Form Lock</b></a> for <b>60 seconds</b> upon time running out.
 <br>
+<h2> NOTE: There is currently a bug with this effect in the current version of the mod, causing time to run out immediately. It is recommended to not use Riders and forms with this effect until the next update.</h2>
+<br>
 <img width="350" height="405" alt="image" src="https://github.com/user-attachments/assets/0c4bf0d4-2604-48df-b211-723609dab8f2" />
 </ul>
 </details>
