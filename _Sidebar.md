@@ -883,6 +883,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <img width="16" height="16" alt="kuugahead" src="https://github.com/user-attachments/assets/f810b1a3-1e83-4f59-bb36-aba19400e77d" />
     </summary>
     <ul>
+<details>
+    <summary>
+        Heisei Phase One
+        <img width="16" height="16" alt="decadehead" src="https://github.com/user-attachments/assets/c0d3f7c9-67ca-4f7e-8104-823a6e8793e4" />
+    </summary>
+    <ul>
         <details>
             <summary>
                 Kamen Rider Kuuga (2000)
