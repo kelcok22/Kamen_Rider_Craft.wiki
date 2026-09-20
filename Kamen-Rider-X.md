@@ -1,7 +1,9 @@
 ### This page goes over the effects for <b>Kamen Rider X.</b>
 This rider transforms with the
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/X-Armor">
 <img width="16" height="16" alt="ridol" src="https://github.com/user-attachments/assets/445819c3-d939-49d7-a26b-cf00e9da52ec" />
 <b>Ridol</b>.
+</a>
 
 <ul>
     
