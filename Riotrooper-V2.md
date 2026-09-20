@@ -10,7 +10,7 @@ This Rider Troop transforms with the
 <img width="255" height="521" alt="Riotrooper V2" src="https://github.com/user-attachments/assets/bc567d63-4321-4268-a729-2c1d6931f88c" />
     <br>
     <br>
-    <b><h2>This Riders effects include:</h2></b>
+    <b><h2>This Rider Troops effects include:</h2></b>
     <ul>
             <li>
                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/9fa2880f-758b-4042-9988-c67e4b8890bc" /> 
