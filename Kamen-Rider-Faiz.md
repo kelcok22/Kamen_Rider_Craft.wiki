@@ -83,6 +83,9 @@ This rider transforms with the
             <b>Form Timeout</b>
         </a> (for 10 seconds)
             </li>
+<br>
+This form will revert <b>Kamen Rider Faiz</b> to <b>Base Form</b> when the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><img width="18" height="18" alt="form_timeout" src="https://github.com/user-attachments/assets/473000f1-a1a1-4a57-807e-e7b4a869e6ef" />
+            <b>Form Timeout</b></a> effect ends.
         </ul>
         <br>
         This form appears in: <b>Kamen Rider Faiz (2003, TV show)</b>
