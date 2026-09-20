@@ -64,6 +64,16 @@ Grants the user creative mode flight.
 </details>
 <details>
     <summary>
+        <h3>Boost
+<img width="18" height="18" alt="boost" src="https://github.com/user-attachments/assets/6543f906-dd2a-4a84-b02f-b66dedee852a" /></h3></summary>
+    <ul>
+Propels the user forward when crouching.
+<br>
+<br>
+<img width="542" height="460" alt="image" src="https://github.com/user-attachments/assets/30b1f4e4-f19b-459f-8d1e-9af36114d61b" /></ul>
+</details>
+<details>
+    <summary>
         <h3>Glide
 <img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/0ae8421d-3882-447d-91f9-24a5c35a4049" /></h3></summary>
     <ul>
