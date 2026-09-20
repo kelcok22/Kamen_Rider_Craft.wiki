@@ -36,3 +36,15 @@ Fires multiple projectiles in the direction the user is looking.
 <img width="998" height="740" alt="20260918-2352-56 6502636" src="https://github.com/user-attachments/assets/0a4e8567-5053-45a2-93b5-5cd6305d6a6e" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Cannon
+<img width="18" height="18" alt="cannon" src="https://github.com/user-attachments/assets/59e67aad-6d63-421d-95a4-8061086f00dd" />
+</h3></summary>
+    <ul>
+Fires a rocket in the direction the user is looking.
+<br>
+<br>
+<img width="970" height="694" alt="20260920-0229-16 4647941" src="https://github.com/user-attachments/assets/a847c4c3-6b5d-4d2f-9dc9-45ecff189036" />
+</ul>
+</details>
