@@ -84,7 +84,7 @@ This rider transforms with the
         </a> (for 10 seconds)
             </li>
 <br>
-This form will revert <b>Next Faiz</b> to <b>Base Form</b> when the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><img width="18" height="18" alt="form_timeout" src="https://github.com/user-attachments/assets/473000f1-a1a1-4a57-807e-e7b4a869e6ef" />
+This form will revert <b>Kamen Rider Next Faiz</b> to <b>Base Form</b> when the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><img width="18" height="18" alt="form_timeout" src="https://github.com/user-attachments/assets/473000f1-a1a1-4a57-807e-e7b4a869e6ef" />
             <b>Form Timeout</b></a> effect ends.
         </ul>
         <br>
