@@ -15,41 +15,53 @@ Gashapon Machine</a>.</b>
                         <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 1 <b>Emerald</b> -> 
 <img width="16" height="16" alt="gashapon_capsule" src="https://github.com/user-attachments/assets/0d37cec8-fa2c-4fdd-96bb-a4c87dc93094" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Gashapon Capsule</b></li>
                     <li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 1 <b>Emerald</b> -> 
+<img width="16" height="16" alt="riderman_helmet" src="https://github.com/user-attachments/assets/2a74ee3d-f47c-49d9-b36c-8f54d999243c" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Riderman Helmet</b></li>
+                    <li>
                         <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="16" alt="takoyaki" src="https://github.com/user-attachments/assets/fee1c783-2200-49e1-852c-b08c28f0e87c" /> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Takoyaki</b></li>
-                    <li>
-                        <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/48fb8583-6c21-4a6b-9e3f-6f4df4484553" /> 5 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b></a> -> 
-<img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 1 <b>Emerald</b></li>
-                    <li>
-                        <img width="16" height="16" alt="ridol_core" src="https://github.com/user-attachments/assets/09138073-5f0e-4494-b4ad-a4e222d4511d" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Items"><b>Ridol Core</b></a> -> 
-<img width="16" height="16" alt="perfecter" src="https://github.com/user-attachments/assets/d8b0556c-33a0-4d90-9666-96b23931683d" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Items"><b>Perfector</b></li>
+<img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/c3236e3a-b7d4-4e44-b64c-81dae3033f91" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Gift</b></li>
 
 <h6> Potential Apprentice Trades:</h6>
                     <li>
-                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="16" alt="shin_stone" src="https://github.com/user-attachments/assets/8cd9cd66-a810-4c59-bc65-204b8e5985be" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items"><b>Shin Stone</b></li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 1 <b>Emerald</b> -> 
+<img width="16" height="24" alt="red_ichigo_chair" src="https://github.com/user-attachments/assets/9ab50a55-a7e8-4319-b44f-a36d10b01e8f" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Red Ichigo Chair</b></li>
+                    <li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 1 <b>Emerald</b> -> 
+<img width="16" height="16" alt="toysaurus_vistamp" src="https://github.com/user-attachments/assets/f6997113-ef00-4537-bf89-3f7a9cdbb8e5" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Revice-Items"><b>Toysaurus Vistamp</b></li>
+                    <li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 1 <b>Emerald</b> -> 
+<img width="16" height="16" alt="ore_specter_ghost_eyecon" src="https://github.com/user-attachments/assets/5ce4ccda-7f9c-4def-9844-0f44cb2b9980" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ghost-Items"><b>Ore Specter Eyecon</b></li>
                     <li>
                         <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="16" alt="zo_stone" src="https://github.com/user-attachments/assets/1cb20d61-77b9-4721-a223-0971a149fb11" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZO-Items"><b>ZO Stone</b></li>
+<img width="16" height="16" alt="bicycle_spawn_egg" src="https://github.com/user-attachments/assets/52eca894-cafe-449b-a2e0-72f0f2d26263" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Bicycle</b></li>
                     <li>
-                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="16" alt="j_stone" src="https://github.com/user-attachments/assets/cab2d937-ec9a-4962-9be7-0e3246b21539" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-J-Items"><b>J Stone</b></li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 3 <b>Emeralds</b> -> 
+<img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/528d81f9-e34d-4630-87f3-bd91472d292c" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>S.I.C. Hero Saga</b></li>
 
 <h6> Potential Journeyman Trades:</h6>
                     <li>
-                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="16" alt="goro_wine_bottle" src="https://github.com/user-attachments/assets/a79c9c1a-5a97-44b2-82f5-6de21b29c269" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G-Items"><b>Goro Wine Bottle</b></li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 3 <b>Emeralds</b> -> 
+<img width="16" height="16" alt="halloween_gashapon_capsule" src="https://github.com/user-attachments/assets/3263e2e9-2017-40c0-a59e-93e7ba7a5620" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Halloween Gashapon Capsule</b></li>
                     <li>
-                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="16" alt="sinister_pachinko_ball" src="https://github.com/user-attachments/assets/b2a35ff2-c83c-43de-ab36-ff9278e42ab0" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b></li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 3 <b>Emeralds</b> -> 
+<img width="16" height="16" alt="valentine_gashapon_capsule" src="https://github.com/user-attachments/assets/807ac8b6-def5-4e0f-9e01-d30d5b1b24a9" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Valentines Gashapon Capsule</b></li>
 
 <h6> Potential Expert Trades:</h6>
                     <li>
-                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="16" alt="nophoon_core" src="https://github.com/user-attachments/assets/e6d6f853-cac5-401b-9193-f2aeadaaedde" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Nophoon Core</b></li>
+                        <img width="16" height="16" alt="exceed_gills" src="https://github.com/user-attachments/assets/18615a29-04e8-4b68-a442-a4b75796f483" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Exceed Gills Philosopher's Stone</b></a> -> 
+<img width="16" height="16" alt="gold_exceed_gills" src="https://github.com/user-attachments/assets/b97586cd-383a-4867-988b-1d875d367223" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Gold Exceed Gills Philosopher's Stone</b></li>
                     <li>
-                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
-<img width="16" height="24" alt="image" src="https://github.com/user-attachments/assets/68b20e40-547d-4909-a893-31cb6c8a0e2d" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Ichigo Chair</b></li>
+                        <img width="16" height="16" alt="survive_advent" src="https://github.com/user-attachments/assets/cb97b05c-9b48-4cb6-914c-d273ef55a29d" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card (Rekka)</b></a> -> 
+<img width="16" height="16" alt="survive_ryuki_advent_black" src="https://github.com/user-attachments/assets/061203bb-8826-4ec1-a3fb-843e6cb1fe65" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card (Black)</b></li>
+                    <li>
+                        <img width="16" height="16" alt="faiz_blaster_mission_memory" src="https://github.com/user-attachments/assets/81b07964-ea2d-4152-a3f7-4f32ee589cb5" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Faiz Blaster Mission Memory</b></a> -> 
+<img width="16" height="16" alt="faiz_gold_blaster_mission_memory" src="https://github.com/user-attachments/assets/4c04c9fb-ba89-49fe-a26a-6e0e472ab70b" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Faiz Gold Blaster Mission Memory</b></li>
+                    <li>
+                        <img width="16" height="16" alt="evolution_caucasus" src="https://github.com/user-attachments/assets/4cef4786-11c2-40d3-bcb9-9af92926a85a" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Evolution Caucasus Rouze Card</b></a> -> 
+<img width="16" height="16" alt="silver_evolution_caucasus" src="https://github.com/user-attachments/assets/ce057625-9d94-44ae-939f-378b4f5cb4ff" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Silver Evolution Caucasus Rouze Card</b></li>
+                    <li>
+                        <img width="16" height="16" alt="tatsulot" src="https://github.com/user-attachments/assets/c7eccb6b-6b11-4c88-99da-7833d0e36cdb" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kiva-Items"><b>Tatsulot</b></a> -> 
+<img width="16" height="16" alt="kiva_says_fuestle" src="https://github.com/user-attachments/assets/36752d4b-6edc-42db-b827-eb9a210acb7e" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kiva-Items"><b>Kivatte Fuestle</b></li>
         </ul>
     </details>
     <details>
@@ -58,11 +70,11 @@ Gashapon Machine</a>.</b>
     <details>
         <summary><h3>Plains</h3></summary>
         <ul>
-<img width="622" height="398" alt="image" src="https://github.com/user-attachments/assets/4d0f7e0b-9c5d-4fba-8085-13ed2f0bfad5" />
+<img width="603" height="388" alt="image" src="https://github.com/user-attachments/assets/b8d2ea84-58a0-4380-857d-7fe2a25c0202" />
     </details>
     <details>
-        <summary><h3>Snowy</h3></summary>
+        <summary><h3>Savannah</h3></summary>
         <ul>
-<img width="622" height="398" alt="image" src="https://github.com/user-attachments/assets/3b8802a2-a654-47e7-a32c-e6d7ea04b718" />
+<img width="583" height="348" alt="image" src="https://github.com/user-attachments/assets/d36c1ce4-c0bc-4923-9566-6313e46492ea" />
     </details>
 </ul>
