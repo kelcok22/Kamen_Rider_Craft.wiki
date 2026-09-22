@@ -52,4 +52,17 @@ Shocker Monitor</a>.</b>
 <img width="16" height="24" alt="image" src="https://github.com/user-attachments/assets/68b20e40-547d-4909-a893-31cb6c8a0e2d" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Ichigo Chair</b></li>
         </ul>
     </details>
+    <details>
+        <summary><h3>Village Houses</h3></summary>
+        <ul>
+    <details>
+        <summary><h3>Plains</h3></summary>
+        <ul>
+<img width="622" height="398" alt="image" src="https://github.com/user-attachments/assets/4d0f7e0b-9c5d-4fba-8085-13ed2f0bfad5" />
+    </details>
+    <details>
+        <summary><h3>Snowy</h3></summary>
+        <ul>
+<img width="622" height="398" alt="image" src="https://github.com/user-attachments/assets/3b8802a2-a654-47e7-a32c-e6d7ea04b718" />
+    </details>
 </ul>
