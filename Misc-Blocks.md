@@ -14,6 +14,9 @@
            Drops a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Gashapon Capsule</b></a> when right-clicked with an <b>Emerald.</b>
 <li>Drops <b>Halloween Gashapon Capsules between the 24th and 31st of October)</b>
 <li>Drops <b>Valentines Gashapon Capsules between the 13th and 18th of February)</b>
+<br>
+<br>
+Used to give a villager the<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager"><b> Toy Collector Job.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 <ul>
@@ -215,7 +218,7 @@ Crafted with:
 </h3></summary>
 <img width="265" height="294" alt="Shocker Monitor" src="https://github.com/user-attachments/assets/44856407-10f0-406b-b7c6-25f92f478d10" />
     <ul>
-           Used to give a villager the <b>Shocker Job.</b>
+           Used to give a villager the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager"><b>Shocker Job.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 <img width="245" height="121" alt="image" src="https://github.com/user-attachments/assets/0ca6547f-10fe-4645-8831-27b7b82318f5" />
