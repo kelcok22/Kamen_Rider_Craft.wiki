@@ -194,8 +194,8 @@ Item is currently unobtainable.
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor#nophoon">Nophoon</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Traded by:
-<li><b> Journeyman Shocker Villager</b>
+Traded from:
+<li><b> Journeyman <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
     </ul>
 </details>
 </details>
