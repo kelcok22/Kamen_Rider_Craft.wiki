@@ -112,7 +112,8 @@ Crafted with:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Traded from:
-<li><b> Wandering Trader</b>
+<li><b> Wandering Trader</b></li>
+<li><b> Apprentice <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b></li>
 </details>
 <details>
     <summary>
@@ -148,7 +149,7 @@ Traded from:
 <li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
 <hr>
 Traded from:
-<li><b> Apprentice Shocker Villager</b>
+<li><b> Apprentice <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
 </details>
 <details>
     <summary>
@@ -719,7 +720,11 @@ Crafted with:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a>
+<br>
+<br>
+Traded from:
+<li><b> Novice <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b>
     </ul>
 </details>
 <details>
@@ -753,6 +758,10 @@ Drops from:
                 <b><h2>How to obtain:</h2></b>
 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During October 24th to October 31st)
+<br>
+<br>
+Traded from:
+<li><b> Journeyman <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b>
     </ul>
 </details>
 <details>
@@ -791,6 +800,10 @@ Toki Meki Bridal Gashat
                 <b><h2>How to obtain:</h2></b>
 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Gashapon Machine</a> (During Feburary 13th to Feburary 18th)
+<br>
+<br>
+Traded from:
+<li><b> Journeyman <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b>
     </ul>
 </details>
 </details>
@@ -866,6 +879,11 @@ Merry Christmas Gochizo
 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Combatman-(Mob)">Shocker Combatmen</a> (During December 22nd to December 28th)</li>
 <br>
+Traded from:
+<li><b> Novice <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b>
+<br>
+<br>
 Obtained every 4.3 minutes with the <b>Gift Effect.</b>
+<br>
     </ul>
 </details>
