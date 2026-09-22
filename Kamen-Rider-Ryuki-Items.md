@@ -1170,8 +1170,8 @@ This card is consumed upon use.
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki's</a> Survive Form (Black).</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Traded from:
-<li> Toy Collector Villager
+Traded from:
+<li><b> Expert <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b>
     </ul>
 </details>
 </details>
