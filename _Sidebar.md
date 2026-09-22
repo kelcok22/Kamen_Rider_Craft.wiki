@@ -31,13 +31,13 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
     <summary>Villagers</summary>
     <ul>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">
                                 Toy Collector
                                 <img width="16" height="16" alt="gashapon_machine_3" src="https://github.com/user-attachments/assets/9cd5afea-d3b6-4575-9277-d0cb922b2159" />
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">
                                 Shocker
                                 <img width="16" height="16" alt="shockermonitorfront" src="https://github.com/user-attachments/assets/7ff14f33-41ab-4658-a817-6ac1eacdad0b" />
                             </a>
