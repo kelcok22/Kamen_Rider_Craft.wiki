@@ -10,7 +10,7 @@
         Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-J">Kamen Rider J's</a> Jumbo Formation</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/J-Armor">J-Spirit</a>.</b>
         <div></div>
                 <b><h2>How to obtain:</h2></b>
-Traded by:
-<li><b> Novice Shocker Villager.</b>
+Traded from:
+<li><b> Apprentice <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
             </ul>
 </details>
