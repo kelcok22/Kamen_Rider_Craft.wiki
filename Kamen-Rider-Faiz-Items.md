@@ -71,8 +71,8 @@
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">Kamen Rider Faiz's</a> Blaster Form (Gold Version).</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Traded by:
-<li><b> Expert Toy Collector Villager</b>
+Traded from:
+<li><b> Expert <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b>
     </ul>
 </details>
         <details>
