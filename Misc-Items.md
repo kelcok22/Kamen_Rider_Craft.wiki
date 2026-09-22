@@ -149,7 +149,7 @@ Traded from:
 <li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
 <hr>
 Traded from:
-<li><b> Apprentice <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
+<li><b> Journeyman <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
 </details>
 <details>
     <summary>
