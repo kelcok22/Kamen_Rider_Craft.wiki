@@ -58,7 +58,7 @@ Shocker Monitor</a>.</b>
     <details>
         <summary><h3>Plains</h3></summary>
         <ul>
-<img width="622" height="398" alt="image" src="https://github.com/user-attachments/assets/4d0f7e0b-9c5d-4fba-8085-13ed2f0bfad5" />
+<img width="559" height="386" alt="image" src="https://github.com/user-attachments/assets/f42fd30d-1f08-4112-b0b4-6d0db5bb18d8" />
     </details>
     <details>
         <summary><h3>Snowy</h3></summary>
