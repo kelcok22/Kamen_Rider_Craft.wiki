@@ -17,6 +17,23 @@ This effect is applied automatically on <b>April 1st</b>.
 </details>
 <details>
     <summary>
+        <h3>Merry Christmas
+<img width="18" height="18" alt="christmas" src="https://github.com/user-attachments/assets/d2932aab-d586-4d8a-bde9-bb03f4b5a018" /></h3></summary>
+    <ul>
+Gives the user a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
+<img width="16" height="16" alt="gift" src="https://github.com/user-attachments/assets/33acb4a0-eb34-40f8-8a71-feb701858eee" />
+<b>Gift</b></a> every <b>4.3 minutes.</b>
+<br>
+Higher levels decreses the time between gifts.
+<br>
+This effect is applied automatically between <b>December 22nd and December 28th</b>.
+<br>
+<br>
+<img width="902" height="725" alt="image" src="https://github.com/user-attachments/assets/9bff9e50-0629-48d7-90dd-804ed5c3fd55" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Flatten
 <img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/b00cefd8-c76e-412b-b731-e786592d5e7f" />
 </h3></summary>
