@@ -883,7 +883,10 @@ Traded from:
 <li><b> Novice <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager">Toy Collector Villager</b>
 <br>
 <br>
-Obtained every 4.3 minutes with the <b>Gift Effect.</b>
+Obtained every 4.3 minutes with the 
+<img width="18" height="18" alt="christmas" src="https://github.com/user-attachments/assets/cf93738b-5da5-46c9-a2af-c47bd95cb7a5" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">
+<b>Merry Christmas Effect.</b>
 <br>
     </ul>
 </details>
