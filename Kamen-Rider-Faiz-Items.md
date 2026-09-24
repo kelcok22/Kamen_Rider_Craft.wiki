@@ -1,5 +1,4 @@
-### This page goes over the items for <b>Kamen Rider Faiz.</b> WIP
-
+### This page goes over the items for <b>Kamen Rider Faiz.</b>
 <details>
     <summary>
         <h3>Mission Memories
