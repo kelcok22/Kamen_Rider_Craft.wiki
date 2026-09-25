@@ -24,6 +24,7 @@
                 2 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="245" height="124" alt="image" src="https://github.com/user-attachments/assets/17271b1b-33a7-4f9c-8db8-f727a81fd7ad" />
 <br>
@@ -72,6 +73,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>You can right-click to throw this weapon at enemies.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="247" height="124" alt="image" src="https://github.com/user-attachments/assets/a1f9ba74-f9b5-4e26-8ab1-c8523e06b517" />
 <br>
