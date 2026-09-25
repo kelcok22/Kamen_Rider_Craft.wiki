@@ -24,6 +24,7 @@
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="121" alt="image" src="https://github.com/user-attachments/assets/a660889c-0381-4e56-a22b-7157925299e7" />
 <br>
@@ -96,6 +97,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Blaster, and fires Spectral Arrows.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="123" alt="image" src="https://github.com/user-attachments/assets/bb056784-a7ed-444b-821f-693bea88253d" />
 <br>
@@ -168,6 +170,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/fd10ee92-2daa-4ffa-8213-322f9598d44a" />
 <br>
