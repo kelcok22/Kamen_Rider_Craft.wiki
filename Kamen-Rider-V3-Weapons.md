@@ -24,6 +24,7 @@
                 1.4 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="125" alt="image" src="https://github.com/user-attachments/assets/1abeeab9-60b0-4de4-93d2-9922bc7c3e99" />
 <br>
@@ -72,6 +73,7 @@ Crafted with:
                 2 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="250" height="126" alt="image" src="https://github.com/user-attachments/assets/66d96c2d-facd-49e8-81ef-b8c78bfd3573" />
 <br>
@@ -120,6 +122,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Pickaxe.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="124" alt="image" src="https://github.com/user-attachments/assets/65473666-3119-4ffb-ba44-07f79be06a7d" />
 <br>
@@ -168,6 +171,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/67390f0c-05b0-4673-b14e-067db5ac77fa" />
 <br>
@@ -216,6 +220,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="248" height="124" alt="image" src="https://github.com/user-attachments/assets/754280e8-88d9-461b-8209-ce0bfb74cb16" />
 <br>
