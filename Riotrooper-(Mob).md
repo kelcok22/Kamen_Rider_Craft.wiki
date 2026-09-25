@@ -54,9 +54,9 @@ This mob has a chance of spawning holding the <a href="https://github.com/kelcok
 </h3></summary>
     <ul>
 Spawns in:
-<li><b>Overworld</b></li>
-<li><b>Below Light Level 8</b></li>
-<li><b>All Biomes</b></li>
+<li><b>The Nether</b></li>
+<h2>Biomes:</h2>
+<li><b>Soul Sand Valley</b></li>
     </ul>
 </details>
 <br>
