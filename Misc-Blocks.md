@@ -116,6 +116,19 @@ Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Destwilder Advent Card</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gigazelle Advent Card</b>
 </details>
+<details>
+    <summary>
+        <h3>Kamen Rider Faiz Boss Block
+<img width="16" height="16" alt="faiz_boss_block" src="https://github.com/user-attachments/assets/14494e94-04bc-47de-b253-1a7810a858de" />
+</h3></summary>
+<img width="265" height="294" alt="Faiz Boss Block" src="https://github.com/user-attachments/assets/5937aa7f-0cfb-4d69-9d0b-a723fab4af63" />
+    <ul>
+           Spawns <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-(Mob)"><b>Kamen Rider Faiz</b></a> when mined while transformed.
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+Found in:
+<li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Shocker-Base"> The Shocker Base.</b>
+</details>
 </ul>
 </details>
 <details>
