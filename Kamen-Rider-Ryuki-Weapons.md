@@ -61,6 +61,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Ridesaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Ridevisor</b></a> in your <b>Inventory.</b>
@@ -132,6 +133,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragsaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
@@ -162,6 +164,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow, and shoots Fireballs.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragclaw Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
@@ -212,6 +215,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow, and shoots Fireballs.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragvisorzwei Shoot Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
@@ -241,6 +245,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragblade Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a> in your <b>Inventory.</b>
@@ -281,6 +286,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </ul>
         <br>
 Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Knight Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>.
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/b2092597-e49c-4418-b5f5-b8d703b9429d" />
 <br>
@@ -322,6 +328,7 @@ Crafted with:
                 1 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Winglancer Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
@@ -351,6 +358,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkblade Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
@@ -401,6 +409,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Darkarrow Shoot Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight"><b>Kamen Rider Knight</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Darkvisor</b></a> in your <b>Inventory.</b>
@@ -441,6 +450,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </ul>
         <br>
 Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Scissors Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors"><b>Kamen Rider Scissors</b></a>.
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/1f360ce1-097e-4e2c-89c7-6c99023bb7b5" />
 <br>
@@ -482,6 +492,7 @@ Crafted with:
                 1 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Scissorspinch Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Scissors"><b>Kamen Rider Scissors</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Scissorsvisor</b></a> in your <b>Inventory.</b>
@@ -543,6 +554,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </ul>
         <br>
 Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Zolda Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda"><b>Kamen Rider Zolda</b></a>.
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/7226e11a-6fe6-4608-bf39-4f441fa57227" />
 <br>
@@ -584,6 +596,7 @@ Crafted with:
                 1 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gigahorn Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda"><b>Kamen Rider Zolda</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Magnavisor</b></a> in your <b>Inventory.</b>
@@ -613,6 +626,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow, and shoots Fireballs.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gigalauncher Shoot Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda"><b>Kamen Rider Zolda</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Magnavisor</b></a> in your <b>Inventory.</b>
@@ -705,6 +719,7 @@ Crafted with:
                 2 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Evilwhip Swing Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia"><b>Kamen Rider Raia</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Evilvisor</b></a> in your <b>Inventory.</b>
@@ -734,6 +749,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Evilvisorzwei Shoot Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Raia"><b>Kamen Rider Raia</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Evilvisor</b></a> in your <b>Inventory.</b>
@@ -805,6 +821,7 @@ Crafted with:
                 0.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Metalhorn Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gai"><b>Kamen Rider Gai</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Metalvisor</b></a> in your <b>Inventory.</b>
@@ -845,6 +862,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </ul>
         <br>
 Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Ouja Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja"><b>Kamen Rider Ouja</b></a>.
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/057cfb18-fad5-4e50-8f0e-c34d6bc13f28" />
 <br>
@@ -886,6 +904,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Venosaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja"><b>Kamen Rider Ouja</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Venovisor</b></a> in your <b>Inventory.</b>
@@ -915,6 +934,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Venovisorzwei Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja"><b>Kamen Rider Ouja</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Venovisor</b></a> in your <b>Inventory.</b>
@@ -955,6 +975,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </ul>
         <br>
 Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Odin Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin"><b>Kamen Rider Odin</b></a>.
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/48f68970-e885-46a3-8cb6-6a50909f7e11" />
 <br>
@@ -996,6 +1017,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Goldsaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Odin"><b>Kamen Rider Odin</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Goldvisor</b></a> in your <b>Inventory.</b>
@@ -1057,6 +1079,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </ul>
         <br>
 Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Tiger Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Tiger"><b>Kamen Rider Tiger</b></a>.
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/6cbaeadd-9684-416b-a17f-f8737ca7f57e" />
 <br>
@@ -1099,6 +1122,7 @@ Crafted with:
                 1.4 Attack Speed
             </li>
         </ul>
+        <b><h2>These weapon's function as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Destclaw Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Tiger"><b>Kamen Rider Tiger</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Destvisor</b></a> in your <b>Inventory.</b>
@@ -1170,6 +1194,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Gazellestab Spin Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Imperer"><b>Kamen Rider Imperer</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Gazellevisor</b></a> in your <b>Inventory.</b>
@@ -1210,6 +1235,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </ul>
         <br>
 Having this weapon in your <b>Inventory</b> allows you to use <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Femme Cards</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Femme"><b>Kamen Rider Femme</b></a>.
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/9ea03017-4405-4657-a090-cbe3bdf4593d" /><br>
 Crafted with:
@@ -1250,6 +1276,7 @@ Crafted with:
                 1 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Wingslasher Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Femme"><b>Kamen Rider Femme</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Blancvisor</b></a> in your <b>Inventory.</b>
@@ -1342,6 +1369,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragsaber Sword Vent Card (Ryuga)</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuga"><b>Kamen Rider Ryuga</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Blackdragvisor</b></a> in your <b>Inventory.</b>
@@ -1372,6 +1400,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow, and shoots Fireballs.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragclaw Strike Vent Card (Ryuga)</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuga"><b>Kamen Rider Ryuga</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Blackdragvisor</b></a> in your <b>Inventory.</b>
@@ -1422,6 +1451,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Bow, and shoots Fireballs.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Blackdragvisorzwei Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuga"><b>Kamen Rider Ryuga</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Blackdragvisor</b></a> in your <b>Inventory.</b>
@@ -1493,6 +1523,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Biowinder Hold Vent Card </b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Verde"><b>Kamen Rider Verde</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Biovisor</b></a> in your <b>Inventory.</b>
@@ -1564,6 +1595,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Slashdagger Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Alternative"><b>Alternative</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Slashvisor</b></a> in your <b>Inventory.</b>
@@ -1635,6 +1667,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Abysssaber Sword Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Abyss"><b>Kamen Rider Abyss</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Abyssvisor</b></a> in your <b>Inventory.</b>
@@ -1664,6 +1697,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
                 1 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <br>
 Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Abyssclaw Strike Vent Card</b></a> if you are transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Abyss"><b>Kamen Rider Abyss</b></a>, and have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Abyssvisor</b></a> in your <b>Inventory.</b>
@@ -1696,6 +1730,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
             </li>
         </ul>
         <br>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/0335ca54-afe2-433d-b217-b19d32598826" />
 <br>
