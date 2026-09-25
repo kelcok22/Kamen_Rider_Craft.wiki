@@ -66,13 +66,50 @@ Boss Spawns:
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Orga-(Mob)">
                                 Kamen Rider Orga
                                 <img width="16" height="16" alt="orgadriver" src="https://github.com/user-attachments/assets/b74d0de8-8692-436c-a8f1-d1828d0afebd" /></a> (10%)
-                            </a>
                         </li>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Muez-(Mob)">
                                 Kamen Rider Muez
                                 <img width="16" height="16" alt="muez_driver" src="https://github.com/user-attachments/assets/393f4692-7c1e-4336-9f04-632221ad2290" /></a> (10%)
-                            </a>
                         </li>
 <br>
 This Mob appears in: <b>Kamen Rider Faiz (2003, TV show)</b>
+<details>
+    <summary>
+        <h3>Riotrooper V2
+<img width="16" height="16" alt="sic_hero_saga" src="https://github.com/user-attachments/assets/2f80362e-2e71-4c3a-9db8-bab77c45a66d" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Riotrooper-V2"><b>Riotrooper V2</b></a> armor, and thus has this armors effects.
+<br>
+<br>
+Fighting this mob with an <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>S.I.C. Hero Saga</b></a> in your inventory will transform this mob into <b>Riotrooper V2</b>.
+<br>
+<br>
+<img width="255" height="521" alt="Riotrooper V2" src="https://github.com/user-attachments/assets/322af660-2399-4726-a500-a3b47157cf68" />
+<ul>
+<br>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="blank_mission_memory" src="https://github.com/user-attachments/assets/bce43e40-83b4-4a86-9e19-a54a0142d68e" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Blank Mission Memories</b> </li>
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="blank_mission_memory" src="https://github.com/user-attachments/assets/bce43e40-83b4-4a86-9e19-a54a0142d68e" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Blank Mission Memory</b></a>(50%) </li>
+                    <li>
+                        <img width="16" height="16" alt="neo_alpa_mission_memory" src="https://github.com/user-attachments/assets/a2c0d79b-1359-480f-abd5-52898e25a153" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Neo-Alpa Mission Memory</b></a>(17%) </li>
+                    <li>
+                        <img width="16" height="16" alt="pyron_mission_memory" src="https://github.com/user-attachments/assets/a7dc1b20-77d5-45d7-a95b-89052b92a2a7" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Pyron Mission Memory</b></a>(17%) </li>
+                    <li>
+                        <img width="16" height="16" alt="seeda_mission_memory" src="https://github.com/user-attachments/assets/c9a0e244-24b2-41ed-a78b-6ee3da17f97b" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Seeda Mission Memory</b></a>(17%) </li>
+                </ul>
+    </ul>
+<br>
+This Mob appears in: <b>Lost World (2005, S.I.C. Hero Saga)</b>
+</details>
