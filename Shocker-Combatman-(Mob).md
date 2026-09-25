@@ -66,7 +66,7 @@ Boss Spawns:
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">
                                 Shocker Rider
-                                <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44"></a> (10%)
+                                <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5a013729-aa9c-4567-b8cd-f0e0f9041b44"></a> (20%)
                         </li>
 <br>
 This Mob appears in: <b>Kamen Rider (1971, TV show)</b>
