@@ -211,7 +211,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
-        <b><h2>This weapon functions as a SwordGun.</h2></b>
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7b2e5c4c-1755-4c75-894f-3c13e84b333d" />
 <br>
@@ -293,7 +293,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
-        <b><h2>This weapon functions as a SwordGun.</h2></b>
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f297e1c5-0667-4bf7-8963-2798e0225054" />
 <br>
@@ -894,7 +894,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
-        <b><h2>This weapon functions as a SwordGun.</h2></b>
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/22dc20f2-f2a0-4b41-b141-450e8a5c4319" />
 <br>
@@ -1031,7 +1031,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
-        <b><h2>This weapon functions as a SwordGun.</h2></b>
+        <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ba657d5d-1e9f-425e-afbf-c5f95871eb93" />
 <br>
