@@ -24,6 +24,7 @@
                 1,6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="245" height="119" alt="image" src="https://github.com/user-attachments/assets/5572ae66-3e88-47b7-ba6d-7096bbfcf83f" />
 <br>
