@@ -31,6 +31,7 @@
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/589c3183-d63d-4fcd-9224-3f98aff6cf01" />
 <br>
@@ -75,6 +76,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/de1d59a3-cba6-405a-9234-7f0a66598754" />
 <br>
@@ -119,6 +121,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="245" height="122" alt="image" src="https://github.com/user-attachments/assets/c3e43479-df4f-4077-a9a8-f36c0574f54b" />
 <br>
@@ -163,6 +166,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="245" height="123" alt="image" src="https://github.com/user-attachments/assets/9b46d2d7-8f07-484c-8608-2f72bb16a4d3" />
 <br>
@@ -216,6 +220,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="247" height="124" alt="image" src="https://github.com/user-attachments/assets/c5062932-ee4f-485c-8b4a-ea8165f4122a" />
 <br>
@@ -263,6 +268,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="122" alt="image" src="https://github.com/user-attachments/assets/f0ba4dd3-9f0c-4408-9938-dc1cd5f6f109" />
 <br>
@@ -310,6 +316,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Fireball Launcher.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="243" height="122" alt="image" src="https://github.com/user-attachments/assets/c953d032-191f-4ef3-9bd9-3a287fe0ab1e" />
 <br>
@@ -357,6 +364,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/39b2c83e-659e-4e24-8b31-90503fc0e3a0" />
 <br>
@@ -404,6 +412,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/39b2c83e-659e-4e24-8b31-90503fc0e3a0" />
 <br>
@@ -451,6 +460,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Blaster, and fires multiple shots rapidly.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/f03f2504-08a9-4815-b1d6-58d468673882" />
 <br>
@@ -498,6 +508,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Rocket Launcher.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/f03f2504-08a9-4815-b1d6-58d468673882" />
 <br>
@@ -548,6 +559,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/7bb783b5-3918-4de5-abd6-e56f7d426654" />
 <br>
@@ -595,6 +607,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Blaster, and fires in bursts of 3 shots.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/2acc08dd-8ddd-4764-a756-1d5d3548ceab" />
 <br>
@@ -642,6 +655,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="248" height="123" alt="image" src="https://github.com/user-attachments/assets/0f776084-5982-4451-8bea-3a5ada42d786" />
 <br>
@@ -767,6 +781,7 @@ Crafted with:
                 5 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Rocket Launcher, and fires in bursts of 3.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="244" height="124" alt="image" src="https://github.com/user-attachments/assets/a054819d-71c7-4c91-ba62-58890ffd2e35" />
 <br>
@@ -820,6 +835,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="244" height="122" alt="image" src="https://github.com/user-attachments/assets/2d9d9a65-55c3-4e3f-84a9-6e65194a7bfe" />
 <br>
@@ -876,6 +892,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Anguis Masculus
@@ -905,6 +922,7 @@ Crafted with:
                 1.6 Attack Speed
             </li>
         </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/El-of-the-Water">El of the Water
