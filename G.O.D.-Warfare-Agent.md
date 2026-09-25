@@ -62,6 +62,12 @@ Spawns in:
     </ul>
 </details>
 <br>
-Has a 20% chance to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Apollogeist-(Mob)">Apollogeist.</b>
+Boss Spawns:
+<br>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Apollogeist-(Mob)">
+                                Apollogeist
+                                <img width="16" height="16" alt="apollogeist_belt" src="https://github.com/user-attachments/assets/e898e6ad-c5fc-45c0-a14f-df72089cafbc" /></a> (20%)
+                        </li>
 <br>
 This Mob appears in: <b>Kamen Rider X (1974, TV show)</b>
