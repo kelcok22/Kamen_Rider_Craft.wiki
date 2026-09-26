@@ -1457,3 +1457,107 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+        <details>
+            <summary>
+                Kamen Rider Blade (2004)            
+<img width="16" height="16" alt="bladehead" src="https://github.com/user-attachments/assets/efc5ca4d-a3c8-4025-9703-abeeda3ef0cb" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">
+                                Kamen Rider Blade
+                                <img width="16" height="16" alt="bladedriver" src="https://github.com/user-attachments/assets/103a1d56-7f83-4e27-8143-a190860133a7" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">
+                                Kamen Rider Garren
+                                <img width="16" height="16" alt="garrendriver" src="https://github.com/user-attachments/assets/d76bf0aa-99c3-4b69-adb1-82d76d43006b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Chalice">
+                                Kamen Rider Chalice
+                                <img width="16" height="16" alt="chalicerouzer" src="https://github.com/user-attachments/assets/0f448c6f-14a7-4bd3-a98f-c9b4da85a2eb" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">
+                                Kamen Rider Leangle
+                                <img width="16" height="16" alt="leangle_belt" src="https://github.com/user-attachments/assets/bcdcce0f-40a9-41af-a042-a48b4a90de08" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Glaive">
+                                Kamen Rider Glaive
+                                <img width="16" height="16" alt="glaive_buckle" src="https://github.com/user-attachments/assets/5c22cec6-f785-4d83-82d3-c8f76c049faa" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Lance">
+                                Kamen Rider Lance
+                                <img width="16" height="16" alt="lance_buckle" src="https://github.com/user-attachments/assets/2c55c911-f9e8-4717-bdc1-ffcd5cc1d615" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Larc">
+                                Kamen Rider Larc
+                                <img width="16" height="16" alt="larc_buckle" src="https://github.com/user-attachments/assets/0378a14a-ef51-490f-9c12-bf6008240eff" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
+                                Undead
+                                <img width="16" height="16" alt="undead_buckle" src="https://github.com/user-attachments/assets/82d8465b-3b46-4d98-81f4-a1b48efb6b42" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead">
+                                Joker Undead
+                                <img width="16" height="16" alt="black_jokerrouzer" src="https://github.com/user-attachments/assets/ef5100a3-44a1-4dba-9aa1-95c2df969120" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead">
+                                Albino Joker Undead
+                                <img width="16" height="16" alt="albino_jokerrouzer" src="https://github.com/user-attachments/assets/89b30f2f-ebfb-46e8-b6aa-84713fd322ad" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fake-Blade">
+                                Kamen Rider Fake Blade
+                                <img width="16" height="16" alt="bladedriver" src="https://github.com/user-attachments/assets/103a1d56-7f83-4e27-8143-a190860133a7" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Taiyaki-Master">
+                                Taiyaki Master Ultimate Form
+                                <img width="16" height="16" alt="taiyaki_secret_weapon" src="https://github.com/user-attachments/assets/9cb73bac-eafd-4819-bd28-6c65804f3b24" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Logo">Blade Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Weapons">
+                                Weapons
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
