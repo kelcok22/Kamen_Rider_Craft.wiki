@@ -13,7 +13,7 @@ This Kaijin transforms with the
     <b><h2>This Kaijins effects include:</h2></b>
     <ul>
         <li>
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/6d267d10-d256-4e43-ad3f-1084d0d58448" />
             Slash II
         </li>
         <li>
