@@ -2,7 +2,7 @@
 This Kaijin transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">
 <img width="16" height="16" alt="albino_jokerrouzer" src="https://github.com/user-attachments/assets/4f6d13d0-aedf-421c-8563-64966ffd025c" />
-<b>Undead Rouzer</b>.
+<b>Undead Rouzer (Albino Joker)</b>.
 </a>
 
 <ul>
