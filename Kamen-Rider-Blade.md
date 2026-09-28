@@ -34,6 +34,17 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>Kamen Rider Blade (2004, TV show)</b>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="time" src="https://github.com/user-attachments/assets/5fa01646-4ab5-4365-b9e7-92e8817e2bd3" /><b>Time</a> Effect</b> is applied, this forms suit will change:</b></li>
+<br>
+<br>
+<img width="255" height="565" alt="Piss blade" src="https://github.com/user-attachments/assets/33667382-62db-4d56-b88f-36ae97dcf717" />
+</details>
     </ul>
 </details>
 <details>
