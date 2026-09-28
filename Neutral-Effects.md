@@ -76,7 +76,7 @@ Higher levels Decrease the size further.
 <img width="18" height="18" alt="dark_aura" src="https://github.com/user-attachments/assets/d752a43d-d1c5-44a4-9167-59b1e1d76ee1" />
 </h3></summary>
     <ul>
-Makes villagers run from the user, however also makes Kamen Rider Craft mobs not attack the player.
+Makes villagers run from the user, however also makes Kamen Rider Craft mobs not attack the user.
 <br>
 <br>
 <img width="792" height="538" alt="image" src="https://github.com/user-attachments/assets/02321741-8523-46d5-b9f3-b3ce6d7005af" />
@@ -96,5 +96,17 @@ Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.c
 <br>
 <br>
 <img width="529" height="304" alt="image" src="https://github.com/user-attachments/assets/4c13621b-da1a-4f3d-b827-a1b260f6f311" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Time
+<img width="18" height="18" alt="time" src="https://github.com/user-attachments/assets/9d4d718d-5a50-4520-833c-55ad65884c9e" />
+</h3></summary>
+    <ul>
+Speeds up the day/night cycle.
+<br>
+<br>
+<img width="446" height="406" alt="image" src="https://github.com/user-attachments/assets/a1928229-6a7c-439e-90a2-8d60992d8759" />
 </ul>
 </details>
