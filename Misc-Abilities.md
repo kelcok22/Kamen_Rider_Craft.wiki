@@ -48,3 +48,20 @@ Fires a rocket in the direction the user is looking.
 <img width="970" height="694" alt="20260920-0229-16 4647941" src="https://github.com/user-attachments/assets/a847c4c3-6b5d-4d2f-9dc9-45ecff189036" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Special Turbo
+<img width="16" height="16" alt="taiyaki_secret_weapon" src="https://github.com/user-attachments/assets/969fb6cd-924c-4562-819d-5dd115f0b979" />
+</h3></summary>
+    <ul>
+Applies the <b><img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/8ae7c68b-53af-4cd6-82f9-2c931bb48ccc" />Speed III, 
+<img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/bddeb984-71b2-42aa-80a2-a3476cc39916" /> Strength II, 
+<img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/e7d1afb8-7576-4a69-976c-fdd0a37806e0" /> Resistance, and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"> <img width="18" height="18" alt="fire_slash" src="https://github.com/user-attachments/assets/0fb552dd-eedd-4940-8fac-df3e2e5c74fb" />Fire Slash</b></a> effects.
+<br>
+<br>
+Also leaves a <b>Trail of fire</b> behind the user.
+<br>
+<br>
+<img width="506" height="327" alt="image" src="https://github.com/user-attachments/assets/67510c6c-d8c8-4bcd-8ac6-5c0ca162fd89" />
+</ul>
+</details>
