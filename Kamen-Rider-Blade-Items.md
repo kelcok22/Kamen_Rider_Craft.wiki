@@ -30,6 +30,38 @@ Crafted with:
 </details>
         <details>
     <summary>
+        <h3>Proper Blank Rouze Card
+<img width="16" height="16" alt="proper_blank_upper" src="https://github.com/user-attachments/assets/446da113-7f80-4d22-bc32-ec8db67d4de6" />
+</h3></summary>
+    <ul>
+           Used to craft the<b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor"> Undead Buckle.</a></b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f2cb2e2a-0b4e-418e-9ff0-6863da025966" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Card</b></a>
+<li> 1 <b>Lapis Lazuli</b></a>
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Proper Blank Rouze Card (Royal Club)
+<img width="16" height="16" alt="proper_blank_royal" src="https://github.com/user-attachments/assets/2fb70ca1-0801-4ea2-9267-44c98c859258" />
+</h3></summary>
+    <ul>
+           Used to craft the<b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"> Vanity Rouze Card (Blank).</a></b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ab79c6a5-6850-44ba-a333-bbbf8fbca8a2" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Card</b></a>
+<li> 1 <b>Diamond</b></a>
+    </ul>
+</details>
+        <details>
+    <summary>
         <h3>Proper Blank Rouze Card (Wild Ace)
 <img width="16" height="16" alt="proper_blank" src="https://github.com/user-attachments/assets/9a6281bd-561c-4843-ad37-2fab81cbb592" />
 </h3></summary>
@@ -51,10 +83,10 @@ Crafted with:
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9fd5973b-1659-4145-87ab-f780e0945ed7" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/86bd3c6c-545b-4e42-b108-f44361c488fa" />
 <br>
 Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Card</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Proper Blank Rouze Card (Royal Club)</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Beetle Rouze Card</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Stag Rouze Card</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Mantis Rouze Card</b></a>
