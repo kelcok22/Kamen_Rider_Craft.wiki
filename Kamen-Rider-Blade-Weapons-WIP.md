@@ -70,113 +70,23 @@ Crafted with:
 </details>
 <details>
     <summary>
-        <h3>Faiz Phone
-<img width="16" height="16" alt="faiz_phone" src="https://github.com/user-attachments/assets/4724cc85-924b-477c-91ac-7d9ba66a7af3" />
+        <h3>King Rouzer
+<img width="16" height="16" alt="kingrouzer" src="https://github.com/user-attachments/assets/d520f4d1-13c6-4bdf-b377-bedac4da7cf3" />
         </h3>
     </summary>
     <ul>
         <br>
         <br>
         Primarily used by
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">
-            <b>Kamen Rider Faiz.</b>
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">
+            <b>Kamen Rider Blade.</b>
         </a>
         <br>
         <br>
         <b><h2>This weapon's stats are:</h2></b>
         <ul>
             <li>
-                8 Attack Damage
-            </li>
-            <li>
-                1.6 Attack Speed
-            </li>
-        </ul>
-        <b><h2>This weapon functions as a Bow.</h2></b>
-        <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c3e99996-f7ce-44fb-a26c-caa5899d4351" />
-<br>
-Crafted with:
-<blockquote>
-    <li>
-        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Blank Mission Memories</b>
-    </li>
-    <li>
-        1
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items">
-            <b>Faiz Mission Memory</b>
-        </a>
-    </li>
-    <li>
-        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
-    </li>
-</blockquote>
-    </ul>
-</details>
-<details>
-    <summary>
-        <h3>Faiz Phone Pointer Mode
-<img width="16" height="16" alt="faiz_phone_pointer" src="https://github.com/user-attachments/assets/0979dea7-e477-4200-8f15-9f9156b70d7b" />
-        </h3>
-    </summary>
-    <ul>
-        <br>
-        <br>
-        Primarily used by
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">
-            <b>Kamen Rider Faiz.</b>
-        </a>
-        <br>
-        <br>
-        <b><h2>This weapon's stats are:</h2></b>
-        <ul>
-            <li>
-                8 Attack Damage
-            </li>
-            <li>
-                1.6 Attack Speed
-            </li>
-        </ul>
-        <b><h2>This weapon functions as a Bow.</h2></b>
-        <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/cea59c93-d5f3-4f5a-b6e6-a95658be8c02" />
-<br>
-Crafted with:
-<blockquote>
-    <li>
-        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Blank Mission Memory</b>
-    </li>
-    <li>
-        1
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Weapons">
-            <b>Faiz Phone</b>
-        </a>
-    </li>
-    <li>
-        3 <b>Iron Ingots</b>
-    </li>
-</blockquote>
-    </ul>
-</details>
-<details>
-    <summary>
-        <h3>Faiz Shot
-<img width="16" height="16" alt="faiz_shot" src="https://github.com/user-attachments/assets/ab83c4e6-5177-4775-abe1-807d4b4a5e1e" />
-        </h3>
-    </summary>
-    <ul>
-        <br>
-        <br>
-        Primarily used by
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">
-            <b>Kamen Rider Faiz.</b>
-        </a>
-        <br>
-        <br>
-        <b><h2>This weapon's stats are:</h2></b>
-        <ul>
-            <li>
-                7 Attack Damage
+                13 Attack Damage
             </li>
             <li>
                 1.6 Attack Speed
@@ -184,69 +94,76 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e1101ca2-20dc-4d8b-8db9-55ba1523c1ab" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9665ac0d-4266-4394-adcd-27fd6365159f" />
 <br>
 Crafted with:
 <blockquote>
     <li>
-        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Blank Mission Memories</b>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
     </li>
     <li>
         1
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items">
-            <b>Faiz Mission Memory</b>
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Evolution Caucasus Rouze Card</b>
         </a>
     </li>
     <li>
         1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
 </blockquote>
+</details>
     </ul>
 </details>
 <details>
     <summary>
-        <h3>Faiz Blaster
-<img width="16" height="16" alt="faiz_blaster" src="https://github.com/user-attachments/assets/d560c406-c014-4afc-b387-3fabab528d2c" />
+        <h3>Garren Weapons
+<img width="16" height="16" alt="garrenrouzer" src="https://github.com/user-attachments/assets/e0f641b7-0d90-4830-ac29-c48e0335898f" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Garren Rouzer
+<img width="16" height="16" alt="garrenrouzer" src="https://github.com/user-attachments/assets/e0f641b7-0d90-4830-ac29-c48e0335898f" />
         </h3>
     </summary>
     <ul>
         <br>
         <br>
         Primarily used by
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz">
-            <b>Kamen Rider Faiz.</b>
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">
+            <b>Kamen Rider Garren.</b>
         </a>
         <br>
         <br>
         <b><h2>This weapon's stats are:</h2></b>
         <ul>
             <li>
-                16 Attack Damage
+                0 Attack Damage
             </li>
             <li>
                 1.6 Attack Speed
             </li>
         </ul>
-        <b><h2>This weapon functions as a Bow.</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7b2e5c4c-1755-4c75-894f-3c13e84b333d" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e5b04b2a-8645-4436-b7ca-35cfba662e6d" />
 <br>
 Crafted with:
 <blockquote>
     <li>
-        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b>Blank Mission Memories</b>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
     </li>
     <li>
         1
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items">
-            <b>Faiz Blaster Mission Memory</b>
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Change Stag Rouze Card</b>
         </a>
     </li>
     <li>
         1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
     </li>
 </blockquote>
-    </ul>
 <details>
     <summary>
         <h3>Special Features
@@ -254,27 +171,60 @@ Crafted with:
     <ul>
 <details>
     <summary>
-        <h3>Blaster Mode
+        <h3>Empowered Garren Rouzer
 </h3></summary>
     <ul>
                     <li>
-                         When charging this weapon, its texture will change:</b></li>
+                         When using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren"><b>Kamen Rider Garren's</a> Jack Form</b>, this weapons texture will change:</b></li>
 <br>
-<img width="160" height="160" alt="Faiz Blaster" src="https://github.com/user-attachments/assets/7e1aee61-2825-48ca-9d42-f8036acd1f44" />
+<img width="160" height="160" alt="Jack garrenrouzer" src="https://github.com/user-attachments/assets/4aa82a38-d215-4fb8-84fe-7329130b7399" />
+</details>
+</details>
+    </ul>
 </details>
 <details>
     <summary>
-        <h3>Faiz Blaster Gold
-<img width="16" height="16" alt="faiz_blaster_gold" src="https://github.com/user-attachments/assets/7abfbb77-20c4-4899-aff9-8e49b588de58" />
-</h3></summary>
+        <h3>King Rouzer (Garren)
+<img width="16" height="16" alt="garren_kingrouzer" src="https://github.com/user-attachments/assets/b6041107-5101-4f37-a0be-ea0766780f92" />
+        </h3>
+    </summary>
     <ul>
-                    <li>
-                         When using one of <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz"><b>Kamen Rider Faiz's</a> Faiz Blaster (Gold Version) forms</b>, this weapons texture will change:</b></li>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">
+            <b>Kamen Rider Garren.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                0 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f0fddcfd-faec-4463-9c71-3ce3da85dd7f" />
 <br>
-<img width="160" height="160" alt="Faiz Blaster Gold Sword" src="https://github.com/user-attachments/assets/b12ea776-6536-4073-b058-7bf6146f829d" />
-<img width="160" height="160" alt="Faiz Blaster Gold" src="https://github.com/user-attachments/assets/c4f0c4e0-4802-4e3a-86bd-cfc188a9beb3" />
-</details>
-</details>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Evolution Giraffa Rouze Card</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
     </ul>
 </details>
