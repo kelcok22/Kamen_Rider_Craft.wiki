@@ -259,16 +259,25 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                7 Attack Damage
+                Projectile: Laser
             </li>
             <li>
-                1.6 Attack Speed
+                Damage: 8
+            </li>
+            <li>
+                Fire rate: 1 projectile every 0.6 seconds
+            </li>
+            <li>
+                Max Ammo: 6 projectiles per reload
+            </li>
+            <li>
+                Reload Time: 3 seconds
             </li>
         </ul>
-        <b><h2>This weapon functions as a Blaster.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="249" height="122" alt="image" src="https://github.com/user-attachments/assets/f0ba4dd3-9f0c-4408-9938-dc1cd5f6f109" />
 <br>
@@ -307,16 +316,25 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                7 Attack Damage
+                Projectile: Small Fireball
             </li>
             <li>
-                1.6 Attack Speed
+                Damage: 6
+            </li>
+            <li>
+                Max Ammo: 6 projectiles per reload
+            </li>
+            <li>
+                Reload Time: 4 seconds
+            </li>
+            <li>
+                Explosion Power: 3
             </li>
         </ul>
-        <b><h2>This weapon functions as a Fireball Launcher.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="243" height="122" alt="image" src="https://github.com/user-attachments/assets/c953d032-191f-4ef3-9bd9-3a287fe0ab1e" />
 <br>
@@ -451,16 +469,25 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                8 Attack Damage
+                Projectile: Short Laser
             </li>
             <li>
-                1.6 Attack Speed
+                Damage: 4
+            </li>
+            <li>
+                Fire rate: 1 projectile every 0.15 seconds
+            </li>
+            <li>
+                Max Ammo: 30 projectiles per reload
+            </li>
+            <li>
+                Reload Time: 4 seconds
             </li>
         </ul>
-        <b><h2>This weapon functions as a Blaster, and fires multiple shots rapidly.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/f03f2504-08a9-4815-b1d6-58d468673882" />
 <br>
@@ -499,16 +526,25 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                8 Attack Damage
+                Projectile: Rocket
             </li>
             <li>
-                1.6 Attack Speed
+                Damage: 8
+            </li>
+            <li>
+                Max Ammo: 1 projectile per reload
+            </li>
+            <li>
+                Reload Time: 5 seconds
+            </li>
+            <li>
+                Explosion Power: 5
             </li>
         </ul>
-        <b><h2>This weapon functions as a Rocket Launcher.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/f03f2504-08a9-4815-b1d6-58d468673882" />
 <br>
@@ -598,16 +634,25 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                7 Attack Damage
+                Projectile: Laser
             </li>
             <li>
-                1.6 Attack Speed
+                Damage: 4
+            </li>
+            <li>
+                Fire rate: 1 projectile every 0.15 seconds
+            </li>
+            <li>
+                Max Ammo: 3 projectiles per reload
+            </li>
+            <li>
+                Reload Time: 1 seconds
             </li>
         </ul>
-        <b><h2>This weapon functions as a Blaster, and fires in bursts of 3 shots.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/2acc08dd-8ddd-4764-a756-1d5d3548ceab" />
 <br>
@@ -772,16 +817,28 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                8 Attack Damage
+                Projectile: Rocket
             </li>
             <li>
-                5 Attack Speed
+                Damage: 8
+            </li>
+            <li>
+                Fire rate: 1 projectile every 0.75 seconds
+            </li>
+            <li>
+                Max Ammo: 4 projectiles per reload
+            </li>
+            <li>
+                Reload Time: 10 seconds
+            </li>
+            <li>
+                Explosion Power: 5
             </li>
         </ul>
-        <b><h2>This weapon functions as a Rocket Launcher, and fires in bursts of 3.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="244" height="124" alt="image" src="https://github.com/user-attachments/assets/a054819d-71c7-4c91-ba62-58890ffd2e35" />
 <br>
@@ -826,16 +883,25 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                7 Attack Damage
+                Projectile: Laser
             </li>
             <li>
-                1.6 Attack Speed
+                Damage: 8
+            </li>
+            <li>
+                Fire rate: 1 projectile every 0.6 seconds
+            </li>
+            <li>
+                Max Ammo: 6 projectiles per reload
+            </li>
+            <li>
+                Reload Time: 3 seconds
             </li>
         </ul>
-        <b><h2>This weapon functions as a Blaster.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="244" height="122" alt="image" src="https://github.com/user-attachments/assets/2d9d9a65-55c3-4e3f-84a9-6e65194a7bfe" />
 <br>
