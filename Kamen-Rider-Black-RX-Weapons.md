@@ -21,7 +21,7 @@
                 7 Attack Damage
             </li>
             <li>
-                1,6 Attack Speed
+                1.6 Attack Speed
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
@@ -66,7 +66,7 @@ Crafted with:
                 7 Attack Damage
             </li>
             <li>
-                1,6 Attack Speed
+                1.6 Attack Speed
             </li>
         </ul>
         <b><h2>This weapon functions as a Bow.</h2></b>
@@ -111,7 +111,7 @@ Crafted with:
                 7 Attack Damage
             </li>
             <li>
-                1,6 Attack Speed
+                1.6 Attack Speed
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
@@ -156,7 +156,7 @@ Crafted with:
                 7 Attack Damage
             </li>
             <li>
-                1,6 Attack Speed
+                1.6 Attack Speed
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
