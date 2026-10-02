@@ -898,5 +898,163 @@ Crafted with:
     </li>
 </blockquote>
 </details>
+<details>
+    <summary>
+        <h3>Helltar
+<img width="16" height="16" alt="giraffa_helltar" src="https://github.com/user-attachments/assets/7f64f6b9-01a9-4d81-929e-3fab99017c15" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by the
+            <b>Giraffa Undead.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                17 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+Item is currently Unobtainable.
+</details>
+<details>
+    <summary>
+        <h3>Skeltar
+<img width="16" height="16" alt="giraffa_skeltar" src="https://github.com/user-attachments/assets/2e1fb56d-f68e-4789-8e40-facb90ab7061" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by the
+            <b>Giraffa Undead.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                17 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+Item is currently Unobtainable.
+</details>
+<details>
+    <summary>
+        <h3>Mantis
+<img width="16" height="16" alt="joker_mantis" src="https://github.com/user-attachments/assets/fb8ff90b-5dfd-4439-a4fc-6513adea5678" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead">
+            <b>Joker Undead.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                23 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+Item is currently Unobtainable.
+</details>
+<details>
+    <summary>
+        <h3>Death Scythe
+<img width="16" height="16" alt="albino_joker_death_scythe" src="https://github.com/user-attachments/assets/ba8fec57-4eb4-4c6e-9b75-6595528ecb95" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead">
+            <b>Albino Joker Undead.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                23 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+Item is currently Unobtainable.
+</details>
     </ul>
+</details>
+<details>
+    <summary>
+        <h3>Taiyaki Mold
+<img width="16" height="16" alt="taiyaki_mold" src="https://github.com/user-attachments/assets/87713c7e-b6a0-4ed6-8c62-896aac9eb1fb" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Taiyaki-Master">
+            <b>Taiyaki Master Ultimate Form.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                9 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<img width="367" height="182" alt="image" src="https://github.com/user-attachments/assets/a5f1bcd8-4a0a-4d75-9e2c-be018423573d" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+    <li>
+        5 <b>Iron Ingots</b>
+    </li>
+    <li>
+        1 <b>Raw Cod</b>
+    </li>
+</blockquote>
 </details>
