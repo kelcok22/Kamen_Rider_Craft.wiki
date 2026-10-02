@@ -88,16 +88,25 @@ Crafted with:
         </a>
         <br>
         <br>
-        <b><h2>This weapon's stats are:</h2></b>
+        <b><h2>This weapon functions as a Blaster.</h2></b>
+Details:
         <ul>
             <li>
-                8 Attack Damage
+                Projectile: Spectral Arrows
             </li>
             <li>
-                1.6 Attack Speed
+                Damage: 8
+            </li>
+            <li>
+                Fire rate: 1 projectile every 0.6 seconds
+            </li>
+            <li>
+                Max Ammo: 6 projectiles per reload
+            </li>
+            <li>
+                Reload Time: 3 seconds
             </li>
         </ul>
-        <b><h2>This weapon functions as a Blaster, and fires Spectral Arrows.</h2></b>
         <b><h2>How to obtain:</h2></b>
 <img width="246" height="123" alt="image" src="https://github.com/user-attachments/assets/bb056784-a7ed-444b-821f-693bea88253d" />
 <br>
