@@ -22,7 +22,7 @@ This rider transforms with the
             </li>
     </ul>
     <br>
-        This form appears in: <b>Kamen Rider Hibiki (2005, TV show)</b>
+        This rider appears in: <b>Kamen Rider Hibiki (2005, TV show)</b>
 </ul>
 <h2> Extra</h2>
 <hr>
