@@ -2,7 +2,7 @@
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">
 <img width="16" height="16" alt="tokidriver" src="https://github.com/user-attachments/assets/c7b28759-aec2-43b3-964f-066686da4eae" />
-<b>Ongekimei Narukaze</b>.
+<b>Ongekimei (Touki)</b>.
 </a>
 
 <ul>
