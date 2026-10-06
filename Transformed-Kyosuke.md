@@ -1,7 +1,7 @@
 ### This page goes over the effects for <b>Transformed Kyosuke.</b>
 This debatable rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">
-<img width="16" height="16" alt="eikidriver" src="https://github.com/user-attachments/assets/fde59d69-8f13-4efc-ac68-121b0d8e6dc5" />
+<img width="16" height="16" alt="kyosukedriver" src="https://github.com/user-attachments/assets/1fee385e-c62c-4df7-9355-16ccae5393a7" />
 <b>Ongekiko (Transformed Kyosuke)</b>.
 </a>
 
