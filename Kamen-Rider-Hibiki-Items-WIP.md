@@ -137,6 +137,131 @@ Crafted with:
 <li> 2 <b>Gold Ingots</b>
 </ul>
 </details>
+        <details>
+    <summary>
+        <h3>Henshin Onsa (Gouki)
+<img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/e8f2526f-4a7c-4104-9fc8-3a6a10eb4b8f" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">Ongekiko Kongou</a>.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/d1abd392-7762-4654-b953-dc59d5266c46" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b></a>
+<li> 1 <b>Bricks</b>
+<li> 2 <b>Iron Ingots</b>
+<li> 2 <b>Gold Ingots</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Henshin Onsa (Kyoki)
+<img width="16" height="16" alt="henshin_onsa_kyoki" src="https://github.com/user-attachments/assets/dd6f3159-e3c1-43db-84f1-c6b2bced4c01" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">Ongekiko (Transformed Kyosuke)</a>.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/a5b9e5be-d6f7-4bf4-a0cd-dfbf79e54a3d" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b></a>
+<li> 1 <b>Cracked Stone Bricks</b>
+<li> 4 <b>Iron Ingots</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Henshin Onsa (Kabuki)
+<img width="16" height="16" alt="henshin_onsa_kabuki" src="https://github.com/user-attachments/assets/e8dbf173-38d8-4185-a959-89f1eeb1c8c6" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">Ongekiko (Kabuki)</a>.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kabuki-(Mob)">Kamen Rider Kabuki
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Henshin Onsa (Touki)
+<img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/e8f2526f-4a7c-4104-9fc8-3a6a10eb4b8f" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">Ongekiko (Touki)</a>.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/49a95e7e-06e6-42fc-be6a-0da2a0332a82" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b></a>
+<li> 1 <b>Ice</b>
+<li> 2 <b>Iron Ingots</b>
+<li> 2 <b>Copper Ingots</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Henshin Onsa (Habataki)
+<img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/e8f2526f-4a7c-4104-9fc8-3a6a10eb4b8f" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">Ongekimei (Habataki)</a>.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/953b4363-dac9-4f7c-95af-13f50b3c241a" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b></a>
+<li> 1 <b>Feather</b>
+<li> 2 <b>Iron Ingots</b>
+<li> 2 <b>Gold Ingots</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Henshin Onsa (Kirameki)
+<img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/e8f2526f-4a7c-4104-9fc8-3a6a10eb4b8f" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">Ongekimei (Kirameki)</a>.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/fb08b802-7bed-4766-8628-a3a446af1db5" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b></a>
+<li> 1 <b>Glowstone</b>
+<li> 4 <b>Iron Ingots</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Henshin Onsa (Nishiki)
+<img width="16" height="16" alt="henshin_onsa_nishiki" src="https://github.com/user-attachments/assets/b73e6cc1-dfea-4852-9108-34d072ffc357" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">Ongekiko (Nishiki)</a>.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ceb51ff2-d253-4336-8af7-9f89acc4bffe" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b></a>
+<li> 1 <b>Raw Beef</b>
+<li> 2 <b>Iron Ingots</b>
+<li> 2 <b>Nether Bricks</b>
+</ul>
+</details>
 </details>
 <details>
     <summary>
