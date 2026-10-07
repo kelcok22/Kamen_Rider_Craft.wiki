@@ -111,8 +111,8 @@ Crafted with:
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/cc6c40ed-e287-4a75-ba7f-bb9030bbffc2" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Blank Rouze Cards</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
 </ul>
 </details>
 <details>
