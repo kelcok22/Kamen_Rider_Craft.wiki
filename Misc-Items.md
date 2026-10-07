@@ -6,7 +6,7 @@
 <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/0b0ee18e-d0dd-4892-9dd2-5d54d7d3e443" />
 </h3></summary>
     <ul>
-           Used to craft <b>multiple items in the mod.</a>
+           Used as the <b>Base and Repair Item</b> for multiple <b>Items within the mod</b>.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Drops from:
