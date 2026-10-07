@@ -11,7 +11,7 @@
 <img width="16" height="16" alt="blank_mission_memory" src="https://github.com/user-attachments/assets/a224e98c-b0a0-4217-827f-509849fecd0f" />
 </h3></summary>
     <ul>
-           Used to craft the<b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Faiz-Armor"> Faiz Armor.</a></b>
+           Used as the <b>Base and Repair Item</b> for multiple <b>Kamen Rider Faiz Items</b>.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
