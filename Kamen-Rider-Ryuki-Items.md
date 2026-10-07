@@ -18,7 +18,7 @@
 <img width="16" height="16" alt="contract_advent" src="https://github.com/user-attachments/assets/01c1ba11-af4d-411f-b7f5-2b266d0e2b3a" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki</a>, <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight</a>,</b> and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">Kamen Rider Ouja's</a> Blank Forms</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ryuki-Armor">Ryuki Armor</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki</a>, <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight</a>,</b> and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ouja">Kamen Rider Ouja's</a> Blank Forms</b> and used as the <b>Base and Repair Item</b> for multiple <b>Kamen Rider Ryuki Items</b>.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
