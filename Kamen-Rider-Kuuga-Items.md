@@ -12,7 +12,7 @@
 <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/727787ad-2c04-4e07-a4fd-c1293edd4509" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">Kamen Rider Kuuga's</a> Growing Form.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">Kamen Rider Kuuga's</a> Growing Form</b> and            used as the <b>Base and Repair Item</b> for multiple <b>Kamen Rider Kuuga Items</b>.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
