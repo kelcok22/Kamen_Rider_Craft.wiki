@@ -6,7 +6,7 @@
 <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/1d8a546b-10c3-4cc2-b543-2ca6aac6b78c" />
 </h3></summary>
     <ul>
-           Used to craft the<b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor"> Agito Armor.</a></b>
+           Used as the <b>Base and Repair Item</b> for multiple <b>Kamen Rider Agito Items</b>.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
