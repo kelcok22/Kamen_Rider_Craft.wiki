@@ -12,7 +12,7 @@
 <img width="16" height="16" alt="blank" src="https://github.com/user-attachments/assets/b4a072ba-5de7-47d9-a0d0-8ab5fe4b4137" />
 </h3></summary>
     <ul>
-           Used to craft the<b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor"> Blade Armor.</a></b>
+           Used as the <b>Base and Repair Item</b> for a majority of <b>Kamen Rider Blade Items</b>.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
