@@ -1748,3 +1748,285 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 </details>
             </ul>
         </details>
+            </ul>
+        </details>
+            </ul>
+        </details>
+<details>
+    <summary>
+        Reiwa Era Riders
+        <img width="16" height="16" alt="zero_onehead" src="https://github.com/user-attachments/assets/2b795b9d-0ab6-45cd-b297-f9b439e1255b" />
+    </summary>
+    <ul>
+<br>
+        <details>
+            <summary>
+                Kamen Rider Zeztz (2025)
+                <img width="16" height="16" alt="zeztz_head" src="https://github.com/user-attachments/assets/f52276a9-5486-4c38-a7ba-2e67581584be" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">
+                                Kamen Rider Zeztz
+                                <img width="16" height="16" alt="zeztz_driver" src="https://github.com/user-attachments/assets/2806288e-1963-4fbe-b420-a485a5d255cf" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">
+                                Kamen Rider Nox
+                                <img width="16" height="16" alt="nox_driver" src="https://github.com/user-attachments/assets/20ba60f6-acdf-46b9-a771-5c71c6f4448d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn">
+                                Kamen Rider Dawn
+                                <img width="16" height="16" alt="dawn_belt" src="https://github.com/user-attachments/assets/2b64a131-e4c7-4b9c-a4d9-cb7acd0c74e0" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nox-Knight">
+                                Nox Knight
+                                <img width="16" height="16" alt="knight_invoker" src="https://github.com/user-attachments/assets/1bd33fef-e414-4ed1-b713-8144b9a0c96f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three">
+                                Lord Three
+                                <img width="16" height="16" alt="lord_invoker_three" src="https://github.com/user-attachments/assets/ac2f6055-df80-4d18-b69b-64737fd43f92" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Five">
+                                Lord Five
+                                <img width="16" height="16" alt="lord_invoker_three" src="https://github.com/user-attachments/assets/ea236afe-17bb-4bee-9f05-2cff79e1f13b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Six">
+                                Lord Six
+                                <img width="16" height="16" alt="lord_invoker_three" src="https://github.com/user-attachments/assets/43918e4f-6d1c-4701-ac0b-d787032f464b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Zero">
+                                Lord Zero
+                                <img width="16" height="16" alt="lord_invoker_three" src="https://github.com/user-attachments/assets/43918e4f-6d1c-4701-ac0b-d787032f464b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Two">
+                                Lord Two
+                                <img width="16" height="16" alt="lord_invoker_three" src="https://github.com/user-attachments/assets/43918e4f-6d1c-4701-ac0b-d787032f464b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Metamateriam">
+                                Metamateriam
+                                <img width="16" height="16" alt="metamateriam_belt" src="https://github.com/user-attachments/assets/6c0643f1-ad50-4799-8660-b3e846e3510f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness">
+                                Zeztz Darkness Nightmare
+                                <img width="16" height="16" alt="zeztz_darkness_belt" src="https://github.com/user-attachments/assets/9edd50a9-9c49-4a7f-9720-57590d76fdf2" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Mugen">
+                                Kamen Rider Mugen
+                                <img width="16" height="16" alt="mugen_driver" src="https://github.com/user-attachments/assets/7f675457-a2a6-4bae-abfe-b5f9296a35e3" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Knight-Seventeen">
+                                Knight Seventeen
+                                <img width="16" height="16" alt="knight_invoker_seventeen" src="https://github.com/user-attachments/assets/dcc1bd28-ad84-4f3c-a443-97f52109b70a" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Seventeen">
+                                Lord Seventeen
+                                <img width="16" height="16" alt="lord_invoker_seventeen" src="https://github.com/user-attachments/assets/e45268c3-a54d-41ab-8530-14238fb5685f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Thirteen">
+                                Lord Thirteen
+                                <img width="16" height="16" alt="lord_invoker_seventeen" src="https://github.com/user-attachments/assets/d39feccc-cf08-4cd2-8161-2b77e6607e3f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Baby-Nightmare">
+                                Baby Nightmare
+                                <img width="16" height="16" alt="baby_nightmare_belt" src="https://github.com/user-attachments/assets/7c6c973a-dfc1-469c-b399-8bbb9c83af72" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gun-Nightmare">
+                                Gun Nightmare
+                                <img width="16" height="16" alt="gun_nightmare_belt" src="https://github.com/user-attachments/assets/680c9ab3-6373-40f6-a307-88eb4e0f66fe" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Wolf-Nightmare">
+                                Wolf Nightmare
+                                <img width="16" height="16" alt="wolf_nightmare_belt" src="https://github.com/user-attachments/assets/bb6cd994-5b32-450d-add5-6660c5ec2679" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Cat-Nightmare">
+                                Cat Nightmare
+                                <img width="16" height="16" alt="cat_nightmare_belt" src="https://github.com/user-attachments/assets/0697fbb3-8b63-4b5f-a521-6c44a83e8861" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare">
+                                Shadow Nightmare
+                                <img width="16" height="16" alt="shadow_nightmare_belt" src="https://github.com/user-attachments/assets/e24d7881-3c7c-4bda-8312-2057c349c351" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Catastrophe-Gore-Nightmare">
+                                Catastrophe Gore Nightmare
+                                <img width="16" height="16" alt="catastrophe_gore_nightmare_belt" src="https://github.com/user-attachments/assets/ea104bd5-983a-46ca-a649-df40dd29784b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phantom-Gore-Nightmare">
+                                Phantom Gore Nightmare
+                                <img width="16" height="16" alt="phantom_gore_nightmare_belt" src="https://github.com/user-attachments/assets/b5e3fdaa-a5ca-4032-9b67-61076bd11e5f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Oblivion-Gore-Nightmare">
+                                Oblivion Gore Nightmare
+                                <img width="16" height="16" alt="oblivion_gore_nightmare_belt" src="https://github.com/user-attachments/assets/335793bc-eaf5-447d-aa77-d8c8d72097f3" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zero">
+                                Zero
+                                <img width="16" height="16" alt="zeroider_control" src="https://github.com/user-attachments/assets/ebe29274-1709-4243-b089-21f28eeda894" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Baby-Nightmare-(Mob)">
+                                Baby Nightmare
+                                <img width="16" height="16" alt="baby_nightmare_belt" src="https://github.com/user-attachments/assets/7c6c973a-dfc1-469c-b399-8bbb9c83af72" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare">
+                                Nightmare
+                                <img width="16" height="16" alt="cat_nightmare_belt" src="https://github.com/user-attachments/assets/0697fbb3-8b63-4b5f-a521-6c44a83e8861" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare-(Mob)">
+                                Shadow Nightmare
+                                <img width="16" height="16" alt="shadow_nightmare_belt" src="https://github.com/user-attachments/assets/e24d7881-3c7c-4bda-8312-2057c349c351" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nox-Knight-(Mob)">
+                                Nox Knight
+                                <img width="16" height="16" alt="knight_invoker" src="https://github.com/user-attachments/assets/1bd33fef-e414-4ed1-b713-8144b9a0c96f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn-(Mob)">
+                                Kamen Rider Dawn
+                                <img width="16" height="16" alt="dawn_belt" src="https://github.com/user-attachments/assets/2b64a131-e4c7-4b9c-a4d9-cb7acd0c74e0" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)">
+                                Lord Three
+                                <img width="16" height="16" alt="lord_invoker_three" src="https://github.com/user-attachments/assets/ac2f6055-df80-4d18-b69b-64737fd43f92" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness-(Mob)">
+                                Zeztz Darkness Nightmare
+                                <img width="16" height="16" alt="zeztz_darkness_belt" src="https://github.com/user-attachments/assets/9edd50a9-9c49-4a7f-9720-57590d76fdf2" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Catastrophe-Gore-Nightmare-(Mob)">
+                                Catastrophe Gore Nightmare
+                                <img width="16" height="16" alt="catastrophe_gore_nightmare_belt" src="https://github.com/user-attachments/assets/ea104bd5-983a-46ca-a649-df40dd29784b" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phantom-Gore-Nightmare-(Mob)">
+                                Phantom Gore Nightmare
+                                <img width="16" height="16" alt="phantom_gore_nightmare_belt" src="https://github.com/user-attachments/assets/b5e3fdaa-a5ca-4032-9b67-61076bd11e5f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Oblivion-Gore-Nightmare-(Mob)">
+                                Oblivion Gore Nightmare
+                                <img width="16" height="16" alt="oblivion_gore_nightmare_belt" src="https://github.com/user-attachments/assets/335793bc-eaf5-447d-aa77-d8c8d72097f3" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Logo">Zeztz Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztze-Weapons">
+                                Weapons
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Structures</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-City">
+                                Nightmare City
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Prison">
+                                Nightmare Prison
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Garden">
+                                Nightmare Garden
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Warehouse">
+                                Nightmare Warehouse
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/White-Nightmare-Garden">
+                                White Nightmare Garden
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
