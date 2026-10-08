@@ -315,6 +315,54 @@ Found in:
 <li><b> Deepslate Caves</b>
 <ul>
 </details>
+<details>
+    <summary>
+        <h3>Oni Ore
+<img width="16" height="16" alt="stone_hibiki" src="https://github.com/user-attachments/assets/76727604-4973-487e-97dc-235a414e3585" />
+</h3></summary>
+<img width="262" height="291" alt="Stone Hibiki" src="https://github.com/user-attachments/assets/70d81c99-f7c4-4672-a1da-31979e5a3db4" />
+    <ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="oni_ore" src="https://github.com/user-attachments/assets/65d22e28-3a8a-48e2-aafc-2e871de84210" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Red Onishi</b></a></li>
+</ul>
+    </ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+Found in:
+<li><b> Stone Caves</b>
+<ul>
+</details>
+<details>
+    <summary>
+        <h3>Deepslate Oni Ore
+<img width="16" height="16" alt="deepslate_stone_hibiki" src="https://github.com/user-attachments/assets/8de70b23-98b7-4ce5-b395-5797f9b7f24f" />
+</h3></summary>
+<img width="262" height="291" alt="Deepslate Hibiki" src="https://github.com/user-attachments/assets/250d8285-89e9-4517-97ce-4bd9ba6e29a5" />
+    <ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="oni_ore" src="https://github.com/user-attachments/assets/51e7d2b8-fed0-4f51-bf32-a25e5146024f" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Red Onishi</b></a> (60%) </li>
+                    <li>
+                        <img width="16" height="16" alt="oni_orehell" src="https://github.com/user-attachments/assets/667956ec-6d8b-44eb-af80-2ffd721af600" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Cyan Onishi</b></a> (40%) </li>
+</ul>
+    </ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+Found in:
+<li><b> Deepslate Caves</b>
+<ul>
+</details>
 </details>
 <details>
     <summary>
