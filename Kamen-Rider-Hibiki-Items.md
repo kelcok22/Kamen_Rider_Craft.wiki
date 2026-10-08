@@ -17,6 +17,7 @@
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Oni Ore</li>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Oni Ore</li>
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Bakeneko">Bakeneko
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Midaredouji">Midaredouji
     </ul>
