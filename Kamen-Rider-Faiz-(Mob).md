@@ -21,7 +21,7 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
         <h3>Drops
 </h3></summary>
     <ul>
-<h3> This Mob will drop 2 items. </h3>
+<h3> This Mob will drop 3 items. </h3>
 
 <h6> Drop 1:</h6>
                     <li>
