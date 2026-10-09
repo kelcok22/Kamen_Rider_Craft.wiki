@@ -2,6 +2,12 @@
 
 <details>
     <summary>
+        <h3>Punch Based Effects
+<img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/a6f2d05d-90a7-4cd8-93d6-5720eebf76dc" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
         <h3>Punch
 <img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/a6f2d05d-90a7-4cd8-93d6-5720eebf76dc" />
 </h3></summary>
@@ -25,10 +31,18 @@ The user sets entities on fire by punching them.
 <img width="668" height="541" alt="image" src="https://github.com/user-attachments/assets/29d75f08-2d3a-4975-83e7-3e73c018627d" />
 </ul>
 </details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Weapon Based Effects
+<img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/0f6df168-acf7-4f12-af4c-94f9a9ecce9f" />
+</h3></summary>
+    <ul>
 <details>
     <summary>
         <h3>Slash
-<img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/a6f2d05d-90a7-4cd8-93d6-5720eebf76dc" />
+<img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/da0f3468-34e7-40d8-bdac-9d0d86cebae2" />
 </h3></summary>
     <ul>
 Increases damage by 1 per level while holding a weapon.
@@ -51,6 +65,14 @@ Increases damage via Blaster type weapons.
 <img width="602" height="388" alt="image" src="https://github.com/user-attachments/assets/2195890c-d8d6-414f-87ae-17b77274d8ff" />
 </ul>
 </details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Traversal Based Effects
+<img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/4327708c-cf5b-4ae7-af5b-ed8ce6a3f179" />
+</h3></summary>
+    <ul>
 <details>
     <summary>
         <h3>Flying
@@ -83,6 +105,14 @@ Grants the user Elytra flight.
 <img width="642" height="466" alt="image" src="https://github.com/user-attachments/assets/5b208feb-d19c-4afe-b698-96be9f926202" />
 </ul>
 </details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Defensive Effects
+<img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/ac4f74e6-37a1-442c-a544-b61ef9c4b727" />
+</h3></summary>
+    <ul>
 <details>
     <summary>
         <h3>Flame Body
@@ -94,6 +124,14 @@ Entities that attack the user are set on fire.
 <img width="752" height="553" alt="image" src="https://github.com/user-attachments/assets/63baf357-fa2b-484b-b754-0d4472ddbaaa" />
 </ul>
 </details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Extra Effects
+<img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/60b8f7d6-4552-4db0-ac34-8d57275daac5" />
+</h3></summary>
+    <ul>
 <details>
     <summary>
         <h3>Radar
@@ -103,5 +141,17 @@ Applies the <b>Glowing</b> effect to nearby entities.
 <br>
 <br>
 <img width="832" height="552" alt="image" src="https://github.com/user-attachments/assets/a6637ae3-4631-4e22-84ac-25063cb8d894" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Long Arm
+<img width="18" height="18" alt="long_arm" src="https://github.com/user-attachments/assets/10b3a7d8-738d-4a3d-8e98-fc8233dca2a4" />
+</h3></summary>
+    <ul>
+Increases arm range by 1 per level.
+<br>
+<br>
+<img width="422" height="369" alt="image" src="https://github.com/user-attachments/assets/98267b30-a670-4c98-9c5d-896c73823d83" />
 </ul>
 </details>
