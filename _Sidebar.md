@@ -85,7 +85,10 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
     </ul>
 </details>
 <details>
-    <summary>Extra Items</summary>
+    <summary>Extra</summary>
+    <ul>
+<details>
+    <summary>Items</summary>
     <ul>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">
@@ -100,6 +103,18 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
     </ul>
+</details>
+<details>
+    <summary>Mobs</summary>
+    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Rider-Summon">
+                                Rider Summon
+                            </a>
+                        </li>
+    </ul>
+</details>
+</ul>
 </details>
 <details>
     <summary>
