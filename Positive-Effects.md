@@ -15,8 +15,7 @@
 Increases damage by 1 per level with an empty hand.
 <br>
 <br>
-<img width="487" height="606" alt="image" src="https://github.com/user-attachments/assets/5ca6f61a-94d1-4a80-a2a0-6e325b20acde" />
-<img width="487" height="606" alt="image" src="https://github.com/user-attachments/assets/483f7eb8-2ba0-4be2-acba-67c49160f98d" />
+<img width="1101" height="453" alt="image" src="https://github.com/user-attachments/assets/a1738d20-6bf7-40d8-baad-22ed4dc012e6" />
 </ul>
 </details>
 <details>
@@ -28,7 +27,7 @@ Increases damage by 1 per level with an empty hand.
 The user sets entities on fire by punching them.
 <br>
 <br>
-<img width="668" height="541" alt="image" src="https://github.com/user-attachments/assets/29d75f08-2d3a-4975-83e7-3e73c018627d" />
+<img width="1091" height="741" alt="image" src="https://github.com/user-attachments/assets/2445d907-23ff-4d50-9d4d-7bb1264d0ec2" />
 </ul>
 </details>
 </ul>
