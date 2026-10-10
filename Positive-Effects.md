@@ -155,3 +155,15 @@ Increases arm range by 1 per level.
 <img width="422" height="369" alt="image" src="https://github.com/user-attachments/assets/98267b30-a670-4c98-9c5d-896c73823d83" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Drill
+<img width="18" height="18" alt="drill" src="https://github.com/user-attachments/assets/a816ca11-f67f-494f-acf3-f8c06e492bd7" />
+</h3></summary>
+    <ul>
+Breaks <b>Stone</b> under the player when <b>Crouching</b>.
+<br>
+<br>
+<img width="394" height="381" alt="image" src="https://github.com/user-attachments/assets/138013c7-4659-428f-a72b-f2f5d661cdc4" />
+</ul>
+</details>
