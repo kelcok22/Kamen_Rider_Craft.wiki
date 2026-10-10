@@ -210,8 +210,8 @@ This rider transforms with the
                         <br>
                         Accessed with the
                         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
-                            <img width="16" height="16" alt="transform_capsem" src="https://github.com/user-attachments/assets/02afa560-09bb-40f7-9c96-4e1c92ec6e30" />
-                            <b>Transform Capsem.</b>
+                            <img width="16" height="16" alt="machinery_capsem" src="https://github.com/user-attachments/assets/1ec43508-2faa-4c58-a4fc-c86ab238b26f" />
+                            <b>Machinery Capsem.</b>
                         </a>
                         <br>
                         <b><h2>This form's effects include:</h2></b>
@@ -222,8 +222,8 @@ This rider transforms with the
                                 </a>
                             </li>
                             <li>
-                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="long_arm" src="https://github.com/user-attachments/assets/b142c8ca-0721-49dc-84ef-837aa73cc72e" />
-                                    <b>Long Arm III</b>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="drill" src="https://github.com/user-attachments/assets/41666c7e-d859-4ad5-8ff7-0b07e22517e5" />
+                                    <b>Drill</b>
                                 </a>
                             </li>
                             <li>
