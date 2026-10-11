@@ -337,41 +337,35 @@ This rider transforms with the
                                 </h3>
                             </summary>
                             <ul>
-                                <img width="416" height="558" alt="20261009-2212-56 8162070" src="https://github.com/user-attachments/assets/54bbdb53-96dd-4e8e-ad8b-97f768f42afd" />
+                                <img width="354" height="534" alt="20261011-2059-46 0975728" src="https://github.com/user-attachments/assets/e281f0c1-f3d3-46dc-8a40-303007bad25b" />
                             </ul>
                         </details>
                 </details>
                 <details>
                     <summary>
-                        <h3>Technolom Machinery
-                            <img width="16" height="16" alt="machinery_capsem" src="https://github.com/user-attachments/assets/1ec43508-2faa-4c58-a4fc-c86ab238b26f" />
+                        <h3>Esprim Barrier
+                            <img width="16" height="16" alt="barrier_capsem" src="https://github.com/user-attachments/assets/a6bc2281-d23e-4469-b05d-c780b08e3138" />
                         </h3>
                     </summary>
                     <ul>
-                        <img width="257" height="524" alt="Zeztz Machinery" src="https://github.com/user-attachments/assets/1d37559e-edb5-4acf-b8b6-bea20e9f132e" />
+                        <img width="265" height="524" alt="Zeztz Barrier" src="https://github.com/user-attachments/assets/4a49a0b0-3164-4c9b-8515-0ae2ff95d540" />
                         <br>
                         <br>
                         Accessed with the
                         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
-                            <img width="16" height="16" alt="machinery_capsem" src="https://github.com/user-attachments/assets/1ec43508-2faa-4c58-a4fc-c86ab238b26f" />
-                            <b>Machinery Capsem.</b>
+                            <img width="16" height="16" alt="barrier_capsem" src="https://github.com/user-attachments/assets/ce7230b9-e597-4d5a-b52e-0a103cbb14a5" />
+                            <b>Barrier Capsem.</b>
                         </a>
                         <br>
                         <b><h2>This form's effects include:</h2></b>
                         <ul>
                             <li>
-                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
-                                    <b>Punch</b>
-                                </a>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/acc01c0c-9177-457f-9ab9-f2c46705303f" />
+                                Speed II
                             </li>
                             <li>
-                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="drill" src="https://github.com/user-attachments/assets/41666c7e-d859-4ad5-8ff7-0b07e22517e5" />
-                                    <b>Drill</b>
-                                </a>
-                            </li>
-                            <li>
-                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/b2040e74-3e00-4c95-8d5e-442ee33df77d" />
-                                Strength
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/cff3b3d2-6325-4a2c-893b-169c00a96c1a" />
+                                Resistance
                             </li>
                         </ul>
                         <br>
@@ -383,7 +377,100 @@ This rider transforms with the
                                 </h3>
                             </summary>
                             <ul>
-                                <img width="410" height="614" alt="20261011-1551-37 4047472" src="https://github.com/user-attachments/assets/09b40aff-b82e-4d6a-8e59-fe778b7e6bcf" />
+                                <img width="472" height="600" alt="20261011-2104-25 2568828" src="https://github.com/user-attachments/assets/06ce96e3-1cf9-45ef-bd63-cb35fa7c2398" />
+                            </ul>
+                        </details>
+                </details>
+            </ul>
+        </details>
+        <details>
+            <summary>
+                <h3>Paradigm
+                    <img width="16" height="16" alt="wonder_capsem" src="https://github.com/user-attachments/assets/53918882-8906-437b-8238-bc632bfcb9e4" />
+                </h3></summary>
+            <ul>
+                <details>
+                    <summary>
+                        <h3>Paradigm Wonder
+                            <img width="16" height="16" alt="wonder_capsem" src="https://github.com/user-attachments/assets/9abdf78f-a747-44d8-bdff-5bac3b5577ea" />
+                        </h3>
+                    </summary>
+                    <ul>
+                        <img width="247" height="524" alt="Zeztz Wonder" src="https://github.com/user-attachments/assets/015d83eb-79d3-4e8e-9312-050a33d5654a" />
+                        <br>
+                        <br>
+                        Accessed with the
+                        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+                            <img width="16" height="16" alt="wonder_capsem" src="https://github.com/user-attachments/assets/2f79b626-03c5-42ed-b4ba-1b8e04e7ca42" />
+                            <b>Wonder Capsem.</b>
+                        </a>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/041342ef-67aa-40d7-b2e0-d529585d03e5" />
+                                Speed
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/6779a731-972e-4cc9-b48c-277ba2e04fe6" />
+                                Haste II
+                            </li>
+                         </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Wonder Shrink</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Wonder Grow</b></a>
+<br>
+                        <br>
+                        This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
+                        <hr>
+                        <details>
+                            <summary>
+                                <h3>Pose
+                                </h3>
+                            </summary>
+                            <ul>
+                                <img width="442" height="702" alt="20261011-2107-11 5929891" src="https://github.com/user-attachments/assets/f1b1c61a-9350-45e0-82c7-12c88456403e" />
+                            </ul>
+                        </details>
+                </details>
+                <details>
+                    <summary>
+                        <h3>Esprim Barrier
+                            <img width="16" height="16" alt="barrier_capsem" src="https://github.com/user-attachments/assets/a6bc2281-d23e-4469-b05d-c780b08e3138" />
+                        </h3>
+                    </summary>
+                    <ul>
+                        <img width="265" height="524" alt="Zeztz Barrier" src="https://github.com/user-attachments/assets/4a49a0b0-3164-4c9b-8515-0ae2ff95d540" />
+                        <br>
+                        <br>
+                        Accessed with the
+                        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+                            <img width="16" height="16" alt="barrier_capsem" src="https://github.com/user-attachments/assets/ce7230b9-e597-4d5a-b52e-0a103cbb14a5" />
+                            <b>Barrier Capsem.</b>
+                        </a>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/acc01c0c-9177-457f-9ab9-f2c46705303f" />
+                                Speed II
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/cff3b3d2-6325-4a2c-893b-169c00a96c1a" />
+                                Resistance
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
+                        <hr>
+                        <details>
+                            <summary>
+                                <h3>Pose
+                                </h3>
+                            </summary>
+                            <ul>
+                                <img width="472" height="600" alt="20261011-2104-25 2568828" src="https://github.com/user-attachments/assets/06ce96e3-1cf9-45ef-bd63-cb35fa7c2398" />
                             </ul>
                         </details>
                 </details>
