@@ -7,7 +7,7 @@ This rider transforms with the
 </a>
 
 <details>
-    <summary>
+    <summary>m
         <h3>Base Forms
             <img width="16" height="16" alt="impact_capsem" src="https://github.com/user-attachments/assets/50fbaa85-7873-4bf9-ad03-8cf441fe1bc9" />
         </h3></summary>
@@ -240,7 +240,7 @@ This rider transforms with the
                                 </h3>
                             </summary>
                             <ul>
-                                <img width="398" height="554" alt="20261009-0016-04 6847180" src="https://github.com/user-attachments/assets/89ab5181-4933-4f10-8877-b98b153ecdda" />
+                                <img width="410" height="614" alt="20261011-1551-37 4047472" src="https://github.com/user-attachments/assets/09b40aff-b82e-4d6a-8e59-fe778b7e6bcf" />
                             </ul>
                         </details>
                 </details>
