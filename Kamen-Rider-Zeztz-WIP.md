@@ -7,7 +7,7 @@ This rider transforms with the
 </a>
 
 <details>
-    <summary>m
+    <summary>
         <h3>Base Forms
             <img width="16" height="16" alt="impact_capsem" src="https://github.com/user-attachments/assets/50fbaa85-7873-4bf9-ad03-8cf441fe1bc9" />
         </h3></summary>
@@ -246,40 +246,33 @@ This rider transforms with the
                 </details>
                 <details>
                     <summary>
-                        <h3>Physicam Wing
-                            <img width="16" height="16" alt="wing_capsem" src="https://github.com/user-attachments/assets/96cd4a4b-8149-4249-8e22-1da649c18905" />
+                        <h3>Technolom Projection
+                            <img width="16" height="16" alt="projection_capsem" src="https://github.com/user-attachments/assets/c285d5ac-3bb4-40d0-8f03-c012bf6e7c44" />
                         </h3>
                     </summary>
                     <ul>
-                        <img width="604" height="540" alt="Zeztz Wing" src="https://github.com/user-attachments/assets/6ff135c5-2d60-4221-897b-b2b1b111c7aa" />
+                        <img width="250" height="524" alt="Zeztz Projection" src="https://github.com/user-attachments/assets/1920dc24-37a8-440f-872e-2fed3180a2bc" />
                         <br>
                         <br>
                         Accessed with the
                         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
-                            <img width="16" height="16" alt="wing_capsem" src="https://github.com/user-attachments/assets/f651a9fb-31d7-425d-9cbe-f3f6126b7f8b" />
-                            <b>Wing Capsem.</b>
+                            <img width="16" height="16" alt="projection_capsem" src="https://github.com/user-attachments/assets/ad979843-4db3-4048-8e56-e80e3fe82498" />
+                            <b>Projection Capsem.</b>
                         </a>
                         <br>
                         <b><h2>This form's effects include:</h2></b>
                         <ul>
                             <li>
-                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
-                                    <b>Punch II</b>
-                                </a>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/bf9336c0-836a-4447-ae69-da623a603498" />
+                                Speed II
                             </li>
                             <li>
-                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="glide" src="https://github.com/user-attachments/assets/965210f6-1321-4063-82a7-cb57c002721d" />
-                                    <b>Glide</b>
-                                </a>
-                            </li>
-                            <li>
-                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/b2040e74-3e00-4c95-8d5e-442ee33df77d" />
-                                Strength
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/6ea57ad7-157a-49b5-9da0-9fe95b2dbbc7" />
+                                Jump Boost II
                             </li>
                         </ul>
-                        <hr>
-                        C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abilities"><b>Flight Boost</b></a>
                         <br>
+<h3> Upon transforming, this form spawns a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Rider-Summon"><b>Rider Summon</b></a> transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Metamateriam"><b>Metamateriam's</a> Technolom Projection (Stream) Form</b> holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Weapons"><b> Breakam Zeztzer (Gun Mode)</b></a>.</h3>
                         <br>
                         This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
                         <hr>
@@ -289,16 +282,115 @@ This rider transforms with the
                                 </h3>
                             </summary>
                             <ul>
-                                <img width="648" height="468" alt="20261009-0031-08 5757298" src="https://github.com/user-attachments/assets/7f5864f6-9c0e-4696-b47a-e19d98997731" />
+                                <img width="408" height="532" alt="20261011-2030-59 5070691" src="https://github.com/user-attachments/assets/abec68fd-54b9-4615-8963-d882df106ad8" />
                             </ul>
                         </details>
                     </ul>
                 </details>
             </ul>
         </details>
+        <details>
+            <summary>
+                <h3>Esprim
+                    <img width="16" height="16" alt="recovery_capsem" src="https://github.com/user-attachments/assets/4d841147-5e52-4ae8-bd85-14324c156606" />
+                </h3></summary>
+            <ul>
+                <details>
+                    <summary>
+                        <h3>Esprim Recovery
+                            <img width="16" height="16" alt="recovery_capsem" src="https://github.com/user-attachments/assets/a6710ad6-3716-4f56-99f4-aa7d70c2da23" />
+                        </h3>
+                    </summary>
+                    <ul>
+                        <img width="247" height="524" alt="Zeztz Recovery" src="https://github.com/user-attachments/assets/3900235a-882b-48bf-acb3-7251d9f92411" />
+                        <br>
+                        <br>
+                        Accessed with the
+                        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+                            <img width="16" height="16" alt="recovery_capsem" src="https://github.com/user-attachments/assets/e3f3d897-c701-4fbf-ba16-bf0244d9e561" />
+                            <b>Recovery Capsem.</b>
+                        </a>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/041342ef-67aa-40d7-b2e0-d529585d03e5" />
+                                Speed
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="anti_poison" src="https://github.com/user-attachments/assets/1267fd2f-c7f5-48cd-9683-f6f9a537641a" />
+                                    <b>Anti Poison</b>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="self_mending" src="https://github.com/user-attachments/assets/ae197bfa-1237-4c25-bf0c-991e3c82c181" />
+                                    <b>Self Mending</b>
+                                </a>
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
+                        <hr>
+                        <details>
+                            <summary>
+                                <h3>Pose
+                                </h3>
+                            </summary>
+                            <ul>
+                                <img width="416" height="558" alt="20261009-2212-56 8162070" src="https://github.com/user-attachments/assets/54bbdb53-96dd-4e8e-ad8b-97f768f42afd" />
+                            </ul>
+                        </details>
+                </details>
+                <details>
+                    <summary>
+                        <h3>Technolom Machinery
+                            <img width="16" height="16" alt="machinery_capsem" src="https://github.com/user-attachments/assets/1ec43508-2faa-4c58-a4fc-c86ab238b26f" />
+                        </h3>
+                    </summary>
+                    <ul>
+                        <img width="257" height="524" alt="Zeztz Machinery" src="https://github.com/user-attachments/assets/1d37559e-edb5-4acf-b8b6-bea20e9f132e" />
+                        <br>
+                        <br>
+                        Accessed with the
+                        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+                            <img width="16" height="16" alt="machinery_capsem" src="https://github.com/user-attachments/assets/1ec43508-2faa-4c58-a4fc-c86ab238b26f" />
+                            <b>Machinery Capsem.</b>
+                        </a>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+                                    <b>Punch</b>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="drill" src="https://github.com/user-attachments/assets/41666c7e-d859-4ad5-8ff7-0b07e22517e5" />
+                                    <b>Drill</b>
+                                </a>
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/b2040e74-3e00-4c95-8d5e-442ee33df77d" />
+                                Strength
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
+                        <hr>
+                        <details>
+                            <summary>
+                                <h3>Pose
+                                </h3>
+                            </summary>
+                            <ul>
+                                <img width="410" height="614" alt="20261011-1551-37 4047472" src="https://github.com/user-attachments/assets/09b40aff-b82e-4d6a-8e59-fe778b7e6bcf" />
+                            </ul>
+                        </details>
+                </details>
             </ul>
         </details>
-</details>
+            </ul>
+        </details>
 <details>
     <summary>
         <h3>Rising Forms
