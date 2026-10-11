@@ -123,6 +123,30 @@ Entities that attack the user are set on fire.
 <img width="752" height="553" alt="image" src="https://github.com/user-attachments/assets/63baf357-fa2b-484b-b754-0d4472ddbaaa" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Anti Poison
+<img width="18" height="18" alt="anti_poison" src="https://github.com/user-attachments/assets/9bcaf5ab-64a1-4aba-8098-db512da6c119" /></h3></summary>
+    <ul>
+Blocks the user from getting the 
+<img width="18" height="18" alt="poison" src="https://github.com/user-attachments/assets/8a49c92a-e67c-43d0-9e31-e68a83d2a192" />
+<b>Poison</b> Effect.
+<br>
+<br>
+<img width="573" height="612" alt="image" src="https://github.com/user-attachments/assets/0f4af92d-d54c-4cdb-b1e5-5f295ccc25d0" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Self Mending
+<img width="18" height="18" alt="self_mending" src="https://github.com/user-attachments/assets/5474df03-eb70-49ef-b8d3-f32f23a546dd" /></h3></summary>
+    <ul>
+Repairs worn armor over time.
+<br>
+<br>
+<img width="232" height="143" alt="image" src="https://github.com/user-attachments/assets/6c8af79e-99a5-4703-9759-3e7ac073723a" />
+</ul>
+</details>
 </ul>
 </details>
 <details>
