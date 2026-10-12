@@ -46,6 +46,18 @@ Flattens the user.
 </details>
 <details>
     <summary>
+        <h3>Low Gravity
+<img width="18" height="18" alt="low_gravity" src="https://github.com/user-attachments/assets/cdc68d8a-6ba6-4563-9acd-aea2767a355c" />
+ </h3></summary>
+    <ul>
+Increases Jump height and reduces fall speed.
+<br>
+<br>
+<img width="922" height="705" alt="image" src="https://github.com/user-attachments/assets/10186bca-5a80-47e8-b2a3-5ff576047794" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Giant
 <img width="18" height="18" alt="big" src="https://github.com/user-attachments/assets/3f5a6304-9266-4764-b57f-41be7c0f1b6f"> </h3></summary>
     <ul>
