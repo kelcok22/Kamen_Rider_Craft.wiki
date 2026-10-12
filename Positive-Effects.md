@@ -44,6 +44,18 @@ The user gives enemies the
 <img width="963" height="532" alt="image" src="https://github.com/user-attachments/assets/9d800afe-45f8-4738-a9c0-b63626182887" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Thunder Fist
+<img width="18" height="18" alt="thunder_punch" src="https://github.com/user-attachments/assets/039c5dc7-c66a-4a71-8593-7f35b0b156fb" />
+</h3></summary>
+    <ul>
+Summons lightning on enemies the user punches.
+<br>
+<br>
+<img width="783" height="620" alt="image" src="https://github.com/user-attachments/assets/c4f91457-b03b-4967-a382-ba5678927835" />
+</ul>
+</details>
 </ul>
 </details>
 <details>
