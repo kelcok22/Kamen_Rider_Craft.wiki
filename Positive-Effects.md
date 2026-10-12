@@ -30,6 +30,20 @@ The user sets entities on fire by punching them.
 <img width="1091" height="741" alt="image" src="https://github.com/user-attachments/assets/2445d907-23ff-4d50-9d4d-7bb1264d0ec2" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Electric Fist
+<img width="18" height="18" alt="electric_punch" src="https://github.com/user-attachments/assets/5d949dc0-7daa-4853-bcdd-f60eb844c679" />
+</h3></summary>
+    <ul>
+The user gives enemies the 
+<img width="18" height="18" alt="electric_shock" src="https://github.com/user-attachments/assets/d212661e-c977-4084-93ac-d793c153de9e" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><b>Electric Shock</a> effect</b> by punching them.
+<br>
+<br>
+<img width="963" height="532" alt="image" src="https://github.com/user-attachments/assets/9d800afe-45f8-4738-a9c0-b63626182887" />
+</ul>
+</details>
 </ul>
 </details>
 <details>
