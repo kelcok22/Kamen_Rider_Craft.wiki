@@ -49,6 +49,22 @@ This rider transforms with the
                         <br>
                         This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
                     </ul>
+<details>
+    <summary>
+        <h3>Special Features
+</h3></summary>
+    <ul>
+                    <li>
+                         While in this form, the player can right click the 
+<img width="16" height="16" alt="shock_capsem" src="https://github.com/user-attachments/assets/9bff7558-f233-419e-81f8-658f45afc0e0" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Shock Capsem</b></a> to gain the
+<img width="18" height="18" alt="electric_punch" src="https://github.com/user-attachments/assets/18c7c841-484d-43a8-89b7-7ecd734badd5" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects">
+<b>Electric Fist III</b></a> effect for <b>10 seconds.</b>
+<br>
+<br>
+<img width="616" height="650" alt="image" src="https://github.com/user-attachments/assets/87eb31ba-9aed-4762-b780-8f2a8db39695" />
+</details>
                 </details>
                 <details>
                     <summary>
@@ -436,29 +452,30 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abil
                 </details>
                 <details>
                     <summary>
-                        <h3>Esprim Barrier
-                            <img width="16" height="16" alt="barrier_capsem" src="https://github.com/user-attachments/assets/a6bc2281-d23e-4469-b05d-c780b08e3138" />
+                        <h3>Paradigm Gravity
+                            <img width="16" height="16" alt="gravity_capsem" src="https://github.com/user-attachments/assets/066a1351-709e-481a-8672-44a1e700384e" />
                         </h3>
                     </summary>
                     <ul>
-                        <img width="265" height="524" alt="Zeztz Barrier" src="https://github.com/user-attachments/assets/4a49a0b0-3164-4c9b-8515-0ae2ff95d540" />
+                        <img width="276" height="524" alt="Zeztz Gravity" src="https://github.com/user-attachments/assets/8ad4efed-ce7d-4330-a7e6-f29778e71732" />
                         <br>
                         <br>
                         Accessed with the
                         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
-                            <img width="16" height="16" alt="barrier_capsem" src="https://github.com/user-attachments/assets/ce7230b9-e597-4d5a-b52e-0a103cbb14a5" />
-                            <b>Barrier Capsem.</b>
+                            <img width="16" height="16" alt="gravity_capsem" src="https://github.com/user-attachments/assets/b0298e0d-2918-4b0b-bfe8-c67a930883ac" />
+                            <b>Gravity Capsem.</b>
                         </a>
                         <br>
                         <b><h2>This form's effects include:</h2></b>
                         <ul>
                             <li>
-                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/acc01c0c-9177-457f-9ab9-f2c46705303f" />
-                                Speed II
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="low_gravity" src="https://github.com/user-attachments/assets/eae21ad4-02b1-437a-a569-fd48c84baa5b" />
+                                    <b>Low Gravity IV</b>
+                                </a>
                             </li>
                             <li>
-                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/cff3b3d2-6325-4a2c-893b-169c00a96c1a" />
-                                Resistance
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/acc01c0c-9177-457f-9ab9-f2c46705303f" />
+                                Speed
                             </li>
                         </ul>
                         <br>
@@ -470,7 +487,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abil
                                 </h3>
                             </summary>
                             <ul>
-                                <img width="472" height="600" alt="20261011-2104-25 2568828" src="https://github.com/user-attachments/assets/06ce96e3-1cf9-45ef-bd63-cb35fa7c2398" />
+                                <img width="436" height="522" alt="20261012-0034-22 2706882" src="https://github.com/user-attachments/assets/fce521ef-1aab-45b3-aacb-8bc2a24c1aa7" />
                             </ul>
                         </details>
                 </details>
@@ -480,240 +497,115 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abil
         </details>
 <details>
     <summary>
-        <h3>Rising Forms
-            <img width="16" height="16" alt="kuuga_rising_mighty" src="https://github.com/user-attachments/assets/299a881f-7aa2-4187-bc96-11de331b82cd" />
+        <h3>Upgrade Forms
+            <img width="16" height="16" alt="plasma_capsem" src="https://github.com/user-attachments/assets/976722c3-b5c3-435e-8a0d-2d4f4998afee" />
         </h3></summary>
     <ul>
-        <details>
-            <summary>
-                <h3>Rising Mighty Form
-                    <img width="16" height="16" alt="kuuga_rising_mighty" src="https://github.com/user-attachments/assets/a5e7daea-11aa-48f0-81f0-a48d12741a6b" />
-                </h3></summary>
-            <img width="246" height="522" alt="Kuuga Rising Mighty" src="https://github.com/user-attachments/assets/7440d4bd-8d7e-4a52-9d4b-1604ec68d1f8" />
-            <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_mighty" src="https://github.com/user-attachments/assets/824aad55-4f11-436a-ae7c-e486c9714444" />
-                <b>Kuuga Rising Mighty Amadam.</b></a>
-            <div></div>
-            <b><h2>This forms effects include:</h2></b>
-            <ul>
-                <li>
-                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
-                        <b>Punch III</b>
-                    </a>
-                </li>
-                <li>
-                    <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed </li>
-                <li>
-                    <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
-                <li>
-                    <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
-            </ul>
-            <hr>
-            C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
-            <br>
-            V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
-            <br>
-            <br>
-            This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
-            <hr>
-            <details>
-                <summary>
-                    <h3>Pose
-                    </h3>
-                </summary>
-                <ul>
-                    <img width="362" height="444" alt="20260725-2145-19 3855125" src="https://github.com/user-attachments/assets/5529c1b3-0521-4a9d-84ef-fa6c4215cfab" />
-                </ul>
-            </details>
-        </details>
-        <details>
-            <summary>
-                <h3>Black Rising Mighty Form
-                    <img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/37a630ca-ea5e-462b-a5ad-c8cb38536f5e" />
-                </h3></summary>
-            <img width="246" height="522" alt="Kuuga Black Rising Mighty" src="https://github.com/user-attachments/assets/a8b9aeef-3f4d-4599-9ec6-241d0d09b2ca" />
-            <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/f649f611-13d4-409c-8ee4-4a478a3f245a" />
-                <b>Kuuga Black Rising Mighty Amadam.</b></a>
-            <div></div>
-            <b><h2>This forms effects include:</h2></b>
-            <ul>
-                <li>
-                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
-                        <b>Punch III</b>
-                    </a>
-                </li>
-                <li>
-                    <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed </li>
-                <li>
-                    <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
-                <li>
-                    <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
-            </ul>
-            <hr>
-            C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
-            <br>
-            V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
-            <br>
-            <br>
-            This form appears in: <b>Televi-Kun (January 2001, Magazine)</b>
-        </details>
-        <details>
-            <summary>
-                <h3>Rising Dragon Form
-                    <img width="16" height="16" alt="kuuga_rising_dragon" src="https://github.com/user-attachments/assets/f631d60e-5681-466c-92c1-0676b74f079c" />
-                </h3></summary>
-            <img width="246" height="522" alt="Kuuga Rising Dragon" src="https://github.com/user-attachments/assets/02421dd5-f017-431f-b185-f354d1df7711" />
-            <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_dragon" src="https://github.com/user-attachments/assets/a6ab6cc6-ee40-4638-a07f-a8ceedf53c5d" />
-                <b>Kuuga Rising Dragon Amadam.</b></a>
-            <div></div>
-            <b><h2>This forms effects include:</h2></b>
-            <ul>
-                <li>
-                    <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed II </li>
-                <li>
-                    <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/41ae011d-76e8-4671-90df-6be3e5c80e7b" /> Haste </li>
-                <li>
-                    <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost III </li>
-                <li>
-                    <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength </li>
-            </ul>
-            <br>
-            This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
-            <hr>
-            <details>
-                <summary>
-                    <h3>Pose
-                    </h3>
-                </summary>
-                <ul>
-                    <img width="422" height="452" alt="20260727-0104-12 6559684" src="https://github.com/user-attachments/assets/13e4f9b9-69a6-4328-9cb5-fde00377d339" />
-                </ul>
-            </details>
-        </details>
-        <details>
-            <summary>
-                <h3>Rising Pegasus Form
-                    <img width="16" height="16" alt="kuuga_rising_pegasus" src="https://github.com/user-attachments/assets/f5960628-0f62-462a-bb52-35ac6cfd86b5" />
-                </h3></summary>
-            <img width="245" height="522" alt="Kuuga Rising Pegasus" src="https://github.com/user-attachments/assets/efddf8c6-7618-4d6f-bb1b-f3deb1298455" />
-            <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_pegasus" src="https://github.com/user-attachments/assets/5c670e79-580b-49c5-b176-f9b67e0cfa54" />
-                <b>Kuuga Rising Pegasus Amadam.</b></a>
-            <div></div>
-            <b><h2>This forms effects include:</h2></b>
-            <ul>
-                <li>
-                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="radar" src="https://github.com/user-attachments/assets/ea956d6c-c404-414c-ba4c-42196c7795c7" />
-                        <b>Radar</b>
-                    </a>
-                </li>
-                <li>
-                    <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed II </li>
-                <li>
-                    <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/129c3e8d-4f15-4c63-ae8c-00470869213a" /> Night Vision </li>
-                <li>
-                    <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength </li>
-            </ul>
-            <br>
-            This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
-            <hr>
-            <details>
-                <summary>
-                    <h3>Pose
-                    </h3>
-                </summary>
-                <ul>
-                    <img width="374" height="486" alt="20260727-0105-57 7073226" src="https://github.com/user-attachments/assets/5e914c81-61ce-4be0-9026-5db5fb9e01c4" />
-                </ul>
-            </details>
-        </details>
-        <details>
-            <summary>
-                <h3>Rising Titan Form
-                    <img width="16" height="16" alt="kuuga_rising_titan" src="https://github.com/user-attachments/assets/6432c868-217f-4537-b969-0253632fefd5" />
-                </h3></summary>
-            <img width="289" height="521" alt="Kuuga Rising Titan" src="https://github.com/user-attachments/assets/77690589-f754-4874-9e6c-b9485ee5c3ea" />
-            <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_rising_titan" src="https://github.com/user-attachments/assets/b4a6bf85-6a3a-4c91-8351-c5974751b1f0" />
-                <b>Kuuga Rising Titan Amadam.</b></a>
-            <div></div>
-            <b><h2>This forms effects include:</h2></b>
-            <ul>
-                <li>
-                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/5d53aaaf-565a-418e-ac9a-1d5b04134234" />
-                        <b>Slash IV</b>
-                    </a>
-                </li>
-                <li>
-                    <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance </li>
-                <li>
-                    <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/f9101488-02ea-4449-904c-e30c8552fc06" /> Strength </li>
-            </ul>
-            <br>
-            This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
-            <hr>
-            <details>
-                <summary>
-                    <h3>Pose
-                    </h3>
-                </summary>
-                <ul>
-                    <img width="476" height="590" alt="20260727-0110-03 7263574" src="https://github.com/user-attachments/assets/45467207-49af-4ab4-8971-a7e4d7b61964" />
-                </ul>
-            </details>
-        </details>
-        <details>
-            <summary>
-                <h3>Amazing Mighty Form
-                    <img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/ac0cdbc2-629c-4505-8f27-fa27e7c48426" />
-                </h3></summary>
-            <img width="246" height="522" alt="Kuuga Amazing Mighty" src="https://github.com/user-attachments/assets/3a9db5dd-b733-4979-869e-580112941bcc" />
-            <div></div>
-            Accessed with the
-            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><img width="16" height="16" alt="kuuga_amazing_mighty" src="https://github.com/user-attachments/assets/f2e124da-6d2d-4f96-afb1-9de1c7323516" />
-                <b>Kuuga Amazing Mighty Amadam.</b></a>
-            <div></div>
-            <b><h2>This forms effects include:</h2></b>
-            <ul>
-                <li>
-                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
-                        <b>Punch III</b>
-                    </a>
-                </li>
-                <li>
-                    <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/b6129754-52bd-4f22-b334-74199da48e44" /> Speed </li>
-                <li>
-                    <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b219ea75-a609-4c74-96c0-464c7053d550" /> Resistance II </li>
-                <li>
-                    <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost II </li>
-                <li>
-                    <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength </li>
-            </ul>
-            <hr>
-            C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
-            <br>
-            V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
-            <br>
-            <br>
-            This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
-            <hr>
-            <details>
-                <summary>
-                    <h3>Pose
-                    </h3>
-                </summary>
-                <ul>
-                    <img width="412" height="480" alt="20260727-0114-22 3766833" src="https://github.com/user-attachments/assets/8e598051-d3a0-4d13-8a16-454c2acc7e01" />
-                </ul>
-            </details>
-        </details>
+                <details>
+                    <summary>
+                        <h3>Inazuma Plasma
+                            <img width="16" height="16" alt="plasma_capsem" src="https://github.com/user-attachments/assets/43eaeefe-f08f-4a18-8346-392ba2120729" />
+                        </h3>
+                    </summary>
+                    <ul>
+                        <img width="247" height="524" alt="Zeztz Plasma" src="https://github.com/user-attachments/assets/9a973fb6-3775-4de1-9e5c-b20b869b4c4f" />
+                        <br>
+                        <br>
+                        Accessed with the
+                        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+                            <img width="16" height="16" alt="plasma_capsem" src="https://github.com/user-attachments/assets/ba5d64fb-aca6-4e5d-acde-48e048b1fe53" />
+                            <b>Plasma Capsem.</b>
+                        </a>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/04ab3ead-14c2-4067-9b24-c8f8b1200f34" />
+                                    <b>Punch III</b>
+                                </a>
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/acc01c0c-9177-457f-9ab9-f2c46705303f" />
+                                Speed II
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="thunder_punch" src="https://github.com/user-attachments/assets/1facd85e-7313-4226-90b8-9ad44ef56014" />
+                                    <b>Thunder Punch</b>
+                                </a>
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/a3a38501-37fb-4986-a1ac-5434d8b1fc4e" />
+                                Strength II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
+                        <hr>
+                        <details>
+                            <summary>
+                                <h3>Pose
+                                </h3>
+                            </summary>
+                            <ul>
+                                <img width="468" height="530" alt="20261012-0052-11 6607284" src="https://github.com/user-attachments/assets/ffc1af2e-f652-4422-b9cb-a63b38939d3b" />
+                            </ul>
+                        </details>
+                </details>
+                <details>
+                    <summary>
+                        <h3>Plasma Booster
+                            <img width="16" height="16" alt="booster_capsem" src="https://github.com/user-attachments/assets/c03d931e-83ee-474e-95ce-10002e5fc76d" />
+                        </h3>
+                    </summary>
+                    <ul>
+                        <img width="251" height="524" alt="Zeztz Booster" src="https://github.com/user-attachments/assets/bfa40490-70be-47c4-9a26-2fa51fbab865" />
+                        <br>
+                        <br>
+                        Accessed with the
+                        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+                            <img width="16" height="16" alt="booster_capsem" src="https://github.com/user-attachments/assets/584267a9-54ac-4e90-93ae-59e28e816ea0" />
+                            <b>Booster Capsem.</b>
+                        </a>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/04ab3ead-14c2-4067-9b24-c8f8b1200f34" />
+                                    <b>Punch III</b>
+                                </a>
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/acc01c0c-9177-457f-9ab9-f2c46705303f" />
+                                Speed III
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="thunder_punch" src="https://github.com/user-attachments/assets/1facd85e-7313-4226-90b8-9ad44ef56014" />
+                                    <b>Thunder Punch</b>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="boost" src="https://github.com/user-attachments/assets/a769d175-c23c-4bc0-8c2b-b8d7e3702b51" />
+                                    <b>Boost</b>
+                                </a>
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/a3a38501-37fb-4986-a1ac-5434d8b1fc4e" />
+                                Strength II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
+                        <hr>
+                        <details>
+                            <summary>
+                                <h3>Pose
+                                </h3>
+                            </summary>
+                            <ul>
+                                <img width="334" height="444" alt="20261012-0057-27 6981973" src="https://github.com/user-attachments/assets/57196e83-6b63-4711-aa94-48bedab449c7" />
+                            </ul>
+                        </details>
+                </details>
 </details>
 <details>
     <summary>
