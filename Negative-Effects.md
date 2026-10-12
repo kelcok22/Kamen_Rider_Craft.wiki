@@ -27,3 +27,15 @@ Disables form-changing for the user.
 <img width="270" height="250" alt="image" src="https://github.com/user-attachments/assets/4f175037-256c-4f78-98ae-b1ac115e3ed8" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Electric Shock
+<img width="18" height="18" alt="electric_shock" src="https://github.com/user-attachments/assets/315bb9cc-0ca5-41d0-a1ab-ea73d7c0e931" />
+</h3></summary>
+    <ul>
+Harms the user by half a heart every few ticks.
+<br>
+<br>
+<img width="871" height="623" alt="image" src="https://github.com/user-attachments/assets/8e6513b2-acce-48e0-82cd-98465eed546a" />
+</ul>
+</details>
