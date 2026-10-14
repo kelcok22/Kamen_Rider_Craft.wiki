@@ -122,3 +122,15 @@ Speeds up the day/night cycle.
 <img width="446" height="406" alt="image" src="https://github.com/user-attachments/assets/a1928229-6a7c-439e-90a2-8d60992d8759" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Happy Mode
+<img width="18" height="18" alt="happy_mode" src="https://github.com/user-attachments/assets/4bbcda71-b817-4079-8ae1-e4d87c5948b2" />
+</h3></summary>
+    <ul>
+Defeated mobs are "put to sleep".
+<br>
+<br>
+<img width="736" height="587" alt="image" src="https://github.com/user-attachments/assets/5e40510c-9cd1-450f-b859-af78d9f4d64a" />
+</ul>
+</details>
