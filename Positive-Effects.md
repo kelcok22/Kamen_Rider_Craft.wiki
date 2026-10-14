@@ -79,6 +79,18 @@ Increases damage by 1 per level while holding a weapon.
 </details>
 <details>
     <summary>
+        <h3>Fire Slash
+<img width="18" height="18" alt="fire_slash" src="https://github.com/user-attachments/assets/76cd4d65-4a1b-436f-8eba-391efc85fe89" />
+</h3></summary>
+    <ul>
+The user sets entities on fire by attacking them with a sword type weapon.
+<br>
+<br>
+<img width="926" height="578" alt="image" src="https://github.com/user-attachments/assets/cc349d79-ae04-48d8-9a17-f04d56aa439b" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Shot Boost
 <img width="18" height="18" alt="shot_boost" src="https://github.com/user-attachments/assets/d83bf30f-6249-4a37-ba2d-a1a35334abae" />
 </h3></summary>
