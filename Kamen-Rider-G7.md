@@ -29,7 +29,7 @@ This rider transforms with the
             </li>
                 </ul>
     <br>
-    This rider appears in: <b>Agito: Psychic War (2026, Movie)</b>
+    This rider appears in: <b>AGITΩ: Psychic War (2026, Movie)</b>
 <h2> Extra</h2>
 <hr>
 <details>
