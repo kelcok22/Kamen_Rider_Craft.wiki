@@ -3,7 +3,7 @@
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shining-Gill-Agito"><b>Shining Gill Agito</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-<img width="756" height="581" alt="Gill Agito Shining" src="https://github.com/usaer-attachments/assets/b9726e4e-a662-4c86-b97c-917b40c2b1b1" />
+<img width="756" height="581" alt="Gill Agito Shining" src="https://github.com/user-attachments/assets/e87c3797-3e34-4d1d-822c-52d134e89c84" />
 <ul>
 <br>
 This mob spawns holding 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Weapons"><b>Shining Caliburs</b></a>.
