@@ -40,7 +40,7 @@ This mob spawns holding 2 <a href="https://github.com/kelcok22/Kamen_Rider_Craft
 </ul>
 Spawns from:
 <blockquote>
-    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Kamen Rider Another Agito </a></b>(When inflicted with the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><b>Agito Factor</b></a> effect.)
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">Kamen Rider Another Agito </a></b>(When inflicted with the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><b>Agito Factor</b></a> effect.)
 </blockquote>
 <br>
 This Mob appears in: <b>AGITΩ: Psychic War (2026, Movie)</b>
