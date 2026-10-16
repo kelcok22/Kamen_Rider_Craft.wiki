@@ -48,8 +48,8 @@ Gashapon Machine</a>.</b>
 
 <h6> Potential Expert Trades:</h6>
                     <li>
-                        <img width="16" height="16" alt="exceed_gills" src="https://github.com/user-attachments/assets/18615a29-04e8-4b68-a442-a4b75796f483" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Exceed Gills Philosopher's Stone</b></a> -> 
-<img width="16" height="16" alt="gold_exceed_gills" src="https://github.com/user-attachments/assets/b97586cd-383a-4867-988b-1d875d367223" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Gold Exceed Gills Philosopher's Stone</b></li>
+                        <img width="16" height="16" alt="exceed_gills" src="https://github.com/user-attachments/assets/c871ef53-9377-48f6-a0cc-ec2ccb04670f" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Exceed Gills Philosopher's Stone</b></a> -> 
+<img width="16" height="16" alt="gold_exceed_gills" src="https://github.com/user-attachments/assets/092d9826-3273-49f1-90f4-b989ac851368" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Gold Exceed Gills Philosopher's Stone</b></li>
                     <li>
                         <img width="16" height="16" alt="survive_advent" src="https://github.com/user-attachments/assets/cb97b05c-9b48-4cb6-914c-d273ef55a29d" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card (Rekka)</b></a> -> 
 <img width="16" height="16" alt="survive_ryuki_advent_black" src="https://github.com/user-attachments/assets/061203bb-8826-4ec1-a3fb-843e6cb1fe65" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Survive Card (Black)</b></li>
