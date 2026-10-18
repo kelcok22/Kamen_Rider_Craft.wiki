@@ -97,6 +97,42 @@ Makes villagers run from the user, however also makes Kamen Rider Craft mobs not
 </details>
 <details>
     <summary>
+        <h3>Agito Factor
+<img width="18" height="18" alt="agito_factor" src="https://github.com/user-attachments/assets/ff4595c8-373d-4d2e-b8a5-a2662ada7ee3" /></h3></summary>
+    <ul>
+Applies one of <b>Five Effects for 25 Seconds:</b> (If the user is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor"><b>Gill Agito Belt</a>.</b>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_punch" src="https://github.com/user-attachments/assets/f4f2e338-0d6f-48e8-87f5-93c035b052d5" />
+                                Fire Fist VI
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="thunder_punch" src="https://github.com/user-attachments/assets/039c5dc7-c66a-4a71-8593-7f35b0b156fb" />
+                                Thunder Fist
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="long_arm" src="https://github.com/user-attachments/assets/10b3a7d8-738d-4a3d-8e98-fc8233dca2a4" />
+                                Long Arm IV
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="wind_charged" src="https://github.com/user-attachments/assets/9ebac6d4-dd62-41a8-b267-8a78169bf8a5" />
+                                Wind Charged IV
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="weaving" src="https://github.com/user-attachments/assets/456dce2f-5191-42b8-be41-caf5edb0f5bb" />
+                                Weaving IV
+                            </li><br>
+<br>
+This effect will also turn <b>Villagers, Pillagers, Zombies, and Witches into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gill-Agito-(Mob)">Gill Agitos.</b></a>
+<br>
+<br>
+Get this effect by using a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Potions"><b>Potion of Agito Factor</b></a>.
+<br>
+<br>
+<img width="834" height="314" alt="image" src="https://github.com/user-attachments/assets/cf0a1eb8-4c38-4f45-94f4-c08898581eb9" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Mirror Noises
 <img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/63c4515d-5820-4bc5-b47f-271f0e459b60" /></h3></summary>
     <ul>
