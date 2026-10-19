@@ -36,7 +36,7 @@ The user sets entities on fire by punching them.
 <img width="18" height="18" alt="electric_punch" src="https://github.com/user-attachments/assets/5d949dc0-7daa-4853-bcdd-f60eb844c679" />
 </h3></summary>
     <ul>
-The user gives enemies the 
+The user gives entities that are punched the 
 <img width="18" height="18" alt="electric_shock" src="https://github.com/user-attachments/assets/d212661e-c977-4084-93ac-d793c153de9e" />
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><b>Electric Shock</a> effect</b> by punching them.
 <br>
@@ -50,10 +50,23 @@ The user gives enemies the
 <img width="18" height="18" alt="thunder_punch" src="https://github.com/user-attachments/assets/039c5dc7-c66a-4a71-8593-7f35b0b156fb" />
 </h3></summary>
     <ul>
-Summons lightning on enemies the user punches.
+Summons lightning on entities the user punches.
 <br>
 <br>
 <img width="783" height="620" alt="image" src="https://github.com/user-attachments/assets/c4f91457-b03b-4967-a382-ba5678927835" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Poison Fist
+<img width="18" height="18" alt="poison_punch" src="https://github.com/user-attachments/assets/d386642f-bb28-4b27-9a57-8cda9560aced" />
+</h3></summary>
+    <ul>
+The user gives entities that are punched the 
+<img width="18" height="18" alt="poison" src="https://github.com/user-attachments/assets/61a2ae0a-0183-4787-9e8c-5cdc5049da2a" /><b>Poison II effect</b> by punching them.
+<br>
+<br>
+<img width="890" height="612" alt="image" src="https://github.com/user-attachments/assets/3cc81930-dab4-4d33-ae1c-f3bf5c4c284f" />
 </ul>
 </details>
 </ul>
@@ -226,5 +239,17 @@ Breaks <b>Stone</b> under the player when <b>Crouching</b>.
 <br>
 <br>
 <img width="394" height="381" alt="image" src="https://github.com/user-attachments/assets/138013c7-4659-428f-a72b-f2f5d661cdc4" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Stealth
+<img width="18" height="18" alt="stealth" src="https://github.com/user-attachments/assets/85927f5d-7b59-403e-95a1-9b46e9faccfe" />
+</h3></summary>
+    <ul>
+Makes the user <b>invisible for 10 seconds</b> when shifting.
+<br>
+<br>
+<img width="957" height="512" alt="image" src="https://github.com/user-attachments/assets/f3b09c37-42a5-4092-9864-d248c2252cda" />
 </ul>
 </details>
