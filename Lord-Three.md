@@ -122,7 +122,7 @@ This debatable rider transforms with the
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
             <img width="16" height="16" alt="break_code_down_capsem" src="https://github.com/user-attachments/assets/43184fa2-3b9c-40d4-8889-76ca0c3fcd08" />
-            <b>Break CODE Down Capsem.</b>
+            <b>Break Code Down Capsem.</b>
         </a>
         <br>
         <b><h2>This form's effects include:</h2></b>
