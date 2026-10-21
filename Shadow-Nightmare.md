@@ -14,11 +14,6 @@ This kaijin transforms with the
     <ul>
         <img width="254" height="542" alt="Shadow Nightmare" src="https://github.com/user-attachments/assets/4108e934-365c-4a5b-93a4-18d4ef4f8a16" />
         <br>
-        <br>
-        Accessed with the
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
-            <img width="16" height="16" alt="shadow_capsem" src="https://github.com/user-attachments/assets/310d6307-54de-435f-bf79-1ff36b527c68" />
-            <b>Shadow Capsem.</b>
         </a>
         <br>
         <b><h2>This form's effects include:</h2></b>
@@ -41,11 +36,6 @@ This kaijin transforms with the
     <ul>
         <img width="253" height="543" alt="Midnight Shadow Nightmare" src="https://github.com/user-attachments/assets/63b2b648-1b0e-485f-97f5-b1b2de67efdf" />
         <br>
-        <br>
-        Accessed with the
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
-            <img width="16" height="16" alt="midnight_shadow_capsem" src="https://github.com/user-attachments/assets/225fed85-c895-4a12-afcf-9b0a1e0af8fb" />
-            <b>Midnight Shadow Capsem.</b>
         </a>
         <br>
         <b><h2>This form's effects include:</h2></b>
