@@ -385,12 +385,12 @@ These Kaijins transform with the
 <img width="16" height="16" alt="scope_bat" src="https://github.com/user-attachments/assets/60827fb3-c37c-4ce3-b57a-d1d6b19eca6d" />
 </h3></summary>
     <ul>
-        <img width="254" height="525" alt="Jaguar Undead" src="https://github.com/user-attachments/assets/c1a44b97-54ef-4eb7-b1af-30b6343e38c9" />
+        <img width="247" height="525" alt="Bat Undead" src="https://github.com/user-attachments/assets/231da5eb-0d58-4f3a-befd-a34e95306729" />
         <br>
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
-            <img width="247" height="525" alt="Bat Undead" src="https://github.com/user-attachments/assets/e5090a6a-87e0-494e-a127-2b1d2175706d" />
+            <img width="16" height="16" alt="scope_bat" src="https://github.com/user-attachments/assets/60827fb3-c37c-4ce3-b57a-d1d6b19eca6d" />
             <b>Scope Bat Rouze Card.</b>
         </a>
         <br>
