@@ -535,6 +535,50 @@ These Kaijins transform with the
 </details>
 <details>
     <summary>
+        <h3>Heart Undead
+<img width="16" height="16" alt="change_mantis" src="https://github.com/user-attachments/assets/07bf8264-3785-4bdc-ab14-b45c536acaa6" />
+</h3></summary>
+<ul>
+<details>
+    <summary>
+        <h3>Mantis Undead
+<img width="16" height="16" alt="change_mantis" src="https://github.com/user-attachments/assets/05d711d8-bca5-441b-9c4a-aff252da70a9" />
+</h3></summary>
+    <ul>
+        <img width="298" height="531" alt="Mantis Undead" src="https://github.com/user-attachments/assets/9a48deb4-5240-4156-bc7f-8a04bd48e7af" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="change_mantis" src="https://github.com/user-attachments/assets/323b1a0b-aa37-498e-af14-f31ab8b7cd67" />
+            <b>Change Mantis Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="change_mantis" src="https://github.com/user-attachments/assets/b00e93aa-e037-4795-8f58-e56b08c9e779" />
+            <b>Change Mantis Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/01fb476b-2ee1-4b78-9a9d-f11412a5b6f8" /> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/32d9a39d-c361-4ddd-bf4f-c4ca5e917290" /> 
+                Resistance II
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/2c2a36f5-f4ff-4d24-9837-e335bdc02d3a" /> 
+                Strength III
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
         <h3>Human Undead
 <img width="16" height="16" alt="spirit" src="https://github.com/user-attachments/assets/978a0a89-678e-4f28-b0c8-034a3edb5c54" />
 </h3></summary>
@@ -562,4 +606,468 @@ These Kaijins transform with the
         <br>
         This kaijin appears in: <b>Kamen Rider Blade (2004, TV show)</b>
     </ul>
+</details>
+<details>
+    <summary>
+        <h3>Dragonfly Undead
+<img width="16" height="16" alt="float_dragonfly" src="https://github.com/user-attachments/assets/fd04810f-c140-4413-bdb1-4a0fb45f9c1b" />
+</h3></summary>
+    <ul>
+        <img width="302" height="549" alt="Dragonfly Undead" src="https://github.com/user-attachments/assets/23769a59-02df-44f6-bc73-6f755f0424e9" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="float_dragonfly" src="https://github.com/user-attachments/assets/0a0a640e-735e-4004-8b04-6fc32d0c8296" />
+            <b>Float Dragonfly Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="float_dragonfly" src="https://github.com/user-attachments/assets/3c59543c-a56b-4cc0-8a03-e6b10b029ae7" />
+            <b>Float Dragonfly Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/2c2a36f5-f4ff-4d24-9837-e335bdc02d3a" /> 
+                Strength
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/5608f35c-8ec4-493e-92c2-efe8274f20ca" />
+            <b>Flying</b>
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Moth Undead
+<img width="16" height="16" alt="reflect_moth" src="https://github.com/user-attachments/assets/2802bf14-9d93-41a0-8611-5a75fdf2c242" />
+</h3></summary>
+    <ul>
+        <img width="307" height="559" alt="Moth Undead" src="https://github.com/user-attachments/assets/87cb2957-8f63-45c2-a750-23545f94d885" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="reflect_moth" src="https://github.com/user-attachments/assets/de6d4408-d747-4db6-8faa-8ddb3898256e" />
+            <b>Reflect Moth Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="reflect_moth" src="https://github.com/user-attachments/assets/79a4a96c-7c5c-4bb1-ac8f-57adc2d7f37a" />
+            <b>Reflect Moth Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="reflect" src="https://github.com/user-attachments/assets/de48d411-87b8-4d8d-b417-8b423fcf5d82" />
+            <b>Mirror</b>
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
+                Strength
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Centipede Undead
+<img width="16" height="16" alt="shuffle_centipede" src="https://github.com/user-attachments/assets/8d7bf1e0-ff7a-464d-a73b-deb4ae47ffc8" />
+</h3></summary>
+    <ul>
+        <img width="354" height="539" alt="Centipede Undead" src="https://github.com/user-attachments/assets/fc76fdb9-cf36-44e5-be10-7ad3c99f4215" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="shuffle_centipede" src="https://github.com/user-attachments/assets/8ad560ab-3f6f-4db6-9a6d-0a51c747cb25" />
+            <b>Shuffle Centipede Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="shuffle_centipede" src="https://github.com/user-attachments/assets/ffb7f589-b462-4ea6-8722-d5eb6de64b92" />
+            <b>Shuffle Centipede Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="poison_punch" src="https://github.com/user-attachments/assets/2413b00a-acd7-44d4-ac6a-450eb1d1a569" />
+            <b>Poison Fist</b>
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
+                Strength
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Wolf Undead
+<img width="16" height="16" alt="fusion_wolf" src="https://github.com/user-attachments/assets/7a4a592e-66ec-47de-a18f-48da6a9e1844" />
+</h3></summary>
+    <ul>
+        <img width="296" height="532" alt="Wolf Undead" src="https://github.com/user-attachments/assets/c83aeff5-a04e-400f-93b1-899399e55110" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="fusion_wolf" src="https://github.com/user-attachments/assets/dcd63b45-e8e0-4578-83b0-4aa777169775" />
+            <b>Fusion Wolf Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="fusion_wolf" src="https://github.com/user-attachments/assets/8d1e280d-ca9a-4553-b1e3-cc61f5bc2fed" />
+            <b>Fusion Wolf Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/19f9aa0b-a910-48c1-8548-020100151ff5" />
+            <b>Punch III</b>
+            </li>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/08b7f75f-fff3-4bed-bc7e-44bd0b9d70f4" /> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/a9d165a9-197d-4c97-9545-1a9db998b1ed" />
+                Resistance
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Orchid Undead
+<img width="16" height="16" alt="absorb_orchid" src="https://github.com/user-attachments/assets/d127cb4a-d966-4b13-9726-8b46a145d8c0" />
+</h3></summary>
+    <ul>
+        <img width="257" height="525" alt="Orchid Undead" src="https://github.com/user-attachments/assets/48ef06b2-479e-4b2d-bb62-dbb546239d75" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="absorb_orchid" src="https://github.com/user-attachments/assets/a1f49ef2-5447-41c1-b695-e843138056a7" />
+            <b>Absorb Orchid Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="absorb_orchid" src="https://github.com/user-attachments/assets/a2bb9dff-9628-442a-a1ff-a2e1295756fe" />
+            <b>Absorb Orchid Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/421df986-5017-402f-87fd-042f0b70d561" /> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
+                Strength
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Paradoxa Undead
+<img width="16" height="16" alt="evolution_paradoxa" src="https://github.com/user-attachments/assets/3969d53f-4097-4ab3-b87c-517bcd7780b9" />
+</h3></summary>
+    <ul>
+        <img width="274" height="535" alt="Paradoxa Undead" src="https://github.com/user-attachments/assets/d9fde985-c366-40ac-858b-036f7175b02d" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="evolution_paradoxa" src="https://github.com/user-attachments/assets/6b649836-1b7d-4e5f-988c-f48e48014f1f" />
+            <b>Evolution Paradoxa Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="evolution_paradoxa" src="https://github.com/user-attachments/assets/552f2bf5-9aef-41db-9f44-f4a48a4095ce" />
+            <b>Evolution Paradoxa Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/57f69487-7062-43d6-b554-9568b99c628b" /> 
+                Resistance IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/7718c9ab-7fe8-423f-9b09-e646e8935fcc" /> 
+                Haste
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/9fe67e5d-501d-4dfa-8e6e-0a38f332a7a7" /> 
+                Jump Boost
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
+                Strength IV
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Decade (2009, TV Show)</b>
+    </ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Club Undead
+<img width="16" height="16" alt="change_spider" src="https://github.com/user-attachments/assets/4092b6d1-0e2a-46ed-8aac-e4e1cbe91f5e" />
+</h3></summary>
+<ul>
+<details>
+    <summary>
+        <h3>Spider Undead
+<img width="16" height="16" alt="change_spider" src="https://github.com/user-attachments/assets/4092b6d1-0e2a-46ed-8aac-e4e1cbe91f5e" />
+</h3></summary>
+    <ul>
+        <img width="355" height="546" alt="Spider Undead" src="https://github.com/user-attachments/assets/48c188e2-3d88-4879-9b85-e693d913fe9a" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="change_spider" src="https://github.com/user-attachments/assets/4092b6d1-0e2a-46ed-8aac-e4e1cbe91f5e" />
+            <b>Change Spider Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="change_spider" src="https://github.com/user-attachments/assets/4092b6d1-0e2a-46ed-8aac-e4e1cbe91f5e" />
+            <b>Change Spider Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/04aaf559-589a-4d18-ad5b-7b7c59c2bb1b" /> 
+                Jump Boost
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/2c2a36f5-f4ff-4d24-9837-e335bdc02d3a" /> 
+                Strength III
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="climbing" src="https://github.com/user-attachments/assets/6877dc93-4499-41f2-abb0-b93b08f13887" />
+            <b>Climbing</b>
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Mole Undead
+<img width="16" height="16" alt="screw_mole" src="https://github.com/user-attachments/assets/7286e113-f666-479d-a412-fdb9b3a136a7" />
+</h3></summary>
+    <ul>
+        <img width="266" height="531" alt="Mole Undead" src="https://github.com/user-attachments/assets/5face923-d9f8-4880-8890-f4b741d2293c" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="screw_mole" src="https://github.com/user-attachments/assets/3a5beddd-d208-47ea-86aa-b8b4a2aa5b70" />
+            <b>Screw Mole Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="screw_mole" src="https://github.com/user-attachments/assets/e3b49864-2c5e-4137-a9bd-9bee470e99c5" />
+            <b>Screw Mole Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/bf581124-5f69-4cdb-a5f7-4b6ddb877186" /> 
+                Haste
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Jellyfish Undead
+<img width="16" height="16" alt="gel_jellyfish" src="https://github.com/user-attachments/assets/f8f12daf-6a9a-4bd9-aac1-1f464380b929" />
+</h3></summary>
+    <ul>
+        <img width="255" height="531" alt="Jellyfish Undead" src="https://github.com/user-attachments/assets/59abe3f7-b76e-4680-a859-3857da53b6e8" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="gel_jellyfish" src="https://github.com/user-attachments/assets/79296e1d-3070-4018-9391-4bf88d31ae2c" />
+            <b>Gel Jellyfish Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="gel_jellyfish" src="https://github.com/user-attachments/assets/dd8883c8-27a2-4a7b-a907-708cd7a9de86" />
+            <b>Gel Jillyfish Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="water_breathing" src="https://github.com/user-attachments/assets/49fa642c-8361-45b6-a57e-8d2322aa17fa" /> 
+                Water Breathing
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="electric_punch" src="https://github.com/user-attachments/assets/904f0b02-4be3-4896-907a-6289d5363465" />
+            <b>Electric Fist</b>
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Squid Undead
+<img width="16" height="16" alt="smog_squid" src="https://github.com/user-attachments/assets/19444bee-dfd2-4ad3-8b81-3b9ececd29a3" />
+</h3></summary>
+    <ul>
+        <img width="273" height="608" alt="Squid Undead" src="https://github.com/user-attachments/assets/686008ee-a195-47a9-ac78-69feb30995d0" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="smog_squid" src="https://github.com/user-attachments/assets/346f714f-0903-4868-bf53-af823e9affb9" />
+            <b>Smog Squid Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="smog_squid" src="https://github.com/user-attachments/assets/8f0c80a1-c479-4860-8a51-00bc2f753497" />
+            <b>Smog Squid Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="water_breathing" src="https://github.com/user-attachments/assets/49fa642c-8361-45b6-a57e-8d2322aa17fa" /> 
+                Water Breathing
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="long_arm" src="https://github.com/user-attachments/assets/65a1b96f-f2a7-4456-974f-b62cae127ac3" />
+            <b>Long Arm</b>
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Elephant Undead
+<img width="16" height="16" alt="fusion_elephant" src="https://github.com/user-attachments/assets/2a505a10-72f9-4421-8e88-bc6378dae882" />
+</h3></summary>
+    <ul>
+        <img width="254" height="535" alt="image" src="https://github.com/user-attachments/assets/b013dd5d-4ecc-496c-a2e8-ef86163e665e" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="fusion_elephant" src="https://github.com/user-attachments/assets/6d8ae9ef-e194-460f-9020-38a8c274de2e" />
+            <b>Fusion Elephant Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="fusion_elephant" src="https://github.com/user-attachments/assets/ab1650e2-bf5b-4385-8b19-969ae8b87e05" />
+            <b>Fusion Elephant Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/8d61b8c5-7258-49c8-87b5-f596856dad5e" /> 
+                Idk lmao undead hasnt been made yet i cant document the effects
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Tiger Undead
+<img width="16" height="16" alt="absorb_tiger" src="https://github.com/user-attachments/assets/d91fcb3d-3e46-40e3-8976-3d0f50751e64" />
+</h3></summary>
+    <ul>
+        <img width="254" height="535" alt="image" src="https://github.com/user-attachments/assets/f9383439-6755-41a8-b517-78491adff21f" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="absorb_tiger" src="https://github.com/user-attachments/assets/4e291e28-40a9-49c3-8378-855cf4ae8e14" />
+            <b>Absorb Tiger Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="absorb_tiger" src="https://github.com/user-attachments/assets/eba6849b-4460-4e07-8406-81790182755a" />
+            <b>Absorb Tiger Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/8d61b8c5-7258-49c8-87b5-f596856dad5e" /> 
+                Idk lmao undead hasnt been made yet i cant document the effects
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Tarantula Undead
+<img width="16" height="16" alt="evolution_tarantula" src="https://github.com/user-attachments/assets/8c5a7bac-8fb5-46d9-b509-b42d462c15c4" />
+</h3></summary>
+    <ul>
+        <img width="326" height="538" alt="Tarantula Undead" src="https://github.com/user-attachments/assets/fdebe63d-0524-49cb-88d8-73083beff241" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="evolution_tarantula" src="https://github.com/user-attachments/assets/c769c33e-1c9d-4069-b53a-4dd43e096c00" />
+            <b>Evolution Tarantula Rouze Card.</b>
+        </a>
+        <br>
+        Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="evolution_tarantula" src="https://github.com/user-attachments/assets/f0bb76cf-b769-435e-bd65-dc6a227f4add" />
+            <b>Evolution Tarantula Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+        <br>
+        <b><h2>This Kaijin's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/97634dc9-e135-472f-8866-2ffdebc8bdd9" /> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/57f69487-7062-43d6-b554-9568b99c628b" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/9fe67e5d-501d-4dfa-8e6e-0a38f332a7a7" /> 
+                Jump Boost III
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
+                Strength III
+            </li>
+        </ul>
+        <br>
+        This kaijin appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
+    </ul>
+</details>
+</ul>
 </details>
