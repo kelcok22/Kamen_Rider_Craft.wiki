@@ -549,6 +549,9 @@ This form appears in: <b>Kamen Rider Kuuga (2000, TV show)</b>
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost V </li>
                     <li>
                         <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IV</li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
+            </li>
                 </ul>
 <hr>
 C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
@@ -598,6 +601,9 @@ This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Mo
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost V </li>
                     <li>
                         <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength IV</li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
+            </li>
                 </ul>
 <hr>
 C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
@@ -647,6 +653,9 @@ This form appears in: <b>Kamen Rider Decade: All Riders vs Dai-Shocker (2009, Mo
                         <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost V </li>
                     <li>
                         <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/4c0967a2-407f-47e9-8105-d89a18541e1b" /> Strength III</li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
+            </li>
                 </ul>
 <hr>
 C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
