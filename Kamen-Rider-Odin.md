@@ -43,6 +43,9 @@ This rider transforms with the
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/5b835360-d584-4600-bb45-438aca77c026" />
                 Strength VI
             </li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
+            </li>
         </ul>
         <br>
         This form appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
