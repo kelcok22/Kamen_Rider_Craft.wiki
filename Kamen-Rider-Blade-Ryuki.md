@@ -23,6 +23,9 @@ This rider transforms with the
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
                 Strength II
             </li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
+            </li>
                 </ul>
     <br>
     This rider appears in: <b>ICON: Tamotsu Shinohara Character Art Works (2006, Art Book)</b>
