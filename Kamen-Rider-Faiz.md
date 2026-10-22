@@ -240,6 +240,9 @@ C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abil
             <b>Flying II</b>
         </a>
             </li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
+            </li>
         </ul>
         <br>
         This form appears in: <b>Rider Hero Series (2003, Toyline)</b>
@@ -286,6 +289,9 @@ C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abil
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/5b835360-d584-4600-bb45-438aca77c026" />
                 Strength V
+            </li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
             </li>
         </ul>
 <hr>
