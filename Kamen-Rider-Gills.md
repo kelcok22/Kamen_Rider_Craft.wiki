@@ -113,6 +113,9 @@ This rider transforms with the
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
                 Strength III
             </li>
+            <li>
+                This form also makes <b>Piglins not attack the user</b>.
+            </li>
         </ul>
         <br>
         This form appears in: <b>Rider Hero Series (2001, Toyline)</b>
