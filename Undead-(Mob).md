@@ -293,12 +293,12 @@ Boss Spawns:
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">
                                 Category Jack Undead
-                                <img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/fe16645f-af2f-435c-a03f-50d25b6849e2" /></a> (20%) (If the player does not have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><img width="16" height="16" alt="rouze_absorber" src="https://github.com/user-attachments/assets/42534181-0c5e-4eb3-a626-f24a37917832" /><b>Rouze Absorber</a></b> in their Inventory.)
+                                <img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/fe16645f-af2f-435c-a03f-50d25b6849e2" /></a> (20%) (If the player does not have the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><img width="16" height="16" alt="rouze_absorber" src="https://github.com/user-attachments/assets/42534181-0c5e-4eb3-a626-f24a37917832" /><b>Rouze Absorber</a></b> in their Inventory, or is transformed into a <b>Jack or Wild Form</b>.)
                         </li>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">
                                 Category Queen Undead
-                                <img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/fe16645f-af2f-435c-a03f-50d25b6849e2" /></a> (20%) (If the player has the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><img width="16" height="16" alt="rouze_absorber" src="https://github.com/user-attachments/assets/42534181-0c5e-4eb3-a626-f24a37917832" /><b>Rouze Absorber</a></b> in their Inventory.)
+                                <img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/fe16645f-af2f-435c-a03f-50d25b6849e2" /></a> (20%) (If the player has the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><img width="16" height="16" alt="rouze_absorber" src="https://github.com/user-attachments/assets/42534181-0c5e-4eb3-a626-f24a37917832" /><b>Rouze Absorber</a></b> in their Inventory, or is transformed into a <b>Jack or Wild Form</b>.)
                         </li>
 <br>
 This Mob appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
