@@ -279,7 +279,7 @@ Found in:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from sealing:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Category Jack Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Eagle Undead
 <br>
     </ul>
 </details>
@@ -487,7 +487,7 @@ Traded from:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from sealing:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Category Jack Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Peacock Undead
 <br>
     </ul>
 </details>
@@ -686,7 +686,7 @@ Traded from:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from sealing:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Category Jack Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Wolf Undead
 <br>
     </ul>
 </details>
@@ -892,7 +892,7 @@ Traded from:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from sealing:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Category Jack Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Elephant Undead
 <br>
     </ul>
 </details>
