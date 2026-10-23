@@ -69,6 +69,28 @@ The user gives entities that are punched the
 <img width="890" height="612" alt="image" src="https://github.com/user-attachments/assets/3cc81930-dab4-4d33-ae1c-f3bf5c4c284f" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Knockback Boost
+<img width="18" height="18" alt="knockback_boost" src="https://github.com/user-attachments/assets/dc1378ae-42be-4dcb-90aa-7e78b6867464" /></h3></summary>
+    <ul>
+Increases knockback dealt by the user.
+<br>
+<br>
+<img width="936" height="732" alt="image" src="https://github.com/user-attachments/assets/b5016214-41e6-4f39-9edb-b5469c6768b6" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Explosive Fist
+<img width="18" height="18" alt="explosion_punch" src="https://github.com/user-attachments/assets/489f9fe0-fea0-4d98-af24-e7311d1e0bca" /></h3></summary>
+    <ul>
+Causes a small explosion when the user punches an entity.
+<br>
+<br>
+<img width="1346" height="758" alt="image" src="https://github.com/user-attachments/assets/f4b50491-5cbb-46ef-ae3f-dda357d4c6d8" />
+</ul>
+</details>
 </ul>
 </details>
 <details>
@@ -155,6 +177,17 @@ Grants the user Elytra flight.
 <img width="642" height="466" alt="image" src="https://github.com/user-attachments/assets/5b208feb-d19c-4afe-b698-96be9f926202" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Climbing
+<img width="18" height="18" alt="climbing" src="https://github.com/user-attachments/assets/69e25759-e5e1-4b83-b300-d311bd4f102b" /></h3></summary>
+    <ul>
+Lets the user climb up any vertical surface.
+<br>
+<br>
+<img width="856" height="633" alt="image" src="https://github.com/user-attachments/assets/b94d73cd-6f12-41a7-9bda-3b29e01b4777" />
+</ul>
+</details>
 </ul>
 </details>
 <details>
@@ -196,6 +229,17 @@ Repairs worn armor over time.
 <br>
 <br>
 <img width="232" height="143" alt="image" src="https://github.com/user-attachments/assets/6c8af79e-99a5-4703-9759-3e7ac073723a" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Mirror
+<img width="18" height="18" alt="reflect" src="https://github.com/user-attachments/assets/0820a0e7-ec02-4be7-9c35-bde0706c54fb" /></h3></summary>
+    <ul>
+Reflects any damage done to the user back to the attacker.
+<br>
+<br>
+<img width="822" height="677" alt="image" src="https://github.com/user-attachments/assets/315c6a94-e932-4478-b489-e31ce0c56bfc" />
 </ul>
 </details>
 </ul>
