@@ -1,5 +1,9 @@
 ### This page goes over the stats for the <b>Category Queen Undead Mob.</b>
 <br>
+To find Category Queen Undeads, the player must defeat <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">
+<img width="16" height="16" alt="undead_buckle" src="https://github.com/user-attachments/assets/12d22762-d1d6-4e15-a556-75d98dc2bdd3" />
+<b>Undeads</b></a> with the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><img width="16" height="16" alt="rouze_absorber" src="https://github.com/user-attachments/assets/42534181-0c5e-4eb3-a626-f24a37917832" /><b>Rouze Absorber</a></b> in their Inventory, or while transformed into a <b>Jack or Wild Form</b>.
+<br>
     <b><h2>This Mobs stats are:</h2></b>
     <ul>           
         <li>                    Health: 100
