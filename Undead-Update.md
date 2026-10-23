@@ -153,7 +153,7 @@ These Kaijins transform with the
 <img width="16" height="16" alt="fusion_eagle" src="https://github.com/user-attachments/assets/16d9bf07-0fca-45e4-b988-ec8a6db08dd1" />
 </h3></summary>
     <ul>
-        <img width="255" height="525" alt="Eagle Undead" src="https://github.com/user-attachments/assets/ffb49c96-b508-4dd2-b242-17c6a2c5119b" />
+        <img width="523" height="543" alt="Eagle Undead" src="https://github.com/user-attachments/assets/8fe41f9a-987c-4272-8967-d2bca5b79ab9" />
         <br>
         <br>
         Accessed with the
@@ -435,20 +435,24 @@ These Kaijins transform with the
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/8d61b8c5-7258-49c8-87b5-f596856dad5e" /> 
-                Slowness
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/421df986-5017-402f-87fd-042f0b70d561" /> 
+                Speed III
             </li>
             <li>
                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/57f69487-7062-43d6-b554-9568b99c628b" /> 
-                Resistance IV
+                Resistance
             </li>
             <li>
-                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/9fe67e5d-501d-4dfa-8e6e-0a38f332a7a7" /> 
-                Jump Boost III
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/7718c9ab-7fe8-423f-9b09-e646e8935fcc" /> 
+                Haste
             </li>
             <li>
                 <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
-                Strength V
+                Strength II
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/5608f35c-8ec4-493e-92c2-efe8274f20ca" />
+            <b>Flying</b>
             </li>
         </ul>
         <br>
@@ -742,6 +746,10 @@ These Kaijins transform with the
                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/a9d165a9-197d-4c97-9545-1a9db998b1ed" />
                 Resistance
             </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/bcecff83-a7fc-4c97-980f-37a5d92a5e5f" /> 
+                Jump Boost II
+            </li>
         </ul>
         <br>
         This kaijin appears in: <b>Kamen Rider Blade (2004, TV show)</b>
@@ -973,7 +981,7 @@ These Kaijins transform with the
 <img width="16" height="16" alt="fusion_elephant" src="https://github.com/user-attachments/assets/2a505a10-72f9-4421-8e88-bc6378dae882" />
 </h3></summary>
     <ul>
-        <img width="254" height="535" alt="image" src="https://github.com/user-attachments/assets/b013dd5d-4ecc-496c-a2e8-ef86163e665e" />
+        <img width="302" height="550" alt="Elephant Undead" src="https://github.com/user-attachments/assets/48769212-b318-41d3-8327-3b72c8fd306e" />
         <br>
         <br>
         Accessed with the
@@ -989,8 +997,20 @@ These Kaijins transform with the
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/8d61b8c5-7258-49c8-87b5-f596856dad5e" /> 
-                Idk lmao undead hasnt been made yet i cant document the effects
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/421df986-5017-402f-87fd-042f0b70d561" /> 
+                Speed III
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/57f69487-7062-43d6-b554-9568b99c628b" /> 
+                Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/7718c9ab-7fe8-423f-9b09-e646e8935fcc" /> 
+                Haste II
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
+                Strength II
             </li>
         </ul>
         <br>
