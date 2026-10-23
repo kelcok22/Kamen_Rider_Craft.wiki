@@ -99,11 +99,11 @@ Crafted with:
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/cc6c40ed-e287-4a75-ba7f-bb9030bbffc2" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/3ffbb0cf-0042-42e9-b338-fc7524409cb2" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Blank Rouze Cards</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Fusion Eagle, Fusion Peacock, Fusion Wolf, or Fusion Elephant Rouze Card</b></a>
 </ul>
 </details>
         <details>
