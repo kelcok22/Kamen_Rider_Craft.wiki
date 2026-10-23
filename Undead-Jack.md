@@ -1,4 +1,4 @@
-### This page goes over the stats for the <b>Undead Mob.</b>
+### This page goes over the stats for the <b>Category Jack Undead Mob.</b>
 <details>
     <summary>
         <h3>Undead Variants
