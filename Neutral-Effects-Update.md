@@ -148,6 +148,21 @@ Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.c
 </details>
 <details>
     <summary>
+        <h3>Unsealed
+<img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/81ef79a2-b90c-4bc7-a6a8-41ec99935f04" /></h3></summary>
+    <ul>
+Summons <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b> around the user.
+<br>
+<br>
+Get this effect by right clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+<img width="16" height="16" alt="golden_spider" src="https://github.com/user-attachments/assets/09e08478-a6ea-4183-937a-820c85cb8f19" /><b>Golden Spider</b></a> or by using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle"><b>Kamen Rider Leangle's</a> Spider Undead Posessed Form.</b>
+<br>
+<br>
+<img width="896" height="391" alt="image" src="https://github.com/user-attachments/assets/05aec30c-2291-4e50-8346-7e9fe048bd23" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Time
 <img width="18" height="18" alt="time" src="https://github.com/user-attachments/assets/9d4d718d-5a50-4520-833c-55ad65884c9e" />
 </h3></summary>
