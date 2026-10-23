@@ -181,7 +181,7 @@ Each Variant has unique effects and weapons.
         <h3>Drops
 </h3></summary>
     <ul>
-<h3> This Mob will drop 1 item. </h3>
+<h3> This Mob will drop 1 item if not sealed. </h3>
 
 <h6> Drop 1:</h6>
                     <li>
