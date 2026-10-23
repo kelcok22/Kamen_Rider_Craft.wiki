@@ -95,6 +95,23 @@ Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
 </ul>
 </details>
+        <details>
+    <summary>
+        <h3>Golden Spider
+<img width="16" height="16" alt="golden_spider" src="https://github.com/user-attachments/assets/d831ad5a-6fdf-4370-b0a5-c595f7cb1b60" />
+</h3></summary>
+    <ul>
+           Right click to get the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">
+<img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/10da4001-17e3-4aef-8de9-edcc806a61f5" />
+ Unsealed</a> effect</b> for <b>15 Seconds</b>, along with spawning the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Spider Undead</b>.
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+Found in:
+<li> Ruins Structure Chest </li>
+</details>
+</ul>
+</details>
 <details>
     <summary>
         <h3>Spade Rouze Cards
@@ -667,6 +684,7 @@ Traded from:
         <h3>Absorb Orchid Rouze Card
 <img width="16" height="16" alt="absorb_orchid" src="https://github.com/user-attachments/assets/68868eb2-9417-48c5-819d-2943e80f4126" />
 </h3></summary>
+    <ul>
                 Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Orchid Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
