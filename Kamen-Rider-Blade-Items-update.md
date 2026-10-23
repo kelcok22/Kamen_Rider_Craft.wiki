@@ -17,6 +17,17 @@
 <br>
 Also used to <b>Seal Undead Mobs.</b>
 <br>
+<details>
+    <summary>
+        <h3>Sealing
+</h3></summary>
+    <ul>
+By right-clicking this card, the player can throw it. Throwing this card at an <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</b></a> while it is in its <b>Sealing State</b> will transform it into a random <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">Rouze Card</b>.
+<br>
+<br>
+<img width="1035" height="641" alt="image" src="https://github.com/user-attachments/assets/a86b0cc0-75c1-4a2a-8949-e6d875bbb9a0" />
+<br>
+</details>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -26,7 +37,7 @@ Also used to <b>Seal Undead Mobs.</b>
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Category Queen Undead
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">Category King Undead
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead-(Mob)">Joker Undead
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead</a>
 <br>
 <br>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9449d387-6770-4df7-a4ed-fad0d248551b" />
