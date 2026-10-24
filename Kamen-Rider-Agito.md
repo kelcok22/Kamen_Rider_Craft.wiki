@@ -8,7 +8,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Ground Form
-            <img width="16" height="16" alt="agito_ground" src="https://github.com/user-attachments/assets/6b474d97-679b-4fa9-b56a-576b63ef2edc" />
+            <img width="16" height="16" alt="agito_ground" src="https://github.com/user-attachments/assets/06ad09a0-0830-4288-9cad-be7bee29d394" />
         </h3>
     </summary>
     <ul>
@@ -39,7 +39,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Storm Form
-            <img width="16" height="16" alt="agito_storm" src="https://github.com/user-attachments/assets/8aa6e017-34c6-4c49-907f-b74d6a4f11ad" />
+            <img width="16" height="16" alt="agito_storm" src="https://github.com/user-attachments/assets/c69b6dd3-d7a5-4a38-b147-872948bf9272" />
         </h3>
     </summary>
     <ul>
@@ -80,7 +80,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Flame Form
-            <img width="16" height="16" alt="agito_flame" src="https://github.com/user-attachments/assets/1df4d489-6fb9-4f64-8b73-648b41ecf51e" />
+            <img width="16" height="16" alt="agito_flame" src="https://github.com/user-attachments/assets/b5bb5d3d-cf79-4121-8987-c40d6ad5b864" />
         </h3>
     </summary>
     <ul>
@@ -121,7 +121,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Trinity Form
-            <img width="16" height="16" alt="agito_trinity" src="https://github.com/user-attachments/assets/fc912813-ac33-46e5-816c-dbd8bd5adad6" />
+            <img width="16" height="16" alt="agito_trinity" src="https://github.com/user-attachments/assets/b597c33d-0713-4471-8715-c72e8a9ac13a" />
         </h3>
     </summary>
     <ul>
@@ -166,11 +166,20 @@ This rider transforms with the
 <img width="342" height="432" alt="20260727-0223-01 9232441" src="https://github.com/user-attachments/assets/be12e757-543d-4a53-b630-bc12afc7bdc8" />
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="364" height="422" alt="20261024-0221-12 3614046" src="https://github.com/user-attachments/assets/6cf45412-6043-499d-9bb3-e6177da26fdb" />
+    </ul>
+</details>
 </details>
 <details>
     <summary>
         <h3>Burning Form
-            <img width="16" height="16" alt="agito_burning" src="https://github.com/user-attachments/assets/a85ea8d0-0d18-46ea-a7f5-84130e82c76f" />
+            <img width="16" height="16" alt="agito_burning" src="https://github.com/user-attachments/assets/1a7f7a0e-bccc-4e78-91c7-0fdda033bb35" />
         </h3>
     </summary>
     <ul>
@@ -209,11 +218,30 @@ This rider transforms with the
         <br>
         This form appears in: <b>Kamen Rider Agito (2001, TV show)</b>
     </ul>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="318" height="422" alt="20261024-0223-21 9089350" src="https://github.com/user-attachments/assets/3b83d42f-90fa-48cc-9879-92c42166722c" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="286" height="416" alt="20261024-0222-34 7945726" src="https://github.com/user-attachments/assets/d4589eb2-12f6-4d95-bad1-5a731c992862" />
+    </ul>
+</details>
 </details>
 <details>
     <summary>
         <h3>Shining Form
-            <img width="16" height="16" alt="agito_shining" src="https://github.com/user-attachments/assets/1c7f3520-1692-406e-92e2-31d69b69dc52" />
+            <img width="16" height="16" alt="agito_shining" src="https://github.com/user-attachments/assets/069063b2-928d-4ba5-bafd-dd8c7ddf03f0" />
         </h3>
     </summary>
     <ul>
@@ -261,6 +289,15 @@ This rider transforms with the
 <img width="314" height="366" alt="20260727-0226-29 6938428" src="https://github.com/user-attachments/assets/58f1921e-2876-4e2f-8296-918bf5a5c1e4" />
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="356" height="428" alt="20261024-0224-22 3250232" src="https://github.com/user-attachments/assets/0231beca-80bb-4173-9c2f-97802dfe5ec2" />
+    </ul>
+</details>
 </details>
 <details>
     <summary>
@@ -301,7 +338,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Iconga No Akai Agito
-            <img width="16" height="16" alt="another_agito" src="https://github.com/user-attachments/assets/fe336772-41d7-4193-9b5d-f6a0675dfd65" />
+            <img width="16" height="16" alt="iconga_no_akai_agito" src="https://github.com/user-attachments/assets/1c522855-e507-412f-b5e6-545537667e2a" />
         </h3>
     </summary>
     <ul>
@@ -347,5 +384,14 @@ This rider transforms with the
     </summary>
     <ul>
 <img width="402" height="462" alt="20260727-0215-18 5562350" src="https://github.com/user-attachments/assets/55154038-c321-4604-99b5-39977f045ce5" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="328" height="394" alt="20261024-0219-02 9970465" src="https://github.com/user-attachments/assets/7c5a56e0-e91a-4c68-b608-e3a9b48f4a99" />
     </ul>
 </details>
