@@ -36,5 +36,11 @@ By defeating the Joker Undead with a <img width="16" height="16" alt="blank" src
 </ul>
 </details>
 </ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">Category King Undead </a>
+<img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/a9b86778-83a5-4db3-8c52-164d7e7e48e7" />
+</b>(10%)
+</blockquote>
 <br>
 This Mob appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
