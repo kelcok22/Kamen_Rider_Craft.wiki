@@ -3,18 +3,18 @@
 <details>
     <summary>
         <h3>Rider Kick
-<img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/13c5f8fa-f896-41c4-ba23-b13bf27a82be" />
+<img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/4ef7d088-c361-4d45-8e49-fe49507558dc" />
 </h3></summary>
     <ul>
-<img width="906" height="482" alt="Ichigo_Rider_Kick" src="https://github.com/user-attachments/assets/2d292b6d-20e4-4d46-bb74-0076595303ac" />
+<img width="737" height="468" alt="image" src="https://github.com/user-attachments/assets/417f2d24-be65-4f03-8cec-02dcd1e70490" />
 </ul>
 </details>
 <details>
     <summary>
         <h3>Flipped Rider Kick
-<img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/768390ff-4e45-4973-9989-66f6067aada2" />
+<img width="18" height="18" alt="rider_kick" src="https://github.com/user-attachments/assets/c917eedc-58b9-455a-acfe-b3c47cd0bdcb" />
 </h3></summary>
     <ul>
-<img width="906" height="482" alt="Nigo_Rider_Kick" src="https://github.com/user-attachments/assets/10cbec1d-d101-4bbc-9c88-9d27a6590f8b" />
+<img width="768" height="432" alt="image" src="https://github.com/user-attachments/assets/088476a0-1f27-4b86-ad60-3fd1eaef6ea1" />
 </ul>
 </details>
