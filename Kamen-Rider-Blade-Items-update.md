@@ -947,9 +947,9 @@ Traded from:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary> 
@@ -961,9 +961,9 @@ Traded from:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary> 
@@ -975,9 +975,9 @@ Traded from:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<br>
+    </ul>
 </details>
 <details>
     <summary>
