@@ -13,7 +13,7 @@
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Pantheras-Luteus">Pantheras Luteus
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Anguis Masculus
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/El-of-the-Water">El of the Water
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">Another Agito
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">Kamen Rider Another Agito
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gill-Agito-(Mob)">Gill Agito
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shining-Gill-Agito-(Mob)">Shining Gill Agito
     </ul>
@@ -199,7 +199,20 @@ Traded from:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">Another Agito
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">Kamen Rider Another Agito
+    </ul>
+</details>
+        <details>
+    <summary>
+        <h3>Miracle Agito Philosopher's Stone
+<img width="16" height="16" alt="agito_burning" src="https://github.com/user-attachments/assets/45aebd86-b446-4f0f-b915-b229bca6910c" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor">Altering (Miracle World)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider">Kamen Rider Agito (Miracle World)
     </ul>
 </details>
         <details>
