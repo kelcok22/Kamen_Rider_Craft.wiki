@@ -66,8 +66,7 @@ Increases the size of the user.
 Higher levels increases the size further.
 <br>
 <br>
-<img width="653" height="798" alt="image" src="https://github.com/user-attachments/assets/283ffb05-4a18-48c9-b12b-a047d6f56b37" />
-</ul>
+<img width="866" height="770" alt="image" src="https://github.com/user-attachments/assets/c7928b8c-b8a6-4f17-a678-a59582de46e3" /></ul>
 </details>
 <details>
     <summary>
