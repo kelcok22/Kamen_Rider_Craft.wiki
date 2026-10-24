@@ -135,6 +135,44 @@ This rider transforms with the
 </details>
 <details>
     <summary>
+        <h3>Wolf Undead
+<img width="16" height="16" alt="fusion_wolf" src="https://github.com/user-attachments/assets/7a4a592e-66ec-47de-a18f-48da6a9e1844" />
+</h3></summary>
+    <ul>
+        <img width="296" height="532" alt="Chalice Wolf Undead" src="https://github.com/user-attachments/assets/fe0a015b-dbfe-49dd-9996-22cecb38b112" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <img width="16" height="16" alt="fusion_wolf" src="https://github.com/user-attachments/assets/dcd63b45-e8e0-4578-83b0-4aa777169775" />
+            <b>Fusion Wolf Rouze Card.</b>
+        </a>
+        <br>
+        <b><h2>This Form's effects include:</h2></b>
+        <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/19f9aa0b-a910-48c1-8548-020100151ff5" />
+            <b>Punch III</b>
+            </li>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/08b7f75f-fff3-4bed-bc7e-44bd0b9d70f4" /> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/a9d165a9-197d-4c97-9545-1a9db998b1ed" />
+                Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/bcecff83-a7fc-4c97-980f-37a5d92a5e5f" /> 
+                Jump Boost II
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Blade (2004, TV show)</b>
+    </ul>
+</details>
+<details>
+    <summary>
         <h3>Super Mode
             <img width="16" height="16" alt="shadowmantis" src="https://github.com/user-attachments/assets/0d6ec6d2-7a2a-4a14-b23b-82768111c581" />
         </h3>
