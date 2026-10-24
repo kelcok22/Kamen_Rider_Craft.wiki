@@ -40,6 +40,15 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-<img width="440" height="518" alt="20260725-1410-51 5707756" src="https://github.com/user-attachments/assets/1a1f75a2-657b-4db2-8238-d16715b5d640" />
+<img width="344" height="408" alt="20261024-1907-46 2459037" src="https://github.com/user-attachments/assets/f9bd07bb-6cdb-414e-9c2b-020ad950ed30" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="344" height="408" alt="20261024-1907-23 6983894" src="https://github.com/user-attachments/assets/9d7cb1bb-687e-4d98-a68c-7fd31c79b0db" />
     </ul>
 </details>
