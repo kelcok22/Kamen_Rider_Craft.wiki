@@ -100,7 +100,7 @@ This Mob appears in: <b>Kamen Rider Blade (2004, TV Show)</b>
 This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead"><b>Tiger Undead</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-<img width="254" height="535" alt="image" src="https://github.com/user-attachments/assets/f9383439-6755-41a8-b517-78491adff21f" />
+<img width="258" height="544" alt="Tiger Undead" src="https://github.com/user-attachments/assets/1e1360ab-a494-4678-b285-8748b2c20de3" />
     </ul>
 <br>
 <details>
