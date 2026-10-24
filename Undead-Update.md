@@ -1023,7 +1023,7 @@ These Kaijins transform with the
 <img width="16" height="16" alt="absorb_tiger" src="https://github.com/user-attachments/assets/d91fcb3d-3e46-40e3-8976-3d0f50751e64" />
 </h3></summary>
     <ul>
-        <img width="254" height="535" alt="image" src="https://github.com/user-attachments/assets/f9383439-6755-41a8-b517-78491adff21f" />
+        <img width="258" height="544" alt="Tiger Undead" src="https://github.com/user-attachments/assets/5ced0a02-df8f-4f78-85f3-5b966a337e54" />
         <br>
         <br>
         Accessed with the
@@ -1039,8 +1039,16 @@ These Kaijins transform with the
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
             <li>
-                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/8d61b8c5-7258-49c8-87b5-f596856dad5e" /> 
-                Idk lmao undead hasnt been made yet i cant document the effects
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/421df986-5017-402f-87fd-042f0b70d561" /> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/57f69487-7062-43d6-b554-9568b99c628b" /> 
+                Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/51330898-a5d4-4f1e-8844-0922d0209c02" /> 
+                Strength
             </li>
         </ul>
         <br>
