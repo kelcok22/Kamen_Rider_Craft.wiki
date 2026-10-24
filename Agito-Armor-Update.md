@@ -284,6 +284,23 @@ Crafted with:
 </details>
         <details>
     <summary>
+        <h3>Altering (Miracle World)
+<img width="16" height="16" alt="alter_ring_miracle_world" src="https://github.com/user-attachments/assets/ea28d195-bc3e-4e64-9327-875b9babe4b0" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-Koji">Kamen Rider Agito (Miracle World).</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1a3f9044-286c-4416-a4b0-d262a7476d92" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Miracle Agito Philosopher's Stone</b>
+</details>
+        <details>
+    <summary>
         <h3>Altering (Mirage Agito)
 <img width="16" height="16" alt="alter_ring_miracle" src="https://github.com/user-attachments/assets/3d2f0a83-549e-4258-bbfb-7aef78ca6914" />
 </h3></summary>
