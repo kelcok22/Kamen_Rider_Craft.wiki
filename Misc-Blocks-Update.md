@@ -140,10 +140,11 @@ Found in:
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c170757a-9bee-4560-bdfe-e891bf5bb297" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/66d93c84-337f-4fda-a790-5d805050d693" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b></a>
+<li> 4 <b>Lapis Lazuli</b></a>
+<li> 4 <b>Chains</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
 </ul>
 </details>
