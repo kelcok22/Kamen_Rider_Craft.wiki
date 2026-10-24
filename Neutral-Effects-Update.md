@@ -153,6 +153,9 @@ Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.c
 Summons <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b> around the user.
 <br>
 <br>
+There is a <b>7% chance</b> of a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Category Ace Undead</a></b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b>.
+<br>
+<br>
 Get this effect by right clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
 <img width="16" height="16" alt="golden_spider" src="https://github.com/user-attachments/assets/09e08478-a6ea-4183-937a-820c85cb8f19" /><b>Golden Spider</b></a> or by using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle"><b>Kamen Rider Leangle's</a> Spider Undead Posessed Form.</b>
 <br>
