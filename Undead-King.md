@@ -22,6 +22,19 @@ By defeating a Category King Undead with a <img width="16" height="16" alt="blan
 <br>
 </ul>
 </details>
+Boss Spawns:
+<br>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead-(Mob)">
+                                Joker Undead
+                                <img width="16" height="16" alt="black_jokerrouzer" src="https://github.com/user-attachments/assets/fdcebccf-14dc-4ee8-89af-a009180d0214" /></a> (10%)
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">
+                                Albino Joker Undead
+                                <img width="16" height="16" alt="albino_jokerrouzer" src="https://github.com/user-attachments/assets/0f39b68c-c94c-4b84-b8c4-d327cea8e13f" /></a> (10%)
+                        </li>
+<h2></h2>
 <details>
     <summary>
         <h3>Caucasus Undead
