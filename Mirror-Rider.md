@@ -32,7 +32,7 @@ Fighting a <b>Mirror Rider</b> using the same rider as the mob will drop the <a 
 This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki"><b>Kamen Rider Ryuki</b></a>'s <b>Base Form</b>, and thus has this forms effects.
 <br>
 <br>
-<img width="277" height="532" alt="Ryuki" src="https://github.com/user-attachments/assets/2083dbc6-80e6-4d37-80a4-068aa3887934" />
+<img width="286" height="531" alt="Ryuki new" src="https://github.com/user-attachments/assets/c0f09864-238e-47d6-86a7-daac3d74d669" />
 <ul>
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Dragvisor</b></a>.
@@ -644,7 +644,7 @@ This Mob appears in: <b>Kamen Rider Ryuki: Episode Final (2002, Movie)</b>
 This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuga"><b>Kamen Rider Ryuga</b></a>'s <b>Base Form</b>, and thus has this forms effects.
 <br>
 <br>
-<img width="256" height="492" alt="Ryuga" src="https://github.com/user-attachments/assets/de42d7f7-a2e7-4345-b79a-2de75217424d" />
+<img width="286" height="531" alt="Ryuga new" src="https://github.com/user-attachments/assets/618d201f-1129-412a-b67d-c2710d82ecf3" />
 <ul>
 <br>
 This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Blackdragvisor</b></a>.
