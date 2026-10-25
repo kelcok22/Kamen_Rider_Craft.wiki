@@ -153,7 +153,7 @@ Increases damage via Blaster type weapons.
 Grants the user creative mode flight.
 <br>
 <br>
-<img width="430" height="432" alt="image" src="https://github.com/user-attachments/assets/f2ef2e46-161d-40c1-8ce4-464010aee40d" />
+<img width="915" height="630" alt="image" src="https://github.com/user-attachments/assets/b1da95a5-23ed-47e9-86d9-90f86580ed67" />
 </ul>
 </details>
 <details>
