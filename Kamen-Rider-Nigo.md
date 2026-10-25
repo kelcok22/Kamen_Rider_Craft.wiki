@@ -1,7 +1,7 @@
 ### This page goes over the forms and effects for <b>Kamen Rider Nigo.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
-    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
+    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/32502f97-3091-4541-a824-bd9e10094aca" />
     <b>Typhoon (Nigo)</b>.
 </a>
 
@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="256" height="563" alt="nigo new" src="https://github.com/user-attachments/assets/8a0f17cf-6f09-42cb-904a-d7c0786e3f1b" />
+        <img width="238" height="522" alt="Nigo new" src="https://github.com/user-attachments/assets/25e36031-81cd-40fc-b9ef-b5687a21c80d" />
         <br>
         <br>
         Accessed with the
@@ -65,7 +65,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="256" height="563" alt="nigo original new" src="https://github.com/user-attachments/assets/fcbb560b-a8b3-4462-b8b5-f1f39ad90879" />
+        <img width="237" height="522" alt="Nigo" src="https://github.com/user-attachments/assets/0b8b0845-ab6d-47f8-afe6-49ae908b1810" />
         <br>
         <br>
         Accessed with the
@@ -103,6 +103,6 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-<img width="288" height="440" alt="20260725-0219-25 9000209" src="https://github.com/user-attachments/assets/e7ca6c73-5240-4ad5-902b-b640301f4a65" />
+<img width="322" height="406" alt="20261024-1830-39 3132033" src="https://github.com/user-attachments/assets/879ffb79-998c-404a-a730-5a21562d1dcd" />
     </ul>
 </details>
