@@ -13,11 +13,31 @@
 </h3></summary>
     <ul>
            Used as the <b>Base and Repair Item</b> for a majority of <b>Kamen Rider Blade Items</b>.
+<br>
+<br>
+Also used to <b>Seal Undead Mobs.</b>
+<br>
+<details>
+    <summary>
+        <h3>Sealing
+</h3></summary>
+    <ul>
+By right-clicking this card, the player can throw it. Throwing this card at an <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</b></a> while it is in its <b>Sealing State</b> will transform it into a random <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">Rouze Card</b>.
+<br>
+<br>
+<img width="1035" height="641" alt="image" src="https://github.com/user-attachments/assets/a86b0cc0-75c1-4a2a-8949-e6d875bbb9a0" />
+<br>
+</details>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace">Category Ace Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Category Jack Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Category Queen Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">Category King Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead-(Mob)">Joker Undead
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead</a>
 <br>
 <br>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9449d387-6770-4df7-a4ed-fad0d248551b" />
@@ -26,38 +46,6 @@ Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a>
 <li> 1 <b>Paper</b></a>
 <li> 1 <b>Chain</b></a>
-    </ul>
-</details>
-        <details>
-    <summary>
-        <h3>Proper Blank Rouze Card
-<img width="16" height="16" alt="proper_blank_upper" src="https://github.com/user-attachments/assets/446da113-7f80-4d22-bc32-ec8db67d4de6" />
-</h3></summary>
-    <ul>
-           Used to craft the<b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor"> Undead Buckle.</a></b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f2cb2e2a-0b4e-418e-9ff0-6863da025966" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Card</b></a>
-<li> 1 <b>Lapis Lazuli</b></a>
-    </ul>
-</details>
-        <details>
-    <summary>
-        <h3>Proper Blank Rouze Card (Royal Club)
-<img width="16" height="16" alt="proper_blank_royal" src="https://github.com/user-attachments/assets/2fb70ca1-0801-4ea2-9267-44c98c859258" />
-</h3></summary>
-    <ul>
-           Used to craft the<b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"> Vanity Rouze Card (Blank).</a></b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ab79c6a5-6850-44ba-a333-bbbf8fbca8a2" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Card</b></a>
-<li> 1 <b>Diamond</b></a>
     </ul>
 </details>
         <details>
@@ -83,10 +71,10 @@ Crafted with:
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/86bd3c6c-545b-4e42-b108-f44361c488fa" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9fd5973b-1659-4145-87ab-f780e0945ed7" />
 <br>
 Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Proper Blank Rouze Card (Royal Club)</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Card</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Beetle Rouze Card</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Stag Rouze Card</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Mantis Rouze Card</b></a>
@@ -105,14 +93,34 @@ Crafted with:
 </h3></summary>
     <ul>
            Needed to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade</a>, <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">Kamen Rider Garren</a>, and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">Kamen Rider Leangle's</a> Jack and King forms.</b>
+<br>
+<br>
+           Also needed to spawn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Category Queen Undeads</a>.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/cc6c40ed-e287-4a75-ba7f-bb9030bbffc2" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/3ffbb0cf-0042-42e9-b338-fc7524409cb2" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Blank Rouze Cards</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blank-Items"><b>Fusion Eagle, Fusion Peacock, Fusion Wolf, or Fusion Elephant Rouze Card</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Golden Spider
+<img width="16" height="16" alt="golden_spider" src="https://github.com/user-attachments/assets/d831ad5a-6fdf-4370-b0a5-c595f7cb1b60" />
+</h3></summary>
+    <ul>
+           Right click to get the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">
+<img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/10da4001-17e3-4aef-8de9-edcc806a61f5" />
+ Unsealed</a> effect</b> for <b>15 Seconds</b>, along with spawning the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Spider Undead</b>.
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+Found in:
+<li> Ruins Structure Chest </li>
+</details>
 </ul>
 </details>
 <details>
@@ -128,12 +136,15 @@ Crafted with:
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">Blay Buckle</a>.</b>
+<br>
+<br>
+           Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Beetle Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace">Beetle Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -143,8 +154,10 @@ Crafted with:
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -154,8 +167,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -165,8 +180,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -174,10 +191,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="kick_locust" src="https://github.com/user-attachments/assets/a975c58c-1503-4900-9eb9-84117e1defab" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Locust Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -185,10 +205,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="thunder_deer" src="https://github.com/user-attachments/assets/075cf932-be71-4cef-ac3a-37b6fad93f5a" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Deer Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -198,8 +221,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -209,8 +234,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -218,10 +245,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="mach_jaguar" src="https://github.com/user-attachments/assets/e2ad416a-c9e6-4056-ae3c-99029b3abb53" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Jaguar Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -231,8 +261,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -240,13 +272,16 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="fusion_eagle" src="https://github.com/user-attachments/assets/5de6acda-0b98-45cf-8101-d7a30034f220" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's</a> Jack Form</b>, and to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Eagle Undead</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's</a> Jack Form</b>.</a>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Eagle Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Eagle Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -255,12 +290,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Needed to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's</a> Jack and King Forms.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Capricorn Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Capricorn Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -269,12 +307,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade">Kamen Rider Blade's</a> King Form.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Caucasus Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">Caucasus Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -303,12 +344,15 @@ Traded from:
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">Kamen Rider Garren's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">Garren Buckle</a>.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Stag Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace">Category Ace Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -318,8 +362,10 @@ Traded from:
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -329,8 +375,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -338,10 +386,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="rapid_pecker" src="https://github.com/user-attachments/assets/e10ecf0c-9395-426c-ae1e-3c04d63760e3" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Pecker Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -351,8 +402,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -362,8 +415,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -371,10 +426,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="rock_tortoise" src="https://github.com/user-attachments/assets/69ff1baa-f60e-40b8-9d1d-2e5a57caef51" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Tortoise Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -382,10 +440,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="scope_bat" src="https://github.com/user-attachments/assets/96eeca0f-287c-40b5-a517-2166d4e8cc36" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Bat Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -395,8 +456,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -406,8 +469,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -416,12 +481,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">Kamen Rider Garren's</a> Jack Form.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Peacock Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Peacock Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -430,12 +498,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Needed to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">Kamen Rider Garren's</a> Jack and King Forms.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Serpent Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Serpent Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -444,12 +515,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">Kamen Rider Garren's</a> King Form.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Giraffa Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">Giraffa Undead
+<br>
+    </ul>
 </details>
 </details>
 <details>
@@ -465,12 +539,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Chalice">Kamen Rider Chalice's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">Chalice Rouzer</a>.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Mantis Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace">Mantis Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -478,11 +555,16 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="spirit" src="https://github.com/user-attachments/assets/bf5c34d4-7ac5-4c0d-9331-a0d401c6a0c3" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Chalice">Kamen Rider Chalice's</a> Hajime Aikawa form</b>, and to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Human Undead</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Chalice">Kamen Rider Chalice's</a> Hajime Aikawa form</b>.
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Human Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -492,8 +574,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -501,10 +585,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="float_dragonfly" src="https://github.com/user-attachments/assets/30e17f92-df06-4cb3-93d0-ce6cb6c7d03d" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Dragonfly Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -514,8 +601,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -525,8 +614,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -536,8 +627,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -545,10 +638,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="reflect_moth" src="https://github.com/user-attachments/assets/81731155-d992-444b-b3db-635d1dab55ca" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Moth Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -558,8 +654,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -567,10 +665,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="shuffle_centipede" src="https://github.com/user-attachments/assets/9b2028a4-cc76-4b10-b9a5-f695916789c4" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Centipede Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -578,19 +679,30 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="fusion_wolf" src="https://github.com/user-attachments/assets/22dd7ccd-ee36-4978-904e-87e3e7b8c1eb" />
 </h3></summary>
     <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Chalice">Kamen Rider Chalice's</a> Wolf Undead form</b>.
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Wolf Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Wolf Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
         <h3>Absorb Orchid Rouze Card
 <img width="16" height="16" alt="absorb_orchid" src="https://github.com/user-attachments/assets/68868eb2-9417-48c5-819d-2943e80f4126" />
 </h3></summary>
+    <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Orchid Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Orchid Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -599,12 +711,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Chalice">Kamen Rider Chalice's</a> Wild Form.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Paradoxa Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">Paradoxa Undead
+<br>
+    </ul>
 </details>
 </details>
 <details>
@@ -620,12 +735,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">Kamen Rider Leangle's</a> Base Form (Spider Undead Posessed)</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">Leangle Buckle</a>.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Spider Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace">Spider Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -636,8 +754,10 @@ Item is currently unobtainable.
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">Kamen Rider Leangle's</a> Base Form.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace">Spider Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -647,8 +767,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -656,10 +778,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="screw_mole" src="https://github.com/user-attachments/assets/266f1040-0068-416d-a03a-fbe53226ba81" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Mole Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -669,8 +794,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -680,8 +807,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -691,8 +820,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -700,10 +831,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="gel_jellyfish" src="https://github.com/user-attachments/assets/2c946148-847f-4cd6-b0d3-009c5f82d0af" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Mole Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -713,8 +847,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -722,10 +858,13 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="smog_squid" src="https://github.com/user-attachments/assets/114d1cc9-249a-4b7f-a5ab-9b021681c76c" />
 </h3></summary>
     <ul>
+                Used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Mole Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -735,8 +874,10 @@ Item is currently unobtainable.
     <ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -745,12 +886,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">Kamen Rider Leangle's</a> Jack Form.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Elephant Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Elephant Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -759,12 +903,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Needed to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">Kamen Rider Leangle's</a> Jack and King Forms.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Tiger Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Tiger Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary>
@@ -773,12 +920,15 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">Kamen Rider Leangle's</a> King Form.</b>
+<br>
+<br>
+                Also used to transform into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Tarantula Undead</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">Tarantula Undead
+<br>
+    </ul>
 </details>
 </details>
 <details>
@@ -797,9 +947,9 @@ Item is currently unobtainable.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary> 
@@ -811,9 +961,9 @@ Item is currently unobtainable.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary> 
@@ -825,9 +975,9 @@ Item is currently unobtainable.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Blade Ore
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Blade Ore</a>
-</ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<br>
+    </ul>
 </details>
 <details>
     <summary>
@@ -878,8 +1028,10 @@ Item is currently unobtainable.
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">Undead Rouzer</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead-(Mob)">Joker Undead
+<br>
+    </ul>
 </details>
         <details>
     <summary> 
@@ -890,8 +1042,10 @@ Item is currently unobtainable.
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Blade-Armor">Undead Rouzer (Albino Joker)</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
-</ul>
+                Drops from sealing:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+<br>
+    </ul>
 </details>
 <details>
     <summary>
