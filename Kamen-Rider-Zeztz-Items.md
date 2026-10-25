@@ -234,6 +234,9 @@ Crafted with:
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Catastrom and Orderm Forms</b>.
+<br>
+<br>
+           Having this item in your inventory gives you a chance to enter the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Warehouse">Nightmare Warehouse</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/8a35bd82-c6fd-46a5-ad02-edc9ee82a7fb" />
@@ -257,6 +260,9 @@ Crafted with:
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Exdream Form</b> and to forge the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Zeztz Exdream Driver</b>.
+<br>
+<br>
+           Having this item in your inventory gives you a chance to enter the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/White-Nightmare-Garden">White Nightmare Garden</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/06038de3-aee3-49d8-9eda-8f86659df981" />
@@ -1091,6 +1097,9 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a>.</b>
+<br>
+<br>
+           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Warehouse">Nightmare Warehouse</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -1103,6 +1112,9 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a>.</b>
+<br>
+<br>
+           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Prison">Nightmare Prison</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -1115,6 +1127,9 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Weapons">Lady Gauntlet</a>.</b>
+<br>
+<br>
+           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/White-Nightmare-Garden">White Nightmare Garden</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -1139,6 +1154,9 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a>.</b>
+<br>
+<br>
+           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Garden">Nightmare Garden</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -1175,6 +1193,9 @@ Item is currently unobtainable.
 </h3></summary>
     <ul>
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Dualmare Capsem</a>.</b>
+<br>
+<br>
+           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ruined-City">Ruined City</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
