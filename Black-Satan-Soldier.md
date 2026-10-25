@@ -71,4 +71,12 @@ Spawns in:
     </ul>
 </details>
 <br>
+Boss Spawns:
+<br>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/General-Shadow-(Mob)">
+                                General Shadow
+                                <img width="16" height="16" alt="general_shadow_belt" src="https://github.com/user-attachments/assets/cbee6ad8-a950-4755-b3cb-6e8f6054a5ee" /></a> (20%)
+                        </li>
+<br>
 This Mob appears in: <b>Kamen Rider Stronger (1975, TV show)</b>
