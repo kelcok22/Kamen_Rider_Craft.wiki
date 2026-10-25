@@ -57,14 +57,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Belts
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/c4889981-819e-4557-8a0f-0812036b1446" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/a7bedd09-ecc5-4ecd-8d68-892f85b2b2fa" />
 </h3></summary>
     <ul>
 <h2>Worn Alongside the Ichigo armor to transform.</h2>
         <details>
     <summary>
         <h3>Typhoon (Ichigo)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/5f5c9447-edb9-43c0-8be9-126a3e18cadf" />
 </h3></summary>
     <ul>
         <div></div>
@@ -72,7 +72,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9d49eb6b-67e5-4015-a397-3f39178cab6f" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
@@ -81,7 +81,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Typhoon (Nigo)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/7a1a7c27-f22c-402a-b1d5-b1e7a033bce1" />
 </h3></summary>
     <ul>
         <div></div>
@@ -89,7 +89,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9d49eb6b-67e5-4015-a397-3f39178cab6f" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
@@ -98,7 +98,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Typhoon (Sango)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/22120a7b-7122-4938-a428-5fb5124a9916" />
 </h3></summary>
     <ul>
         <div></div>
@@ -106,7 +106,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9d49eb6b-67e5-4015-a397-3f39178cab6f" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
@@ -115,7 +115,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Typhoon (Yongo)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/ce25b4ce-1a76-4f70-9897-c84ea6ba27f6" />
 </h3></summary>
     <ul>
         <div></div>
@@ -123,7 +123,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="125" alt="Typhoon Recipe" src="https://github.com/user-attachments/assets/d7dee4ee-a8be-4ceb-92cf-4700af6efe86" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9d49eb6b-67e5-4015-a397-3f39178cab6f" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
@@ -132,13 +132,13 @@ Crafted with:
 <details>
     <summary>
         <h3>Typhoons (Shocker Riders)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/02237c98-e8db-4bba-ba3a-4271bdbfa00b" />
 </h3></summary>
     <ul>
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.1)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/05c81bdc-6dde-4655-8cb9-12dc7ada8be1" />
 </h3></summary>
     <ul>
         <div></div>
@@ -151,7 +151,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.2)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/e15ced4c-1dd0-4e65-af3b-0a3ced082c3e" />
 </h3></summary>
     <ul>
         <div></div>
@@ -164,7 +164,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.3)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/14357cfd-c21c-46ee-a13b-1ce0e27c63d0" />
 </h3></summary>
     <ul>
         <div></div>
@@ -177,7 +177,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.4)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/87092b96-a877-4a75-b114-ca079006fdc7" />
 </h3></summary>
     <ul>
         <div></div>
@@ -190,7 +190,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.5)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/9da06f1c-0e3f-4ca0-b754-83479a4a0ea3" />
 </h3></summary>
     <ul>
         <div></div>
@@ -203,7 +203,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.6)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/c14635f0-28f6-4d1b-8c4c-716ec88900c8" />
 </h3></summary>
     <ul>
         <div></div>
@@ -216,7 +216,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.7)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/39304d74-1319-43eb-a1ed-c7e03b345a1e" />
 </h3></summary>
     <ul>
         <div></div>
@@ -229,7 +229,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.8)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/8bbdca53-0b28-43ee-a0a1-0a3c4d5708dd" />
 </h3></summary>
     <ul>
         <div></div>
@@ -242,7 +242,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.9)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/07932764-e9fe-4746-ad73-0ee92bbf902f" />
 </h3></summary>
     <ul>
         <div></div>
@@ -255,7 +255,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.10)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b2d4543d-2fec-41de-a7bf-4fa5d95fbe53" />
 </h3></summary>
     <ul>
         <div></div>
@@ -268,7 +268,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.11)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/e4d773d9-83ca-493c-95d2-2c26375098b4" />
 </h3></summary>
     <ul>
         <div></div>
@@ -281,7 +281,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
         <details>
     <summary>
         <h3>Typhoon (Shocker Rider No.12)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/54cf91cd-e70d-438c-83d4-ed56f65aec6d" />
 </h3></summary>
     <ul>
         <div></div>
@@ -295,7 +295,7 @@ Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-R
 <details>
     <summary>
         <h3>Nophoon
-<img width="16" height="16" alt="nophoon_kamen_norider" src="https://github.com/user-attachments/assets/61de7092-abe3-476d-a384-2f4771d29c13" />
+<img width="16" height="16" alt="nophoon_kamen_norider" src="https://github.com/user-attachments/assets/abad3b86-c5ea-4646-9d1a-be9c23a7f508" />
 </h3></summary>
     <ul>
         <div></div>
@@ -303,7 +303,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="122" alt="Nophoon Recipe" src="https://github.com/user-attachments/assets/d56ed050-7ce7-4b30-8d2c-d832a88b776b" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/d81baa95-c9c9-425a-be8f-6edb5c6eeb68" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
@@ -312,7 +312,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Typhoon (Dark Ichigo)
-<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/ca780a16-24c0-4609-a3ab-116626dbb9f9" />
+<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/b99f44fc-d382-4c3c-ac0a-e17ecb245836" />
 </h3></summary>
     <ul>
         <div></div>
@@ -320,7 +320,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="122" alt="Dark Typhoon Recipe" src="https://github.com/user-attachments/assets/4dc17ebf-b18c-486a-92a7-a7f4b2cfbbfa" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6a793b9e-973e-4a65-af03-1084ad2b3766" />
 <br>
 Crafted with:
 <li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
@@ -330,7 +330,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Typhoon (Dark Nigo)
-<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/81969bc7-6f97-477c-8566-28e1b2e5b52e" />
+<img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/9e71cce6-7fc3-402c-a092-aa95af0a110a" />
 </h3></summary>
     <ul>
         <div></div>
@@ -338,7 +338,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="122" alt="Dark Typhoon Recipe" src="https://github.com/user-attachments/assets/42d3aa14-6c15-4d7a-b83c-2c363feec790" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6c52794a-9164-46d0-8665-38e8daa38a1a" />
 <br>
 Crafted with:
 <li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
@@ -348,7 +348,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Typhoon (Fake Ichigo)
-<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/b7ae54a4-1bd5-4efa-a56e-5ef55680911a" />
+<img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/92112773-e58b-426d-8a63-2d49087b800d" />
 </h3></summary>
     <ul>
         <div></div>
