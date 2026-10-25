@@ -72,7 +72,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="246" height="122" alt="image" src="https://github.com/user-attachments/assets/86355976-9f04-4d6b-96ba-760947736e4f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6a93d152-44bf-4326-b204-90ce0ae836f8" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
@@ -89,7 +89,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ecdedc7b-221e-499e-8237-1f055130a94c" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7448867b-3937-445e-b265-e6c6bb7990ab" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
@@ -106,7 +106,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="246" height="124" alt="image" src="https://github.com/user-attachments/assets/0aafb357-7b95-4794-8096-9492b125887b" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/4cd87664-8582-4c53-97ec-bb41a3092f14" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
@@ -123,7 +123,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="248" height="122" alt="image" src="https://github.com/user-attachments/assets/e3b84113-5a6e-4a61-9973-e571a25314c6" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/391d2440-0578-4168-92f6-2c1609db0880" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
@@ -241,8 +241,12 @@ Crafted with:
 Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-G7">Kamen Rider G7.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
-Item is currently unobtainable.
                 <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/108f057a-a216-4a4c-be9b-051cba23f48f" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Blank G-System Chips</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>G7 Chip</b>
 </details>
         <details>
     <summary>
@@ -280,6 +284,23 @@ Crafted with:
 </details>
         <details>
     <summary>
+        <h3>Altering (Miracle World)
+<img width="16" height="16" alt="alter_ring_miracle_world" src="https://github.com/user-attachments/assets/ea28d195-bc3e-4e64-9327-875b9babe4b0" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-Koji">Kamen Rider Agito (Miracle World).</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1a3f9044-286c-4416-a4b0-d262a7476d92" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Miracle Agito Philosopher's Stone</b>
+</details>
+        <details>
+    <summary>
         <h3>Altering (Mirage Agito)
 <img width="16" height="16" alt="alter_ring_miracle" src="https://github.com/user-attachments/assets/3d2f0a83-549e-4258-bbfb-7aef78ca6914" />
 </h3></summary>
@@ -289,7 +310,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="246" height="123" alt="image" src="https://github.com/user-attachments/assets/ebbff2ac-1a1b-4a81-9728-257467917ace" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/0c807f2b-e794-4541-9dbb-a812f31e9a9a" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
@@ -306,9 +327,60 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/3d38720f-456a-4c4f-822c-c1139928a922" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9b4102c7-81b5-47dc-a820-063a383743c4" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Another Agito Burning Philosopher's Stone</b>
+</details>
+        <details>
+    <summary>
+        <h3>Gill Agito Belt
+<img width="16" height="16" alt="gill_agito_alter_ring" src="https://github.com/user-attachments/assets/8c1e1fbd-8d1d-45e1-bc21-dd3e8d207af8" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gill-Agito">Gill Agito.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/4b00f0e4-a728-456b-be9a-7ae5330f6d2c" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Gill Agito Philosopher's Stone</b>
+</details>
+        <details>
+    <summary>
+        <h3>Trinity Gill Agito Belt
+<img width="16" height="16" alt="gill_agito_trinity_alter_ring" src="https://github.com/user-attachments/assets/7db86c06-e6f3-4ce5-a4b4-98635b5c605a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Trinity-Gill-Agito">Trinity Gill Agito.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/bb451ebe-20e7-4d17-a4dd-bc3c0ef903b4" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Gill Agito Trinity Philosopher's Stone</b>
+</details>
+        <details>
+    <summary>
+        <h3>Shining Gill Agito Belt
+<img width="16" height="16" alt="gill_agito_shining_alter_ring" src="https://github.com/user-attachments/assets/cb2cca50-1906-446f-97ec-1baf7dc673e1" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shining-Gill-Agito">Shining Gill Agito.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/64faf69c-1d63-4cc3-b56f-a9323b6b6be3" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Seed of Agitos</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Gill Agito Shining Philosopher's Stone</b>
 </details>
