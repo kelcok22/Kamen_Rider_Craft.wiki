@@ -97,7 +97,19 @@ Crafted with:
 </details>
         <details>
     <summary>
-        <h3>Gedorudo
+        <h3>Gedorudo (Grongi)
+<img width="16" height="16" alt="grongi_belt" src="https://github.com/user-attachments/assets/ebfc0cc9-a7ba-491d-978f-f76a6ac15f5f" />
+</h3></summary>
+    <ul>
+        <div></div>a
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Grongi">Grongi.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</details>
+        <details>
+    <summary>
+        <h3>Gedorudo (Daguva)
 <img width="16" height="16" alt="n_daguva_zeba_belt" src="https://github.com/user-attachments/assets/6e769607-84ee-4802-a7fa-ff17e6452bea" />
 </h3></summary>
     <ul>
