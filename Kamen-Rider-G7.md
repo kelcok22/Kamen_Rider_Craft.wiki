@@ -28,8 +28,23 @@ This rider transforms with the
                 Strength III
             </li>
                 </ul>
-    <br>
+<hr>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
+<br>
     This rider appears in: <b>AGITΩ: Psychic War (2026, Movie)</b>
+<br>
+<details>
+    <summary>
+        <h3>Special Features
+        </h3>
+    </summary>
+    <ul>
+When <b>Rider Kicking</b>, this Riders texture will change:
+<br>
+<img width="256" height="556" alt="G7 kick" src="https://github.com/user-attachments/assets/7965e583-bea0-4f7b-8648-63bcf85918f3" />
+    </ul>
+</details>
 <h2> Extra</h2>
 <hr>
 <details>
