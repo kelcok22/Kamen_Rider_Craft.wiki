@@ -10,10 +10,10 @@
 <details>
     <summary>
         <h3>Ridevisor
-<img width="16" height="16" alt="ride_visor" src="https://github.com/user-attachments/assets/01abb134-561b-4bc7-810d-928f59852609" />
         </h3>
     </summary>
     <ul>
+<img width="468" height="412" alt="Ride_visor" src="https://github.com/user-attachments/assets/92c6c429-436d-409b-a3b5-d3469a6b0989" />
         <br>
         <br>
         Primarily used by
@@ -82,7 +82,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </h3>
     </summary>
     <ul>
-<img width="292" height="283" alt="drag_visor" src="https://github.com/user-attachments/assets/bc312ad5-41cd-4509-8a4a-bec5556beb4e" />
+<img width="418" height="410" alt="drag_visor" src="https://github.com/user-attachments/assets/48fcf0cd-68ce-4d88-9293-e44ded72f783" />
         <br>
         <br>
         Primarily used by
@@ -1318,7 +1318,7 @@ Summoned by right-clicking the <a href="https://github.com/kelcok22/Kamen_Rider_
         </h3>
     </summary>
     <ul>
-<img width="292" height="283" alt="black_drag_visor" src="https://github.com/user-attachments/assets/10334c7d-8c46-45a6-98dc-ce7b83567fce" />
+<img width="418" height="410" alt="black_drag_visor" src="https://github.com/user-attachments/assets/d9084656-83b4-49a1-a00a-6e5037c0b98d" />
         <br>
         <br>
         Primarily used by
