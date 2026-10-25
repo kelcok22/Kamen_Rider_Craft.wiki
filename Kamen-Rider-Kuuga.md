@@ -844,3 +844,12 @@ This form appears in: <b>HEROES VINYL ART Kamen Rider Kuuga -TOUMA- (2025, Toyli
 <img width="374" height="502" alt="20260725-2114-01 2390058" src="https://github.com/user-attachments/assets/a2f55cf7-665e-4bda-a2bd-658ff21a1f13" />
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="306" height="416" alt="20261024-0231-20 4148175" src="https://github.com/user-attachments/assets/a48c2901-4779-4fa9-97c0-f6bfee03a081" />
+    </ul>
+</details>
