@@ -33,7 +33,7 @@
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="249" height="123" alt="image" src="https://github.com/user-attachments/assets/589c3183-d63d-4fcd-9224-3f98aff6cf01" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6d32af5d-c1cc-4e47-ad58-4ff070b5330b" />
 <br>
 Crafted with:
 <blockquote>
@@ -78,7 +78,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="123" alt="image" src="https://github.com/user-attachments/assets/de1d59a3-cba6-405a-9234-7f0a66598754" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6028a43f-5135-49f6-8b2e-0200792bffe3" />
 <br>
 Crafted with:
 <blockquote>
@@ -123,7 +123,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="245" height="122" alt="image" src="https://github.com/user-attachments/assets/c3e43479-df4f-4077-a9a8-f36c0574f54b" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e1174dcd-2e1a-49a1-a794-752da3ff3567" />
 <br>
 Crafted with:
 <blockquote>
@@ -168,7 +168,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="245" height="123" alt="image" src="https://github.com/user-attachments/assets/9b46d2d7-8f07-484c-8608-2f72bb16a4d3" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/17196adc-c6fc-4991-89c7-9dfddbeb9573" />
 <br>
 Crafted with:
 <blockquote>
