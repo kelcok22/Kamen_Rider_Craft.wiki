@@ -51,4 +51,18 @@
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Black-Satan-Soldier">Black Satan Soldier</a></li>
             </ul>
 </details>
+<details>
+    <summary>
+        <h3>General Shadow's Card
+            <img width="16" height="16" alt="general_shadow_card" src="https://github.com/user-attachments/assets/cff96b08-6486-42f8-badd-e8b0ad8ee7d8" />
+        </h3>
+    </summary>
+    <ul>
+        Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stronger-Armor">General Shadow Belt</a>.</b> 
+        <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+                <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/General-Shadow-(Mob)">General Shadow</a></li>
+            </ul>
+</details>
 
