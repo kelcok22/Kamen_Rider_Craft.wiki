@@ -27,7 +27,7 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
                     <li>
                         <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/460ceff6-3345-4bd2-8ab5-552ba02551e3" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Seed of Agito</b></a> (80%) </li>
                     <li>
-                        <img width="16" height="16" alt="agito_burning" src="https://github.com/user-attachments/assets/2b626091-9f14-47d3-bb42-2d11d3a4626b" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Burning Philosopher's Stone</b></a> (20%) </li>
+                        <img width="16" height="16" alt="agito_burning" src="https://github.com/user-attachments/assets/f0c4e318-9aca-4e36-a7aa-96666cb82ddf" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Burning Philosopher's Stone</b></a> (20%) </li>
                 </ul>
     </ul>
 </details>
