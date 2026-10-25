@@ -514,7 +514,7 @@ Item is currently unobtainable.
         <details>
     <summary>
         <h3>Midnight Shadow Capsem
-<img width="16" height="16" alt="wolf_capsem" src="https://github.com/user-attachments/assets/49980780-80bd-4d98-809f-ba0a7a8a846b" />
+<img width="16" height="16" alt="midnight_shadow_capsem" src="https://github.com/user-attachments/assets/052918a9-3e37-42e9-8ae8-f30d1a8af9c8" />
 </h3></summary>
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Midnight Shadow Form</b>.
