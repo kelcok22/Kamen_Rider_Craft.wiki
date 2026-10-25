@@ -2017,8 +2017,8 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <summary>Structures</summary>
                     <ul>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-City">
-                                Nightmare City
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ruined-City">
+                                Ruined City
                             </a>
                         </li>
                         <li>
