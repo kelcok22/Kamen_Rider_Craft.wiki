@@ -66,8 +66,7 @@ Increases the size of the user.
 Higher levels increases the size further.
 <br>
 <br>
-<img width="653" height="798" alt="image" src="https://github.com/user-attachments/assets/283ffb05-4a18-48c9-b12b-a047d6f56b37" />
-</ul>
+<img width="866" height="770" alt="image" src="https://github.com/user-attachments/assets/c7928b8c-b8a6-4f17-a678-a59582de46e3" /></ul>
 </details>
 <details>
     <summary>
@@ -97,6 +96,42 @@ Makes villagers run from the user, however also makes Kamen Rider Craft mobs not
 </details>
 <details>
     <summary>
+        <h3>Agito Factor
+<img width="18" height="18" alt="agito_factor" src="https://github.com/user-attachments/assets/ff4595c8-373d-4d2e-b8a5-a2662ada7ee3" /></h3></summary>
+    <ul>
+Applies one of <b>Five Effects for 25 Seconds:</b> (If the user is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Agito-Armor"><b>Gill Agito Belt</a>.</b>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_punch" src="https://github.com/user-attachments/assets/f4f2e338-0d6f-48e8-87f5-93c035b052d5" />
+                                Fire Fist VI
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="thunder_punch" src="https://github.com/user-attachments/assets/039c5dc7-c66a-4a71-8593-7f35b0b156fb" />
+                                Thunder Fist
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="long_arm" src="https://github.com/user-attachments/assets/10b3a7d8-738d-4a3d-8e98-fc8233dca2a4" />
+                                Long Arm IV
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="wind_charged" src="https://github.com/user-attachments/assets/9ebac6d4-dd62-41a8-b267-8a78169bf8a5" />
+                                Wind Charged IV
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="weaving" src="https://github.com/user-attachments/assets/456dce2f-5191-42b8-be41-caf5edb0f5bb" />
+                                Weaving IV
+                            </li><br>
+<br>
+This effect will also turn <b>Villagers, Pillagers, Zombies, and Witches into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gill-Agito-(Mob)">Gill Agitos.</b></a>
+<br>
+<br>
+Get this effect by using a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Potions"><b>Potion of Agito Factor</b></a>.
+<br>
+<br>
+<img width="834" height="314" alt="image" src="https://github.com/user-attachments/assets/cf0a1eb8-4c38-4f45-94f4-c08898581eb9" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>Mirror Noises
 <img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/63c4515d-5820-4bc5-b47f-271f0e459b60" /></h3></summary>
     <ul>
@@ -108,6 +143,24 @@ Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.c
 <br>
 <br>
 <img width="529" height="304" alt="image" src="https://github.com/user-attachments/assets/4c13621b-da1a-4f3d-b827-a1b260f6f311" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Unsealed
+<img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/81ef79a2-b90c-4bc7-a6a8-41ec99935f04" /></h3></summary>
+    <ul>
+Summons <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b> around the user.
+<br>
+<br>
+There is a <b>7% chance</b> of a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Category Ace Undead</a></b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b>.
+<br>
+<br>
+Get this effect by right clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+<img width="16" height="16" alt="golden_spider" src="https://github.com/user-attachments/assets/09e08478-a6ea-4183-937a-820c85cb8f19" /><b>Golden Spider</b></a> or by using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle"><b>Kamen Rider Leangle's</a> Spider Undead Posessed Form.</b>
+<br>
+<br>
+<img width="896" height="391" alt="image" src="https://github.com/user-attachments/assets/05aec30c-2291-4e50-8346-7e9fe048bd23" />
 </ul>
 </details>
 <details>
