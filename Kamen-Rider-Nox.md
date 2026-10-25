@@ -175,6 +175,54 @@ This rider transforms with the
         This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Extra Shadow
+            <img width="16" height="16" alt="extra_shadow_capsem" src="https://github.com/user-attachments/assets/4b409477-076b-4097-b00d-cc951403af8f" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="272" height="543" alt="Nox Extra Shadow" src="https://github.com/user-attachments/assets/f03b03c2-72d8-47a2-b1c9-87684be0227d" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+            <img width="16" height="16" alt="extra_shadow_capsem" src="https://github.com/user-attachments/assets/c563aa8e-0f22-4fc5-81e8-7e75973275c7" />
+            <b>Extra Shadow Capsem.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+                <b>Punch IV</b>
+            </a>
+            </li>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/fc87fc84-ec89-4801-9014-2310178b3096" /> 
+                Speed III
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/d311f8ed-967a-4fe5-94b0-af3000cefda9" /> 
+                Resistance
+            </li>
+            <li>
+                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/3ae56be8-303e-4a69-88e8-6e320461d9e0" /> 
+                Night Vision
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/f27122d0-dcd2-466c-a982-89ce20d812a3" />
+                Haste II
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/3a4d92f6-be5a-482d-9f1d-1d13fa6619b0" /> 
+                Strength IV
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Zeztz: Final Stage (2026, Stageshow)</b>
+    </ul>
+</details>
 <h2> Extra</h2>
 <hr>
 <details>
