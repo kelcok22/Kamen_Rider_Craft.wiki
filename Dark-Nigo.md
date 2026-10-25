@@ -1,12 +1,12 @@
 ### This page goes over the effects for <b>Dark Nigo.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
-    <img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/a08dba65-0ef7-4ba5-ad84-bb35166f8c32">
+    <img width="16" height="16" alt="dark_typhoon" src="https://github.com/user-attachments/assets/155cfd7f-7a89-4d33-b72d-a7840498c92f" />
     <b>Typhoon (Dark Nigo)</b>.
 </a>
 
 <ul>
-    <img width="246" height="522" alt="Dark Nigo" src="https://github.com/user-attachments/assets/d6dd5a4b-4dc3-4ee8-ab7f-b6b171672262" />
+    <img width="246" height="522" alt="Dark Nigo" src="https://github.com/user-attachments/assets/78b6db94-1845-4ee5-bcb8-023e7dbe8ebf" />
     <br>
     <br>
     <b><h2>This rider's effects include:</h2></b>
@@ -40,6 +40,15 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-<img width="440" height="518" alt="20260725-1410-51 5707756" src="https://github.com/user-attachments/assets/1a1f75a2-657b-4db2-8238-d16715b5d640" />
+<img width="344" height="408" alt="20261024-1907-46 2459037" src="https://github.com/user-attachments/assets/f9bd07bb-6cdb-414e-9c2b-020ad950ed30" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="344" height="408" alt="20261024-1907-23 6983894" src="https://github.com/user-attachments/assets/9d7cb1bb-687e-4d98-a68c-7fd31c79b0db" />
     </ul>
 </details>
