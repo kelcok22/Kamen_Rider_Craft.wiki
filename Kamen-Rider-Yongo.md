@@ -1,12 +1,12 @@
 ### This page goes over the effects for <b>Kamen Rider Yongo.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
-    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
+    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/be5d9bb4-aab4-48bb-be43-7eaa23b204f2" />
     <b>Typhoon (Yongo)</b>.
 </a>
 
 <ul>
-    <img width="238" height="522" alt="Yongo 1 21 1" src="https://github.com/user-attachments/assets/e03f376b-f046-494a-a1e9-b73afd16e3e2" />
+    <img width="238" height="522" alt="Yongo" src="https://github.com/user-attachments/assets/aafb3b66-d7b4-4663-a863-f4955611cf7c" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
@@ -46,6 +46,6 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-<img width="304" height="438" alt="20260725-0239-56 7404617" src="https://github.com/user-attachments/assets/5bcbf3ba-00bf-40db-83bc-6de206eaadff" />
+<img width="310" height="412" alt="20261024-1836-04 7926937" src="https://github.com/user-attachments/assets/b4d71fab-2b59-400d-a102-ffb4e354d505" />
     </ul>
 </details>
