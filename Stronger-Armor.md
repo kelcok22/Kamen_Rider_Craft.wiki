@@ -129,3 +129,20 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
                 <ul>
 Item is currently unobtainable.
 </details>
+        <details>
+    <summary>
+        <h3>General Shadow Belt
+<img width="16" height="16" alt="general_shadow_belt" src="https://github.com/user-attachments/assets/3a7324c3-f296-480b-8dd7-a037ba74ba86" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/General-Shadow">General Shadow.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/413e78f3-dc76-4793-a1cb-2cb44096b717" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>General Shadow's Card</b>
+</details>
