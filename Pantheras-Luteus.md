@@ -32,11 +32,11 @@
                     <li>
                         <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/460ceff6-3345-4bd2-8ab5-552ba02551e3" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Seed of Agito</b></a> (20%) </li>
                     <li>
-                        <img width="16" height="16" alt="agito_ground" src="https://github.com/user-attachments/assets/1b2a27e8-7a28-4bb5-899e-344f61b67ead" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Ground Philosopher's Stone</b></a> (40%) </li>
+                        <img width="16" height="16" alt="agito_ground" src="https://github.com/user-attachments/assets/fd5b2716-8a0a-490d-b0f8-4190585618e4" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Ground Philosopher's Stone</b></a> (40%) </li>
 <li>
-                        <img width="16" height="16" alt="agito_storm" src="https://github.com/user-attachments/assets/a101c56c-40c0-4e52-a569-254427790dc8" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Storm Philosopher's Stone</b></a> (20%) </li>
+                        <img width="16" height="16" alt="agito_storm" src="https://github.com/user-attachments/assets/ef5ff071-8714-4650-a831-f17abd05952b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Storm Philosopher's Stone</b></a> (20%) </li>
 <li>
-                        <img width="16" height="16" alt="agito_flame" src="https://github.com/user-attachments/assets/6201cc7c-47e9-4fe1-9011-3b7b0f0e00b1" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Flame Philosopher's Stone</b></a> (20%) </li>
+                        <img width="16" height="16" alt="agito_flame" src="https://github.com/user-attachments/assets/e3625db9-a6a8-4386-aea5-7466744b39aa" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Agito Flame Philosopher's Stone</b></a> (20%) </li>
                 </ul>
     </ul>
 </details>
