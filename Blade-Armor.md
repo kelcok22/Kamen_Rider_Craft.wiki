@@ -191,11 +191,11 @@ Used to henshin into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Cra
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f96cadf7-0402-42ea-a9b1-dafddea79530" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1b9c1a8d-c06a-4f1d-8542-47267e4c7307" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Proper Blank Rouze Card</b>
+<li> 1 <b>Chain</b>
 </details>
         <details>
     <summary>
