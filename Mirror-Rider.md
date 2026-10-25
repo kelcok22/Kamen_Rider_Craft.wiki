@@ -960,4 +960,42 @@ The biomes this rider is found in:
 <br>
 This Mob appears in: <b>ICON: Tamotsu Shinohara Character Art Works (2006, Art Book)</b>
 </details>
+<details>
+    <summary>
+        <h3>Agito (Miracle World)
+<img width="16" height="16" alt="agito_burning" src="https://github.com/user-attachments/assets/6f5b2a59-236e-4d69-8bad-ff1125dd9ef4" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Miracle-World"><b>Kamen Rider Agito (Miracle World)</b></a><b> Armor</b>, and thus has this armors effects.
+<br>
+<br>
+<img width="250" height="522" alt="Agito_Miracle" src="https://github.com/user-attachments/assets/41f88a44-8587-48fd-a746-901b6bfa5c38" />
+<ul>
+<br>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="agito_burning" src="https://github.com/user-attachments/assets/8450ed17-056d-45a9-937c-3b29cecc5905" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Miracle Agito Philosopher's Stone</b> </li>
+
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="blank_watch" src="https://github.com/user-attachments/assets/eba83e7d-7a7e-4396-8a67-294e3dd85b3f" /> 2-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><b> Seed of Agitos</b></a></li>
+                </ul>
+    </ul>
+Spawns from:
+<blockquote>
+    <li>Drinking a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Potions">Potion of Agito Factor</a></b> while the player has the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">Mirror Noises Effect. </a></b>
+</blockquote>
+The biomes this rider is found in:
+<li><b>All Biomes</b>
+<br>
+<br>
+This Mob appears in: <b>Ryuki vs. Kamen Rider Agito (2002, Hyper Battle DVD)</b>
+</details>
 </ul>
