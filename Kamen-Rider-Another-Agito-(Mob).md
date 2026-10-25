@@ -26,7 +26,7 @@ This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 
 <h6> Drop 2:</h6>
                     <li>
-                        <img width="16" height="16" alt="another_agito" src="https://github.com/user-attachments/assets/70cb04dc-739b-4454-9e7b-05c690aa5977" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Another Agito Philosopher's Stone</b> </li>
+                        <img width="16" height="16" alt="another_agito" src="https://github.com/user-attachments/assets/19b69415-be20-4f52-8d8d-8973ccf5d30e" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Another Agito Philosopher's Stone</b> </li>
                 </ul>
     </ul>
 </details>
