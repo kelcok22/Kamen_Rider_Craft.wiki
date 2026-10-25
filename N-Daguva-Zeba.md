@@ -2,7 +2,7 @@
 This kaijin transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Armor">
     <img width="16" height="16" alt="n_daguva_zeba_belt" src="https://github.com/user-attachments/assets/497ea928-c490-44f5-815d-543d58440efc" />
-    <b>Gedorudo</b>.
+    <b>Gedorudo (Daguva)</b>.
 </a>
     
 <img width="284" height="522" alt="Daguva" src="https://github.com/user-attachments/assets/5b25278f-7ed8-48b7-8cd9-633caf27db68" />
