@@ -1,7 +1,7 @@
 ### This page goes over the forms and effects for <b>Kamen Rider Ichigo.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
-    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
+    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/e7b18917-9309-47a3-889c-795367cea517" />
     <b>Typhoon (Ichigo)</b>.
 </a>
 
@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="238" height="521" alt="Ichigo new" src="https://github.com/user-attachments/assets/bcde71c4-bb7a-45ae-8729-a7df5f06a9c8" />
+        <img width="238" height="521" alt="Ichigo" src="https://github.com/user-attachments/assets/2421d350-96d3-4368-b276-e2bbb9d78003" />
         <br>
         <br>
         Accessed with the
@@ -64,7 +64,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="238" height="521" alt="Ichigo Original new" src="https://github.com/user-attachments/assets/2e1469a6-1c94-4e57-b1e7-c7352b361681" />
+        <img width="237" height="522" alt="Ichigo original" src="https://github.com/user-attachments/assets/a70351f2-8c53-46ef-96c8-efcd93477d5b" />
         <br>
         <br>
         Accessed with the
@@ -101,7 +101,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="238" height="521" alt="Ichigo Sakurajima new" src="https://github.com/user-attachments/assets/c14b651d-1942-47c6-b0fe-8922be132aeb" />
+        <img width="237" height="522" alt="Ichigo Sakurajima" src="https://github.com/user-attachments/assets/e9c03146-69a8-4aa6-816e-36738559775b" />
         <br>
         <br>
         Accessed with the
@@ -137,7 +137,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="255" height="521" alt="Ichigo Power UP new" src="https://github.com/user-attachments/assets/e98e6ef5-a48d-4212-8a38-487472932efd" />
+        <img width="255" height="522" alt="Ichigo Powerup" src="https://github.com/user-attachments/assets/4c96363b-870a-42ea-a98a-687c53f9cde9" />
         <br>
         <br>
         Accessed with the
@@ -185,7 +185,7 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         </h3>
     </summary>
     <ul>
-        <img width="238" height="521" alt="Ichigo Manga new" src="https://github.com/user-attachments/assets/a08d455e-6b2d-4a0a-9e55-4db7537a32b5" />
+        <img width="237" height="522" alt="Ichigo Manga" src="https://github.com/user-attachments/assets/eb5562ac-b604-4cd8-ad5a-51e9dd72f262" />
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><img width="16" height="16" alt="ichigo_manga" src="https://github.com/user-attachments/assets/7efbb5af-3abf-46e2-86fc-96d53d75747c">
@@ -236,7 +236,7 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         </h3>
     </summary>
     <ul>
-        <img width="434" height="542" alt="Ichigo Super Mode 1 21 1" src="https://github.com/user-attachments/assets/080a940d-be53-42a6-92aa-388c9147731b" />
+        <img width="469" height="585" alt="ichigo cyclonehopper" src="https://github.com/user-attachments/assets/5247f876-1072-4a85-bda8-7e24d040a540" />
         <br>
         <br>
         Accessed with the
@@ -285,7 +285,7 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         </h3>
     </summary>
     <ul>
-        <img width="256" height="563" alt="Ichigo artist new" src="https://github.com/user-attachments/assets/c98f3f85-96f9-4123-919c-f15a808bd447" />
+        <img width="238" height="522" alt="Ichigo Artist" src="https://github.com/user-attachments/assets/c27ce153-65c9-4129-b703-a2a613d11596" />
         <br>
         <br>
         Accessed with the
@@ -319,7 +319,7 @@ Secondary Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/P
         </h3>
     </summary>
     <ul>
-        <img width="238" height="521" alt="Ichigo new" src="https://github.com/user-attachments/assets/62baaca0-e3a4-41c9-b192-85fc5cb47345" />
+        <img width="476" height="1042" alt="Ichigo" src="https://github.com/user-attachments/assets/4be05fad-6e50-40bc-ae76-4017effa8778" />
         <br>
         <br>
         Accessed with the
@@ -421,5 +421,14 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
     </summary>
     <ul>
 <img width="348" height="474" alt="ichigo_pose" src="https://github.com/user-attachments/assets/2a12fa2b-3f84-47c9-a4dd-dc5de0cb83ac" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="342" height="440" alt="20261024-0233-32 4318366" src="https://github.com/user-attachments/assets/76ef00f1-f403-4d29-a54c-c77bb676b2f2" />
     </ul>
 </details>
