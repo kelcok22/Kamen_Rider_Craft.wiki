@@ -526,6 +526,18 @@ Item is currently unobtainable.
 </details>
         <details>
     <summary>
+        <h3>Extra Shadow Capsem
+<img width="16" height="16" alt="extra_shadow_capsem" src="https://github.com/user-attachments/assets/910ad344-8561-4f04-ade4-3d52f1715c75" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Extra Shadow Form</b>.
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
         <h3>Phantom Capsem
 <img width="16" height="16" alt="phantom_capsem" src="https://github.com/user-attachments/assets/edf74143-52b8-4f23-917a-244b3ca9fdce" />
 </h3></summary>
