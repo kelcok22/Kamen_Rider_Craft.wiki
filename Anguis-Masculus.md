@@ -29,7 +29,7 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
                     <li>
                         <img width="16" height="16" alt="agito_of_seed" src="https://github.com/user-attachments/assets/460ceff6-3345-4bd2-8ab5-552ba02551e3" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Seed of Agito</b></a> (20%) </li>
                     <li>
-                        <img width="16" height="16" alt="gills" src="https://github.com/user-attachments/assets/e9b13458-e972-4542-b6d6-9ce12e1fb92e" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Gills Philosopher's Stone</b></a> (60%) </li>
+                        <img width="16" height="16" alt="gills" src="https://github.com/user-attachments/assets/bbe0968d-f49a-4e59-8773-4b8509bb2bb6" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Gills Philosopher's Stone</b></a> (60%) </li>
 <li>
                         <img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/03fcca17-1c34-4ee4-a6a1-a15f7e6d5267" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Blank G-System Chips</b></a> (20%) </li>
                 </ul>
