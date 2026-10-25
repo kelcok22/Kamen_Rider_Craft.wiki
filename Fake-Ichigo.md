@@ -1,12 +1,12 @@
 ### This page goes over the effects for <b>Fake Ichigo.</b>
 This debatable rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
-    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/2d17755b-bb49-42b6-a77d-f72e4736666f">
+    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/e1bf91c7-81cc-4184-85ae-8d46320b3ef4" />
     <b>Typhoon (Fake Ichigo)</b>.
 </a>
 
 <ul>
-    <img width="256" height="563" alt="Fake Ichigo new" src="https://github.com/user-attachments/assets/dac0a613-584e-48e4-b6e3-0a6c58c9cd32" />
+    <img width="237" height="522" alt="Fake Ichigo" src="https://github.com/user-attachments/assets/0c621908-2ee0-4265-9848-bebba964f0fa" />
     <br>
     <br>
     <b><h2>This debatable rider's effects include:</h2></b>
@@ -40,6 +40,15 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-<img width="426" height="534" alt="20260725-1419-50 1756889" src="https://github.com/user-attachments/assets/da391e16-fa11-430f-bfa1-9b5192969afc" />
+<img width="296" height="388" alt="20261024-1902-06 0939987" src="https://github.com/user-attachments/assets/27aa4418-0f58-4e52-845b-025f7234d8b5" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="372" height="408" alt="20261024-1903-44 1070227" src="https://github.com/user-attachments/assets/e479d651-a337-4c8b-b2f9-4e635c502ed2" />
     </ul>
 </details>
