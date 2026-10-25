@@ -1,7 +1,7 @@
 ### This page goes over the form's and effects for <b>Kamen Rider Sango.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor">
-    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/bdc2e5c9-4ac5-4423-a953-44c06487664a">
+    <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/f39df482-c093-42f4-a0ec-fd5abb53586d" />
     <b>Typhoon (Sango)</b>.
 </a>
 
@@ -12,7 +12,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="272" height="563" alt="Sango new" src="https://github.com/user-attachments/assets/482ea465-2f7f-46eb-b920-48fdd4331fd4" />
+        <img width="252" height="522" alt="Sango" src="https://github.com/user-attachments/assets/da7e6af5-4b9c-45d7-babc-c86f799e508e" />
         <br>
         <br>
         Accessed with the
@@ -54,7 +54,7 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-        <img width="256" height="563" alt="sango manga new" src="https://github.com/user-attachments/assets/9c9fc1c5-6c0d-42f6-a355-c8cbc4cdde7a" />
+        <img width="238" height="522" alt="Sango Manga" src="https://github.com/user-attachments/assets/7b8aca8b-8481-4a70-8ac8-712d4e2df2a0" />
         <br>
         <br>
         Accessed with the
@@ -91,6 +91,6 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-<img width="326" height="422" alt="20260725-0234-50 2726539" src="https://github.com/user-attachments/assets/2e6ea58a-dc99-49c5-a4b7-00fa4373699b" />
+<img width="292" height="420" alt="20261024-1832-18 4154874" src="https://github.com/user-attachments/assets/db1661b8-2883-48e3-b845-32431a6adf0c" />
     </ul>
 </details>
