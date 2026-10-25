@@ -323,12 +323,23 @@ Item is currently unobtainable.
 <img width="16" height="16" alt="n_daguva_zeba_ultimate" src="https://github.com/user-attachments/assets/ba6a05e1-957e-4b34-a788-909be6f453f8" />
 </h3></summary>
     <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Armor">Gedorudo.</b>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kuuga-Armor">Gedorudo (Daguva).</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba-(Mob)"<b>N·Daguva·Zeba</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Go·Badaa·Ba Amadam
+<img width="16" height="16" alt="go_badaa_ba_amadam" src="https://github.com/user-attachments/assets/d389b354-2995-48a7-8fd4-1388edfa5068" />
+</h3></summary>
+    <ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
 </ul>
 </details>
 </details>
