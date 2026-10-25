@@ -129,6 +129,25 @@ Crafted with:
 Found in:
 <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-Shocker-Base"> The Shocker Base.</b>
 </details>
+<details>
+    <summary>
+        <h3>Category King Undead Boss Block
+<img width="16" height="16" alt="category_king_undead_boss_block" src="https://github.com/user-attachments/assets/7245c559-6baf-49fe-9a17-5a469dda3586" />
+</h3></summary>
+<img width="263" height="292" alt="Undead King Boss Block" src="https://github.com/user-attachments/assets/661d4ba7-2f5a-4787-ac61-ac567fd9b893" />
+    <ul>
+           Spawns a random <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King"><b>Category King Undead</b></a> when mined while transformed.
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/66d93c84-337f-4fda-a790-5d805050d693" />
+<br>
+Crafted with:
+<li> 4 <b>Lapis Lazuli</b></a>
+<li> 4 <b>Chains</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
+</ul>
+</details>
 </ul>
 </details>
 <details>
@@ -206,55 +225,10 @@ Found in:
 </h3></summary>
 <img width="265" height="294" alt="Blade Stone" src="https://github.com/user-attachments/assets/1ffbcc5c-6589-4011-ad07-ed31a388aecd" />
     <ul>
-<details>
-    <summary>
-        <h3>Drops
-</h3></summary>
-    <ul>
-                    <li>
-                        <img width="16" height="16" alt="blank" src="https://github.com/user-attachments/assets/35844824-ad52-44f4-bf09-46018e97f886" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Blank Rouze Card</b></a> (58%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_beetle" src="https://github.com/user-attachments/assets/339afc6d-4311-480d-b6f3-6b9d6b22e585" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Beetle Rouze Card</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_stag" src="https://github.com/user-attachments/assets/5ebf493c-6745-4745-9860-4c5957f7dfb5" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Stag Rouze Card</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_mantis" src="https://github.com/user-attachments/assets/c5c24153-2dfd-4bd9-838e-9ea89d517261" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Mantis Rouze Card</b></a> (3%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_spider" src="https://github.com/user-attachments/assets/b7b91abb-c93b-4da5-9c78-36c0e4b98afe" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Spider Rouze Card</b></a> (3%) </li>
-                    <li>
-                        <img width="16" height="16" alt="kerberos_lance" src="https://github.com/user-attachments/assets/f9c18a59-b0c4-4cdc-b236-4a936bc84b84" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Kerberus Rouze Card (Lance)</b></a> (3%) </li>
-                    <li>
-                        <img width="16" height="16" alt="kerberos_larc" src="https://github.com/user-attachments/assets/bc29a1dd-7554-4ba2-8ac3-27daf84f1148" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Kerberus Rouze Card (Larc)</b></a> (3%) </li>
-                    <li>
-                        <img width="16" height="16" alt="fusion_eagle" src="https://github.com/user-attachments/assets/ab27b85d-ba21-443f-98dd-1e260e41a5bc" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Fusion Eagle Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="fusion_peacock" src="https://github.com/user-attachments/assets/91286304-2c7d-4fc9-af5b-33cb7cdbf806" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Fusion Peacock Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="fusion_elephant" src="https://github.com/user-attachments/assets/9c2699fc-7240-4480-9bd3-694427744737" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Fusion Elephant Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="absorb_capricorn" src="https://github.com/user-attachments/assets/1afd2939-bddd-40e0-8a00-638d5643158b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Absorb Capricorn Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="absorb_serpent" src="https://github.com/user-attachments/assets/25d33c89-6d28-4f09-a726-325f7b21eff1" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Absorb Serpent Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="absorb_tiger" src="https://github.com/user-attachments/assets/611a9fb9-4ec5-4874-a535-ae0a3529b4e1" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Absorb Tiger Rouze Card</b></a> (1%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_caucasus" src="https://github.com/user-attachments/assets/7ff37460-040d-4f36-b6a8-dfbadd5bcd8c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Caucasus Rouze Card</b></a> (1%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_giraffa" src="https://github.com/user-attachments/assets/37dcdb59-6ce0-41c1-ac90-f7122ae4b3fa" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Giraffa Rouze Card</b></a> (1%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_paradoxa" src="https://github.com/user-attachments/assets/ee005ac9-ec71-4cda-be52-e41fe54520fa" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Paradoxa Rouze Card</b></a> (1%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_tarantula" src="https://github.com/user-attachments/assets/c3cba004-0d94-41ee-9530-d0010a331d67" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Tarantula Rouze Card</b></a> (1%)
-</li>
-                    <li>
-                        <img width="16" height="16" alt="kerberos_glaive" src="https://github.com/user-attachments/assets/349d769b-3908-4cee-a4b5-42f27ad5cb25" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Kerberus Rouze Card (Glaive)</b></a> (1%) </li>
-</ul>
     </ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                <ul>
-Found in:
-<li><b> Stone Caves</b>
+Item is currently unobtainable.
 <ul>
 </details>
 <details>
@@ -264,55 +238,10 @@ Found in:
 </h3></summary>
 <img width="265" height="294" alt="Blade Deepslate" src="https://github.com/user-attachments/assets/b9b572fc-55c1-4afe-84f9-be215d35bee1" />
     <ul>
-<details>
-    <summary>
-        <h3>Drops
-</h3></summary>
-    <ul>
-                    <li>
-                        <img width="16" height="16" alt="blank" src="https://github.com/user-attachments/assets/35844824-ad52-44f4-bf09-46018e97f886" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Blank Rouze Card</b></a> (17%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_beetle" src="https://github.com/user-attachments/assets/339afc6d-4311-480d-b6f3-6b9d6b22e585" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Beetle Rouze Card</b></a> (9%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_stag" src="https://github.com/user-attachments/assets/5ebf493c-6745-4745-9860-4c5957f7dfb5" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Stag Rouze Card</b></a> (9%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_mantis" src="https://github.com/user-attachments/assets/c5c24153-2dfd-4bd9-838e-9ea89d517261" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Mantis Rouze Card</b></a> (7%) </li>
-                    <li>
-                        <img width="16" height="16" alt="change_spider" src="https://github.com/user-attachments/assets/b7b91abb-c93b-4da5-9c78-36c0e4b98afe" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Spider Rouze Card</b></a> (7%) </li>
-                    <li>
-                        <img width="16" height="16" alt="kerberos_lance" src="https://github.com/user-attachments/assets/f9c18a59-b0c4-4cdc-b236-4a936bc84b84" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Kerberus Rouze Card (Lance)</b></a> (7%) </li>
-                    <li>
-                        <img width="16" height="16" alt="kerberos_larc" src="https://github.com/user-attachments/assets/bc29a1dd-7554-4ba2-8ac3-27daf84f1148" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Kerberus Rouze Card (Larc)</b></a> (7%) </li>
-                    <li>
-                        <img width="16" height="16" alt="fusion_eagle" src="https://github.com/user-attachments/assets/ab27b85d-ba21-443f-98dd-1e260e41a5bc" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Fusion Eagle Rouze Card</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="fusion_peacock" src="https://github.com/user-attachments/assets/91286304-2c7d-4fc9-af5b-33cb7cdbf806" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Fusion Peacock Rouze Card</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="fusion_elephant" src="https://github.com/user-attachments/assets/9c2699fc-7240-4480-9bd3-694427744737" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Fusion Elephant Rouze Card</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="absorb_capricorn" src="https://github.com/user-attachments/assets/1afd2939-bddd-40e0-8a00-638d5643158b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Absorb Capricorn Rouze Card</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="absorb_serpent" src="https://github.com/user-attachments/assets/25d33c89-6d28-4f09-a726-325f7b21eff1" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Absorb Serpent Rouze Card</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="absorb_tiger" src="https://github.com/user-attachments/assets/611a9fb9-4ec5-4874-a535-ae0a3529b4e1" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Absorb Tiger Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_caucasus" src="https://github.com/user-attachments/assets/7ff37460-040d-4f36-b6a8-dfbadd5bcd8c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Caucasus Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_giraffa" src="https://github.com/user-attachments/assets/37dcdb59-6ce0-41c1-ac90-f7122ae4b3fa" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Giraffa Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_paradoxa" src="https://github.com/user-attachments/assets/ee005ac9-ec71-4cda-be52-e41fe54520fa" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Paradoxa Rouze Card</b></a> (2%) </li>
-                    <li>
-                        <img width="16" height="16" alt="evolution_tarantula" src="https://github.com/user-attachments/assets/c3cba004-0d94-41ee-9530-d0010a331d67" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Evolution Tarantula Rouze Card</b></a> (2%)
-</li>
-                    <li>
-                        <img width="16" height="16" alt="kerberos_glaive" src="https://github.com/user-attachments/assets/349d769b-3908-4cee-a4b5-42f27ad5cb25" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b> Change Kerberus Rouze Card (Glaive)</b></a> (2%) </li>
-</ul>
     </ul>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                <ul>
-Found in:
-<li><b> Deepslate Caves</b>
+Item is currently unobtainable.
 <ul>
 </details>
 <details>
