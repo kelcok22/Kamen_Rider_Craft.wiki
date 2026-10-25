@@ -8,7 +8,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Base Form
-            <img width="16" height="16" alt="gills" src="https://github.com/user-attachments/assets/6ab1d6bc-609f-4a78-8a8b-9aafb5e53c69" />
+            <img width="16" height="16" alt="gills" src="https://github.com/user-attachments/assets/77924cd7-81fe-4784-9170-e0cef7f4c13c" />
         </h3>
     </summary>
     <ul>
@@ -43,7 +43,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Exceed Form
-            <img width="16" height="16" alt="exceed_gills" src="https://github.com/user-attachments/assets/0f37dfed-e591-4e3a-adcb-39ce2268854d" />
+            <img width="16" height="16" alt="exceed_gills" src="https://github.com/user-attachments/assets/cbaed698-5969-4a35-970a-8fdfcd6363ad" />
         </h3>
     </summary>
     <ul>
@@ -82,7 +82,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Gold Exceed Form
-            <img width="16" height="16" alt="gold_exceed_gills" src="https://github.com/user-attachments/assets/9da04150-1383-4187-85f0-98da32b77b8f" />
+            <img width="16" height="16" alt="gold_exceed_gills" src="https://github.com/user-attachments/assets/0b048d09-0538-47bc-a5ba-f06c010ea83d" />
         </h3>
     </summary>
     <ul>
