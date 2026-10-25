@@ -686,6 +686,7 @@ Crafted with:
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Dragonfly Undead.</b>
         </a>
         <br>
@@ -701,18 +702,12 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/71e317e6-77f8-447d-8935-fba39599e8ee" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/8021d42c-7847-431a-b516-712fa4ba4549" />
 <br>
 Crafted with:
 <blockquote>
     <li>
-        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-    </li>
-    <li>
-        1
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
-            <b>Proper Blank Rouze Card</b>
-        </a>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
     </li>
     <li>
         1
@@ -735,6 +730,7 @@ Crafted with:
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Jaguar Undead.</b>
         </a>
         <br>
@@ -750,18 +746,12 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/0d60dda7-2e5f-4699-b934-3238154ef1c0" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b696fed8-4a94-4b32-92ce-bad41dddd2f2" />
 <br>
 Crafted with:
 <blockquote>
     <li>
-        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-    </li>
-    <li>
-        1
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
-            <b>Proper Blank Rouze Card</b>
-        </a>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
     </li>
     <li>
         1
@@ -784,6 +774,7 @@ Crafted with:
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Capricorn Undead.</b>
         </a>
         <br>
@@ -800,7 +791,8 @@ Crafted with:
         <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Capricorn Undead
 </details>
 <details>
     <summary>
@@ -812,6 +804,7 @@ Item is currently Unobtainable.
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Caucasus Undead.</b>
         </a>
         <br>
@@ -828,7 +821,8 @@ Item is currently Unobtainable.
         <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Caucasus Undead
 </details>
 <details>
     <summary>
@@ -840,6 +834,7 @@ Item is currently Unobtainable.
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Caucasus Undead.</b>
         </a>
         <br>
@@ -847,7 +842,8 @@ Item is currently Unobtainable.
         <b><h2>This weapon functions as a Shield.</h2></b>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Caucasus Undead
 </details>
 <details>
     <summary>
@@ -859,6 +855,7 @@ Item is currently Unobtainable.
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Peacock Undead.</b>
         </a>
         <br>
@@ -874,18 +871,12 @@ Item is currently Unobtainable.
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6d5532c7-284a-425a-874a-119219bcb988" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ab1cc48c-1b18-4f27-96fd-cf872d719a04" />
 <br>
 Crafted with:
 <blockquote>
     <li>
-        6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-    </li>
-    <li>
-        1
-        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
-            <b>Proper Blank Rouze Card (Royal Club)</b>
-        </a>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
     </li>
     <li>
         1
@@ -908,6 +899,7 @@ Crafted with:
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Giraffa Undead.</b>
         </a>
         <br>
@@ -924,7 +916,8 @@ Crafted with:
         <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Giraffa Undead
 </details>
 <details>
     <summary>
@@ -936,6 +929,7 @@ Item is currently Unobtainable.
         <br>
         <br>
         Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
             <b>Giraffa Undead.</b>
         </a>
         <br>
@@ -952,7 +946,8 @@ Item is currently Unobtainable.
         <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Giraffa Undead
 </details>
 <details>
     <summary>
@@ -981,7 +976,8 @@ Item is currently Unobtainable.
         <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead-(Mob)">Joker Undead
 </details>
 <details>
     <summary>
@@ -1010,7 +1006,58 @@ Item is currently Unobtainable.
         <b><h2>This weapon functions as a Sword.</h2></b>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+</details>
+<details>
+    <summary>
+        <h3>Mole Shield
+<img width="16" height="16" alt="mole_shield" src="https://github.com/user-attachments/assets/f3e993d4-c53c-4b48-9735-b22d23627562" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
+            <b>Mole Undead.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon functions as a Shield.</h2></b>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Mole Undead
+</details>
+<details>
+    <summary>
+        <h3>Earthquake
+<img width="16" height="16" alt="elephant_earthquake" src="https://github.com/user-attachments/assets/e781ad54-0304-41de-a2ff-215fdfba620a" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">
+            <b>Elephant Undead.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                11 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Elephant Undead
 </details>
     </ul>
 </details>
