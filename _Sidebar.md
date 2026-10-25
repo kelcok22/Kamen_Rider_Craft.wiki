@@ -492,6 +492,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 <img width="16" height="16" alt="black_tackle_belt" src="https://github.com/user-attachments/assets/5a76c880-4b0c-4bee-a834-9f93a614721c" />
                             </a>
                         </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/General-Shadow">
+                                General Shadow
+                                <img width="16" height="16" alt="general_shadow_belt" src="https://github.com/user-attachments/assets/08cab963-dc67-414a-b0d5-f78648effd21" />
+                            </a>
+                        </li>
                     </ul>
                 </details>
                 <details>
@@ -499,6 +505,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                     <ul>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Black-Satan-Soldier">Black Satan Soldier</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/General-Shadow-(Mob)">
+                                General Shadow
+                                <img width="16" height="16" alt="general_shadow_belt" src="https://github.com/user-attachments/assets/08cab963-dc67-414a-b0d5-f78648effd21" />
+                            </a>
                         </li>
                     </ul>
                 </details>
@@ -513,6 +525,9 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                         </li>
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Weapons">Weapons</a>
                         </li>
                     </ul>
                 </details>
@@ -945,6 +960,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 <img width="16" height="16" alt="manga_arcle" src="https://github.com/user-attachments/assets/05de96d2-2f80-499b-addf-95eca7ea99a1" />                            </a>
                         </li>
                         <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Grongi">
+                                Grongi
+                                <img width="16" height="16" alt="grongi_belt" src="https://github.com/user-attachments/assets/43c01a22-6cd8-4ce9-ae8e-62998ecedc68" />
+                            </a>
+                        </li>
+                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/N-Daguva-Zeba">
                                 N·Daguva·Zeba
                                 <img width="16" height="16" alt="n_daguva_zeba_belt" src="https://github.com/user-attachments/assets/da246c43-1083-4d85-abf4-6aa57e368975" />
@@ -1087,6 +1108,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Miracle-World">
+                                Kamen Rider Agito (Miracle World)
+                                <img width="16" height="16" alt="alter_ring_miracle_world" src="https://github.com/user-attachments/assets/601a2e49-2562-4df7-b22e-beab5c2ad468" />
+                            </a>
+                        </li>
+                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Mirage-Agito">
                                 Kamen Rider Mirage Agito
                                 <img width="16" height="16" alt="alter_ring_miracle" src="https://github.com/user-attachments/assets/4033bcf9-e87b-4931-a4be-bed2be059115" />
@@ -1096,6 +1123,24 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-Kouji">
                                 Kamen Rider Another Agito (Kouji Majima)
                                 <img width="16" height="16" alt="ank_point_burning" src="https://github.com/user-attachments/assets/e72e5918-c003-4749-b376-6a4e977c6150" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gill-Agito">
+                                Gill Agito
+                                <img width="16" height="16" alt="gill_agito_alter_ring" src="https://github.com/user-attachments/assets/93f242a8-116e-410d-8221-2ee6708dcadc" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Trinity-Gill-Agito">
+                                Trinity Gill Agito
+                                <img width="16" height="16" alt="gill_agito_trinity_alter_ring" src="https://github.com/user-attachments/assets/17fdb9fb-a7a4-405a-a52b-b74c3830d9b0" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shining-Gill-Agito">
+                                Shining Gill Agito
+                                <img width="16" height="16" alt="gill_agito_shining_alter_ring" src="https://github.com/user-attachments/assets/3fef6f99-cb49-4035-8684-41651e78fb91" />
                             </a>
                         </li>
                     </ul>
@@ -1122,6 +1167,18 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Another-Agito-(Mob)">
                                 Kamen Rider Another Agito
                                 <img width="16" height="16" alt="ank_point" src="https://github.com/user-attachments/assets/6fc3ff9d-1026-44c6-aeeb-a9999b898d77" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gill-Agito-(Mob)">
+                                Gill Agito
+                                <img width="16" height="16" alt="gill_agito_alter_ring" src="https://github.com/user-attachments/assets/93f242a8-116e-410d-8221-2ee6708dcadc" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shining-Gill-Agito-(Mob)">
+                                Shining Gill Agito
+                                <img width="16" height="16" alt="gill_agito_shining_alter_ring" src="https://github.com/user-attachments/assets/3fef6f99-cb49-4035-8684-41651e78fb91" />
                             </a>
                         </li>
                     </ul>
@@ -1554,6 +1611,53 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Taiyaki-Master">
                                 Taiyaki Master Ultimate Form
                                 <img width="16" height="16" alt="taiyaki_secret_weapon" src="https://github.com/user-attachments/assets/9cb73bac-eafd-4819-bd28-6c65804f3b24" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">
+                                Undead
+                                <img width="16" height="16" alt="undead_buckle" src="https://github.com/user-attachments/assets/afef8109-1fa2-40b4-903a-cb5e783e5c92" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace">
+                                Category Ace Undead
+                                <img width="16" height="16" alt="undead_buckle" src="https://github.com/user-attachments/assets/413961ca-bb04-43fb-a887-1d8983b11038" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">
+                                Category Jack Undead
+                                <img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/14181b55-6188-4158-a3b0-b88082d6cdab" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">
+                                Category Queen Undead
+                                <img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/14181b55-6188-4158-a3b0-b88082d6cdab" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-King">
+                                Category King Undead
+                                <img width="16" height="16" alt="Royal Undead Buckle" src="https://github.com/user-attachments/assets/14181b55-6188-4158-a3b0-b88082d6cdab" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead-(Mob)">
+                                Joker Undead
+                                <img width="16" height="16" alt="black_jokerrouzer" src="https://github.com/user-attachments/assets/ef5100a3-44a1-4dba-9aa1-95c2df969120" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">
+                                Albino Joker Undead
+                                <img width="16" height="16" alt="albino_jokerrouzer" src="https://github.com/user-attachments/assets/89b30f2f-ebfb-46e8-b6aa-84713fd322ad" />
                             </a>
                         </li>
                     </ul>
