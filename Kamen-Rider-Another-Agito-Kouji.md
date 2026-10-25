@@ -8,7 +8,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Base Form
-            <img width="16" height="16" alt="another_agito_koji" src="https://github.com/user-attachments/assets/26429ea7-93e3-4ac7-99b1-714c9b55dfb0" />
+            <img width="16" height="16" alt="another_agito_koji" src="https://github.com/user-attachments/assets/1e2f0842-c61d-4826-92e8-339d80ce7add" />
         </h3>
     </summary>
     <ul>
@@ -43,7 +43,7 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Burning Form
-            <img width="16" height="16" alt="another_agito_burning_form" src="https://github.com/user-attachments/assets/0a770746-5782-40ec-9fd0-75f9050cdfe2" />
+            <img width="16" height="16" alt="another_agito_burning_form" src="https://github.com/user-attachments/assets/ef4a7533-f573-4e6b-915d-15e12253fb5d" />
         </h3>
     </summary>
     <ul>
