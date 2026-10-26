@@ -315,6 +315,18 @@ Crafted with:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (with the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Phantom Capsem</b></a> in your inventory)
 </ul>
 </details>
+        <details>
+    <summary>
+        <h3>Advance Capsem
+<img width="16" height="16" alt="advance_capsem" src="https://github.com/user-attachments/assets/a5dc69d2-d43f-41ec-999d-84350c6ec7ea" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Physicam Advance Form</b>.
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
 </ul>
 </details>
 <details>
@@ -440,6 +452,12 @@ Item is currently unobtainable.
 </details>
 </ul>
 </details>
+        <details>
+    <summary>
+        <h3>Dawn Capsems
+<img width="16" height="16" alt="punish_capsem" src="https://github.com/user-attachments/assets/fe0787e7-5ca4-4403-adc5-6e25251fa32b" />
+</h3></summary>
+    <ul>
 <details>
     <summary>
         <h3>Punish Capsem
@@ -451,6 +469,20 @@ Item is currently unobtainable.
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn-(Mob)">Kamen Rider Dawn</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Chaos Capsem (Dawn)
+<img width="16" height="16" alt="chaos_dawn_capsem" src="https://github.com/user-attachments/assets/cd4fd990-a16c-4109-b1e2-c4efdd1bab4a" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn">Kamen Rider Dawn's</a> Chaos Dawn Form</b>.
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
 </ul>
 </details>
 <details>
