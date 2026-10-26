@@ -532,8 +532,13 @@ Item is currently unobtainable.
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Extra Shadow Form</b>.
             <div></div>
+            <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f66e8441-b03d-4364-b550-67d3a9af046f" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Extra Capsem</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Midnight Shadow Capsem</b></a>
 </ul>
 </details>
         <details>
