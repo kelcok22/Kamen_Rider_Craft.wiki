@@ -128,7 +128,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ruins">
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow">
                                 Stageshow Structure
                             </a>
                         </li>
