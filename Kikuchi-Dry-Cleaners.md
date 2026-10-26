@@ -10,7 +10,7 @@
     </ul>
 </details>
 <details>
-    <summary><h3><b>Images</b></h3></summary>
+    <summary><h3><b>Image Gallery</b></h3></summary>
     <ul>
 <img width="773" height="444" alt="image" src="https://github.com/user-attachments/assets/0ad4dbf0-ece4-4159-b64f-09ee0225eeb9" />
 <img width="777" height="447" alt="image" src="https://github.com/user-attachments/assets/94dcc5a9-dd48-4f24-8095-8feb95608218" />
