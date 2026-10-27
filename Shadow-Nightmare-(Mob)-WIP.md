@@ -1,12 +1,14 @@
-### This page goes over the stats for the <b>Kamen Rider Odin Mob.</b>
+### This page goes over the stats for the <b>Shadow Nightmare Mob.</b>
 <br>
-This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kabuki"><b>Kamen Rider Kabuki</b></a> armor, and thus has this armors effects.
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare"><b>Shadow Nightmare</b></a> armor, and thus has this armors effects.
 <br>
 <br>
-<img width="387" height="532" alt="Kabuki" src="https://github.com/user-attachments/assets/db1f9d7d-3f79-4618-b827-87464454b926" />
+<img width="254" height="542" alt="Shadow Nightmare" src="https://github.com/user-attachments/assets/f659332a-8cbb-4ae6-be1b-0796d6c4a306" />
 <ul>
 <br>
-This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Weapons"><b>Echo Sword Onsaken</b></a>.
+If the player has the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>
+<img width="16" height="16" alt="phantom_capsem" src="https://github.com/user-attachments/assets/e4db2cd4-c6c0-4463-b922-63c8891df28e" />
+ Phantom Capsem</b></a> in their inventory, then this Mob will enter its <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare"><b>Midnight Shadow</a> Form</b> at <b>30 health</b>.
 <br>   
     <b><h2>This Mobs stats are:</h2></b>
     <ul>           
