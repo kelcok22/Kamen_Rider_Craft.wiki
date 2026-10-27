@@ -36,4 +36,13 @@ Spawns from:
     <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Anguis-Masculus">Anguis Masculus </a></b>(20%)
 </blockquote>
 <br>
+Boss Spawns:
+<br>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shining-Gill-Agito-(Mob)">
+                                Shining Gill Agito
+                                <img width="16" height="16" alt="gill_agito_shining_alter_ring" src="https://github.com/user-attachments/assets/e1a2d8e0-a8a1-406b-8e10-9dde5e226563" /></a> (If inflicted with the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><b>Agito Factor</a> Effect.)
+                        </li>
+<h2></h2>
+<br>
 This Mob appears in: <b>Kamen Rider Agito (2001, TV show)</b>
