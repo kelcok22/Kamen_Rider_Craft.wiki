@@ -14,6 +14,15 @@ Nightmares spawn from Trial Spawners in the <a href="https://github.com/kelcok22
 <br>
 By default, all <b>Nightmares</b> will drop <b>1-3 <img width="16" height="16" alt="code_capsem_seventeen" src="https://github.com/user-attachments/assets/ac32ac64-5628-4762-999d-30e6000221c3" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">CODE Capsems</b></a>.
 <br>
+<br>
+Boss Spawns:
+<br>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn-(Mob)">
+                                Kamen Rider Dawn
+                                <img width="16" height="16" alt="dawn_belt" src="https://github.com/user-attachments/assets/12e7750f-c8b6-4787-bce3-ab84f343166d" /></a> (20%)
+                        </li>
+<h2></h2>
 <details>
     <summary>
         <h3>Gun Nightmare
