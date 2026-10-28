@@ -23,6 +23,11 @@ This rider transforms with the
         <br>
         <b><h2>This form's effects include:</h2></b>
         <ul>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/25c55115-3eed-4a44-9b44-3835e5c5a3ad" />
+                                    <b>Unsealed</b>
+                                </a>
+                            </li>
             <li>
                 <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/2c5f01ef-b0c7-429e-86ea-bda012841be1" /> 
                 Haste II
