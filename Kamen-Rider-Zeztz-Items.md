@@ -29,7 +29,7 @@
 <br>
 <br>
                 Found in:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Stageshow</a>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow">Stageshow</a>
 <br>
 <br>
 <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/de0555e1-f41f-4b35-a60e-e1afedf05f55" />
@@ -361,7 +361,7 @@ Crafted with:
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Found in:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Stageshow
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow">Stageshow</a>
 </ul>
 </details>
 </ul>
