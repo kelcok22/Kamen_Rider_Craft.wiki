@@ -28,7 +28,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="change_beetle" src="https://github.com/user-attachments/assets/093894c0-1c90-4a7c-bcd5-f04e3afe3bfd" />
-            <b>Change Beetle Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Change Beetle Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -62,7 +62,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="kick_locust" src="https://github.com/user-attachments/assets/63e6dce5-b4ea-48e5-b687-c183b70cda44" />
-            <b>Kick Locust Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Kick Locust Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -96,7 +96,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="thunder_deer" src="https://github.com/user-attachments/assets/76f797d7-3818-462c-ba8f-95bd367d4603" />
-            <b>Thunder Deer Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Thunder Deer Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -130,7 +130,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="mach_jaguar" src="https://github.com/user-attachments/assets/0a5d3b1e-ef50-4174-8d3c-bbc2d272601a" />
-            <b>Mach Jaguar Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Mach Jaguar Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -164,7 +164,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="fusion_eagle" src="https://github.com/user-attachments/assets/801fd668-2afb-4e7a-b8ec-c54d63d72a6e" />
-            <b>Fusion Eagle Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Fusion Eagle Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -210,7 +210,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="absorb_capricorn" src="https://github.com/user-attachments/assets/dd6f8dc3-5313-4ef4-95ae-7ed4d6a424f3" />
-            <b>Absorb Capricorn Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Absorb Capricorn Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -244,7 +244,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="evolution_caucasus" src="https://github.com/user-attachments/assets/e2294cf9-6e62-45b0-a643-564a977c1170" />
-            <b>Evolution Caucasus Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Evolution Caucasus Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -294,7 +294,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="change_stag" src="https://github.com/user-attachments/assets/edee727b-e088-4ca9-a840-242bba08617f" />
-            <b>Change Stag Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Change Stag Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -328,7 +328,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="rapid_pecker" src="https://github.com/user-attachments/assets/1ae67807-2249-4f91-bf3d-1b90f1034ca3" />
-            <b>Rapid Pecker Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Rapid Pecker Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -362,7 +362,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="rock_tortoise" src="https://github.com/user-attachments/assets/1458ad04-2732-4000-8664-50872ed30ace" />
-            <b>Rock Tortoise Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Rock Tortoise Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -396,7 +396,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="scope_bat" src="https://github.com/user-attachments/assets/9ecfb580-5535-43c7-93e5-35addba144b9" />
-            <b>Scope Bat Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Scope Bat Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -430,7 +430,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="fusion_peacock" src="https://github.com/user-attachments/assets/d60550b2-14a2-4054-9a06-864d5b08ba0f" />
-            <b>Fusion Peacock Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Fusion Peacock Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -476,7 +476,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="absorb_serpent" src="https://github.com/user-attachments/assets/e3f85c84-7e6e-4cd7-8573-adfa420e15b1" />
-            <b>Absorb Serpent Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Absorb Serpent Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -510,7 +510,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="evolution_giraffa" src="https://github.com/user-attachments/assets/ed4d7994-f407-43a9-addf-4f216136d0e3" />
-            <b>Evolution Giraffa Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Evolution Giraffa Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -560,7 +560,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="change_mantis" src="https://github.com/user-attachments/assets/b00e93aa-e037-4795-8f58-e56b08c9e779" />
-            <b>Change Mantis Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Change Mantis Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -598,7 +598,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="spirit" src="https://github.com/user-attachments/assets/2bf2f153-8eb5-4050-bdad-0e3779a4955b" />
-            <b>Spirit Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Spirit Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -628,7 +628,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="float_dragonfly" src="https://github.com/user-attachments/assets/3c59543c-a56b-4cc0-8a03-e6b10b029ae7" />
-            <b>Float Dragonfly Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Float Dragonfly Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -662,7 +662,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="reflect_moth" src="https://github.com/user-attachments/assets/79a4a96c-7c5c-4bb1-ac8f-57adc2d7f37a" />
-            <b>Reflect Moth Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Reflect Moth Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -696,7 +696,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="shuffle_centipede" src="https://github.com/user-attachments/assets/ffb7f589-b462-4ea6-8722-d5eb6de64b92" />
-            <b>Shuffle Centipede Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Shuffle Centipede Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -730,7 +730,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="fusion_wolf" src="https://github.com/user-attachments/assets/8d1e280d-ca9a-4553-b1e3-cc61f5bc2fed" />
-            <b>Fusion Wolf Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Fusion Wolf Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -772,7 +772,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="absorb_orchid" src="https://github.com/user-attachments/assets/a2bb9dff-9628-442a-a1ff-a2e1295756fe" />
-            <b>Absorb Orchid Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Absorb Orchid Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -806,7 +806,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="evolution_paradoxa" src="https://github.com/user-attachments/assets/552f2bf5-9aef-41db-9f44-f4a48a4095ce" />
-            <b>Evolution Paradoxa Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Evolution Paradoxa Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -856,7 +856,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="change_spider" src="https://github.com/user-attachments/assets/4092b6d1-0e2a-46ed-8aac-e4e1cbe91f5e" />
-            <b>Change Spider Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Change Spider Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -894,7 +894,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="screw_mole" src="https://github.com/user-attachments/assets/e3b49864-2c5e-4137-a9bd-9bee470e99c5" />
-            <b>Screw Mole Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Screw Mole Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -924,7 +924,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="gel_jellyfish" src="https://github.com/user-attachments/assets/dd8883c8-27a2-4a7b-a907-708cd7a9de86" />
-            <b>Gel Jillyfish Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Gel Jillyfish Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -958,7 +958,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="smog_squid" src="https://github.com/user-attachments/assets/8f0c80a1-c479-4860-8a51-00bc2f753497" />
-            <b>Smog Squid Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Smog Squid Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -992,7 +992,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="fusion_elephant" src="https://github.com/user-attachments/assets/ab1650e2-bf5b-4385-8b19-969ae8b87e05" />
-            <b>Fusion Elephant Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Fusion Elephant Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -1034,7 +1034,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="absorb_tiger" src="https://github.com/user-attachments/assets/eba6849b-4460-4e07-8406-81790182755a" />
-            <b>Absorb Tiger Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Absorb Tiger Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
@@ -1072,7 +1072,7 @@ These Kaijins transform with the
         <br>
         Right click the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
             <img width="16" height="16" alt="evolution_tarantula" src="https://github.com/user-attachments/assets/f0bb76cf-b769-435e-bd65-dc6a227f4add" />
-            <b>Evolution Tarantula Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Unsealed</b>.
+            <b>Evolution Tarantula Rouze Card</b></a> again to access <b>Sealable Form</b>, which has the same effects as <b>Base Form</b>.
         <br>
         <b><h2>This Kaijin's effects include:</h2></b>
         <ul>
