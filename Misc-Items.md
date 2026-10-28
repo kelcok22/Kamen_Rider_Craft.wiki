@@ -751,6 +751,15 @@ Traded from:
 <img width="16" height="16" alt="clear_arrow_raise_buckle" src="https://github.com/user-attachments/assets/b248f837-237a-4260-9862-2dd14de6cca9" />
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Geats-Items">Arrow Buckle (Clear ver.)
 <li>
+<img width="11" height="16" alt="image" src="https://github.com/user-attachments/assets/f1dc1590-6575-47ba-8c87-5b771d0131e0" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Yurusen Plushie
+<li>
+<img width="16" height="16" alt="another_agito_helmet" src="https://github.com/user-attachments/assets/d8884b4e-ae4e-40b9-868e-b79c9a277cb5" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Another Agito Helmet
+<li>
+<img width="16" height="16" alt="image" src="https://github.com/user-attachments/assets/30963a09-e524-4ec4-81a5-296363c81632" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Angel Gochizo Stand
+<li>
 <img width="16" height="16" alt="Ferbus" src="https://github.com/user-attachments/assets/864e00e3-1552-4986-803d-371b23c157b8" />
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Ferbus
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zi-O-Items"><img width="16" height="16" alt="sweets_capsem" src="https://github.com/user-attachments/assets/f7cca62d-90dc-4098-b4f9-bc5600f783fa" />Zeztz Capsem (Sweets ver.)
