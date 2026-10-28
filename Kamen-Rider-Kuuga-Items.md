@@ -19,6 +19,10 @@
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Kuuga Ore
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Deepslate Kuuga Ore
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zu-Gumun-Ba">Zu.Gumun.Ba
+<br>
+<br>
+                Found in:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ruins">The Ruins Structure</a>
     </ul>
 </details>
         <details>
