@@ -23,7 +23,7 @@
     <summary><h3><b>Potential Loot in the Stageshow</b></h3></summary>
     <ul>
 <br>
-Every Stageshow has loot from a <b>Different Season.</b>
+Every Stageshow has loot from a <b>Different Series.</b>
 <details>
     <summary><h3><b>Potential Wizard Loot</b></h3></summary>
     <ul>
