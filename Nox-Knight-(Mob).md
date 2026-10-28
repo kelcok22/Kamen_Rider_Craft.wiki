@@ -25,7 +25,7 @@ If the player has the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
 
 <h6> Drop 1:</h6>
                     <li>
-                         <img width="16" height="16" alt="code_capsem_seventeen" src="https://github.com/user-attachments/assets/dc9f7890-1170-44b0-a259-f14b946fe686" /> 1-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">CODE Capsems</b></li>
+                         <img width="16" height="16" alt="code_capsem_seventeen" src="https://github.com/user-attachments/assets/dc9f7890-1170-44b0-a259-f14b946fe686" /> 1-4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">CODE Capsems</b></li>
 
 <h6> Drop 2:</h6>
                     <li>
