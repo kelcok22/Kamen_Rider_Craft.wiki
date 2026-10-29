@@ -225,7 +225,7 @@ Blocks the user from getting the
         <h3>Self Mending
 <img width="18" height="18" alt="self_mending" src="https://github.com/user-attachments/assets/5474df03-eb70-49ef-b8d3-f32f23a546dd" /></h3></summary>
     <ul>
-Repairs worn armor over time.
+Repairs worn armor and held items over time.
 <br>
 <br>
 <img width="232" height="143" alt="image" src="https://github.com/user-attachments/assets/6c8af79e-99a5-4703-9759-3e7ac073723a" />
