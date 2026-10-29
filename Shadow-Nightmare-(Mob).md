@@ -10,6 +10,18 @@ If the player has the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
 <img width="16" height="16" alt="phantom_capsem" src="https://github.com/user-attachments/assets/e4db2cd4-c6c0-4463-b922-63c8891df28e" />
  Phantom Capsem</b></a> in their inventory, then this Mob will enter its <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare"><b>Midnight Shadow</a> Form</b> at <b>30 health</b>.
 <br>   
+<details>
+    <summary>
+        <h3>Midnight Shadow Nightmare
+<img width="16" height="16" alt="midnight_shadow_capsem" src="https://github.com/user-attachments/assets/976842af-285b-4d3f-a0e4-c96672a56f10" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare"><b>Midnight Shadow Nightmare</a></b> armor, and thus has this armors effects.
+<br>
+<br>
+<img width="253" height="543" alt="Midnight Shadow Nightmare" src="https://github.com/user-attachments/assets/8d2ffbaf-3605-482a-826d-d037e7343b9b" />
+</details>
+<br>
     <b><h2>This Mobs stats are:</h2></b>
     <ul>           
         <li>                    Health: 60
