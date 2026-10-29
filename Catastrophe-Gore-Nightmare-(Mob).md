@@ -28,11 +28,11 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
 
 <h6> Drop 2:</h6>
                     <li>
-                        <img width="16" height="16" alt="agent_number_ring_seven" src="https://github.com/user-attachments/assets/c39fa463-1f9b-4919-b36e-bf0e160b67eb" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Seven)</b>
+                        <img width="16" height="16" alt="agent_number_ring_seven" src="https://github.com/user-attachments/assets/c39fa463-1f9b-4919-b36e-bf0e160b67eb" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Agent Number Ring (Code Number: Seven)</b> </li>
 
 <h6> Drop 3: (25%)</h6>
                     <li>
-                        <img width="16" height="16" alt="capsem_dropper_capsem" src="https://github.com/user-attachments/assets/04f4618f-9d51-46b9-a9ce-6dc3856864b2" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Capsem Dropper Capsem</b>
+                        <img width="16" height="16" alt="capsem_dropper_capsem" src="https://github.com/user-attachments/assets/04f4618f-9d51-46b9-a9ce-6dc3856864b2" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Capsem Dropper Capsem</b>
 </a></li>
                 </ul>
     </ul>
