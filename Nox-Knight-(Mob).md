@@ -13,6 +13,18 @@ If the player has the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
 <img width="16" height="16" alt="plasma_capsem" src="https://github.com/user-attachments/assets/7edde0cb-f4a5-4cfb-a1c4-4436802f0f8a" />
  Plasma Capsem</b></a> in their inventory, then this Mob will transform into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox"><b>Kamen Rider Nox</a>'s Normal State Form</b> at <b>30 health</b>.
 <br>   
+<details>
+    <summary>
+        <h3>Kamen Rider Nox
+<img width="16" height="16" alt="nox_driver" src="https://github.com/user-attachments/assets/b6a33587-fb30-4da6-be49-85653b5c03ed" />
+</h3></summary>
+<br>
+This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox"><b>Kamen Rider Nox</a>'s Normal State Form</b>, and thus has this forms effects.
+<br>
+<br>
+<img width="395" height="542" alt="Nox" src="https://github.com/user-attachments/assets/e76de5f1-99eb-4893-9d03-586f6b755603" />
+</details>
+<br>
     <b><h2>This Mobs stats are:</h2></b>
     <ul>           
         <li>                    Health: 60
