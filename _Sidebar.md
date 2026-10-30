@@ -20,6 +20,9 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                 <li>
                     <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City</a>
                 </li>
+                <li>
+                    <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">The Dream Dimension</a>
+                </li>
             </ul>
         </details>
         <details>
