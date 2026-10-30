@@ -38,3 +38,15 @@ Harms the user by half a heart every few ticks.
 <img width="871" height="623" alt="image" src="https://github.com/user-attachments/assets/8e6513b2-acce-48e0-82cd-98465eed546a" />
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Insomnia
+<img width="18" height="18" alt="insomnia" src="https://github.com/user-attachments/assets/8c406133-75e1-402a-a009-2999ec99c223" />
+</h3></summary>
+    <ul>
+Disables sleeping for the user.
+<br>
+<br>
+<img width="674" height="429" alt="image" src="https://github.com/user-attachments/assets/46808f50-9230-438b-84ab-8e5ceb985f4f" />
+</ul>
+</details>
