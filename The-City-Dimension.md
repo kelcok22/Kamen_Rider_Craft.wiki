@@ -4,7 +4,7 @@
         <h3><b>Getting to/Exiting the City</b></h3>
     </summary>
     <ul>
-        Right-click using the White Woz Time Mazine Ridewatch to get to the City. Note: Add link to the ridewatch when added.
+        Right-click the <b>White Woz Time Mazine Ridewatch</b> or <b>G Den-O Pass</b> to enter and exit the City.
     </ul>
 </details>
 <details>
