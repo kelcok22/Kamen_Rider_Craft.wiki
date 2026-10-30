@@ -12,6 +12,17 @@
  More Details will provided in the <b>"Locating"</b> section of the individual structure pages.
 <br>
 <br>
+        When entering this dimension, the player will be granted the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">
+<img width="18" height="18" alt="dreaming" src="https://github.com/user-attachments/assets/d92b553f-8a33-4d80-8fd3-917ccec2f527" /><b> Dreaming</b></a> Effect for <b>7 Minutes</b>.
+<br>
+When this effect ends, the player will be kicked out of the Dream Dimension.
+<br>
+<br>
+        If exited through any method other than the <b>Minds Door</b>, such as jumping out of bounds, the player will be granted the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><img width="18" height="18" alt="insomnia" src="https://github.com/user-attachments/assets/c190cb18-02bf-411d-bbad-9f07ac51bd72" /><b> Insomnia</b></a> Effect for <b>1 Minute</b>.
+<br>
+When this effect ends, the player will be kicked out of the Dream Dimension.
+<br>
+<br>
         To leave, Right-Click on the <b>Minds Door</b>. (Pictured Below)
 <br>
 <br>
