@@ -2,6 +2,54 @@
 
 <details>
     <summary>
+        <h3>Mirror Noises
+<img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/63c4515d-5820-4bc5-b47f-271f0e459b60" /></h3></summary>
+    <ul>
+Summons a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider"><b>Mirror Rider</a></b> when this effect runs out.
+<br>
+<br>
+Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
+<img width="16" height="16" alt="advent_deck_blank" src="https://github.com/user-attachments/assets/e0d9387f-3bda-4599-995f-1ee6439166c7" />Blank Deck</b></a>.
+<br>
+<br>
+<img width="529" height="304" alt="image" src="https://github.com/user-attachments/assets/4c13621b-da1a-4f3d-b827-a1b260f6f311" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Unsealed
+<img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/81ef79a2-b90c-4bc7-a6a8-41ec99935f04" /></h3></summary>
+    <ul>
+Summons <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b> around the user.
+<br>
+<br>
+There is a <b>7% chance</b> of a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Category Ace Undead</a></b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b>.
+<br>
+<br>
+Get this effect by right clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+<img width="16" height="16" alt="golden_spider" src="https://github.com/user-attachments/assets/09e08478-a6ea-4183-937a-820c85cb8f19" /><b>Golden Spider</b></a> or by using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle"><b>Kamen Rider Leangle's</a> Spider Undead Posessed Form.</b>
+<br>
+<br>
+<img width="896" height="391" alt="image" src="https://github.com/user-attachments/assets/05aec30c-2291-4e50-8346-7e9fe048bd23" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Dreaming
+<img width="18" height="18" alt="dreaming" src="https://github.com/user-attachments/assets/58201fd2-7a1b-4e29-8420-e8640cb51cbe" /></h3></summary>
+    <ul>
+Acts as a time limit for the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">
+<b>Dream Dimension</b></a>.
+<br>
+This effect is applied automatically when entering the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">
+<b>Dream Dimension</b></a>.
+<br>
+<br>
+<img width="794" height="558" alt="image" src="https://github.com/user-attachments/assets/9991a542-a7d5-4931-b711-1a4716939cba" />
+</ul>
+</details>
+<details>
+    <summary>
         <h3>SD
 <img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/487df64c-c059-4085-b517-6babe6f2d5d0" /></h3></summary>
     <ul>
@@ -128,39 +176,6 @@ Get this effect by using a <a href="https://github.com/kelcok22/Kamen_Rider_Craf
 <br>
 <br>
 <img width="834" height="314" alt="image" src="https://github.com/user-attachments/assets/cf0a1eb8-4c38-4f45-94f4-c08898581eb9" />
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Mirror Noises
-<img width="18" height="18" alt="mirror_noises" src="https://github.com/user-attachments/assets/63c4515d-5820-4bc5-b47f-271f0e459b60" /></h3></summary>
-    <ul>
-Summons a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mirror-Rider"><b>Mirror Rider</a></b> when this effect runs out.
-<br>
-<br>
-Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">
-<img width="16" height="16" alt="advent_deck_blank" src="https://github.com/user-attachments/assets/e0d9387f-3bda-4599-995f-1ee6439166c7" />Blank Deck</b></a>.
-<br>
-<br>
-<img width="529" height="304" alt="image" src="https://github.com/user-attachments/assets/4c13621b-da1a-4f3d-b827-a1b260f6f311" />
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Unsealed
-<img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/81ef79a2-b90c-4bc7-a6a8-41ec99935f04" /></h3></summary>
-    <ul>
-Summons <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b> around the user.
-<br>
-<br>
-There is a <b>7% chance</b> of a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Category Ace Undead</a></b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b>.
-<br>
-<br>
-Get this effect by right clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
-<img width="16" height="16" alt="golden_spider" src="https://github.com/user-attachments/assets/09e08478-a6ea-4183-937a-820c85cb8f19" /><b>Golden Spider</b></a> or by using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle"><b>Kamen Rider Leangle's</a> Spider Undead Posessed Form.</b>
-<br>
-<br>
-<img width="896" height="391" alt="image" src="https://github.com/user-attachments/assets/05aec30c-2291-4e50-8346-7e9fe048bd23" />
 </ul>
 </details>
 <details>
