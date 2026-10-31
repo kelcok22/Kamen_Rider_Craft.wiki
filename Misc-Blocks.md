@@ -67,6 +67,123 @@ Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>Blank G-System Chips</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Monitor</b>
 </details>
+<details>
+    <summary>
+        <h3>Capsem Dropper
+<img width="16" height="16" alt="capsem_dropper_3" src="https://github.com/user-attachments/assets/44eda7d2-6ae5-47e1-9b45-78ba457e7843" />
+</h3></summary>
+<img width="263" height="293" alt="Capsem Dropper" src="https://github.com/user-attachments/assets/bfc7da42-cf93-4000-8f74-605d18b1f89b" />
+    <ul>
+           Drops a random <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Capsem</b></a> when right-clicked with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"></a>
+<img width="16" height="16" alt="code_capsem" src="https://github.com/user-attachments/assets/24bf8022-ab0e-4f5f-a0ff-0e6b9ff28945" />
+<b>CODE Capsem.</b>
+<br>
+<br>
+           In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension"><b>The City Dimension</b></a>, Different Capsems will drop.
+            <div></div>
+<details>
+    <summary>
+        <h3>Standard Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="impact_capsem" src="https://github.com/user-attachments/assets/8818b362-34be-496e-aa5e-82963317a6f3" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Impact Capsem</b></a> (16%) </li>
+                    <li>
+                        <img width="16" height="16" alt="stream_capsem" src="https://github.com/user-attachments/assets/152d7c06-e651-4ecd-8b2b-a1d107627252" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Stream Capsem</b></a> (11%) </li>
+                    <li>
+                        <img width="16" height="16" alt="recovery_capsem" src="https://github.com/user-attachments/assets/27dffb40-8026-464a-8515-94231becabbb" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Recovery Capsem</b></a> (11%) </li>
+                    <li>
+                        <img width="16" height="16" alt="wonder_capsem" src="https://github.com/user-attachments/assets/8721f64f-364d-494f-b9a3-5d9838ac28af" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Wonder Capsem</b></a> (11%) </li>
+                    <li>
+                        <img width="16" height="16" alt="transform_capsem" src="https://github.com/user-attachments/assets/037aa8fe-b2ef-431b-a2bc-0ab28be68c3d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Transform Capsem</b></a> (8%) </li>
+                    <li>
+                        <img width="16" height="16" alt="wing_capsem" src="https://github.com/user-attachments/assets/9feceee9-6374-4731-9935-401fd4138117" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Wing Capsem</b></a> (8%) </li>
+                    <li>
+                        <img width="16" height="16" alt="machinery_capsem" src="https://github.com/user-attachments/assets/9bcd01a8-4b84-478d-933f-4f44caa1a7c0" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Machinery Capsem</b></a> (8%) </li>
+                    <li>
+                        <img width="16" height="16" alt="projection_capsem" src="https://github.com/user-attachments/assets/436f273e-a763-491a-b712-6162ea1fc197" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Projection Capsem</b></a> (8%) </li>
+                    <li>
+                        <img width="16" height="16" alt="barrier_capsem" src="https://github.com/user-attachments/assets/ee5eaa89-7626-4f41-be72-89b5e9180faf" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Barrier Capsem</b></a> (8%) </li>
+                    <li>
+                        <img width="16" height="16" alt="gravity_capsem" src="https://github.com/user-attachments/assets/a1ffa696-6535-4c22-8a52-5fcc3a3b2d06" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Gravity Capsem</b></a> (8%) </li>
+                    <li>
+                        <img width="16" height="16" alt="song_capsem" src="https://github.com/user-attachments/assets/41454e56-4408-4c8b-be10-4bf6af42facc" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Song Capsem</b></a> (2%) </li>
+<br>
+If the player has the <img width="16" height="16" alt="phantom_capsem" src="https://github.com/user-attachments/assets/11003a6b-bf03-429b-aab6-fc778723ab00" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Phantom Capsem</b></a> in their inventory, then this block has a chance of dropping the <img width="16" height="16" alt="heart_of_impact_capsem" src="https://github.com/user-attachments/assets/d136873f-c331-4fed-8bf0-ee542ee5d979" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Heart of Imapct Capsem</b></a>.
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>The City Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="gochizo_capsem" src="https://github.com/user-attachments/assets/9b9cf439-9ce2-4adc-8672-f6cf5aea5ee6" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Gochizo Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kuuga_capsem" src="https://github.com/user-attachments/assets/f558d8d4-f81a-4355-9b15-d00e8f16c5f6" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Kuuga Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="agito_capsem" src="https://github.com/user-attachments/assets/8e96a355-7d16-48f0-a895-c2f724f9d0c3" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Agito Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="ryuki_capsem" src="https://github.com/user-attachments/assets/c96ad1c5-0441-445e-9ebf-585e79c7f2d8" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Ryuki Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="faiz_capsem" src="https://github.com/user-attachments/assets/3641fa94-1403-458c-8dfa-8f25d4183bc2" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Faiz Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="blade_capsem" src="https://github.com/user-attachments/assets/a41eef49-e943-4999-93b4-d406ebe92630" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Blade Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="hibiki_capsem" src="https://github.com/user-attachments/assets/3a825a33-6a2b-404c-b0ce-dad5a69373b5" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Hibiki Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kabuto_capsem" src="https://github.com/user-attachments/assets/4748be70-d026-418e-93fa-a1949fa315f3" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Kabuto Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="den_o_capsem" src="https://github.com/user-attachments/assets/1b6d1ecd-42ff-48a0-b132-b4afe2218595" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Den-O Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="kiva_capsem" src="https://github.com/user-attachments/assets/5c68a7ee-308b-4a5e-aa18-f4846ed942d0" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Kiva Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="decade_capsem" src="https://github.com/user-attachments/assets/9ea6e7f0-092d-4caa-91f7-040b8f0713cb" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Decade Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="w_capsem" src="https://github.com/user-attachments/assets/a8870faa-5ce3-43cb-8231-da26adc188f7" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> W Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="ooo_capsem" src="https://github.com/user-attachments/assets/080a2008-110e-478b-a75f-d7175e67bbcf" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> OOO Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="fourze_capsem" src="https://github.com/user-attachments/assets/a834de94-77c9-4eb5-b6a4-45ff690f1123" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Fourze Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="wizard_capsem" src="https://github.com/user-attachments/assets/d2aa8fdf-eb64-4bb0-8693-707214928e08" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Wizard Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="gaim_capsem" src="https://github.com/user-attachments/assets/24e2dbc0-5ff3-4964-b2a3-404b0f4a16ad" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Gaim Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="drive_capsem" src="https://github.com/user-attachments/assets/2b3502c4-b140-4d75-9fef-87250d204823" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Drive Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="ghost_capsem" src="https://github.com/user-attachments/assets/bfb72142-d5dc-4298-b735-c3fbb103cac6" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Ghost Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="ex_aid_capsem" src="https://github.com/user-attachments/assets/a184c9b9-d8dd-4a06-8ffb-c0ff2b11fbc4" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Ex-Aid Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="build_capsem" src="https://github.com/user-attachments/assets/db8b48c2-b242-440f-83c4-69a0f157f2c2" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Build Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="zi_o_capsem" src="https://github.com/user-attachments/assets/78c1fd59-2365-49c7-904d-d53d734f0c30" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Zi-O Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="zero_one_capsem" src="https://github.com/user-attachments/assets/19dc529e-8337-4013-9385-07ac4102bfc5" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Zero-One Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="saber_capsem" src="https://github.com/user-attachments/assets/93fcbfee-1911-45aa-bb54-4a7f881f18e6" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Saber Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="revice_capsem" src="https://github.com/user-attachments/assets/6edffde6-9ac8-42bc-8d58-d8ecdad2dcfa" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Revice Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="geats_capsem" src="https://github.com/user-attachments/assets/8876384a-2ee8-4c16-91da-98ca2bfae7e8" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Geats Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="gotchard_capsem" src="https://github.com/user-attachments/assets/cfac64b6-6e77-4d27-919c-746345294ec2" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Gotchard Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="gavv_capsem" src="https://github.com/user-attachments/assets/622da3dd-abaf-4f0a-a967-3144f33f6ee1" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Gavv Capsem</b></a> (4%) </li>
+                    <li>
+                        <img width="16" height="16" alt="legend_capsem" src="https://github.com/user-attachments/assets/4523d797-b6d5-4db2-bed4-a38c638f45b0" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b> Legend Capsem</b></a> (4%) </li>
+</ul>
+</details>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6150dc69-71a0-4176-8418-adba6183b3eb" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7f51193e-8405-4587-8105-7161964967c3" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>CODE Capsems</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Gashapon Machine</b></a> OR <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Capsem Dropper Capsem</b></a>
+</details>
 </ul>
 </details>
 <details>
@@ -103,7 +220,7 @@ Crafted with:
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="366" height="180" alt="image" src="https://github.com/user-attachments/assets/5c398346-61e4-4d1a-bad2-0cb0738522a0" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/5c398346-61e4-4d1a-bad2-0cb0738522a0" />
 <br>
 Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Dragreder Advent Card</b>
@@ -147,6 +264,25 @@ Crafted with:
 <li> 4 <b>Chains</b></a>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Absorb Capricorn, Absorb Serpent, Absorb Tiger, or Absorb Orchid Rouze Card</b></a>
 </ul>
+</details>
+<details>
+    <summary>
+        <h3>Lord Three Boss Block
+<img width="16" height="16" alt="lord_three_boss_block" src="https://github.com/user-attachments/assets/b375782f-5b99-4e56-9fb1-f5ceca359163" />
+</h3></summary>
+<img width="263" height="292" alt="Lord Three block" src="https://github.com/user-attachments/assets/2dbc3774-43db-4925-bfce-57eddcdb3e81" />
+    <ul>
+           Spawns <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)"><b>Lord Three</b></a> when mined while transformed.
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/5811aec1-c3c0-4476-ba0e-bc6a73dd8a7c" />
+<br>
+Crafted with:
+<li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+<li> 3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>CODE Capsems</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Five)</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Six)</b>
 </details>
 </ul>
 </details>
