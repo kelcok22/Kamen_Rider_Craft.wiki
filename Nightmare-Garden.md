@@ -5,7 +5,7 @@
         The Nightmare Garden can be found by entering the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension"><b>Dream Dimension</b></a>.
 <br>
 <br>
-        Holding the <img width="16" height="16" alt="agent_number_ring_four" src="https://github.com/user-attachments/assets/acaf7583-c06e-425b-b8e4-a6e2bc9d7706" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Four)</b></a> guarantees entrance to this structure.
+        Holding the <img width="16" height="16" alt="agent_number_ring_four" src="https://github.com/user-attachments/assets/acaf7583-c06e-425b-b8e4-a6e2bc9d7706" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Four)</b></a> in the players <b>off-hand</b> guarantees entrance to this structure.
 <br>
     </ul>
 </details>
