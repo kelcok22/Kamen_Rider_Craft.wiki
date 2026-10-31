@@ -2,7 +2,7 @@
 <details>
     <summary><h3><b>Locating the Nightmare Prison</b></h3></summary>
     <ul>
-        The Nightmare Garden can be found by entering the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension"><b>Dream Dimension</b></a>.
+        The Nightmare Prison can be found by entering the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension"><b>Dream Dimension</b></a>.
 <br>
 <br>
         Holding the <img width="16" height="16" alt="agent_number_ring_one" src="https://github.com/user-attachments/assets/591013d7-5241-4408-819b-9a8ade61c96b" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: One)</b></a> in the players <b>off-hand</b> guarantees entrance to this structure.
