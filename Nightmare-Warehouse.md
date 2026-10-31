@@ -2,7 +2,7 @@
 <details>
     <summary><h3><b>Locating the Nightmare Warehouse </b></h3></summary>
     <ul>
-        The Nightmare Prison can be found by entering the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension"><b>Dream Dimension</b></a> with the <img width="16" height="16" alt="dualmare_capsem" src="https://github.com/user-attachments/assets/566d9788-c822-42a5-b196-f300a4be0530" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Dualmare Capsem</b></a> in the players inventory.
+        The Nightmare Warehouse can be found by entering the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension"><b>Dream Dimension</b></a> with the <img width="16" height="16" alt="dualmare_capsem" src="https://github.com/user-attachments/assets/566d9788-c822-42a5-b196-f300a4be0530" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Dualmare Capsem</b></a> in the players inventory.
 <br>
 <br>
         Holding the <img width="16" height="16" alt="agent_number_ring_zero" src="https://github.com/user-attachments/assets/6d4b0f40-30a7-41b9-a6a3-de4a8458c5a8" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Zero)</b></a> in the players <b>off-hand</b> guarantees entrance to this structure.
