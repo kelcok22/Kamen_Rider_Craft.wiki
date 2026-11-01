@@ -1892,6 +1892,304 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         </details>
             </ul>
         </details>
+<details>
+    <summary>
+        Heisei Phase Two
+        <img width="16" height="16" alt="zi_o_head" src="https://github.com/user-attachments/assets/17f1e5e5-4249-49bb-a857-527a1a148c7f" />
+    </summary>
+    <ul>
+<br>
+        <details>
+            <summary>
+                Kamen Rider OOO (2010)
+                <img width="16" height="16" alt="ooohead" src="https://github.com/user-attachments/assets/608d616d-5d94-4436-a56e-0478c7dcbd6b" />
+            </summary>
+            <ul>
+                <details>
+                    <summary>Riders</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">
+                                Kamen Rider OOO
+                                <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/9cb8b4d6-2184-405f-84df-e6a2cffd11dc" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">
+                                Kamen Rider Birth
+                                <img width="16" height="16" alt="birth_driver" src="https://github.com/user-attachments/assets/08d78a2f-db35-4b48-a8c7-42c9b70dd2ab" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-Proto">
+                                Kamen Rider Birth·Proto Type
+                                <img width="16" height="16" alt="birth_driver" src="https://github.com/user-attachments/assets/0d5309bb-c365-450f-aa75-b3f5a6f1813e" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-X">
+                                Kamen Rider Birth X
+                                <img width="16" height="16" alt="birth_driver_x" src="https://github.com/user-attachments/assets/d5849220-be9d-4121-a2d0-553b7314bade" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Rebirth">
+                                Kamen Rider Rebirth
+                                <img width="16" height="16" alt="rebirth_driver" src="https://github.com/user-attachments/assets/efb17e77-0469-43e5-90d8-b4148a89b4cc" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Aqua">
+                                Kamen Rider Aqua
+                                <img width="16" height="16" alt="aqua_driver" src="https://github.com/user-attachments/assets/fafb367f-34b0-463f-97f7-c67725c0ccb1" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon">
+                                Kamen Rider Poseidon
+                                <img width="16" height="16" alt="poseidon_driver" src="https://github.com/user-attachments/assets/74aa0460-fd80-4680-9a57-eede54d82e91" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO">
+                                Kamen Rider Ancient OOO
+                                <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/2205a84c-78e3-4e3b-9521-a844c794ee95" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Goda">
+                                Kamen Rider Goda
+                                <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/88da1146-4b74-4d31-aead-3b27198fc185" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shocker-OOO">
+                                Kamen Rider Shocker OOO
+                                <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/ef3d54d6-6a82-4de6-8217-00d4eb2d4aa5" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOOOOO">
+                                Kamen Rider OOOOOO
+                                <img width="16" height="16" alt="oooooodriver" src="https://github.com/user-attachments/assets/07e28e0b-af17-4fb8-8a90-40138504c089" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core">
+                                Kamen Rider Core
+                                <img width="16" height="16" alt="core_driver" src="https://github.com/user-attachments/assets/cf59e886-7559-44de-a675-9e83c40b1060" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-Reinforced">
+                                Kamen Rider Core (Reinforced)
+                                <img width="16" height="16" alt="powered_up_core_driver" src="https://github.com/user-attachments/assets/4f3f84dd-75fc-434d-854c-e1ee5eaf00ec" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lost-Ankh">
+                                Ankh (Lost)
+                                <img width="16" height="16" alt="greeed_blet_lost" src="https://github.com/user-attachments/assets/6567660c-d669-4927-9e20-25915613bda3" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ankh-Complete">
+                                Ankh (Complete)
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/3b1c55d2-cb60-487a-968e-949348e74d96" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Uva">
+                                Uva
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kazari">
+                                Kazari
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mezool">
+                                Mezool
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gamel">
+                                Gamel
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Muchiri">
+                                Muchiri
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kyoryu-Greeed">
+                                Kyoryu Greeed
+                                <img width="16" height="16" alt="greeed_blet_kyoryu" src="https://github.com/user-attachments/assets/3a4c2ca9-366e-49f6-8ab0-016854777a50" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed">
+                                Shocker Greeed
+                                <img width="16" height="16" alt="greeed_blet_shocker" src="https://github.com/user-attachments/assets/6247a2d4-a913-426e-9c4b-5e3d84ac07ba" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Mobs</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Yummy">
+                                Yummy
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Knight-Soldier">
+                                Knight Soldier
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ankh">
+                                Ankh
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ankh-Complete-(Mob)">
+                                Ankh (Complete)
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/3b1c55d2-cb60-487a-968e-949348e74d96" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lost-Ankh-(Mob)">
+                                Ankh (Lost)
+                                <img width="16" height="16" alt="greeed_blet_lost" src="https://github.com/user-attachments/assets/6567660c-d669-4927-9e20-25915613bda3" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Uva-(Mob)">
+                                Uva
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kazari-(Mob)">
+                                Kazari
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mezool-(Mob)">
+                                Mezool
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gamel-(Mob)">
+                                Gamel
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Muchiri-(Mob)">
+                                Muchiri
+                                <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/583a6663-88cd-47d6-9f99-b782f9f3341d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kyoryu-Greeed-(Mob)">
+                                Kyoryu Greeed
+                                <img width="16" height="16" alt="greeed_blet_kyoryu" src="https://github.com/user-attachments/assets/3a4c2ca9-366e-49f6-8ab0-016854777a50" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">
+                                Shocker Greeed
+                                <img width="16" height="16" alt="greeed_blet_shocker" src="https://github.com/user-attachments/assets/6247a2d4-a913-426e-9c4b-5e3d84ac07ba" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon-(Mob)">
+                                Kamen Rider Poseidon
+                                <img width="16" height="16" alt="poseidon_driver" src="https://github.com/user-attachments/assets/74aa0460-fd80-4680-9a57-eede54d82e91" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-(Mob)">
+                                Kamen Rider Core
+                                <img width="16" height="16" alt="core_driver" src="https://github.com/user-attachments/assets/cf59e886-7559-44de-a675-9e83c40b1060" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-Powered-Up">
+                                Powered Up Kamen Rider Core
+                                <img width="16" height="16" alt="powered_up_core_driver" src="https://github.com/user-attachments/assets/4f3f84dd-75fc-434d-854c-e1ee5eaf00ec" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon">
+                                Kamen Rider Poseidon
+                                <img width="16" height="16" alt="poseidon_driver" src="https://github.com/user-attachments/assets/74aa0460-fd80-4680-9a57-eede54d82e91" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO-(Mob)">
+                                Kamen Rider Ancient OOO
+                                <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/2205a84c-78e3-4e3b-9521-a844c794ee95" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Goda-(Mob)">
+                                Kamen Rider Goda
+                                <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/88da1146-4b74-4d31-aead-3b27198fc185" />
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Items</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Logo">OOO Logo</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Armor</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Items</a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Weapons">
+                                Weapons
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Structures</summary>
+                    <ul>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gara-Edo-Village">
+                                Gara Edo Village
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kougami-Foundation">
+                                Kougami Foundation
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </ul>
+        </details>
+            </ul>
+        </details>
             </ul>
         </details>
 <details>
