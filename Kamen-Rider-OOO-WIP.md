@@ -689,6 +689,94 @@ While in this Combo, the player can <b>Right-Click</b> the <img width="16" heigh
         <img width="370" height="474" alt="20261102-0211-43 1113241" src="https://github.com/user-attachments/assets/3e48562d-f949-4dd4-9c4d-16fb4bcb6dad" />
     </ul>
 </details>
+        <details>
+            <summary>
+                <h3>Super Tatoba Combo
+                    <img width="16" height="16" alt="super_taka_medal" src="https://github.com/user-attachments/assets/ec854894-7243-4df8-8479-7d33a2caef92" />
+                    <img width="16" height="16" alt="super_tora_medal" src="https://github.com/user-attachments/assets/2327d950-23bd-41d4-a6cf-3fe2e1bf981f" />
+                    <img width="16" height="16" alt="super_batta_medal" src="https://github.com/user-attachments/assets/1ed0607c-b6a6-4a91-b70d-5553a521c91c" />
+                </h3></summary>
+            <ul>
+                        <img width="254" height="490" alt="OOO Super Tatoba" src="https://github.com/user-attachments/assets/527031c4-754a-4a29-a392-2d31d0df3690" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="super_taka_medal" src="https://github.com/user-attachments/assets/52ea6396-ed6a-4351-9f0b-46cc483dab1f" /> Super Taka Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="super_tora_medal" src="https://github.com/user-attachments/assets/e0ecde0d-b297-422e-ba29-b253cf97b05e" /> Super Tora Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="super_batta_medal" src="https://github.com/user-attachments/assets/404ecd63-47e9-4fd1-8c5c-96141dd3b8db" /> Super Batta Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Night Vision
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Strength VII
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/9a4cfe3c-2958-4faa-bfde-ab9085131261" />
+                                    <b>Flying</b>
+                                </a>
+                            </li>
+<br>
+<b>Tora</b>:
+                            <li>
+                                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/cfd0f1b5-07eb-44dc-8d03-d4463c06a299" />
+                                Haste II
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/2b77644d-eba9-443a-8ff2-f3489d5a52aa" />
+                                Resistance IV
+                            </li>
+<br>
+<b>Batta</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/38fc1f33-63e0-4805-a4c7-44bf65c554d9" />
+                                Speed IV
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/3a9393fa-8b57-407e-88f4-afc65b7e7fb4" />
+                                Jump Boost III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO (2010, TV show)</b>
+<details>
+    <summary>
+        <h3>O Scanner 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/3eab6bca-6eab-43ce-bb79-b1d77346d236" />
+</h3></summary>
+    <ul>
+While in this Combo, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to rid themselves of the <b>Poison and Wither</b> effects.
+<br>
+</details>
+<details>
+    <summary>
+        <h3>Gliding
+</h3></summary>
+    <ul>
+                    <li>
+                         When flying, this forms texture will change:</b></li>
+<img width="497" height="647" alt="OOO Tajador flying" src="https://github.com/user-attachments/assets/64329f4d-9af5-4b5a-9d24-51cc4dc64a67" />
+</details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary
+    <ul>
+        <img width="386" height="454" alt="20261103-0008-32 5318396" src="https://github.com/user-attachments/assets/480e647c-f521-4d11-ab7c-c933dcf172a0" />
+    </ul>
+</details>
+</ul>
+</details>
 <details>
     <summary>
         <h3>Henshin Pose
