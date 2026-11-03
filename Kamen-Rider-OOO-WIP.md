@@ -133,7 +133,7 @@ These parts can be <b>Mixed together in any formation</b> to create a range of e
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> in their inventory, then this combo gets the <b>Speed VII</b> effect.
 <br>
 <br>
-Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> to deal <b>10 Damage</b> to nearby entities, along with setting them on fire and inflicting the <b>Blindness</b> effect for <b>5 seconds.</b>
+Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to deal <b>10 Damage</b> to nearby entities, along with setting them on fire and inflicting the <b>Blindness</b> effect for <b>5 seconds.</b>
 <br>
 </details>
 <details>
@@ -202,10 +202,10 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> in their inventory, then this combo gets the <b>Jump Boost VII</b> effect.
 <br>
 <br>
-Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> to Summon a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Rider-Summon"><b>Rider Summon</b></a> using the <b>Gatakiriba Combo</b>.
+Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to Summon a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Rider-Summon"><b>Rider Summon</b></a> using the <b>Gatakiriba Combo</b>.
 <br>
 <br>
-If the player has the <b>Tajador, Latorartar, Gatakiriba, Sagohzo, Shauta, Putotyra, and Burakawani</b> medals in their inventory, then <b>Right-Clicking while shifting</b> will transform 7 nearby summons into these forms, along with <b>Tatoba</b>.
+If the player has the <b>Tajadol, Latorartar, Gatakiriba, Sagohzo, Shauta, Putotyra, and Burakawani</b> medals in their inventory, then <b>Right-Clicking while shifting</b> will transform 7 nearby summons into these forms, along with <b>Tatoba</b>.
 <br>
 </details>
 <details>
@@ -215,6 +215,218 @@ If the player has the <b>Tajador, Latorartar, Gatakiriba, Sagohzo, Shauta, Putot
     </summary
     <ul>
         <img width="376" height="468" alt="20261102-0255-23 9337613" src="https://github.com/user-attachments/assets/78104491-7dfe-43b6-b1d4-afc23955e195" />
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Sagohzo Combo
+                    <img width="16" height="16" alt="sai_medal" src="https://github.com/user-attachments/assets/40e38867-f686-42b7-913f-ecb77627df74" />
+                    <img width="16" height="16" alt="gorilla_medal" src="https://github.com/user-attachments/assets/342940a2-5d64-4f5f-b449-ea90a0c562d9" />
+                    <img width="16" height="16" alt="zou_medal" src="https://github.com/user-attachments/assets/8a2ca6b8-4f70-4113-b013-c8c2095531d1" />
+                </h3></summary>
+            <ul>
+                        <img width="290" height="521" alt="OOO Sagozo" src="https://github.com/user-attachments/assets/ae1c6d27-46cc-4c75-ab08-b9e15d24a7f4" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="sai_medal" src="https://github.com/user-attachments/assets/40e38867-f686-42b7-913f-ecb77627df74" /> Sai Core Medal, <img width="16" height="16" alt="foundation_x_sai_medal" src="https://github.com/user-attachments/assets/68cb64fc-f362-43d4-89e8-f7ba31cfd7fe" /> Foundation X Sai Core Medal, or <img width="16" height="16" alt="zeus_sai_medal" src="https://github.com/user-attachments/assets/abdfec9c-c472-4da0-9b9c-3cff13630a00" /> Zeuz Sai Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="gorilla_medal" src="https://github.com/user-attachments/assets/342940a2-5d64-4f5f-b449-ea90a0c562d9" /> Gorilla Core Medal, <img width="16" height="16" alt="foundation_x_gorilla_medal" src="https://github.com/user-attachments/assets/68bf89d1-daa9-4125-a466-69bac84e736c" /> Foundation X Gorilla Core Medal, or <img width="16" height="16" alt="zeus_gorilla_medal" src="https://github.com/user-attachments/assets/be5231ea-30c2-431c-808d-24f0926be9ae" /> Zeuz Gorilla Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="zou_medal" src="https://github.com/user-attachments/assets/18808cdf-4732-416e-856d-675f5a2a0e4b" /> Zou Core Medal, <img width="16" height="16" alt="foundation_x_zou_medal" src="https://github.com/user-attachments/assets/3d36e2bf-8f9c-43aa-b812-30d1ec784492" /> Foundation X Zou Core Medal, or <img width="16" height="16" alt="zeus_zou_medal" src="https://github.com/user-attachments/assets/c44b7a60-a22c-4e31-b86e-580705bb3962" /> Zeuz Zou Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Sai</b>:
+                            <li>
+                                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/2e17fa7b-13cd-456b-bf0f-9205f6c52755" />
+                                Slowness II
+                            </li>
+<br>
+<b>Gorilla</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/9ca4f542-6c18-4a23-9440-2409a0b394e5" />
+                                Strength
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/2e17fa7b-13cd-456b-bf0f-9205f6c52755" />
+                                Slowness II
+                            </li>
+<br>
+<b>Zou</b>:
+                            <li>
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/b846d607-73df-4cad-abf2-6c17e7025593" />
+                                Resistance
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="slowness" src="https://github.com/user-attachments/assets/2e17fa7b-13cd-456b-bf0f-9205f6c52755" />
+                                Slowness II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO (2010, TV show)</b>
+<details>
+    <summary>
+        <h3>O Scanner 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/3eab6bca-6eab-43ce-bb79-b1d77346d236" />
+</h3></summary>
+    <ul>
+                         While in this Combo, if the player has the 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> in their inventory, then this combo gets the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><b>Punch VI</b></a> effect.
+<br>
+<br>
+Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to deal <b>10 Damage</b> to nearby entities, along with inflicting the <b>Levitation</b> effect for <b>2 seconds.</b>
+<br>
+</details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary
+    <ul>
+        <img width="406" height="470" alt="20261102-2347-45 3534990" src="https://github.com/user-attachments/assets/df6e563d-719d-4255-9ac4-68ec3554e9ec" />
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Shauta Combo
+                    <img width="16" height="16" alt="shachi_medal" src="https://github.com/user-attachments/assets/6c31d7bf-8156-4020-9570-c266af951f40" />
+                    <img width="16" height="16" alt="unagi_medal" src="https://github.com/user-attachments/assets/e9a84c67-cbbe-42d7-85ce-81cc2866eaf5" />
+                    <img width="16" height="16" alt="tako_medal" src="https://github.com/user-attachments/assets/5f2f231e-4b36-4968-953c-c8a7f7c3dbef" />
+                </h3></summary>
+            <ul>
+                        <img width="297" height="526" alt="OOO Shauta" src="https://github.com/user-attachments/assets/2ad4b225-02eb-4eb2-916f-a3602a146b36" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="shachi_medal" src="https://github.com/user-attachments/assets/af94384f-a6c4-4f44-95e2-c08175369b64" /> Shachi Core Medal, <img width="16" height="16" alt="foundation_x_shachi_medal" src="https://github.com/user-attachments/assets/7fa76a38-84b9-4c9f-8726-530e487a7361" /> Foundation X Shachi Core Medal, or <img width="16" height="16" alt="zeus_shachi_medal" src="https://github.com/user-attachments/assets/9f2cb0bd-ea14-4698-826d-ef012bebd004" /> Zeuz Shachi Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="unagi_medal" src="https://github.com/user-attachments/assets/08f1fcc2-a12e-45c6-ba4f-bd58511abd22" /> Unagi Core Medal, <img width="16" height="16" alt="foundation_x_unagi_medal" src="https://github.com/user-attachments/assets/54a2b268-e06a-40d8-b3b4-3e62edf51262" /> Foundation X Unagi Core Medal, or <img width="16" height="16" alt="zeus_unagi_medal" src="https://github.com/user-attachments/assets/ffa26167-9fa2-4fd8-bc70-59050b75ee35" /> Zeuz Unagi Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="tako_medal" src="https://github.com/user-attachments/assets/236d50a9-3c2c-4159-8e98-07ca718b7cc4" /> Tako Core Medal, <img width="16" height="16" alt="foundation_x_tako_medal" src="https://github.com/user-attachments/assets/8c3fac27-e7ca-4870-b2ac-fa3688247140" /> Foundation X Tako Core Medal, or <img width="16" height="16" alt="zeus_tako_medal" src="https://github.com/user-attachments/assets/e54c7ca6-ad4d-433a-92cb-5ea81dcb9f18" /> Zeuz Tako Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Shachi</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/06240d8f-3baa-4f8d-936e-3e4eb83409a9" />
+                                Night Vision
+                            </li>
+<br>
+<b>Unagi</b>:
+                            <li>
+                                <img width="18" height="18" alt="water_breathing" src="https://github.com/user-attachments/assets/2bde2d98-9588-48f9-96c0-361d282eab3d" />
+                                Water Breathing
+                            </li>
+<br>
+<b>Tako</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/106933a4-61a6-41bf-aa0a-5c2e1787d6c6" />
+                                Speed II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO (2010, TV show)</b>
+<details>
+    <summary>
+        <h3>O Scanner 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/3eab6bca-6eab-43ce-bb79-b1d77346d236" />
+</h3></summary>
+    <ul>
+                         While in this Combo, if the player has the 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> in their inventory, then this combo gets the <b>Dolphin's Grace</b> effect.
+<br>
+<br>
+Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to deal <b>10 Damage</b> to nearby entities, along with inflicting the <b>Slowness X</b> effect for <b>5 seconds.</b>
+<br>
+</details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary
+    <ul>
+        <img width="348" height="446" alt="20261102-2358-38 9103831" src="https://github.com/user-attachments/assets/fa3318bf-a530-4cc4-9916-0b1f97b01d28" />
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Tajadol Combo
+                    <img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/b671e9a1-3d7a-4c3b-8116-ebcff1946207" />
+                    <img width="16" height="16" alt="kujaku_medal" src="https://github.com/user-attachments/assets/0f3368eb-3e63-40a3-80ae-fb273378c830" />
+                    <img width="16" height="16" alt="condor_medal" src="https://github.com/user-attachments/assets/44a391ea-3a83-45d3-b980-c0efe6a8b5da" />
+                </h3></summary>
+            <ul>
+                        <img width="272" height="529" alt="OOO tajador" src="https://github.com/user-attachments/assets/f5464023-806a-4cbc-8297-565a490b769b" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/b671e9a1-3d7a-4c3b-8116-ebcff1946207" /> Taka Core Medal, <img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/8e142407-e30d-4836-94f4-7f3d60c410ed" /> Foundation X Taka Core Medal, or <img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/915e555c-12cb-4e36-88aa-4df42beb0565" /> Zeuz Taka Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="kujaku_medal" src="https://github.com/user-attachments/assets/0f3368eb-3e63-40a3-80ae-fb273378c830" /> Kujaku Core Medal, <img width="16" height="16" alt="foundation_x_kujaku_medal" src="https://github.com/user-attachments/assets/b117f078-f21b-436c-ab8b-373df7024c09" /> Foundation X Kujaku Core Medal, or <img width="16" height="16" alt="zeus_kujaku_medal" src="https://github.com/user-attachments/assets/a802117f-79c0-4d31-af3c-84cbc238a8bc" /> Zeuz Kujaku Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="condor_medal" src="https://github.com/user-attachments/assets/44a391ea-3a83-45d3-b980-c0efe6a8b5da" /> Condor Core Medal, <img width="16" height="16" alt="foundation_x_condor_medal" src="https://github.com/user-attachments/assets/bed99c7e-7b11-4534-9148-e0622fd20bd9" /> Foundation X Condor Core Medal, or <img width="16" height="16" alt="zeus_condor_medal" src="https://github.com/user-attachments/assets/ba47f67e-3276-4d21-9c94-f55716528bf9" /> Zeuz Condor Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/06240d8f-3baa-4f8d-936e-3e4eb83409a9" />
+                                Night Vision II
+                            </li>
+<br>
+<b>Kujaku</b>:
+                            <li>
+                                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/fb6d90fa-c2ac-44a0-b008-654bd949bcf4" />
+                                Fire Resistance
+                            </li>
+<br>
+<b>Condor</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/48f2c44f-0dde-4470-9bfb-5afe0efaff43" />
+                                Strength II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO (2010, TV show)</b>
+<details>
+    <summary>
+        <h3>O Scanner 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/3eab6bca-6eab-43ce-bb79-b1d77346d236" />
+</h3></summary>
+    <ul>
+                         While in this Combo, if the player has the 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> in their inventory, then this combo gets the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><b>Glide</b></a> effect.
+<br>
+<br>
+Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to shoot a <b>Fireball</b>.
+<br>
+</details>
+<details>
+    <summary>
+        <h3>Gliding
+</h3></summary>
+    <ul>
+                    <li>
+                         When gliding, this forms texture will change:</b></li>
+<img width="497" height="647" alt="OOO Tajador flying" src="https://github.com/user-attachments/assets/64329f4d-9af5-4b5a-9d24-51cc4dc64a67" />
+</details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary
+    <ul>
+        <img width="386" height="454" alt="20261103-0008-32 5318396" src="https://github.com/user-attachments/assets/480e647c-f521-4d11-ab7c-c933dcf172a0" />
     </ul>
 </details>
 </ul>
