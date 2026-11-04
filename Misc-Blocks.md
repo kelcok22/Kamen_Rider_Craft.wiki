@@ -18,13 +18,23 @@
 <br>
 Used to give a villager the<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager"><b> Toy Collector Job.</b>
             <div></div>
-                <b><h2>How to obtain:</h2></b>
+                <b><h2>How to Obtain:</h2></b>
                 <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c544391e-fb98-49e4-b0fa-c026434fb716" />
+<br>
+Crafted with:
+<li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b></a>
+<li> 3 <b>Iron Ingots</b>
+<li> 8 <b>Blank G-System Chips</b>
+<br>
+<br>
 Traded from:
 <li><b> Wandering Trader</b>
 <br>
+<br>
 Found in:
 <li><b> The City</b>
+<li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Toy-Collector-Villager"> Toy Collector Villager Houses</b></a>
 <ul>
 </details>
 <details>
