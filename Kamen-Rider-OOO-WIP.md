@@ -657,7 +657,7 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
                             </li>
                         </ul>
                         <br>
-                        This form appears in: <b>Kamen Rider OOO (2010, TV show)</b>
+                        This form appears in: <b>Kamen Rider OOO Wonderful: The Shogun and the 21 Core Medals (2011, Movie)</b>
 <details>
     <summary>
         <h3>O Scanner 
@@ -674,19 +674,6 @@ While in this Combo, the player can <b>Right-Click</b> the <img width="16" heigh
     </summary
     <ul>
         <img width="382" height="456" alt="20261103-0254-52 7435608" src="https://github.com/user-attachments/assets/1c2daf75-c9b4-4ac5-b283-648fae8d1879" />
-    </ul>
-</details>
-</ul>
-</details>
-<h2> Extra</h2>
-<hr>
-<details>
-    <summary>
-        <h3>Pose
-        </h3>
-    </summary
-    <ul>
-        <img width="370" height="474" alt="20261102-0211-43 1113241" src="https://github.com/user-attachments/assets/3e48562d-f949-4dd4-9c4d-16fb4bcb6dad" />
     </ul>
 </details>
         <details>
@@ -711,60 +698,76 @@ While in this Combo, the player can <b>Right-Click</b> the <img width="16" heigh
                         <b><h2>This form's effects include:</h2></b>
                         <ul>
 <br>
-<b>Taka</b>:
+<b>Super Taka</b>:
                             <li>
                                 <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
                                 Night Vision
                             </li>
                             <li>
-                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
-                                Strength VII
+                                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/1233f038-1ab9-48c6-b527-77163c08b1d3" />
+                                Fire Resistance
                             </li>
                             <li>
-                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="flying" src="https://github.com/user-attachments/assets/9a4cfe3c-2958-4faa-bfde-ab9085131261" />
-                                    <b>Flying</b>
+                                <img width="18" height="18" alt="regeneration" src="https://github.com/user-attachments/assets/9d7e67f4-adf2-44b3-94db-800fb5717e41" />
+                                Regeneration IV
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Strength V
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="boost" src="https://github.com/user-attachments/assets/e7a869d5-ee2f-4af2-93d9-7f7d153ef996" />
+                                    <b>Boost</b>
                                 </a>
                             </li>
 <br>
-<b>Tora</b>:
+<b>Super Tora</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Strength VI
+                            </li>
                             <li>
                                 <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/cfd0f1b5-07eb-44dc-8d03-d4463c06a299" />
-                                Haste II
+                                Haste III
                             </li>
                             <li>
                                 <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/2b77644d-eba9-443a-8ff2-f3489d5a52aa" />
                                 Resistance IV
                             </li>
 <br>
-<b>Batta</b>:
+<b>Super Batta</b>:
                             <li>
                                 <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/38fc1f33-63e0-4805-a4c7-44bf65c554d9" />
-                                Speed IV
+                                Speed III
                             </li>
                             <li>
                                 <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/3a9393fa-8b57-407e-88f4-afc65b7e7fb4" />
-                                Jump Boost III
+                                Jump Boost V
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Strength V
                             </li>
                         </ul>
                         <br>
-                        This form appears in: <b>Kamen Rider OOO (2010, TV show)</b>
+                        This form appears in: <b>Kamen Rider X Kamen Rider Fourze & OOO: Movie War Mega Max (2011, Movie)</b>
 <details>
     <summary>
         <h3>O Scanner 
 <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/3eab6bca-6eab-43ce-bb79-b1d77346d236" />
 </h3></summary>
     <ul>
-While in this Combo, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to rid themselves of the <b>Poison and Wither</b> effects.
+While in this Combo, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to rid themselves of the <b>Slowness, Mining Fatigue, and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects">Pause</a></b> effects.
 <br>
 </details>
 <details>
     <summary>
-        <h3>Gliding
+        <h3>Flying
 </h3></summary>
     <ul>
                     <li>
                          When flying, this forms texture will change:</b></li>
-<img width="497" height="647" alt="OOO Tajador flying" src="https://github.com/user-attachments/assets/64329f4d-9af5-4b5a-9d24-51cc4dc64a67" />
+<img width="462" height="599" alt="OOO Super Tatoba Wings" src="https://github.com/user-attachments/assets/66c5f0ff-8b26-418e-ab78-6970b97baa89" />
 </details>
 <details>
     <summary>
@@ -772,10 +775,150 @@ While in this Combo, the player can <b>Right-Click</b> the <img width="16" heigh
         </h3>
     </summary
     <ul>
-        <img width="386" height="454" alt="20261103-0008-32 5318396" src="https://github.com/user-attachments/assets/480e647c-f521-4d11-ab7c-c933dcf172a0" />
+        <img width="424" height="474" alt="20261104-0234-10 7221436" src="https://github.com/user-attachments/assets/808e2f4e-ae79-471f-8275-a5ec902b8221" />
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Tajadol Combo Eternity
+                    <img width="16" height="16" alt="taka_eternity_medal" src="https://github.com/user-attachments/assets/d7b7ba23-aa39-4770-9df5-460fe683f2e2" />
+                    <img width="16" height="16" alt="kujaku_eternity_medal" src="https://github.com/user-attachments/assets/5eceec71-4b9f-47f3-921e-50de5527e1af" />
+                    <img width="16" height="16" alt="condor_eternity_medal" src="https://github.com/user-attachments/assets/d029f6bd-893f-4412-894f-cc8cc63253c8" />
+                </h3></summary>
+            <ul>
+                        <img width="279" height="530" alt="OOO Tajador Eternity" src="https://github.com/user-attachments/assets/41897fd3-75c1-4afd-a955-d01a653dc0ca" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_eternity_medal" src="https://github.com/user-attachments/assets/d7b7ba23-aa39-4770-9df5-460fe683f2e2" /> Taka Eternity Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="kujaku_eternity_medal" src="https://github.com/user-attachments/assets/3aa90f8f-a159-46b7-956f-83fae844a757" /> Kujaku Eternity Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="condor_eternity_medal" src="https://github.com/user-attachments/assets/d6a5a320-622b-4c07-9c19-2b1cda69b53c" /> Condor Eternity Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka Eternity</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/06240d8f-3baa-4f8d-936e-3e4eb83409a9" />
+                                Saturation II
+                            </li>
+<br>
+<b>Kujaku</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/48f2c44f-0dde-4470-9bfb-5afe0efaff43" />
+                                Strength II
+                            </li>
+<br>
+<b>Condor</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/f6797291-ac80-4b55-bbf8-ca7e38b8b060" />
+                                Speed III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO 10th: Core Medal of Resurrection (2022, Movie)</b>
+<details>
+    <summary>
+        <h3>O Scanner 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/3eab6bca-6eab-43ce-bb79-b1d77346d236" />
+</h3></summary>
+    <ul>
+                         While in this Combo, if the player has the 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> in their inventory, then this combo gets the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><b>Flying</b></a> effect.
+<br>
+<br>
+Alongside this effect, the player can <b>Right-Click</b> the <img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> O Scanner</b></a> to shoot a <b>Fireball</b>.
+<br>
+</details>
+<details>
+    <summary>
+        <h3>Flying
+</h3></summary>
+    <ul>
+                    <li>
+                         When flying, this forms texture will change:</b></li>
+<img width="503" height="638" alt="OOO Tajador Eternity Flying" src="https://github.com/user-attachments/assets/b528c9c3-9827-4004-8f0a-b420b2e28210" />
+</details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary
+    <ul>
+        <img width="404" height="424" alt="20261104-0244-14 9927626" src="https://github.com/user-attachments/assets/6b0234ae-80eb-4c3f-82a2-c95cf18d07f7" />
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Tamashiy Combo
+                    <img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/45d087d5-9b3f-4bf4-a5ca-417ce83f9536" />
+                    <img width="16" height="16" alt="imagin_medal" src="https://github.com/user-attachments/assets/95234091-84ff-430e-ab82-0ba9d569aae6" />
+                    <img width="16" height="16" alt="shocker_medal" src="https://github.com/user-attachments/assets/74010585-d186-4e88-806b-5ccae71b7481" />
+                </h3></summary>
+            <ul>
+                        <img width="276" height="542" alt="OOO Tamashiy" src="https://github.com/user-attachments/assets/d8ff9748-d9be-4854-a073-1c0bcaf1811d" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/b671e9a1-3d7a-4c3b-8116-ebcff1946207" /> Taka Core Medal, <img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/8e142407-e30d-4836-94f4-7f3d60c410ed" /> Foundation X Taka Core Medal, or <img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/915e555c-12cb-4e36-88aa-4df42beb0565" /> Zeuz Taka Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="imagin_medal" src="https://github.com/user-attachments/assets/ded0798a-893e-4bb2-a10d-f228e85b37b1" /> Imagin Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="shocker_medal" src="https://github.com/user-attachments/assets/28d550e4-fbf4-4f28-a1bf-e39f7bf625b3" /> Shocker Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Night Vision II
+                            </li>
+<br>
+<b>Imagin</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/48f2c44f-0dde-4470-9bfb-5afe0efaff43" />
+                                Strength II
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/c0d5b231-de5d-4932-83fd-496e07867e21" />
+                                Fire Resistance
+                            </li>
+<br>
+<b>Shocker</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/f6797291-ac80-4b55-bbf8-ca7e38b8b060" />
+                                Speed II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>OOO, Den-O, All Riders: Let's Go Kamen Riders (2011, Movie)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary
+    <ul>
+        <img width="308" height="370" alt="20261104-0249-14 2640438" src="https://github.com/user-attachments/assets/5430fbbf-56d8-42fb-92a6-32e89a6fcb1d" />
     </ul>
 </details>
 </ul>
+</details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary
+    <ul>
+        <img width="370" height="474" alt="20261102-0211-43 1113241" src="https://github.com/user-attachments/assets/3e48562d-f949-4dd4-9c4d-16fb4bcb6dad" />
+    </ul>
 </details>
 <details>
     <summary>
