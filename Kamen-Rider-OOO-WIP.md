@@ -140,9 +140,11 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="356" height="440" alt="20261102-0226-32 1502714" src="https://github.com/user-attachments/assets/c363cef7-5f76-44ab-b212-308408ce0156" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -212,9 +214,11 @@ If the player has the <b>Tajadol, Latorartar, Gatakiriba, Sagohzo, Shauta, Putot
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="376" height="468" alt="20261102-0255-23 9337613" src="https://github.com/user-attachments/assets/78104491-7dfe-43b6-b1d4-afc23955e195" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -285,9 +289,11 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="406" height="470" alt="20261102-2347-45 3534990" src="https://github.com/user-attachments/assets/df6e563d-719d-4255-9ac4-68ec3554e9ec" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -350,9 +356,11 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="348" height="446" alt="20261102-2358-38 9103831" src="https://github.com/user-attachments/assets/fa3318bf-a530-4cc4-9916-0b1f97b01d28" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -424,9 +432,11 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="386" height="454" alt="20261103-0008-32 5318396" src="https://github.com/user-attachments/assets/480e647c-f521-4d11-ab7c-c933dcf172a0" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -489,9 +499,11 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="328" height="386" alt="20261103-0225-24 7290239" src="https://github.com/user-attachments/assets/12771397-d581-496f-96b5-d9c455529e6e" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -671,9 +683,11 @@ While in this Combo, the player can <b>Right-Click</b> the <img width="16" heigh
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="382" height="456" alt="20261103-0254-52 7435608" src="https://github.com/user-attachments/assets/1c2daf75-c9b4-4ac5-b283-648fae8d1879" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -773,9 +787,11 @@ While in this Combo, the player can <b>Right-Click</b> the <img width="16" heigh
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="424" height="474" alt="20261104-0234-10 7221436" src="https://github.com/user-attachments/assets/808e2f4e-ae79-471f-8275-a5ec902b8221" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -847,9 +863,11 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="404" height="424" alt="20261104-0244-14 9927626" src="https://github.com/user-attachments/assets/6b0234ae-80eb-4c3f-82a2-c95cf18d07f7" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -902,12 +920,78 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="308" height="370" alt="20261104-0249-14 2640438" src="https://github.com/user-attachments/assets/5430fbbf-56d8-42fb-92a6-32e89a6fcb1d" />
     </ul>
 </details>
+    </ul>
+</details>
 </ul>
+</details>
+<details>
+    <summary>
+        <h3>Other Media Combos
+            <img width="16" height="16" alt="mukade_medal" src="https://github.com/user-attachments/assets/20cc958e-566b-4858-b586-e26807234947" />
+        </h3></summary>
+    <ul>
+        <details>
+            <summary>
+                <h3>Mukachiri Combo
+                    <img width="16" height="16" alt="mukade_medal" src="https://github.com/user-attachments/assets/f1804929-0ebd-4b67-a20f-10f0124905a2" />
+                    <img width="16" height="16" alt="kame_medal" src="https://github.com/user-attachments/assets/07aede04-f1d1-452a-91d3-ddc30858e487" />
+                    <img width="16" height="16" alt="ari_medal" src="https://github.com/user-attachments/assets/da09db9d-5c60-479e-b4c1-5e8791c0c168" />
+                </h3></summary>
+            <ul>
+                        <img width="264" height="534" alt="OOO Mukachiri" src="https://github.com/user-attachments/assets/3e88abaf-efb7-4713-86d4-242402fdace0" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="mukade_medal" src="https://github.com/user-attachments/assets/2dbc8c5e-77f4-43b1-a7d4-7b36d893f33e" /> Mukade Core Medal or 
+<img width="16" height="16" alt="zeus_mukade_medal" src="https://github.com/user-attachments/assets/6e4c4788-2111-4c34-b425-61f6ab231987" /> Zeus Mukade Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="hachi_medal" src="https://github.com/user-attachments/assets/9774e5e1-7502-479a-b926-2ea28a77a79a" /> Hachi Core Medal or 
+<img width="16" height="16" alt="zeus_hachi_medal" src="https://github.com/user-attachments/assets/dbb44aa8-50b4-4cb4-8ba1-668a8a5c5272" /> Zeus Hachi Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="ari_medal" src="https://github.com/user-attachments/assets/da09db9d-5c60-479e-b4c1-5e8791c0c168" /> Ari Core Medal or 
+<img width="16" height="16" alt="zeus_ari_medal" src="https://github.com/user-attachments/assets/f2b9245a-f69c-4f5d-9a6b-ad498d1ce90c" /> Zeus Ari Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Mukade</b>:
+                            <li>
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/3f216859-d92b-4968-b7cf-9a8d8992d925" />
+                                Resistance II
+                            </li>
+<br>
+<b>Hachi</b>:
+                            <li>
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/9fe34cda-80c3-4ed7-8025-87da00206b9e" />
+                                Jump Boost III
+                            </li>
+<br>
+<b>Ari</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/67d854b5-cf23-4be8-88ae-d9dcdc7d380c" />
+                                Strength
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO Wonderful: The Shogun and the 21 Core Medals (2011, Movie)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="362" height="416" alt="20261104-0316-02 3118680" src="https://github.com/user-attachments/assets/e559cc35-06df-4c4a-b3d5-80c377c13602" />
+    </ul>
+</details>
+    </ul>
+</details>
+    </ul>
 </details>
 <h2> Extra</h2>
 <hr>
@@ -915,7 +999,7 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     <summary>
         <h3>Pose
         </h3>
-    </summary
+    </summary>
     <ul>
         <img width="370" height="474" alt="20261102-0211-43 1113241" src="https://github.com/user-attachments/assets/3e48562d-f949-4dd4-9c4d-16fb4bcb6dad" />
     </ul>
