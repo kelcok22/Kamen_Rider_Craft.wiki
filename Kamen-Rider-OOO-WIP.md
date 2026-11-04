@@ -1027,7 +1027,7 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
 <br>
 <b>Sasori</b>:
                             <li>
-                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/ce651987-1550-40fb-9d11-0ea924808ca2" />
+                                <img width="18" height="18" alt="water_breathing" src="https://github.com/user-attachments/assets/fb3dd364-b40f-4f62-b4fc-c95598d4d8ee" />
                                 Water Breathing
                             </li>
                         </ul>
