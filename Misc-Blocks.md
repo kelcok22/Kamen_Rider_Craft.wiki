@@ -25,7 +25,8 @@ Used to give a villager the<a href="https://github.com/kelcok22/Kamen_Rider_Craf
 Crafted with:
 <li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b></a>
 <li> 3 <b>Iron Ingots</b>
-<li> 8 <b>Blank G-System Chips</b>
+<li> 1 <b>Hopper</b>
+<li> 1 <b>Dispenser</b>
 <br>
 <br>
 Traded from:
