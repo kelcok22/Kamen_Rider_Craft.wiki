@@ -979,14 +979,67 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
                             </li>
                         </ul>
                         <br>
-                        This form appears in: <b>Kamen Rider OOO Wonderful: The Shogun and the 21 Core Medals (2011, Movie)</b>
+                        This form appears in: <b>Kamen Rider: Memory of Heroez (2020, Video Game)</b>
 <details>
     <summary>
         <h3>Pose
         </h3>
     </summary>
     <ul>
-        <img width="362" height="416" alt="20261104-0316-02 3118680" src="https://github.com/user-attachments/assets/e559cc35-06df-4c4a-b3d5-80c377c13602" />
+        <img width="358" height="446" alt="20261104-2227-29 9465040" src="https://github.com/user-attachments/assets/0fff40e1-96d9-44cc-94ce-6a40b2f0d63b" />
+    </ul>
+</details>
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Bikaso Combo
+                    <img width="16" height="16" alt="ebi_new_medal" src="https://github.com/user-attachments/assets/659d9292-95aa-410e-a4c5-e8f21ae12028" />
+                    <img width="16" height="16" alt="kani_new_medal" src="https://github.com/user-attachments/assets/ee8aa8cd-cb4e-4d3e-a345-5a96690ab1d5" />
+                    <img width="16" height="16" alt="sasori_new_medal" src="https://github.com/user-attachments/assets/dc4c68cf-4a2a-4428-b19f-d7f22ef2f4b9" />
+                </h3></summary>
+            <ul>
+                        <img width="249" height="531" alt="OOO Bikaso" src="https://github.com/user-attachments/assets/55c8ca07-53b7-4cc0-92b9-936b2648f43b" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="ebi_new_medal" src="https://github.com/user-attachments/assets/57ffc22f-dc9b-4461-b798-064ff47b1c9c" /> Ebi Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="kani_new_medal" src="https://github.com/user-attachments/assets/de3f5813-3577-4a43-b895-c27a804d3860" /> Kani Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="sasori_new_medal" src="https://github.com/user-attachments/assets/a1305183-a623-44e0-b8a1-6759d1ee8956" /> Sasori Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Ebi</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/f4dbdf97-ac17-4197-ba8d-d7102d3051b4" />
+                                Speed II
+                            </li>
+<br>
+<b>Kani</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/67d854b5-cf23-4be8-88ae-d9dcdc7d380c" />
+                                Strength II
+                            </li>
+<br>
+<b>Sasori</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/ce651987-1550-40fb-9d11-0ea924808ca2" />
+                                Water Breathing
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Complete Selection Modification OOO Driver Complete Set (2018, Toyline)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="392" height="470" alt="20261104-2233-12 4302516" src="https://github.com/user-attachments/assets/1c2caa3f-32ed-4348-80ca-2ac2b42b4380" />
     </ul>
 </details>
     </ul>
