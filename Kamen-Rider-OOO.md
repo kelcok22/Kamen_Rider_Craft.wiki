@@ -1032,7 +1032,7 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
                             </li>
                         </ul>
                         <br>
-                        This form appears in: <b>Complete Selection Modification OOO Driver Complete Set (2018, Toyline)</b>
+                        This form appears in: <b>Kamen Rider City Wars (2017, Video Game)</b>
 <details>
     <summary>
         <h3>Pose
@@ -1044,7 +1044,529 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
 </details>
     </ul>
 </details>
+        <details>
+            <summary>
+                <h3>Saramiuo Combo
+                    <img width="16" height="16" alt="same_medal" src="https://github.com/user-attachments/assets/36889589-4146-426c-bb51-af87c2dbb9b0" />
+                    <img width="16" height="16" alt="kujira_medal" src="https://github.com/user-attachments/assets/27093c44-756d-47f7-98f9-013fc62d3f97" />
+                    <img width="16" height="16" alt="ookamiuo_medal" src="https://github.com/user-attachments/assets/5e3ab4bf-563a-46e1-ae54-b19b71a9d137" />
+                </h3></summary>
+            <ul>
+                        <img width="301" height="545" alt="OOO Saramiuo" src="https://github.com/user-attachments/assets/fdbc07e6-3ceb-4c45-86e2-779967449ae2" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="same_medal" src="https://github.com/user-attachments/assets/2e188bf3-33ad-4bf2-bd68-3430c95737e2" /> Same Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="kujira_medal" src="https://github.com/user-attachments/assets/7b410bbe-09eb-45bf-83ef-f4c1055467af" /> Kujira Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="ookamiuo_medal" src="https://github.com/user-attachments/assets/ed7da23f-0bc7-499f-9801-00aad76dbbf4" /> Ookamiuo Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Same</b>:
+                            <li>
+                                <img width="18" height="18" alt="water_breathing" src="https://github.com/user-attachments/assets/fb3dd364-b40f-4f62-b4fc-c95598d4d8ee" />
+                                Water Breathing
+                            </li>
+<br>
+<b>Kujira</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/67d854b5-cf23-4be8-88ae-d9dcdc7d380c" />
+                                Strength II
+                            </li>
+<br>
+<b>Sasori</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/eb7cdeec-6da1-4d51-a70b-bdbacfc49ef3" />
+                                Speed III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Complete Selection Modification OOO Driver Complete Set (2018, Toyline)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="448" height="472" alt="20261105-1937-48 2286525" src="https://github.com/user-attachments/assets/729cb9a2-6999-4f50-85d9-2905c4acf952" />
     </ul>
+</details>
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Shigazeshi Combo
+                    <img width="16" height="16" alt="shika_medal" src="https://github.com/user-attachments/assets/922e5c3c-f5dd-4089-9a0a-28ab76b4e730" />
+                    <img width="16" height="16" alt="gazelle_medal" src="https://github.com/user-attachments/assets/ac8fea65-b193-488b-832b-23c4d53672ec" />
+                    <img width="16" height="16" alt="ushi_medal" src="https://github.com/user-attachments/assets/d131b066-62b2-4a8f-abe8-2596346c95cd" />
+                </h3></summary>
+            <ul>
+                        <img width="268" height="568" alt="OOO ShigaZeshi" src="https://github.com/user-attachments/assets/81c7dc3f-081f-41dc-b17b-aeeb5180b866" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="shika_medal" src="https://github.com/user-attachments/assets/4fe4ba5c-9c82-4d9a-935c-9bc11d11089d" /> Shika Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="gazelle_medal" src="https://github.com/user-attachments/assets/12a6b6f2-6af2-43e2-beea-a232fbb27ca0" /> Gazelle Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="ushi_medal" src="https://github.com/user-attachments/assets/9109f208-83bd-4dd6-a6b0-d7af11b107ea" /> Ushi Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Shika</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/0416b361-717f-4295-b654-40c93c87bd77" />
+                                Night Vision
+                            </li>
+<br>
+<b>Gazelle</b>:
+                            <li>
+                                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/6756e215-06cf-44eb-b8de-d459120be402" />
+                                Haste II
+                            </li>
+<br>
+<b>Ushi</b>:
+                            <li>
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/799d99df-1edf-4b17-bf91-f6da2aae4bfe" />
+                                Resistance II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Battle: Ganbarizing (2013, Video Game)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="386" height="464" alt="20261105-1944-36 7445649" src="https://github.com/user-attachments/assets/e944e32f-6bac-4c5d-aa71-66fcc9fcff86" />
+    </ul>
+</details>
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Seishirogin Combo
+                    <img width="16" height="16" alt="seiuchi_medal" src="https://github.com/user-attachments/assets/eae3a933-000f-43ce-8241-03f62c215f4c" />
+                    <img width="16" height="16" alt="shirokuma_medal" src="https://github.com/user-attachments/assets/bcbd6e44-7597-4fc1-a001-8928e25604b9" />
+                    <img width="16" height="16" alt="penguin_medal" src="https://github.com/user-attachments/assets/e140a240-0f4d-46a8-aacd-74a862d993a0" />
+                </h3></summary>
+            <ul>
+                        <img width="256" height="536" alt="OOO SeiShiroGin" src="https://github.com/user-attachments/assets/ff1ac8db-ecd8-46ea-bb07-0cb3fb5606c3" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="seiuchi_medal" src="https://github.com/user-attachments/assets/656eed82-adfe-45cb-8c00-1f34504a4c0e" /> Seiuchi Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="shirokuma_medal" src="https://github.com/user-attachments/assets/6a4af0fe-1b2c-4af0-8a22-08dddc74a9bc" /> Shirokuma Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="penguin_medal" src="https://github.com/user-attachments/assets/5e9b4f05-d5b9-40f4-93d6-f54bbb61633c" /> Penguin Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Seiuchi</b>:
+                            <li>
+                                <img width="18" height="18" alt="saturation" src="https://github.com/user-attachments/assets/a8c984e1-356a-4d4d-a7af-44ee222da214" />
+                                Saturation II
+                            </li>
+<br>
+<b>Shirokuma</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/67d854b5-cf23-4be8-88ae-d9dcdc7d380c" />
+                                Strength II
+                            </li>
+<br>
+<b>Penguin</b>:
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/eb7cdeec-6da1-4d51-a70b-bdbacfc49ef3" />
+                                Speed III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Complete Selection Modification OOO Driver Complete Set (2018, Toyline)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="328" height="420" alt="20261105-1954-15 2317300" src="https://github.com/user-attachments/assets/eee76578-53dd-41f2-bd06-d9f755431bc4" />
+    </ul>
+</details>
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Takapanba Combo
+                    <img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" />
+                    <img width="16" height="16" alt="panda_medal" src="https://github.com/user-attachments/assets/8c123817-252a-415f-90e3-de9e1517ec5b" />
+                    <img width="16" height="16" alt="batta_medal" src="https://github.com/user-attachments/assets/a6deaabb-44cb-4244-ae3e-287d20881b1a" />
+                </h3></summary>
+            <ul>
+                        <img width="255" height="522" alt="OOO Takapanba" src="https://github.com/user-attachments/assets/6759a289-8614-4b1c-aff0-a4c8317aeb90" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" /> Taka Core Medal, <img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/274bc639-e44d-4463-8542-ef2264ca420b" /> Foundation X Taka Core Medal, or <img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/37aa63d2-4f07-40e3-9c4b-e060e1d624a3" /> Zeuz Taka Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="panda_medal" src="https://github.com/user-attachments/assets/2987f32a-a42a-449d-8e2d-fb2bf1cc16a0" /> Panda Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="batta_medal" src="https://github.com/user-attachments/assets/488fb422-1c11-4d90-91f9-f104c90a8e39" /> Batta Core Medal, <img width="16" height="16" alt="foundation_x_batta_medal" src="https://github.com/user-attachments/assets/70f1ea5b-dde0-4be3-8298-0d60c111a2c2" /> Foundation X Batta Core Medal, or <img width="16" height="16" alt="zeus_batta_medal" src="https://github.com/user-attachments/assets/8faf7c37-e3ba-4c13-af29-56a3cf1c748e" /> Zeuz Batta Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Night Vision II
+                            </li>
+<br>
+<b>Panda</b>:
+                            <li>
+                                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/cfd0f1b5-07eb-44dc-8d03-d4463c06a299" />
+                                Haste II
+                            </li>
+<br>
+<b>Batta</b>:
+                            <li>
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/3a9393fa-8b57-407e-88f4-afc65b7e7fb4" />
+                                Jump Boost III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Battle: Ganbaride (2008, Video Game)</b>
+</ul>
+                </details>
+        <details>
+            <summary>
+                <h3>Takagaruba Combo
+                    <img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" />
+                    <img width="16" height="16" alt="kangaroo_medal" src="https://github.com/user-attachments/assets/de5cf74e-f905-4894-8953-41c9ca4722ea" />
+                    <img width="16" height="16" alt="batta_medal" src="https://github.com/user-attachments/assets/a6deaabb-44cb-4244-ae3e-287d20881b1a" />
+                </h3></summary>
+            <ul>
+                        <img width="256" height="521" alt="OOO Takagaruba" src="https://github.com/user-attachments/assets/4b17f63a-c3cb-474d-820d-47fb5f61eb40" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" /> Taka Core Medal, <img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/274bc639-e44d-4463-8542-ef2264ca420b" /> Foundation X Taka Core Medal, or <img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/37aa63d2-4f07-40e3-9c4b-e060e1d624a3" /> Zeuz Taka Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="kangaroo_medal" src="https://github.com/user-attachments/assets/04613ace-ede7-432c-b899-a8a45daba9c0" /> Kangaroo Core Medal.</b> (Standard Right-Click)
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="batta_medal" src="https://github.com/user-attachments/assets/488fb422-1c11-4d90-91f9-f104c90a8e39" /> Batta Core Medal, <img width="16" height="16" alt="foundation_x_batta_medal" src="https://github.com/user-attachments/assets/70f1ea5b-dde0-4be3-8298-0d60c111a2c2" /> Foundation X Batta Core Medal, or <img width="16" height="16" alt="zeus_batta_medal" src="https://github.com/user-attachments/assets/8faf7c37-e3ba-4c13-af29-56a3cf1c748e" /> Zeuz Batta Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Night Vision II
+                            </li>
+<br>
+<b>Kangaroo</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/38db3865-0ac3-44e3-a48a-e4413dffad58" />
+                                Strength II
+                            </li>
+<br>
+<b>Batta</b>:
+                            <li>
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/3a9393fa-8b57-407e-88f4-afc65b7e7fb4" />
+                                Jump Boost III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO: Quiz, Dance, and Takagaruba!? (2011, Hyper Battle DVD)</b>
+</ul>
+                </details>
+        <details>
+            <summary>
+                <h3>Takatoragaru Combo
+                    <img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" />
+                    <img width="16" height="16" alt="tora_medal" src="https://github.com/user-attachments/assets/e5984c30-23da-4e12-a9a9-192f89ad2dd5" />
+                    <img width="16" height="16" alt="kangaroo_medal" src="https://github.com/user-attachments/assets/de5cf74e-f905-4894-8953-41c9ca4722ea" />
+                </h3></summary>
+            <ul>
+                        <img width="254" height="521" alt="OOO TakaToraGaru" src="https://github.com/user-attachments/assets/3959e7a2-d9dd-4109-9b7d-c55274783caf" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" /> Taka Core Medal, <img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/274bc639-e44d-4463-8542-ef2264ca420b" /> Foundation X Taka Core Medal, or <img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/37aa63d2-4f07-40e3-9c4b-e060e1d624a3" /> Zeuz Taka Core Medal.</b>
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="tora_medal" src="https://github.com/user-attachments/assets/02e511a7-eae4-41da-8ef3-67baf82d1fc1" /> Tora Core Medal, <img width="16" height="16" alt="foundation_x_tora_medal" src="https://github.com/user-attachments/assets/cb018626-43d4-4d51-9af9-490cb2d18e56" /> Foundation X Tora Core Medal, or <img width="16" height="16" alt="zeus_tora_medal" src="https://github.com/user-attachments/assets/3d3a3045-f60b-4252-8a6c-54329fcfe969" /> Zeuz Tora Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="kangaroo_medal" src="https://github.com/user-attachments/assets/04613ace-ede7-432c-b899-a8a45daba9c0" /> Kangaroo Core Medal.</b> (Shift Right-Click)
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Night Vision II
+                            </li>
+<br>
+<b>Tora</b>:
+                            <li>
+                                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/8864b332-7ab0-4b64-9f66-0d100d2c60ab" />
+                                Haste II
+                            </li>
+<br>
+<b>Kangaroo</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/38db3865-0ac3-44e3-a48a-e4413dffad58" />
+                                Strength II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO: Quiz, Dance, and Takagaruba!? (2011, Hyper Battle DVD)</b>
+</ul>
+                </details>
+        <details>
+            <summary>
+                <h3>Takayadoba Combo
+                    <img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" />
+                    <img width="16" height="16" alt="yadokari_medal" src="https://github.com/user-attachments/assets/77a57751-8140-4a9c-ac4d-d4f175a6ce5a" />
+                    <img width="16" height="16" alt="batta_medal" src="https://github.com/user-attachments/assets/a6deaabb-44cb-4244-ae3e-287d20881b1a" />
+                </h3></summary>
+            <ul>
+                        <img width="354" height="521" alt="OOO TakaYadoBa" src="https://github.com/user-attachments/assets/fbbd0b31-1b38-4755-8877-ed60154d8ab6" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" /> Taka Core Medal, <img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/274bc639-e44d-4463-8542-ef2264ca420b" /> Foundation X Taka Core Medal, or <img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/37aa63d2-4f07-40e3-9c4b-e060e1d624a3" /> Zeuz Taka Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="yadokari_medal" src="https://github.com/user-attachments/assets/855ea5b9-94d9-4c85-885b-166c4249480b" /> Yadokari Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="batta_medal" src="https://github.com/user-attachments/assets/488fb422-1c11-4d90-91f9-f104c90a8e39" /> Batta Core Medal, <img width="16" height="16" alt="foundation_x_batta_medal" src="https://github.com/user-attachments/assets/70f1ea5b-dde0-4be3-8298-0d60c111a2c2" /> Foundation X Batta Core Medal, or <img width="16" height="16" alt="zeus_batta_medal" src="https://github.com/user-attachments/assets/8faf7c37-e3ba-4c13-af29-56a3cf1c748e" /> Zeuz Batta Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/4856802b-9b12-492c-bc1d-517d2916a48c" />
+                                Night Vision II
+                            </li>
+<br>
+<b>Yadokari </b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/38db3865-0ac3-44e3-a48a-e4413dffad58" />
+                                Strength III
+                            </li>
+<br>
+<b>Batta</b>:
+                            <li>
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/3a9393fa-8b57-407e-88f4-afc65b7e7fb4" />
+                                Jump Boost III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Complete Selection Modification OOO Driver Complete Set (2018, Toyline)</b>
+</ul>
+                </details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Special Combos
+            <img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/2a1c77b1-6ea0-4c68-8e15-53987d75d103" />
+        </h3></summary>
+    <ul>
+        <details>
+            <summary>
+                <h3>Renai Combo
+                    <img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/2a1c77b1-6ea0-4c68-8e15-53987d75d103" />
+                    <img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/2a1c77b1-6ea0-4c68-8e15-53987d75d103" />
+                    <img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/2a1c77b1-6ea0-4c68-8e15-53987d75d103" />
+                </h3></summary>
+            <ul>
+                        <img width="268" height="521" alt="OOO Love" src="https://github.com/user-attachments/assets/1389ccd9-1b8f-499b-a82f-ab838e9ca863" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/2a1c77b1-6ea0-4c68-8e15-53987d75d103" /> Love Core Medal (Head).</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/2a1c77b1-6ea0-4c68-8e15-53987d75d103" /> Love Core Medal (Torso).</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/2a1c77b1-6ea0-4c68-8e15-53987d75d103" /> Love Core Medal (Legs).</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Love (Head)</b>:
+                            <li>
+                                <img width="18" height="18" alt="regeneration" src="https://github.com/user-attachments/assets/94126342-31bd-40c1-8970-14310e330cd9" />
+                                Regeneration
+                            </li>
+<br>
+<b>Love (Torso)</b>:
+                            <li>
+                                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/7c6956ef-893a-4ba1-b5fd-db541bb3997c" />
+                                Haste II
+                            </li>
+<br>
+<b>Love (Legs)</b>:
+                            <li>
+                                <img width="18" height="18" alt="saturation" src="https://github.com/user-attachments/assets/7190770f-f551-4232-ace4-d081f9be8524" />
+                                Saturation II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO (2010, TV Show)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="400" height="460" alt="20261105-2028-09 6346171" src="https://github.com/user-attachments/assets/6c9bbceb-e387-44c9-a91f-e52d3fdb3db9" />
+    </ul>
+</details>
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Tajadol Combo (Blokees ver.)
+                    <img width="16" height="16" alt="blokees_taka_medal" src="https://github.com/user-attachments/assets/1afb2fbd-3061-48f6-8ee9-bdb997ef5030" />
+                    <img width="16" height="16" alt="blokees_kujaku_medal" src="https://github.com/user-attachments/assets/b66770c7-0bfd-4af1-8a01-c722288d7c8a" />
+                    <img width="16" height="16" alt="blokees_condor_medal" src="https://github.com/user-attachments/assets/52d50a16-438c-44d0-83b3-f1d33781bf88" />
+                </h3></summary>
+            <ul>
+                        <img width="251" height="490" alt="OOO Tajador Blokees" src="https://github.com/user-attachments/assets/8b071179-cf3f-4543-9c6e-50be2659b5a8" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="blokees_taka_medal" src="https://github.com/user-attachments/assets/195a6e77-9e65-40a6-946e-0a9ba5fc6fb8" /> Taka Core Medal (Blokees).</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="blokees_kujaku_medal" src="https://github.com/user-attachments/assets/0789c95a-c6c1-4170-a1b5-dc2170a1a808" /> Kujaku Core Medal (Blokees).</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="blokees_condor_medal" src="https://github.com/user-attachments/assets/4cc61656-4517-46e0-9250-565ab67280d8" /> Condor Core Medal (Blokees).</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Taka (Blokees)</b>:
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/06240d8f-3baa-4f8d-936e-3e4eb83409a9" />
+                                Night Vision II
+                            </li>
+<br>
+<b>Kujaku (Blokees)</b>:
+                            <li>
+                                <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/fb6d90fa-c2ac-44a0-b008-654bd949bcf4" />
+                                Fire Resistance
+                            </li>
+<br>
+<b>Condor (Blokees)</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/48f2c44f-0dde-4470-9bfb-5afe0efaff43" />
+                                Strength II
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider OOO Tajadol Pink Combo Limited (2026, Toyline)</b>
+<details>
+    <summary>
+        <h3>O Scanner 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/3eab6bca-6eab-43ce-bb79-b1d77346d236" />
+</h3></summary>
+    <ul>
+                         While in this Combo, if the player has the 
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/fa21014a-e509-4c4c-ba28-40a76a3bd206" />
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>O Scanner</b></a> in their inventory, then this combo gets the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><b>Glide</b></a> effect.
+<br>
+</details>
+<details>
+    <summary>
+        <h3>Gliding
+</h3></summary>
+    <ul>
+                    <li>
+                         When gliding, this forms texture will change:</b></li>
+<img width="460" height="599" alt="OOO Tajador Blokees Flying" src="https://github.com/user-attachments/assets/87bb3581-c776-46b2-9c76-23bfb5a2ece5" />
+</details>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="356" height="396" alt="20261105-2033-50 3313088" src="https://github.com/user-attachments/assets/86f8348c-eb4a-4e61-80c4-ad37903c566a" />
+    </ul>
+</details>
+    </ul>
+</details>
+        <details>
+            <summary>
+                <h3>Legend Tatoba Combo
+                    <img width="16" height="16" alt="habataki_medal" src="https://github.com/user-attachments/assets/7f996b4d-e8c7-4ba7-a591-1b4a6d4b41bb" />
+                    <img width="16" height="16" alt="taiga_medal" src="https://github.com/user-attachments/assets/6d355bab-2cfc-4d35-93ee-62a79a6f8cd7" />
+                    <img width="16" height="16" alt="ichigo_medal" src="https://github.com/user-attachments/assets/7d5f30d1-4736-4914-aa1c-cbb0c56a2016" />
+                </h3></summary>
+            <ul>
+                        <img width="254" height="521" alt="OOO Legend Tatoba" src="https://github.com/user-attachments/assets/b4e3bfbd-93ac-4221-a19b-5f17d7bba952" />
+                        <br>
+                        <br>
+                        Accessed with the:
+<br>
+                            <b>Head Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/566cda54-dd55-42cc-bacc-1e1ac9a3989e" /> Habataki Core Medal.</b>
+<br>
+                            <b>Torso Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="taiga_medal" src="https://github.com/user-attachments/assets/3dbe0b8b-180b-4123-af79-541d6519e033" /> Tiger Core Medal.</b>
+<br>
+                            <b>Legs Medal: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><img width="16" height="16" alt="ichigo_medal" src="https://github.com/user-attachments/assets/c7d89c67-eccc-48f8-b7fb-2028d1147061" /> Ichigo Core Medal.</b>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+<br>
+<b>Habataki</b>:
+                            <li>
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/9aae910f-7d69-4128-a15f-d822667d6e2a" />
+                                Resistance II
+                            </li>
+<br>
+<b>Tiger</b>:
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/1be3119e-5725-4d88-b814-9f2da42a1d26" />
+                                Strength III
+                            </li>
+<br>
+<b>Ichigo</b>:
+                            <li>
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/3a9393fa-8b57-407e-88f4-afc65b7e7fb4" />
+                                Jump Boost III
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>World of OOO (2015, S.I.C. Hero Saga)</b>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="436" height="438" alt="20261105-2041-35 9169083" src="https://github.com/user-attachments/assets/823e6c9c-1bfe-46d6-8ffb-fa48822309fe" />
+    </ul>
+</details>
+</ul>
+                </details>
+</ul>
 </details>
 <h2> Extra</h2>
 <hr>
@@ -1055,14 +1577,5 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     </summary>
     <ul>
         <img width="370" height="474" alt="20261102-0211-43 1113241" src="https://github.com/user-attachments/assets/3e48562d-f949-4dd4-9c4d-16fb4bcb6dad" />
-    </ul>
-</details>
-<details>
-    <summary>
-        <h3>Henshin Pose
-        </h3>
-    </summary>
-    <ul>
-        hi so yeah i cant copy the world i use for poses onto a non dev build so this will actually have the henshin pose when update releases
     </ul>
 </details>
