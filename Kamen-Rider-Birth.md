@@ -93,7 +93,7 @@ This rider transforms with the
         <ul>
             <li>
                 <img width="18" height="18" alt="fire_resistance" src="https://github.com/user-attachments/assets/d02faccb-c4b2-488d-986f-40241fdb105d" />
-                Fire Resistance
+                Fire Resistance II
             </li>
         </ul>
         This form appears in: <b>Kamen Rider OOO (2010, TV show)</b>
