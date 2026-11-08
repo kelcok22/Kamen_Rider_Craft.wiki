@@ -719,6 +719,58 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abil
                                 <img width="358" height="476" alt="20261012-2035-44 4727188" src="https://github.com/user-attachments/assets/431c7718-f684-43ae-b4d4-8fbc723b2f6c" />
                             </ul>
                         </details>
+</details>
+                <details>
+                    <summary>
+                        <h3>Physicam Advance
+                            <img width="16" height="16" alt="advance_capsem" src="https://github.com/user-attachments/assets/a2581283-3885-4c19-88f9-315cc719df0a" />
+                        </h3>
+                    </summary>
+                    <ul>
+                        <img width="252" height="524" alt="Zeztz Advance" src="https://github.com/user-attachments/assets/5c9f65a1-01ce-4999-bafa-7ce9adc754b4" />
+                        <br>
+                        <br>
+                        Accessed with the
+                        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+                            <img width="16" height="16" alt="advance_capsem" src="https://github.com/user-attachments/assets/a2581283-3885-4c19-88f9-315cc719df0a" />
+                            <b>Advance Capsem.</b>
+                        </a>
+                        <br>
+                        <b><h2>This form's effects include:</h2></b>
+                        <ul>
+                            <li>
+                                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/acc01c0c-9177-457f-9ab9-f2c46705303f" />
+                                Speed IV
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/08c3e08a-180b-4b18-98c8-8ce4c20a86cc" />
+                                Resistance II
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="night_vision" src="https://github.com/user-attachments/assets/8011a683-5fd3-4f30-b8ff-95ad5b73eed7" />
+                                Night Vision
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_armor" src="https://github.com/user-attachments/assets/fb44dfa3-bc76-4346-92d7-10a1aa033f4b" />
+                                    <b>Flame Body III</b>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="fire_punch" src="https://github.com/user-attachments/assets/27287a80-73d3-48c7-a374-909554897245" />
+                                    <b>Fire Fist III</b>
+                                </a>
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/51bf87bf-878e-465a-888f-ec1c63251e76" />
+                                Jump Boost III
+                            </li>
+                            <li>
+                                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/a3a38501-37fb-4986-a1ac-5434d8b1fc4e" />
+                                Strength IV
+                            </li>
+                        </ul>
+                        <br>
+                        This form appears in: <b>Kamen Rider Zeztz: Final Stage (2026, Stageshow)</b>
                 </details>
 </details>
 <details>
