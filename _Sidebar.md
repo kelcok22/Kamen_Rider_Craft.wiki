@@ -120,6 +120,16 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 Rider Summon
                             </a>
                         </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">
+                                Stageshow Grunt
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Enemy">
+                                Stageshow Enemy
+                            </a>
+                        </li>
     </ul>
 </details>
 <details>
