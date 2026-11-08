@@ -429,6 +429,6 @@ V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abil
         </h3>
     </summary>
     <ul>
-<img width="342" height="440" alt="20261024-0233-32 4318366" src="https://github.com/user-attachments/assets/76ef00f1-f403-4d29-a54c-c77bb676b2f2" />
+<img width="400" height="444" alt="20261108-2247-43 7654711" src="https://github.com/user-attachments/assets/15965d70-d77c-48a8-a2db-38787e66e6a2" />
     </ul>
 </details>
