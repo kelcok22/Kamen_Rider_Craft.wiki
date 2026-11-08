@@ -97,6 +97,50 @@ This rider transforms with the
         This form appears in: <b>Kamen Rider Zeztz (2025, TV show)</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Chaos Dawn
+            <img width="16" height="16" alt="chaos_dawn_capsem" src="https://github.com/user-attachments/assets/b5bb120a-5bef-4e8b-8a99-2de185a71406" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="258" height="521" alt="Chaos Dawn" src="https://github.com/user-attachments/assets/d4143a19-cdfd-4cea-969f-6d5726746e1d" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">
+            <img width="16" height="16" alt="chaos_dawn_capsem" src="https://github.com/user-attachments/assets/b5bb120a-5bef-4e8b-8a99-2de185a71406" />
+            <b>Chaos Capsem (Dawn).</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="slash" src="https://github.com/user-attachments/assets/d5a93cd6-7202-48c6-bd31-e4791b3ff4f4" />
+                <b>Slash IV</b>
+            </a>
+            </li>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/fc87fc84-ec89-4801-9014-2310178b3096" /> 
+                Speed III
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/16047c4e-3895-496a-85dc-058e0b62c2ea" />
+                Resistance II
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/99c626f5-20ee-42e5-bc27-65895354cb60" />
+                Jump Boost II
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/3a4d92f6-be5a-482d-9f1d-1d13fa6619b0" /> 
+                Strength III
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Zeztz: Final Stage (2026, Stageshow)</b>
+    </ul>
+</details>
 <h2> Extra</h2>
 <hr>
 <details>
