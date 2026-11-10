@@ -356,7 +356,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-Item is currently Unobtainable.
+Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Enemy">Fake Ichigo
 </details>
         <details>
     <summary>
