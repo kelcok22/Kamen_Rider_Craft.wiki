@@ -94,6 +94,51 @@ This rider transforms with the
         This form appears in: <b>Kamen Rider Black (1987, TV show)</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Base Form (Manga)
+            <img width="16" height="16" alt="black_manga" src="https://github.com/user-attachments/assets/5626a341-9f73-44ad-9130-93cafd13a6ef" />        </h3>
+    </summary>
+    <ul>
+        <img width="248" height="531" alt="Manga Black" src="https://github.com/user-attachments/assets/0f6f5b78-da2b-4702-9a60-8a64517d4ef8" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items">
+            <img width="16" height="16" alt="black_manga" src="https://github.com/user-attachments/assets/5626a341-9f73-44ad-9130-93cafd13a6ef" />
+            <b>Kamen Rider Black Manga.</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17">
+                Strength II
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/8ba6b7f8-986b-4562-bb5f-7a9d85e8bf7e" />
+                Haste
+            </li>
+            <li>
+                <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/5cdc2567-5730-4461-ba85-cfb5738f732f" />
+                Jump Boost II
+            </li>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="flat" src="https://github.com/user-attachments/assets/626d39f9-814d-45c2-b9e0-b64efab19a03" />
+            <b>Flatten</b>
+        </a>
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Black (1987, TV show)</b>
+    </ul>
+</details>
 <h2> Extra</h2>
 <hr>
 <details>
