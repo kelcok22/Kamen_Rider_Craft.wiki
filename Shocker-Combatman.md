@@ -36,11 +36,29 @@ This henchman transforms with the
         <h3>Special Features
 </h3></summary>
     <ul>
+<details>
+    <summary>
+        <h3>SD
+</h3></summary>
+    <ul>
                     <li>
                          When the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="sd" src="https://github.com/user-attachments/assets/5f7f5bf9-b879-4596-ab81-76fbdce0d930" /><b>SD</a> Effect</b> is applied, this forms suit will transform into the <b>SD Variant:</b></li>
 <br>
 <br>
 <img width="287" height="537" alt="Shocker Combatman SD" src="https://github.com/user-attachments/assets/655c4801-7d17-43f7-99d2-59a9e11b4d95" />
+</details>
+<details>
+    <summary>
+        <h3>Christmas
+</h3></summary>
+    <ul>
+                    <li>
+                         Between <b>December 21st and 28th</b>, this forms texture will change:
+<br>
+<br>
+<img width="238" height="522" alt="Shocker Combatman Christmas" src="https://github.com/user-attachments/assets/4ae40128-df60-431f-bad6-29a547c97a2a" />
+</details>
+</ul>
 </details>
 </ul>
 </details>
