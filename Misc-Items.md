@@ -23,6 +23,8 @@ Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chap">Chap
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gray-Chap">Grey Chap
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon-(Mob)">Shadow Moon
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Enemy">Stageshow Enemy (Fake Ichigo, Fake V3, Creation King Shadow Moon)
 <li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Base"><b>Shocker Base</a></b>
     </ul>
 </details>
