@@ -66,6 +66,10 @@
                     </li>
                 </li>
             </blockquote>
+<b>Drops from</b>:
+<br>
+<a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Enemy">Creation King Shadow Moon
+</details>
         </ul>
 </details>
 <details>
