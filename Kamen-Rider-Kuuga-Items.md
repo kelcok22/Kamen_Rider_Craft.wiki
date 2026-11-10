@@ -317,8 +317,13 @@ Crafted with:
     <ul>
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga">Kamen Rider Kuuga's</a> Mighty Form (-TOUMA- Ver.).</b>
             <div></div>
-                <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1723a076-9888-4265-81cd-7b0770ca8e08" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b>Kuuga Mighty Amadam</b></li>
+<li> 1 <b>Painting</b></li>
     </ul>
 </details>
         <details>
