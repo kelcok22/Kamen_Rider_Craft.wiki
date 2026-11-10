@@ -789,10 +789,24 @@ Crafted with:
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Capricorn Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/44ef018c-495d-4f36-876f-6a64127d69ff" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Absorb Capricorn Rouze Card</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -819,10 +833,24 @@ Crafted with:
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Caucasus Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6fb48f61-6d58-4f26-b5d3-4865cad13f56" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        4
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Evolution Caucasus Rouze Cards</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -840,10 +868,24 @@ Crafted with:
         <br>
         <br>
         <b><h2>This weapon functions as a Shield.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Caucasus Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/0c94a0b6-95df-4460-990a-6236481db23b" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Evolution Caucasus Rouze Card</b>
+        </a>
+    </li>
+    <li>
+        1 <b>Shield</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -914,10 +956,24 @@ Crafted with:
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Giraffa Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6700678d-d05b-41fe-8a87-c5fbc8a9c563" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        4
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Evolution Giraffa Rouze Cards</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -944,10 +1000,24 @@ Crafted with:
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Queen">Giraffa Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1adce05b-4c55-4ea8-9568-d0af873eb645" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        4
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Evolution Giraffa Rouze Cards</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -974,10 +1044,21 @@ Crafted with:
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead-(Mob)">Joker Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/3395910a-cc3a-4b25-94ca-2ee1cc69b50c" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        8
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Joker Rouze Cards</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -1004,10 +1085,21 @@ Crafted with:
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead-(Mob)">Albino Joker Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/92d3b816-6456-4c80-927b-c74ef53048f1" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        8
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Albino Joker Rouze Cards</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -1024,10 +1116,24 @@ Crafted with:
         <br>
         <br>
         <b><h2>This weapon functions as a Shield.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">Mole Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/17bc13fa-8b5a-48f1-8158-bf4daef54b83" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Screw Mole Rouze Card</b>
+        </a>
+    </li>
+    <li>
+        1 <b>Shield</b>
+    </li>
+</blockquote>
 </details>
 <details>
     <summary>
@@ -1054,10 +1160,24 @@ Crafted with:
             </li>
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Jack">Elephant Undead
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/72150af0-8182-4d82-9809-f797eabd6549" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
+            <b>Fusion Elephant Rouze Card</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
 </details>
     </ul>
 </details>
