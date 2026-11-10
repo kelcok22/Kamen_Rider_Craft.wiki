@@ -14,7 +14,7 @@
 <details>
     <summary><h3><b>Image Gallery</b></h3></summary>
     <ul>
-<img width="622" height="403" alt="image" src="https://github.com/user-attachments/assets/dbb4dd72-4a56-4c2b-ae67-ac46768e9027" />
+<img width="671" height="429" alt="image" src="https://github.com/user-attachments/assets/b3223d23-23d3-45c9-9cb8-aebfcce0fba7" />
 <img width="671" height="401" alt="image" src="https://github.com/user-attachments/assets/3f74199f-19c4-4aed-931c-2b322fce283e" />
 <img width="487" height="292" alt="image" src="https://github.com/user-attachments/assets/18822ed8-0dfd-41fa-9e89-9a10fae2b52a" />
 </ul>
@@ -133,5 +133,7 @@ Every Stageshow has loot from a <b>Different Series.</b>
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Charge Capsem</a></b>
 </ul>
 </details>
+<br>
+You can also find a Trial Spawner that spawns <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt"><b>Stageshow Grunts</a>.</b>
     </ul>
 </details>
