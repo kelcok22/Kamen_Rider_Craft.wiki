@@ -35,7 +35,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/f21a937f-68bb-4e8b-9fdd-e6c2b638e3d8" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Rider Circuits</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="typhoon" src="https://github.com/user-attachments/assets/3d0479fd-ab19-4543-be66-234cdf1ae90d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor"><b> Typhoon (Fake Ichigo)</b></a></li>
                 </ul>
@@ -70,7 +70,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/f21a937f-68bb-4e8b-9fdd-e6c2b638e3d8" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Rider Circuits</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="double_typhoon" src="https://github.com/user-attachments/assets/f76cd4af-e99e-4304-a74d-6be90f9c6c64" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor"><b> Fake Double Typhoon</b></a></li>
                 </ul>
@@ -107,7 +107,7 @@ This mob spawns holding the <a href="https://github.com/kelcok22/Kamen_Rider_Cra
                     <li>
                         <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/f21a937f-68bb-4e8b-9fdd-e6c2b638e3d8" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Rider Circuits</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="creation_king_stone" src="https://github.com/user-attachments/assets/6dfaff97-3dcf-44c5-b40e-9e75a0b87364" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items"><b> Creation King Stone</b></a></li>
                 </ul>
@@ -142,7 +142,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="blank_mission_memory" src="https://github.com/user-attachments/assets/0ee96323-1fd6-464b-a5ac-d00016690ddf" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b> Blank Mission Memories</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="alpha_mission_memory" src="https://github.com/user-attachments/assets/658620da-d8da-4e14-9d2b-a675be0265dc" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b> Alpha Mission Memory</b></a></li>
                 </ul>
@@ -177,7 +177,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="blank_mission_memory" src="https://github.com/user-attachments/assets/0ee96323-1fd6-464b-a5ac-d00016690ddf" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b> Blank Mission Memories</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="beta_mission_memory" src="https://github.com/user-attachments/assets/5596b7fc-93e4-44dc-a5af-f86444cac14c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Faiz-Items"><b> Beta Mission Memory</b></a></li>
                 </ul>
@@ -212,7 +212,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="mini_zecter" src="https://github.com/user-attachments/assets/768ead08-fcbf-4182-b2d6-9dbe5f205ef9" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kabuto-Items"><b> Mizerbombers</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="chophopper_zecter" src="https://github.com/user-attachments/assets/6eebf26a-a281-45cc-8587-125207d488a9" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kabuto-Items"><b> ChopHopper Zecter</b></a></li>
                 </ul>
@@ -247,7 +247,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="mini_zecter" src="https://github.com/user-attachments/assets/768ead08-fcbf-4182-b2d6-9dbe5f205ef9" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kabuto-Items"><b> Mizerbombers</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="lady_zecter" src="https://github.com/user-attachments/assets/535b7c22-43ac-4457-a700-7ecd49e0d45c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kabuto-Items"><b> Lady Zecter</b></a></li>
                 </ul>
@@ -282,7 +282,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="blank_card" src="https://github.com/user-attachments/assets/29dd44a0-ac79-43eb-964e-fbf9ee28ff8c" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items"><b> Blank Rider Cards</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="zuccocade_card" src="https://github.com/user-attachments/assets/60c9bd77-de95-4e6d-94d2-95e5f5cb93d7" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items"><b> KamenRide Zuccocade</b></a></li>
                 </ul>
@@ -317,7 +317,7 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
                     <li>
                         <img width="16" height="16" alt="astroswitch" src="https://github.com/user-attachments/assets/1830a2d4-c851-4623-adf3-2e9647a0eae5" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fourze-Items"><b> Blank Astroswitches</b> </li>
 
-<h6> Drops 2:</h6>
+<h6> Drop 2:</h6>
                     <li>
                         <img width="16" height="16" alt="boot_switch" src="https://github.com/user-attachments/assets/6cbb7fab-b446-4d52-8069-99f61a5e34b7" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fourze-Items"><b> Boot Switch</b></a></li>
                 </ul>
@@ -328,5 +328,147 @@ Spawns from:
 </blockquote>
 <br>
 This Mob appears in: <b>Kamen Rider Premier Stage Show ~The Large Cosmic War is Here!~ (2012, Stageshow)</b>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Kamen Rider Dark Wizard
+<img width="16" height="16" alt="wizardriver" src="https://github.com/user-attachments/assets/79730621-1176-46df-9a33-ce3bebaaf8f8" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dark-Wizard"><b>Kamen Rider Dark Wizard</a> Armor</b>, and thus has this armors effects.
+<br>
+<br>
+<img width="246" height="521" alt="Dark Wizard" src="https://github.com/user-attachments/assets/bb449ac4-210e-41b0-9c0d-65a8a297174c" />
+<ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="wizardgem" src="https://github.com/user-attachments/assets/3db702f0-db17-43cb-a42e-0224257a05dc" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Wizard-Items"><b> Orange Magic Stones</b> </li>
+
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="dark_ring" src="https://github.com/user-attachments/assets/71705e9c-6e9d-493b-b9a7-2c868fc36300" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Wizard-Items"><b> Dark Wizard Ring</b></a></li>
+                </ul>
+    </ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt </a> (20%)</b>
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider Wizard: Final Stage (2013, Stageshow)</b>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Kamen Rider Uzai
+<img width="16" height="16" alt="uzai_belt" src="https://github.com/user-attachments/assets/5623889a-ad93-46b7-a7da-6cfe1eb96147" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Uzai"><b>Kamen Rider Uzai</a> Armor</b>, and thus has this armors effects.
+<br>
+<br>
+<img width="247" height="532" alt="Uzai" src="https://github.com/user-attachments/assets/8fd5c935-81ff-435f-bd2c-4aae62262461" />
+<ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="wizardgem" src="https://github.com/user-attachments/assets/3db702f0-db17-43cb-a42e-0224257a05dc" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Wizard-Items"><b> Orange Magic Stones</b> </li>
+
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="uzai_belt" src="https://github.com/user-attachments/assets/df629783-edbc-4c82-9846-d53a736cc810" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Wizard-Armor"><b> Uzai Belt</b></a></li>
+                </ul>
+    </ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt </a> (20%)</b>
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider Wizard: Final Stage (2013, Stageshow)</b>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Kamen Rider Maja
+<img width="16" height="16" alt="sengoku_driver_maja" src="https://github.com/user-attachments/assets/bb9854bc-ea7e-496b-bb09-1b6e5eb32563" />
+</h3></summary>
+<br>
+This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Maja"><b>Kamen Rider Maja</b></a>'s <b>Maja Arms Form</b>, and thus has this forms effects.
+<br>
+<br>
+<img width="397" height="532" alt="Maja" src="https://github.com/user-attachments/assets/451f18d9-e18d-4ebc-9ae8-3c7a5ae74c6f" />
+<ul>
+<br>
+This mob spawns holding <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Weapons"><b>Maja's Sword</b></a>.
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="himawari_lockseed" src="https://github.com/user-attachments/assets/9d30f0e5-939e-460a-9a9e-6b20fcc70bf1" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Items"><b> Himawari Lockseeds</b> </li>
+
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="maja_lockseed" src="https://github.com/user-attachments/assets/a2b7116c-4011-4e53-a6fc-d81188673109" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Items"><b> Maja Lockseed</b></a></li>
+                </ul>
+    </ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt </a> (20%)</b>
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider Gaim: Final Stage (2014, Stageshow)</b>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Chronicle Bugster
+<img width="16" height="16" alt="gashacon_bugvisor_ii" src="https://github.com/user-attachments/assets/0a303377-51ec-43d3-97f2-9938e6461db6" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Chronicle-Bugster"><b>Chronicle Bugster</a> Armor</b>, and thus has this armors effects.
+<br>
+<br>
+<img width="270" height="521" alt="Chronicle Bugster" src="https://github.com/user-attachments/assets/d8a3f537-db18-45ec-81ce-e819f889239a" />
+<ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="blank_gashat" src="https://github.com/user-attachments/assets/e0e22b93-b9e2-4962-89e6-d60bf71f8b2c" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ex-Aid-Items"><b> Blank Gashats</b> </li>
+
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="kamen_rider_chronicle_gashat" src="https://github.com/user-attachments/assets/ff29a5df-4db8-4689-a1b1-38ac6c41577c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ex-Aid-Items"><b> Kamen Rider Chronicle Gashat</b></a></li>
+                </ul>
+    </ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt </a> (20%)</b>
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider Ex-Aid: Muteki Gamer on the Last Stage! (2017, Stageshow)</b>
 </ul>
 </details>
