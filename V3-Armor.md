@@ -147,6 +147,7 @@ Crafted with:
 Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-V3">Fake V3.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
-Item is currently unobtainable.
+                <ul>
+Drops from <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Enemy">Fake V3
 </details>
 </details>
