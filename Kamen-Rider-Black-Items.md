@@ -89,6 +89,31 @@
     <ul>
         Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Moon">Shadow Moon's</a> Base Form (Hajime Sorayama Ver.)</b>.
         <div></div>
+        <b><h2>How to obtain:</h2></b>
+        <ul>
+            <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/9d3dfeeb-ca1f-453b-af6d-23c8e7371e91" />
+            <br>
+            Crafted with:
+            <blockquote>
+                <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items"><b>Green Kingstone</b></a>
+                </li>
+                    <li>
+                        1 <b>Painting</b></a>
+                    </li>
+            </blockquote>
+        </ul>
+</details>
+<details>
+    <summary>
+        <h3>Kamen Rider Black Manga
+            <img width="16" height="16" alt="black_manga" src="https://github.com/user-attachments/assets/7c383b71-19b4-42db-a41f-3db866ba76c0" />
+        </h3>
+    </summary>
+    <ul>
+        Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black">Kamen Rider Black's</a> Base Form (Manga)</b>.
+        <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Item is currently Unobtainable.            </ul>
+Traded from:
+<li><b> Master <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
+            </ul>
 </details>
