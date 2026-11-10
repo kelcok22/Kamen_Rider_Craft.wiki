@@ -245,7 +245,8 @@ Crafted with:
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Faiz-Armor">Alpha Driver</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Enemy">Kamen Rider Alpha
     </ul>
 </details>
         <details>
@@ -257,7 +258,8 @@ Item is currently unobtainable.
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Faiz-Armor">Beta Driver</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Enemy">Kamen Rider Beta
     </ul>
 </details>
 </details>
