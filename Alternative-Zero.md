@@ -28,3 +28,14 @@ This debatable rider transforms with the
     This debatable rider appears in: <b>Kamen Rider Ryuki (2002, TV Show)</b>
 </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="348" height="406" alt="20261111-0151-28 2193515" src="https://github.com/user-attachments/assets/91003bc9-066c-4f1a-8d3a-82daa79a5ac6" />
+    </ul>
+</details>
