@@ -30,3 +30,14 @@ This rider transforms with the
     <br>
     This rider appears in: <b>ICON: Tamotsu Shinohara Character Art Works (2006, Art Book)</b>
 </ul>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="340" height="392" alt="20261111-0152-33 6336322" src="https://github.com/user-attachments/assets/80235a34-d54b-4428-8eae-70cb65485f55" />
+    </ul>
+</details>
