@@ -110,3 +110,12 @@ This rider transforms with the
 <img width="332" height="434" alt="20260728-0126-16 2362217" src="https://github.com/user-attachments/assets/03646387-560c-4cca-aa97-4cfda8db4d0c" />
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="360" height="408" alt="20261111-0135-27 7292480" src="https://github.com/user-attachments/assets/a1591c2b-0ac5-44ce-ab74-1e3d6b48bbb0" />
+    </ul>
+</details>
