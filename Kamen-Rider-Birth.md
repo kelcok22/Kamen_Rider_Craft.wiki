@@ -301,3 +301,12 @@ This rider transforms with the
 <img width="372" height="418" alt="20261105-2222-40 6460046" src="https://github.com/user-attachments/assets/ccac4a4b-8d24-424f-a11b-27c78f34dd75" />
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="434" height="510" alt="20261111-0236-26 7209979" src="https://github.com/user-attachments/assets/dfac8cfa-4b8f-4e36-9dac-c135f3ff41c3" />
+    </ul>
+</details>
