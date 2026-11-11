@@ -88,3 +88,14 @@ C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Abil
         This form appears in: <b>Kamen Rider OOO 10th: Core Medal of Resurrection (2010, TV show)</b>
     </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="496" height="502" alt="20261111-0247-26 6198235" src="https://github.com/user-attachments/assets/e2e99d9c-73bb-4ff5-9872-d06326cc6495" />
+    </ul>
+</details>
