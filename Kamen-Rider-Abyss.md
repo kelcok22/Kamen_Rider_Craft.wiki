@@ -28,3 +28,14 @@ This rider transforms with the
     This rider appears in: <b>Kamen Rider Decade (2009, TV Show)</b>
 </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="356" height="380" alt="20261111-0147-24 0493905" src="https://github.com/user-attachments/assets/796e0095-273a-4e5c-af41-6a57bdf10a35" />
+    </ul>
+</details>
