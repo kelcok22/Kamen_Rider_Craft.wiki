@@ -278,6 +278,6 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-<img width="366" height="448" alt="20261023-0052-19 7355287" src="https://github.com/user-attachments/assets/e1a967a0-3200-4f5d-a8e0-a3c1f14f334b" />
+<img width="330" height="406" alt="20261111-0156-09 2743312" src="https://github.com/user-attachments/assets/212d0b34-f3a1-4585-aaa5-733c4b2dd1bc" />
     </ul>
 </details>
