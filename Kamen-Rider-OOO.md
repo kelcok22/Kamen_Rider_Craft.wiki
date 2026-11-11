@@ -504,6 +504,15 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
         <img width="328" height="386" alt="20261103-0225-24 7290239" src="https://github.com/user-attachments/assets/12771397-d581-496f-96b5-d9c455529e6e" />
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="474" height="470" alt="20261111-0200-24 3876669" src="https://github.com/user-attachments/assets/e632b5c7-d116-4fdb-bb06-c8858aa4fc4e" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -790,6 +799,15 @@ While in this Combo, the player can <b>Right-Click</b> the <img width="16" heigh
     </summary>
     <ul>
         <img width="424" height="474" alt="20261104-0234-10 7221436" src="https://github.com/user-attachments/assets/808e2f4e-ae79-471f-8275-a5ec902b8221" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="342" height="376" alt="20261111-0202-56 8575482" src="https://github.com/user-attachments/assets/ad6641bd-8b2a-49b5-a849-33accebee53b" />
     </ul>
 </details>
     </ul>
@@ -1438,6 +1456,15 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
         <img width="400" height="460" alt="20261105-2028-09 6346171" src="https://github.com/user-attachments/assets/6c9bbceb-e387-44c9-a91f-e52d3fdb3db9" />
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="384" height="432" alt="20261111-0204-12 2402560" src="https://github.com/user-attachments/assets/c073cd59-0eeb-44c7-8cd3-bb2e1b3cf187" />
+    </ul>
+</details>
     </ul>
 </details>
         <details>
@@ -1577,5 +1604,14 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
     </summary>
     <ul>
         <img width="370" height="474" alt="20261102-0211-43 1113241" src="https://github.com/user-attachments/assets/3e48562d-f949-4dd4-9c4d-16fb4bcb6dad" />
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+        <img width="386" height="418" alt="20261111-0158-31 8374286" src="https://github.com/user-attachments/assets/f66eb514-4316-443c-aad7-88d0a1900796" />
     </ul>
 </details>
