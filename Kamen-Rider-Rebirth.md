@@ -23,3 +23,14 @@ This rider transforms with the
     </ul>
         <br>
         This rider appears in: <b>The Sorcerer's Apprentice (2014, S.I.C. Hero Saga)</b>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="464" height="466" alt="20261111-0248-22 0739977" src="https://github.com/user-attachments/assets/2ae754cf-a6eb-4748-b32c-a878cbf98cb6" />
+    </ul>
+</details>
