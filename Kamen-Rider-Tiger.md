@@ -28,3 +28,14 @@ This rider transforms with the
     This rider appears in: <b>Kamen Rider Ryuki (2002, TV Show)</b>
 </ul>
 </details>
+<h2> Extra</h2>
+<hr>
+<details>
+    <summary>
+        <h3>Henshin Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="354" height="406" alt="20261111-0136-29 1624191" src="https://github.com/user-attachments/assets/89e12c2f-d311-40f2-890b-8a4a35a712b4" />
+    </ul>
+</details>
