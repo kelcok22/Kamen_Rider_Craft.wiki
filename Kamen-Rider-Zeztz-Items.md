@@ -1354,7 +1354,7 @@ Crafted with:
 <img width="16" height="16" alt="zeztz_phone" src="https://github.com/user-attachments/assets/22b08aaa-2c4d-4610-ad2c-ba8e4cb2eeda" />
 </h3></summary>
     <ul>
-           Lets the user know when they are <b>on fire.</b>
+           Lets the user know when <b>it is possible to Sleep.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Item is currently unobtainable.
