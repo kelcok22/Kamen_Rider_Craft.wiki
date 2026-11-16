@@ -1973,8 +1973,8 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shocker-OOO">
-                                Kamen Rider Shocker OOO
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-OOO">
+                                Shocker OOO
                                 <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/ef3d54d6-6a82-4de6-8217-00d4eb2d4aa5" />
                             </a>
                         </li>
