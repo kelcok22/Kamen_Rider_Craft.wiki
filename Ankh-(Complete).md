@@ -1,4 +1,4 @@
-### This page goes over the effects for <b>Lost Ankh.</b>
+### This page goes over the effects for <b>Ankh (Complete).</b>
 This kaijin transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">
     <img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/ced6e60d-bacc-4c9a-b47d-96d1edbbe7a2" />
