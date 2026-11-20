@@ -34,7 +34,7 @@ This rider transforms with the
                             </li>
                         </ul>
                         <br>
-                        This form appears in: <b>Kamen Rider x Kamen Rider OOO & W Featuring Skull: Movie War Core (2022, Movie)</b>
+                        This form appears in: <b>Kamen Rider x Kamen Rider OOO & W Featuring Skull: Movie War Core (2010, Movie)</b>
 </ul>
                 </details>
 <details>
@@ -85,7 +85,7 @@ This rider transforms with the
                             </li>
                         </ul>
                         <br>
-                        This form appears in: <b>Kamen Rider x Kamen Rider OOO & W Featuring Skull: Movie War Core (2022, Movie)</b>
+                        This form appears in: <b>Kamen Rider x Kamen Rider OOO & W Featuring Skull: Movie War Core (2010, Movie)</b>
 </ul>
                 </details>
 <h2> Extra</h2>
