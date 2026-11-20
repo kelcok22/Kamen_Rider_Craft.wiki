@@ -2,7 +2,7 @@
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">
     <img width="16" height="16" alt="core_driver" src="https://github.com/user-attachments/assets/495e2b6a-0cf5-4d0b-8825-12f4bd27485b" />
-    <b>Core Driver</b>.
+    <b>Gaia Core Typhoon</b>.
 </a>
 
 <details>
