@@ -2143,12 +2143,6 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
-                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon">
-                                Kamen Rider Poseidon
-                                <img width="16" height="16" alt="poseidon_driver" src="https://github.com/user-attachments/assets/74aa0460-fd80-4680-9a57-eede54d82e91" />
-                            </a>
-                        </li>
-                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO-(Mob)">
                                 Kamen Rider Ancient OOO
                                 <img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/2205a84c-78e3-4e3b-9521-a844c794ee95" />
