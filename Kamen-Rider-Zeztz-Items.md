@@ -6,7 +6,7 @@
 <img width="16" height="16" alt="code_capsem" src="https://github.com/user-attachments/assets/c9f36183-323b-4c52-8e88-1879d565bcad" />
 </h3></summary>
     <ul>
-           Used as the <b>Base and Repair Item</b> for a majority of <b>Kamen Rider Blade Items</b>.
+           Used as the <b>Base and Repair Item</b> for a majority of <b>Kamen Rider Zeztz Items</b>.
 <br>
 <br>
            Also used to get capsems from the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Capsem Dropper</b>.</a>
