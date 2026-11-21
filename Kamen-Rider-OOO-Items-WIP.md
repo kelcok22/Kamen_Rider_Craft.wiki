@@ -9,10 +9,10 @@
            Used as the <b>Base and Repair Item</b> for a majority of <b>Kamen Rider OOO Items</b>.
 <br>
 <br>
-           Also used to get Birth Cell Medals from the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Cell Medal Programmer</b>.</a>
+           Also used to get <b>Birth Cell Medals</b> from the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Cell Medal Programmer</b>.</a>
 <br>
 <br>
-           Having 64 Cell Medals in the players inventory will inflict the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><b>Greeed Effect</b>.</a>
+           Having <b>64 Cell Medals</b> in the players inventory will inflict the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><b>Greeed Effect</b>.</a>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
@@ -38,15 +38,8 @@
 <br>
                 Found in:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gara-Edo-Village">Gara Edo Village</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gara-Edo-Village">Gara Edo Village</a>
-<br>
-<br>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/de0555e1-f41f-4b35-a60e-e1afedf05f55" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Gashapon Capsule, Gashapon Capsule (Halloween), or Gashapon Capsule (Valentines)</b></a>
-    </ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kougami-Foundation">Kougami Foundation</a>
+</ul>
 </details>
 <details>
     <summary>
