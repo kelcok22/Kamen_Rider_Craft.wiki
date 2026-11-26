@@ -1,4 +1,4 @@
-### This page goes over the effects for <b>Kamen Rider Jaki.</b>
+### This page goes over the effects for <b>Kamen Rider Mujaki.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Hibiki-Armor">
 <img width="16" height="16" alt="mujakidriver" src="https://github.com/user-attachments/assets/a6155e46-7f3d-4e66-bf0c-0e395e6d1868" />
