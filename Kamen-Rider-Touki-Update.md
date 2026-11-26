@@ -19,7 +19,13 @@ Right-Clicking any <b>Form Item</b> again while transformed will put the player 
 <img width="251" height="531" alt="Touki" src="https://github.com/user-attachments/assets/ceec1f44-b032-404b-a876-b6e14fd55144" />
     <br>
     <br>
-    <b><h2>This Riders effects include:</h2></b>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+            <img width="16" height="16" alt="henshin_onibue_toki" src="https://github.com/user-attachments/assets/350aee03-3bef-437d-87bf-f19d1ac63a25" />
+            <b>Henshin Onibue (Toki).</b>
+        </a>
+        <br>
+    <b><h2>This Forms effects include:</h2></b>
     <ul>
             <li>
                 <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/5bd4bf7a-1bba-4e65-bf04-7153d84502bd" /> 
@@ -35,7 +41,7 @@ Right-Clicking any <b>Form Item</b> again while transformed will put the player 
             </li>
     </ul>
     <br>
-        This rider appears in: <b>Kamen Rider Hibiki (2005, TV show)</b>
+        This form appears in: <b>Kamen Rider Hibiki (2005, TV show)</b>
 </ul>
 </details>
 <details>
