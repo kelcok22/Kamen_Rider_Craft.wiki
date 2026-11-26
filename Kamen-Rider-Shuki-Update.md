@@ -12,7 +12,7 @@ Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/K
 
 <ul>
     
-<img width="261" height="532" alt="Shuki" src="https://github.com/user-attachments/assets/4822c90e-e8cd-41c1-b13a-7e6773056e2e" />
+<img width="252" height="531" alt="Shuki" src="https://github.com/user-attachments/assets/5ae904d4-fb56-4585-9b3f-70e5a3fd3314" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
