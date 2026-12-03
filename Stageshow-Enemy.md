@@ -397,7 +397,7 @@ Spawns from:
     <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt </a> (20%)</b>
 </blockquote>
 <br>
-This Mob appears in: <b>Kamen Rider Wizard: Final Stage (2013, Stageshow)</b>
+This Mob appears in: <b>Kamen Rider Wizard Special Show (2013, Stageshow)</b>
 </ul>
 </details>
 <details>
