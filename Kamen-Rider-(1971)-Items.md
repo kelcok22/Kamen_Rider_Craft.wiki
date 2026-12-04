@@ -137,7 +137,8 @@ Crafted with:
            Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ichigo-Armor#taki-rider-belt">Taki Rider Belt</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+Traded from:
+<li><b> Journeyman <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
     </ul>
 </details>
 <details>
@@ -186,7 +187,8 @@ Item is currently unobtainable.
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Riders#shocker-rider-no1">Shocker Rider No.1's</a> Greatest Kaijin Form.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Rider-(Mob)">Shocker Rider
     </ul>
 </details>
 <details>
