@@ -42,6 +42,9 @@ Shocker Monitor</a>.</b>
                     <li>
                         <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
 <img width="16" height="16" alt="sinister_pachinko_ball" src="https://github.com/user-attachments/assets/b2a35ff2-c83c-43de-ab36-ff9278e42ab0" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b></li>
+                    <li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 4 <b>Emeralds</b> -> 
+<img width="16" height="16" alt="taki_vampire_core" src="https://github.com/user-attachments/assets/152d3c51-6e59-4604-91ec-53a87de41270" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Taki Vampire Core</b></li>
 
 <h6> Potential Expert Trades:</h6>
                     <li>
