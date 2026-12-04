@@ -22,6 +22,9 @@ This Mob is wearing the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 <h6> Drop 2:</h6>
             <li><img width="16" height="16" alt="shocker_emblem" src="https://github.com/user-attachments/assets/c95b7f1b-b179-4715-a071-4945fa8676db" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"> <b>Shocker Emblem</b></a> (80%)
             <li><img width="16" height="16" alt="new_typhoon_core" src="https://github.com/user-attachments/assets/0e22a754-65ef-452e-9c16-cfd916ecef46" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"> <b>Power Up Typhoon Core</b></a> (20%)
+
+<h6> Drop 3 (5%):</h6>
+            <li><img width="16" height="16" alt="saikyo_kaijin_typhoon_core" src="https://github.com/user-attachments/assets/f1022718-24b6-4cf9-bf9f-6612a0fe07aa" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Greatest Kaijin Typhoon Core</b></li>
         </ul>
     </details>
 </ul>
