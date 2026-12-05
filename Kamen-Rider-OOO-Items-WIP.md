@@ -1,4 +1,4 @@
-### This page goes over the items for <b>Kamen Rider Zeztz.</b>
+### This page goes over the items for <b>Kamen Rider OOO.</b>
 
 <details>
     <summary>
@@ -210,6 +210,159 @@
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Yummy">Yummy
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Uva-(Mob)">Uva
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Sagohzo Medals
+<img width="16" height="16" alt="sai_medal" src="https://github.com/user-attachments/assets/4238723a-902d-4b09-b3ec-07cf759a61e8" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Sai Core Medal
+<img width="16" height="16" alt="sai_medal" src="https://github.com/user-attachments/assets/f6872e90-f5b5-4f3b-b52b-d67b05e6b273" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Sai Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gamel-(Mob)">Gamel
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gorilla Core Medal
+<img width="16" height="16" alt="gorilla_medal" src="https://github.com/user-attachments/assets/6de8abfe-f4b7-4073-a3c5-dacdc6d962a7" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Gorilla Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gamel-(Mob)">Gamel
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zou Core Medal
+<img width="16" height="16" alt="zou_medal" src="https://github.com/user-attachments/assets/6ba1974d-cbd2-4986-955e-35c880e8c0dc" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Zou Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gamel-(Mob)">Gamel
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Shauta Medals
+<img width="16" height="16" alt="shachi_medal" src="https://github.com/user-attachments/assets/521f087a-b1f4-43c5-93a4-1e2389a3358f" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Shachi Core Medal
+<img width="16" height="16" alt="shachi_medal" src="https://github.com/user-attachments/assets/2055e84b-5545-4ec8-af49-6f03e6343a30" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Shachi Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mezool-(Mob)">Mezool
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Unagi Core Medal
+<img width="16" height="16" alt="unagi_medal" src="https://github.com/user-attachments/assets/d67c187e-d628-451a-9f99-54f94bfa216c" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Unagi Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mezool-(Mob)">Mezool
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Tako Core Medal
+<img width="16" height="16" alt="tako_medal" src="https://github.com/user-attachments/assets/12e038eb-a415-47c4-9280-d1755d2404cc" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Tako Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mezool-(Mob)">Mezool
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Putotyra Medals
+<img width="16" height="16" alt="ptera_medal" src="https://github.com/user-attachments/assets/bc54d87f-ea6f-4019-be46-d9f55c8660f7" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Ptera Core Medal
+<img width="16" height="16" alt="ptera_medal" src="https://github.com/user-attachments/assets/4f30f4ab-e9aa-42ab-be78-141eff92d77d" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Putotyra Combo and Ptera Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kyoryu-Greeed-(Mob)">Kyoryu Greeed</a>
+<br>
+<br>
+                Opening the:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Sealed Medal Container
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Tricera Core Medal
+<img width="16" height="16" alt="tricera_medal" src="https://github.com/user-attachments/assets/a9278cc5-21a7-4312-8016-2228b5e39bbd" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Putotyra Combo and Tricera Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kyoryu-Greeed-(Mob)">Kyoryu Greeed</a>
+<br>
+<br>
+                Opening the:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Sealed Medal Container
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Tyranno Core Medal
+<img width="16" height="16" alt="tyranno_medal" src="https://github.com/user-attachments/assets/613d7564-3053-4030-aa3c-65fc2bc4fa22" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Putotyra Combo and Tyranno Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kyoryu-Greeed-(Mob)">Kyoryu Greeed</a>
+<br>
+<br>
+                Opening the:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Sealed Medal Container
 </ul>
 </details>
 </ul>
