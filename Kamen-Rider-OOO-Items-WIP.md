@@ -418,143 +418,196 @@
 </details>
 <details>
     <summary>
-        <h3>Upgrade Form Capsems
-<img width="16" height="16" alt="plasma_capsem" src="https://github.com/user-attachments/assets/e93e4a89-4411-42dc-9b47-95f2b02a6673" />
+        <h3>Other Media Core Medals
+<img width="16" height="16" alt="taka_eternity_medal" src="https://github.com/user-attachments/assets/0c67fcb2-11d6-4692-81ea-ea9d8dc62a58" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Burakawani Medals
+<img width="16" height="16" alt="cobra_medal" src="https://github.com/user-attachments/assets/072e3969-61fe-42c1-8aa2-b1b67677a5ec" />
 </h3></summary>
     <ul>
         <details>
     <summary>
-        <h3>Plasma Capsem
-<img width="16" height="16" alt="plasma_capsem" src="https://github.com/user-attachments/assets/ecaeae4b-12cf-4a63-b193-be160b82bc97" />
+        <h3>Cobra Core Medal
+<img width="16" height="16" alt="cobra_medal" src="https://github.com/user-attachments/assets/3f4bb821-8a1a-40ff-978f-b102e2b5024c" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Inazuma Plasma Form</b>.
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Burakawani Combo and Cobra Head</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-<li>Get struck by lightning with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Void Capsem</a> in your inventory.
-<br>
-<br>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ab8f85c3-81ab-4e1d-9ae5-fa04e603c269" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Plasma Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Void Capsem</b></a>
+                Found in:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gara-Edo-Village">Gara Edo Village</a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Booster Capsem
-<img width="16" height="16" alt="booster_capsem" src="https://github.com/user-attachments/assets/6a38fe81-daab-4754-b334-05e32cd9dc16" />
+        <h3>Kame Core Medal
+<img width="16" height="16" alt="kame_medal" src="https://github.com/user-attachments/assets/16e34dd1-293c-486a-ab32-6462b3ae6028" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Plasma Booster Form</b>.
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Burakawani Combo and Kame Body</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/46220663-4611-48ec-a4f5-67bae7e806ee" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>CODE Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Zeroider Core</b></a>
+                Found in:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gara-Edo-Village">Gara Edo Village</a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Dualmare Capsem
-<img width="16" height="16" alt="dualmare_capsem" src="https://github.com/user-attachments/assets/4f3eb849-4609-4197-8eaa-ac8e078d19c8" />
+        <h3>Wani Core Medal
+<img width="16" height="16" alt="wani_medal" src="https://github.com/user-attachments/assets/96292f5b-4ae9-4933-a82e-161d35ef4c7d" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Catastrom and Orderm Forms</b>.
-<br>
-<br>
-           Having this item in your inventory gives you a chance to enter the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Warehouse">Nightmare Warehouse</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Burakawani Combo and Wani Legs</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/8a35bd82-c6fd-46a5-ad02-edc9ee82a7fb" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Impact Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Stream Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Recovery Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Wonder Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Plasma Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Booster Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Erase Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Extra Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Seven)</b></a>
+                Found in:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gara-Edo-Village">Gara Edo Village</a>
 </ul>
 </details>
-        <details>
-    <summary>
-        <h3>Exdreamrise Capsem
-<img width="16" height="16" alt="exdreamrise_capsem" src="https://github.com/user-attachments/assets/a22a7c08-cb96-4610-8378-c4e31f5b3db8" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Exdream Form</b> and to forge the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Zeztz Exdream Driver</b>.
-<br>
-<br>
-           Having this item in your inventory gives you a chance to enter the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/White-Nightmare-Garden">White Nightmare Garden</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/06038de3-aee3-49d8-9eda-8f86659df981" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Transform Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Wing Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Machinery Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Projection Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Barrier Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Gravity Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Darkness Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Shock Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Panic Capsem</b></a>
 </ul>
 </details>
-        <details>
+<details>
     <summary>
-        <h3>Agent Capsem
-<img width="16" height="16" alt="agent_capsem" src="https://github.com/user-attachments/assets/724254a1-915b-4f03-8831-b8c0cd201313" />
+        <h3>Bikaso Medals (Black)
+<img width="16" height="16" alt="sasori_medal" src="https://github.com/user-attachments/assets/18e69900-cd58-4e9b-9559-0ac72f898b28" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Agendream Form</b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/06038de3-aee3-49d8-9eda-8f86659df981" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Exdreamrise Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Zero)</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: One)</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Two)</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Three)</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Four)</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Five)</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Six)</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Agent Number Ring (Code Number: Seven)</b></a>
-</ul>
-</details>
         <details>
     <summary>
-        <h3>Heart of Impact Capsem
-<img width="16" height="16" alt="heart_of_impact_capsem" src="https://github.com/user-attachments/assets/7bee0ec2-5d09-446b-b567-688475d2fe72" />
+        <h3>Sasori Core Medal (Black)
+<img width="16" height="16" alt="sasori_medal" src="https://github.com/user-attachments/assets/cc34da91-908f-40e4-9731-b401532b8c94" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Heart of Impact Form</b>.
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Powered Up Core Boss Block</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (with the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Phantom Capsem</b></a> in your inventory)
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-(Mob)">Kamen Rider Core
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Advance Capsem
-<img width="16" height="16" alt="advance_capsem" src="https://github.com/user-attachments/assets/a5dc69d2-d43f-41ec-999d-84350c6ec7ea" />
+        <h3>Kani Core Medal (Black)
+<img width="16" height="16" alt="kani_medal" src="https://github.com/user-attachments/assets/b2a68c4a-193e-4b1f-a30c-7b5afca6e9ca" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Physicam Advance Form</b>.
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Powered Up Core Boss Block</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-(Mob)">Kamen Rider Core
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ebi Core Medal (Black)
+<img width="16" height="16" alt="ebi_medal" src="https://github.com/user-attachments/assets/362c6622-68ef-4199-9f17-a8995c8f7557" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Powered Up Core Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-(Mob)">Kamen Rider Core
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Bikaso Medals
+<img width="16" height="16" alt="ebi_new_medal" src="https://github.com/user-attachments/assets/90ad79ed-6921-4a31-8b4b-643391415111" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Ebi Core Medal
+<img width="16" height="16" alt="ebi_new_medal" src="https://github.com/user-attachments/assets/347c38a1-ff4a-442f-8144-a2097474dd11" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Bikaso Combo and Ebi Head</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Birth Driver X</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-Powered-Up">Powered Up Kamen Rider Core</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Kani Core Medal
+<img width="16" height="16" alt="kani_new_medal" src="https://github.com/user-attachments/assets/497aa9f7-f32c-4c3a-b926-30f1f3dc0e3f" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Bikaso Combo and Kani Body</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Birth Driver X</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-Powered-Up">Powered Up Kamen Rider Core</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Sasori Core Medal
+<img width="16" height="16" alt="sasori_new_medal" src="https://github.com/user-attachments/assets/a2931272-8ede-4706-9a02-32036e73ad77" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Bikaso Combo and Sasori Legs</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Birth Driver X</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-Powered-Up">Powered Up Kamen Rider Core</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Mukachiri Medals
+<img width="16" height="16" alt="mukade_medal" src="https://github.com/user-attachments/assets/97c7fafb-1c32-411a-a36f-cdf63532c420" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Mukade Core Medal
+<img width="16" height="16" alt="mukade_medal" src="https://github.com/user-attachments/assets/be1edbd5-94c1-4c6b-a25c-45d19caf5d31" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Mukachiri Combo and Mukade Head</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Goda Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Muchiri-(Mob)">Muchiri</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Hachi Core Medal
+<img width="16" height="16" alt="hachi_medal" src="https://github.com/user-attachments/assets/cc9088a4-8f60-49f2-af6b-912d6796b436" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Mukachiri Combo and Hachi Body</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Goda Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Muchiri-(Mob)">Muchiri</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ari Core Medal
+<img width="16" height="16" alt="ari_medal" src="https://github.com/user-attachments/assets/55d593d2-b4c7-42e2-b998-b3b0aa66c3fe" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Mukachiri Combo and Ari Legs</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Goda Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Muchiri-(Mob)">Muchiri</a>
+</ul>
+</details>
 </ul>
 </details>
 </ul>
