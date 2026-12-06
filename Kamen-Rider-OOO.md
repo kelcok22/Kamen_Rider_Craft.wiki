@@ -1012,9 +1012,9 @@ Alongside this effect, the player can <b>Right-Click</b> the <img width="16" hei
         <details>
             <summary>
                 <h3>Bikaso Combo
-                    <img width="16" height="16" alt="ebi_new_medal" src="https://github.com/user-attachments/assets/659d9292-95aa-410e-a4c5-e8f21ae12028" />
-                    <img width="16" height="16" alt="kani_new_medal" src="https://github.com/user-attachments/assets/ee8aa8cd-cb4e-4d3e-a345-5a96690ab1d5" />
                     <img width="16" height="16" alt="sasori_new_medal" src="https://github.com/user-attachments/assets/dc4c68cf-4a2a-4428-b19f-d7f22ef2f4b9" />
+                    <img width="16" height="16" alt="kani_new_medal" src="https://github.com/user-attachments/assets/ee8aa8cd-cb4e-4d3e-a345-5a96690ab1d5" />
+                    <img width="16" height="16" alt="ebi_new_medal" src="https://github.com/user-attachments/assets/82cb4063-a6b5-4e9a-bf9c-878eb9530990" />
                 </h3></summary>
             <ul>
                         <img width="249" height="531" alt="OOO Bikaso" src="https://github.com/user-attachments/assets/55c8ca07-53b7-4cc0-92b9-936b2648f43b" />
