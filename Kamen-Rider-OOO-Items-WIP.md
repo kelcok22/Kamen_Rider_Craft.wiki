@@ -367,6 +367,53 @@
 </details>
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Ancient Tatoba Medals
+<img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/f3c0c73d-082d-45f9-8be5-461461fd1435" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Ancient Taka Core Medal
+<img width="16" height="16" alt="taka_medal" src="https://github.com/user-attachments/assets/f3c0c73d-082d-45f9-8be5-461461fd1435" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Ancient Tatoba Combo and Ancient Taka Head</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">OOO Driver (Ancient OOO)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO-(Mob)">Kamen Rider Ancient OOO</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ancient Tora Core Medal
+<img width="16" height="16" alt="tora_medal" src="https://github.com/user-attachments/assets/f0f365d6-b489-43b6-b7fd-f1426728bd07" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Ancient Tatoba Combo and Ancient Tora Body</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">OOO Driver (Ancient OOO)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO-(Mob)">Kamen Rider Ancient OOO</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ancient Batta Core Medal
+<img width="16" height="16" alt="batta_medal" src="https://github.com/user-attachments/assets/0ffcc005-84af-4318-b03c-2ad6a9d77aa7" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Ancient Tatoba Combo and Ancient Batta Legs</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">OOO Driver (Ancient OOO)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO-(Mob)">Kamen Rider Ancient OOO</a>
+</ul>
+</details>
+</ul>
+</details>
 </ul>
 </details>
 <details>
