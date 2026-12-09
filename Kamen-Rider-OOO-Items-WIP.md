@@ -610,6 +610,100 @@
 </details>
 </ul>
 </details>
+<details>
+    <summary>
+        <h3>Saramiuo Medals
+<img width="16" height="16" alt="same_medal" src="https://github.com/user-attachments/assets/10f8ca13-d22f-48d0-8417-9b1d9a0af1b5" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Same Core Medal
+<img width="16" height="16" alt="same_medal" src="https://github.com/user-attachments/assets/ec30cccf-c383-4793-beb5-fa544ea2c129" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Saramiou Combo and Same Head</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Super GingaOh Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon-(Mob)">Kamen Rider Poseidon</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Kujira Core Medal
+<img width="16" height="16" alt="kujira_medal" src="https://github.com/user-attachments/assets/dd25175c-2bf0-48dd-90d9-54021047ecfe" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Saramiou Combo and Kujira Body</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Super GingaOh Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon-(Mob)">Kamen Rider Poseidon</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ookamiuo Core Medal
+<img width="16" height="16" alt="ookamiuo_medal" src="https://github.com/user-attachments/assets/37b02707-be5b-4d7f-bb2d-64294e985743" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Saramiou Combo and Ookamiuo Legs</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Super GingaOh Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon-(Mob)">Kamen Rider Poseidon</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Shigazeshi Medals
+<img width="16" height="16" alt="shika_medal" src="https://github.com/user-attachments/assets/68afaa6c-6b3d-40a6-bfd4-1c7353162286" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Shika Core Medal
+<img width="16" height="16" alt="shika_medal" src="https://github.com/user-attachments/assets/00a9981a-e74e-4fe5-81d8-aa87e11054d1" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shigazeshi Combo and Shika Head.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Foundation-X-Masquerade">Foundation X Masquerade</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Gazelle Core Medal
+<img width="16" height="16" alt="gazelle_medal" src="https://github.com/user-attachments/assets/78067079-f0d3-4207-a294-8575590b84e1" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shigazeshi Combo and Gazelle Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Foundation-X-Masquerade">Foundation X Masquerade</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ushi Core Medal
+<img width="16" height="16" alt="ushi_medal" src="https://github.com/user-attachments/assets/d3e33d1c-41ef-428a-8e66-a13ce802d8c5" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shigazeshi Combo and Ushi Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Foundation-X-Masquerade">Foundation X Masquerade</a>
+</ul>
+</details>
+</ul>
+</details>
 </ul>
 </details>
 <details>
