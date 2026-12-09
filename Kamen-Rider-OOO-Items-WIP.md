@@ -1,6 +1,6 @@
 ### This page goes over the items for <b>Kamen Rider OOO.</b>
 
-<details>
+<details>shi
     <summary>
         <h3>Cell Medal
 <img width="16" height="16" alt="cellmedal" src="https://github.com/user-attachments/assets/efdb50da-d062-4fb3-8441-eb85116ede4e" />
@@ -700,6 +700,499 @@
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Foundation-X-Masquerade">Foundation X Masquerade</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Seishirogin Medals
+<img width="16" height="16" alt="seiuchi_medal" src="https://github.com/user-attachments/assets/02e11818-3103-4b5b-9e60-7b8201960683" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Seiuchi Core Medal
+<img width="16" height="16" alt="seiuchi_medal" src="https://github.com/user-attachments/assets/02e11818-3103-4b5b-9e60-7b8201960683" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Seishirogin Combo and Seiuchi Head.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Shirokuma Core Medal
+<img width="16" height="16" alt="shirokuma_medal" src="https://github.com/user-attachments/assets/3ef312b6-71f1-4bd4-ba92-efcaa4f74ebd" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Seishirogin Combo and Shirokuma Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Penguin Core Medal
+<img width="16" height="16" alt="penguin_medal" src="https://github.com/user-attachments/assets/49b1d65c-8221-493f-8cfc-99a9b39117a7" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Seishirogin Combo and Penguin Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Non-Combo Medals
+<img width="16" height="16" alt="kangaroo_medal" src="https://github.com/user-attachments/assets/8fb9f6df-fb57-4d97-8d18-f73f89c07ec6" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Kangaroo Core Medal
+<img width="16" height="16" alt="kangaroo_medal" src="https://github.com/user-attachments/assets/ff3fa036-d335-47c0-9cb7-d8b6cb7694b6" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Takagaruba Combo, Takatoragaru Combo, Kangaroo Body, and Kangaroo Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Knight-Soldier">Knight Soldier</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Panda Core Medal
+<img width="16" height="16" alt="panda_medal" src="https://github.com/user-attachments/assets/1aa25890-89c0-49cb-9add-06d85af01985" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Takapanba Combo and Panda Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Knight-Soldier">Knight Soldier</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Yadokari Core Medal
+<img width="16" height="16" alt="yadokari_medal" src="https://github.com/user-attachments/assets/9d951a31-7b3b-4e80-926d-e57e56213a0f" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Takayadoba Combo and Yadokari Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Knight-Soldier">Knight Soldier</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Super Tatoba Medals
+<img width="16" height="16" alt="super_taka_medal" src="https://github.com/user-attachments/assets/28021f00-4699-4711-b3d3-435af6ca24d1" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Super Taka Core Medal
+<img width="16" height="16" alt="super_taka_medal" src="https://github.com/user-attachments/assets/69d81e4d-e53d-4ce2-857d-067de36db254" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Super Tatoba Combo and Super Taka Head.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/3c105e57-f174-4611-a636-42153e6b2814" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Taka Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kuwagata Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Lion Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Sai Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Shachi Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Ptera Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cobra Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Goda Mukade Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Ebi Core Medal</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Super Tora Core Medal
+<img width="16" height="16" alt="super_tora_medal" src="https://github.com/user-attachments/assets/e2a82464-c608-434c-bd23-4db75520773d" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Super Tatoba Combo and Super Tora Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/a0b2b563-62c8-4163-8c56-d54628f1746e" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Tora Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kamakiri Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Gorilla Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kujaku Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Unagi Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Tricera Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kame Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Goda Hachi Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kani Core Medal</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Super Batta Core Medal
+<img width="16" height="16" alt="super_batta_medal" src="https://github.com/user-attachments/assets/59bc35e9-590d-4885-9c6d-50e5133b3269" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Super Tatoba Combo and Super Batta Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/cdbb1fd4-7f40-4ca1-b3a7-a32cae46d5b1" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Batta Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cheetah Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Zou Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Condor Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Tako Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Tyranno Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Wani Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Goda Ari Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Sasori Core Medal</b></a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Tajador Eternity Medals
+<img width="16" height="16" alt="taka_eternity_medal" src="https://github.com/user-attachments/assets/78388be2-6c49-4f21-b16f-281bf8745b87" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Taka Eternity Core Medal
+<img width="16" height="16" alt="taka_eternity_medal" src="https://github.com/user-attachments/assets/15a79659-fd9a-4074-b810-b60299f61239" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo Eternity and Taka Eternity Head.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/11aaf281-89c6-4698-b34e-ef623663b507" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Taka Core Medals</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cracked Taka Core Medal</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Kujaku Eternity Core Medal
+<img width="16" height="16" alt="kujaku_eternity_medal" src="https://github.com/user-attachments/assets/da4349e4-23ad-4315-b9ed-7a8da401d81b" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo Eternity and Kujaku Eternity Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7149ce8d-793c-4c44-b3da-b827e9fe408a" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kujaku Core Medals</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cracked Taka Core Medal</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Condor Eternity Core Medal
+<img width="16" height="16" alt="condor_eternity_medal" src="https://github.com/user-attachments/assets/2067411b-7d9f-4c40-a708-8191ddb61776" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo Eternity and Condor Eternity Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/396d61f6-9403-4f8d-bc05-6c185ef3b75a" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Condor Core Medals</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cracked Taka Core Medal</b></a>
+</ul>
+</details>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Special Core Medals
+<img width="16" height="16" alt="mukade_goda_medal" src="https://github.com/user-attachments/assets/9f94e73a-0be4-4a95-b7ea-81ae6773f7a3" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Goda Core Medals
+<img width="16" height="16" alt="mukade_goda_medal" src="https://github.com/user-attachments/assets/7797b755-5a9e-4d3c-95b3-c2147191a728" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Goda Mukade Core Medal
+<img width="16" height="16" alt="mukade_goda_medal" src="https://github.com/user-attachments/assets/2b99b24d-c948-4d8e-af07-4b11d29e8fd8" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">OOO Driver (Goda)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Goda-(Mob)">Kamen Rider Goda</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Goda Hachi Core Medal
+<img width="16" height="16" alt="hachi_goda_medal" src="https://github.com/user-attachments/assets/31a22328-e2be-4f22-9a1a-facc3a0eba02" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">OOO Driver (Goda)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Goda-(Mob)">Kamen Rider Goda</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Goda Ari Core Medal
+<img width="16" height="16" alt="ari_goda_medal" src="https://github.com/user-attachments/assets/5a67bbb9-6a6f-4644-aa47-a7295616d4b8" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">OOO Driver (Goda)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Goda-(Mob)">Kamen Rider Goda</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Love Medals
+<img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/add5ab62-5a59-428c-b9da-a8453d126db2" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Love Core Medal (Head)
+<img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/fbd2c0ed-196f-4565-9eab-96a1bb29cca6" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Renai Combo and Love Head.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Gashapon Capsule (Valentines)</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Love Core Medal (Torso)
+<img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/fbd2c0ed-196f-4565-9eab-96a1bb29cca6" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Renai Combo and Love Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Gashapon Capsule (Valentines)</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Love Core Medal (Legs)
+<img width="16" height="16" alt="love_medal" src="https://github.com/user-attachments/assets/fbd2c0ed-196f-4565-9eab-96a1bb29cca6" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Renai Combo and Love Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Gashapon Capsule (Valentines)</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Tajadol Medals (Blokees Ver.)
+<img width="16" height="16" alt="blokees_taka_medal" src="https://github.com/user-attachments/assets/bccf7092-62d6-4da4-904e-c40b7627b74e" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Taka Core Medal (Blokees)
+<img width="16" height="16" alt="blokees_taka_medal" src="https://github.com/user-attachments/assets/76533688-b9a4-4f36-a84c-d6fb3fe7b06a" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo (Blokees Ver.) and Taka Head (Blokees).</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Kujaku Core Medal (Blokees)
+<img width="16" height="16" alt="blokees_kujaku_medal" src="https://github.com/user-attachments/assets/d40ac4d2-f5e7-48b4-b90f-98d6bc66b712" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo (Blokees Ver.) and Kujaku Body (Blokees).</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Condor Core Medal (Blokees)
+<img width="16" height="16" alt="blokees_condor_medal" src="https://github.com/user-attachments/assets/89afb7c9-bf02-4f29-8bd1-6ba7c9586dd4" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo (Blokees Ver.) and Condor Legs (Blokees).</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Legend Rider Medals
+<img width="16" height="16" alt="x_medal" src="https://github.com/user-attachments/assets/467cbb6c-aa2e-4447-9bb6-a9c70f1f5cd0" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>X Core Medal
+<img width="16" height="16" alt="x_medal" src="https://github.com/user-attachments/assets/e301de43-5a2b-4251-8d9d-99e425689e7a" />
+</h3></summary>
+    <ul>
+           If the player has the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">O Scanner</a></b> in their inventory, then a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Rider-Summon">Rider Summon</a></b> transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X">Kamen Rider X</a></b>, and wielding the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Weapons">Ridol Stick</a></b> will spawn.
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6ec5a435-1222-4533-8cbc-8cca40d6ae11" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-X-Items"><b>Ridol Core</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Amazon Core Medal
+<img width="16" height="16" alt="amazon_medal" src="https://github.com/user-attachments/assets/ee3f53c5-f248-415f-af31-4bbd0b2d810c" />
+</h3></summary>
+    <ul>
+           If the player has the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">O Scanner</a></b> in their inventory, then a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Rider-Summon">Rider Summon</a></b> transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon">Kamen Rider Amazon</a>'s Base Form</b> will spawn.
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/335550f6-dec6-4194-b004-d7411200bedb" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon-Items"><b>Condorer Wheel</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Stronger Core Medal
+<img width="16" height="16" alt="stronger_medal" src="https://github.com/user-attachments/assets/9b403b00-bb02-44e8-bc95-bb1384708a82" />
+</h3></summary>
+    <ul>
+           If the player has the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">O Scanner</a></b> in their inventory, then a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Rider-Summon">Rider Summon</a></b> transformed into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger">Kamen Rider Stronger</a>'s Base Form</b> will spawn.
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/36a89739-8172-4d03-9577-952ad6285a57" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Stronger-Items"><b>Electrer Core</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Habataki Core Medal
+<img width="16" height="16" alt="habataki_medal" src="https://github.com/user-attachments/assets/9cb46fa9-33e8-4258-a414-a441584c5e10" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Legend Tatoba Combo and Habataki Head.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/33554396-9ab9-4bd4-888e-8171dfb366ae" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onsa (Habataki)</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Tiger Core Medal
+<img width="16" height="16" alt="taiga_medal" src="https://github.com/user-attachments/assets/e24db788-f89d-4c9b-b8bf-ea7abb15d9ab" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Legend Tatoba Combo and Tiger Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6c8db7be-3b1c-4bdc-8b48-9258ca5b1f95" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items"><b>Destwilder Advent Card</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Ichigo Core Medal
+<img width="16" height="16" alt="ichigo_medal" src="https://github.com/user-attachments/assets/d26edb82-b4f9-41bf-bb86-03863b7291d0" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Legend Tatoba Combo and Ichigo Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/74440eb1-2673-442a-af89-04cde746e18f" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Typhoon Core</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Imagin Core Medal
+<img width="16" height="16" alt="imagin_medal" src="https://github.com/user-attachments/assets/09d5af92-9013-411d-be58-f7c13c684425" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tamashiy Combo and Imagin Body.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/47190e09-657b-42ce-b123-c32e2c84f812" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Den-O-Items"><b>Rider Ticket Momotaros</b></a>
 </ul>
 </details>
 </ul>
