@@ -2400,28 +2400,76 @@ Crafted with:
         <details>
     <summary>
         <h3>Ridevendor
-<img width="16" height="16" alt="code_zeroider_spawn_egg" src="https://github.com/user-attachments/assets/7749db34-f6b8-4fa8-b059-eb3d082d6eca" />
+<img width="16" height="16" alt="ridevendor_spawn_egg" src="https://github.com/user-attachments/assets/05a4ecda-af81-42fc-a962-ae5659c743d6" />
 </h3></summary>
     <ul>
            Spawns the<b> Ridevendor</b> when Right-Clicked.
 <br>
-<img width="445" height="448" alt="Code Zeroider" src="https://github.com/user-attachments/assets/32f5c6b8-c18f-4ff2-b63d-8cd65da413d1" />
+<br>
+<img width="441" height="415" alt="ridevendor" src="https://github.com/user-attachments/assets/27802258-4b74-432b-9376-231ec18024d1" />
 <br>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness-(Mob)">Zeztz Darkness Nightmare</a>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/51cb2730-b214-4e1f-ad4c-18558e991f62" />
+<br>
+Crafted with:
+<li> 3 <b>Sticks</b></li>
+<li> 1 <b>String</b></li>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Tomorrow's Underwear</b></li>
     </ul>
         <details>
     <summary>
-        <h3>Zero
-<img width="16" height="16" alt="code_zeroider_spawn_egg" src="https://github.com/user-attachments/assets/7749db34-f6b8-4fa8-b059-eb3d082d6eca" />
+        <h3>Vending Machine Mode
+<img width="16" height="16" alt="ridevendor_spawn_egg" src="https://github.com/user-attachments/assets/05a4ecda-af81-42fc-a962-ae5659c743d6" />
 </h3></summary>
     <ul>
-            The <b>Code Zeroider</b> will transform into <b>Zero</b> when <b>Shift Right Clicked</b>.
+            The <b>Ridevendor</b> will transform into <b>Vending Machine Mode</b> when <b>Shift Right Clicked</b>.
 <br>
-<img width="279" height="537" alt="Zero" src="https://github.com/user-attachments/assets/e8649653-d909-4c08-97af-5bdfd8e183c0" />
 <br>
+<img width="271" height="492" alt="ridevendor machine" src="https://github.com/user-attachments/assets/9cbc98ab-26b0-47e9-8387-7cf48fd57b7d" />
+<br>
+<br>
+           Right Clicking on the Ridevendor while in this mode will drop a random <b>Candroid</b>.
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        <img width="16" height="16" alt="taka_candroid" src="https://github.com/user-attachments/assets/c3e33fbf-43c8-42a8-9a73-b0a25369d829" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Taka Candroid</b></a> (17%)</li>
+                    <li>
+                        <img width="16" height="16" alt="tako_candroid" src="https://github.com/user-attachments/assets/335a78f0-fcd2-439d-abbc-9c60805cd248" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Tako Candroid</b></a> (13%)</li>
+                    <li>
+                        <img width="16" height="16" alt="batta_candroid" src="https://github.com/user-attachments/assets/99dd1c8d-85d5-453b-bed7-c6b299ecd5ba" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Batta Candroid</b></a> (13%)</li>
+                    <li>
+                        <img width="16" height="16" alt="tora_candroid" src="https://github.com/user-attachments/assets/5947511f-85a4-4d3a-bdb3-74d58146968b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Tora Candroid</b></a> (10%)</li>
+                    <li>
+                        <img width="16" height="16" alt="denkiunagi_candroid" src="https://github.com/user-attachments/assets/7e7542c9-a89c-4888-9543-d8f3ebdfb76b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Denkiunagi Candroid</b></a> (10%)</li>
+                    <li>
+                        <img width="16" height="16" alt="gorilla_candroid" src="https://github.com/user-attachments/assets/2a10bd74-b0de-4543-92b2-07675cfda436" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Gorilla Candroid</b></a> (10%)</li>
+                    <li>
+                        <img width="16" height="16" alt="kujaku_candroid" src="https://github.com/user-attachments/assets/2ac7674e-b53e-43ac-a712-317225788d82" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Kujaku Candroid</b></a> (10%)</li>
+                    <li>
+                        <img width="16" height="16" alt="ptera_candroid" src="https://github.com/user-attachments/assets/7e87a40f-b2c5-4014-816a-626a58d8bd73" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Ptera Candroid</b></a> (7%)</li>
+                    <li>
+                        <img width="16" height="16" alt="torikera_candroid" src="https://github.com/user-attachments/assets/1d15cc88-0f66-4b59-9d99-57499ec9793d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Torikera Candroid</b></a> (7%)</li>
+                    <li>
+                        <img width="16" height="16" alt="furifuri_candroid" src="https://github.com/user-attachments/assets/5f377eb2-f74e-4627-b703-b84206d9b91c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Furifuri Candroid</b></a> (3%)</li>
+</ul>
+</details>
+            <div></div>
+</details>
+        <details>
+    <summary>
+        <h3>ToRidevendor
+<img width="16" height="16" alt="toridevendor_spawn_egg" src="https://github.com/user-attachments/assets/11c83f65-f31f-4909-9f33-53bf75521c22" />
+</h3></summary>
+    <ul>
+            The <b>Ridevendor</b> will transform into <b>Vending Machine Mode</b> when <b>Right Clicked with the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Tora Candroid</a></b>.
+<br>
+<br>
+<img width="544" height="458" alt="toridevendor" src="https://github.com/user-attachments/assets/73b10db5-a2c8-44ab-9b2b-883557e869cf" />
             <div></div>
 </details>
 </details>
