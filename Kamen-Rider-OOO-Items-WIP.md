@@ -43,7 +43,7 @@
 </details>
 <details>
     <summary>
-        <h3>Cell Medal Alloy
+        <h3>Cell Alloy Ingot
 <img width="16" height="16" alt="cell_alloy_ingot" src="https://github.com/user-attachments/assets/a48997ce-fd08-43d0-95e5-3e414da66a7d" />
 </h3></summary>
     <ul>
@@ -2001,6 +2001,429 @@ Item is currently unobtainable.
                 Drops from:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
 </ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Cores
+<img width="16" height="16" alt="birth_core" src="https://github.com/user-attachments/assets/11c15f74-f85f-43d2-a8c1-a9b436de6aaa" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Birth Core
+<img width="16" height="16" alt="birth_core" src="https://github.com/user-attachments/assets/5089ca73-32c6-492d-bcde-c5db6048720d" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Birth Driver</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ac244d51-7e1c-4a46-9586-5ed9a875ebba" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuit</b></a>
+<li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Alloy Ingot</b></a>
+<li> 4 <b>Redstone Dust</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Proto Birth Core
+<img width="16" height="16" alt="proto_birth_core" src="https://github.com/user-attachments/assets/5279396f-9ebb-4b55-9365-7e288b6a62fe" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Birth Driver (Proto Type)</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/acf0f117-1a14-45e5-8aec-a53d1aa5e867" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Birth Core</b></a>
+<li> 8 <b>Redstone Dust</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>ReBirth Core
+<img width="16" height="16" alt="rebirth_core" src="https://github.com/user-attachments/assets/95fdef2e-155b-4bde-a79f-2fed06cc5076" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">ReBirth Driver</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/50f20754-7b24-4610-bfee-bf215b3eacc8" />
+<br>
+Crafted with:
+<li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Birth Core</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Ebi Core Medal (Black)</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kani Core Medal (Black)</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Sasori Core Medal (Black)</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Wizard-Items"><b>Red Magic Stone</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Absorption Core
+<img width="16" height="16" alt="greeed_absorption_core" src="https://github.com/user-attachments/assets/cad3a133-f1ea-4414-ad18-b578e74491d6" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO">Kamen Rider Ancient OOO's</a> Greeed Absorption Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Goda Boss Block</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO-(Mob)">Kamen Rider Ancient OOO
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Aqua Core
+<img width="16" height="16" alt="aqua_core" src="https://github.com/user-attachments/assets/9d8f1ff5-e687-4e92-8381-40b8e869c6e9" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Aqua Driver</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon-(Mob)">Kamen Rider Poseidon
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Medal Containers
+<img width="16" height="16" alt="purple_medals_opened" src="https://github.com/user-attachments/assets/5b67d448-668f-4aad-a72d-dafe1cc29ccd" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Sealed Medal Container
+<img width="16" height="16" alt="purple_medals_sealed" src="https://github.com/user-attachments/assets/7a07aaa3-0995-4012-9e0f-23ad6a155d09" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Opened Medal Container</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Found in:
+<li><b>Nether Fortress Chests</b>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Open Medal Container
+<img width="16" height="16" alt="purple_medals_opened" src="https://github.com/user-attachments/assets/4700e3de-9071-463d-ac92-9e3433f18962" />
+</h3></summary>
+    <ul>
+           As soon as this item enters the players inventory, it will transform into an <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Empty Medal Container</a></b> and drop <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Putotyra Core Medals</a>.</b>
+<br>
+<br>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+                    <li>
+                        0-3 <img width="16" height="16" alt="ptera_medal" src="https://github.com/user-attachments/assets/719c73a5-888b-4d8e-82e2-867d19facf2b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Ptera Medals</b></a></li>
+                    <li>
+                        0-2 <img width="16" height="16" alt="tricera_medal" src="https://github.com/user-attachments/assets/07af007d-3ed6-4e76-86ce-14adf06eac6e" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Tricera Medals</b></a></li>
+                    <li>
+                        0-2 <img width="16" height="16" alt="tyranno_medal" src="https://github.com/user-attachments/assets/569d2754-6a06-4489-a281-d8d7ee26298a" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b> Tyranno Medals</b></a></li>
+</ul>
+</details>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c43a74be-4fa4-4ffb-8a0f-1a82f42516eb" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Sealed Medal Container</b></a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Empty Medal Container
+<img width="16" height="16" alt="purple_medals_empty" src="https://github.com/user-attachments/assets/a3c49fa6-a35d-49ba-bb8e-b41d02bc49f8" />
+</h3></summary>
+    <ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+<li>Having the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Opened Medal Container</b></a> enter the players inventory.</li>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Candroids
+<img width="16" height="16" alt="taka_candroid" src="https://github.com/user-attachments/assets/07c9d753-56e6-4854-9244-8fb3c8ed8879" />
+</h3></summary>
+    <ul>
+<li>Health: 40</li>
+<br>
+<li>Damage: 2</li>
+<br>
+By default, all Candroids (Except for Furifuri) will attack nearby hostile mobs, if not in <b>Can Mode</b>, which is accessed through <b>Right-Clicking</b> the Candroid.
+<details>
+<br>
+    <summary>
+        <h3>Taka Candroid
+<img width="16" height="16" alt="taka_candroid" src="https://github.com/user-attachments/assets/07c9d753-56e6-4854-9244-8fb3c8ed8879" />
+</h3></summary>
+    <ul>
+<img width="143" height="266" alt="taka_can" src="https://github.com/user-attachments/assets/dc7ccb76-2eb6-4653-9832-7a5bec20ac33" />
+<img width="493" height="278" alt="taka_can_active" src="https://github.com/user-attachments/assets/8153aa7a-4950-4793-af9c-ed713484258d" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Tako Candroid
+<img width="16" height="16" alt="tako_candroid" src="https://github.com/user-attachments/assets/c928e33f-0666-45a0-ae07-48847a5ffb45" />
+</h3></summary>
+    <ul>
+<img width="144" height="239" alt="tako_can" src="https://github.com/user-attachments/assets/ddcd6b50-7c88-4727-8860-f316f4681515" />
+<img width="486" height="281" alt="tako_can_active" src="https://github.com/user-attachments/assets/5051f8ed-779b-4ebc-aeda-2725765262fb" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Batta Candroid
+<img width="16" height="16" alt="batta_candroid" src="https://github.com/user-attachments/assets/c5944f3c-472b-4811-9dd9-0ad7440c80cd" />
+</h3></summary>
+    <ul>
+<img width="142" height="266" alt="batta_can" src="https://github.com/user-attachments/assets/82b1f471-c1b0-4fd2-a1dc-5366dbc91cff" />
+<img width="307" height="332" alt="batta_can_active" src="https://github.com/user-attachments/assets/5d0b6ee1-be9d-46d7-9096-6723da74ff76" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Tora Candroid
+<img width="16" height="16" alt="tora_candroid" src="https://github.com/user-attachments/assets/8380df50-bd8b-41e4-a4a6-af6f6c9e5a66" />
+</h3></summary>
+    <ul>
+<img width="142" height="267" alt="tora_can" src="https://github.com/user-attachments/assets/cd01212e-82a0-4f03-b6bc-f6b1dd9fbfc2" />
+<img width="248" height="271" alt="Tora_can_active" src="https://github.com/user-attachments/assets/f550dec7-92e4-4681-bddb-e30036d60bb8" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Denkiunagi Candroid
+<img width="16" height="16" alt="denkiunagi_candroid" src="https://github.com/user-attachments/assets/385003ae-7e1b-46ae-9408-fbc94e28e10b" />
+</h3></summary>
+    <ul>
+<img width="142" height="266" alt="unagi_can" src="https://github.com/user-attachments/assets/2d0f8666-567b-4f25-b045-0eb8dde6101c" />
+<img width="637" height="384" alt="unagi_can_active" src="https://github.com/user-attachments/assets/6c49f59e-b586-4b98-b9f7-b3d72e2b01c4" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Gorilla Candroid
+<img width="16" height="16" alt="gorilla_candroid" src="https://github.com/user-attachments/assets/13f0d108-24c2-4907-a9eb-b19ecf787671" />
+</h3></summary>
+    <ul>
+<img width="143" height="267" alt="gorilla_can" src="https://github.com/user-attachments/assets/955eb958-88ad-4b7f-b451-4de2a9c7a937" />
+<img width="284" height="275" alt="gorilla_can_active" src="https://github.com/user-attachments/assets/d3f24d4a-ea36-41a1-97f6-81c5fdbd4c36" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Kujaku Candroid
+<img width="16" height="16" alt="kujaku_candroid" src="https://github.com/user-attachments/assets/231c44ad-e77d-4ea6-98cc-9c744b5c017c" />
+</h3></summary>
+    <ul>
+<img width="142" height="266" alt="kujaku_can_closed" src="https://github.com/user-attachments/assets/bba46925-fd7c-4b49-b439-4ef0252ec78b" />
+<img width="253" height="323" alt="kujaku_can" src="https://github.com/user-attachments/assets/c079d67d-b0a2-4ea1-b7e8-0221d005a3a9" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Ptera Candroid
+<img width="16" height="16" alt="ptera_candroid" src="https://github.com/user-attachments/assets/b7dcc545-8b3c-47a0-af94-d99ae2cb8f39" />
+</h3></summary>
+    <ul>
+<img width="142" height="266" alt="ptera_can" src="https://github.com/user-attachments/assets/745f9261-fbb1-4428-ae01-a98d1864d882" />
+<img width="547" height="296" alt="ptera_can_active" src="https://github.com/user-attachments/assets/befccbc6-1641-482b-937c-ff205664ac66" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Torikera Candroid
+<img width="16" height="16" alt="torikera_candroid" src="https://github.com/user-attachments/assets/ebc26bb4-f628-4d0b-9f6e-084ff5e5a82f" />
+</h3></summary>
+    <ul>
+<img width="142" height="270" alt="tricera_can" src="https://github.com/user-attachments/assets/9c2b918f-01b1-4cd3-9e88-c17ac04c39b8" />
+<img width="337" height="252" alt="Tricera_Can_active" src="https://github.com/user-attachments/assets/18bc2a25-2528-4112-b796-6d9958adc7a8" />
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+<details>
+<br>
+    <summary>
+        <h3>Furifuri Candroid
+<img width="16" height="16" alt="furifuri_candroid" src="https://github.com/user-attachments/assets/dc591703-70b8-4338-a51c-f7b32e4269a9" />
+</h3></summary>
+    <ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items">Ridevendor (Vending Machine Mode)
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Other Items
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/d8b1688a-a578-407b-bf94-d19c9016976d" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>O Medal Holder
+<img width="16" height="16" alt="o_medal_holder" src="https://github.com/user-attachments/assets/fe443e02-210d-4d7e-ab1a-466efb274ece" />
+</h3></summary>
+    <ul>
+           Used to Hold <b>24 Stacks of Standard, Foundation X, or Zeus Core Medals:</b>
+<br>
+<br>
+<img width="348" height="361" alt="image" src="https://github.com/user-attachments/assets/4d39304f-be01-4450-8eb4-09f6e8844868" />
+<br>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1280d360-5931-451a-83e5-a35db77bfea4" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Storage Case</b></li>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b></li>
+</details>
+<details>
+    <summary>
+        <h3>O Scanner
+<img width="16" height="16" alt="o_scanner" src="https://github.com/user-attachments/assets/d8b1688a-a578-407b-bf94-d19c9016976d" />
+</h3></summary>
+    <ul>
+           Used to access special effects with these <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO"><b>Kamen Rider OOO</a> Combos:</b>
+<br>
+<li><b>Tajadol Combo</b></li> 
+<li><b>Latorartar Combo</b></li> 
+<li><b>Gatakiriba Combo</b></li> 
+<li><b>Sagohzo Combo</b></li> 
+<li><b>Shauta Combo</b></li> 
+<li><b>Putotyra Combo</b></li> 
+<li><b>Burakawani Combo</b></li> 
+<li><b>Super Tatoba Combo</b></li> 
+<li><b>Tajadol Combo Eternity</b></li> 
+<li><b>Tajadol Combo (Blokees Ver.)</b></li> 
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/32bb12e7-1fa6-44a4-be98-182f45cabf14" />
+<br>
+Crafted with:
+<li> 1 <b>Ender Pearl</b></li>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b></li>
+</details>
+<details>
+    <summary>
+        <h3>Tomorrow's Underwear
+<img width="16" height="16" alt="tomorrows_underwear" src="https://github.com/user-attachments/assets/8b49c903-f816-4f17-86ef-ce4b2695ee49" />
+</h3></summary>
+    <ul>
+           Used to craft <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Tomorrow's Underwear on a Stick</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Gashapon Capsule
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Tomorrow's Underwear on a Stick
+<img width="16" height="16" alt="tomorrows_underwear_on_a_stick" src="https://github.com/user-attachments/assets/4671cd25-0efd-4f2c-a89e-686e60d2f219" />
+</h3></summary>
+    <ul>
+           Having this item in the players inventory will prevent them from getting the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Negative-Effects"><b>Greeed Effect</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/51cb2730-b214-4e1f-ad4c-18558e991f62" />
+<br>
+Crafted with:
+<li> 3 <b>Sticks</b></li>
+<li> 1 <b>String</b></li>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Tomorrow's Underwear</b></li>
+</details>
+        <details>
+    <summary>
+        <h3>Ridevendor
+<img width="16" height="16" alt="code_zeroider_spawn_egg" src="https://github.com/user-attachments/assets/7749db34-f6b8-4fa8-b059-eb3d082d6eca" />
+</h3></summary>
+    <ul>
+           Spawns the<b> Ridevendor</b> when Right-Clicked.
+<br>
+<img width="445" height="448" alt="Code Zeroider" src="https://github.com/user-attachments/assets/32f5c6b8-c18f-4ff2-b63d-8cd65da413d1" />
+<br>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness-(Mob)">Zeztz Darkness Nightmare</a>
+    </ul>
+        <details>
+    <summary>
+        <h3>Zero
+<img width="16" height="16" alt="code_zeroider_spawn_egg" src="https://github.com/user-attachments/assets/7749db34-f6b8-4fa8-b059-eb3d082d6eca" />
+</h3></summary>
+    <ul>
+            The <b>Code Zeroider</b> will transform into <b>Zero</b> when <b>Shift Right Clicked</b>.
+<br>
+<img width="279" height="537" alt="Zero" src="https://github.com/user-attachments/assets/e8649653-d909-4c08-97af-5bdfd8e183c0" />
+<br>
+            <div></div>
+</details>
 </details>
 </ul>
 </details>
