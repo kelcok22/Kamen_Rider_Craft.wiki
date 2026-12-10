@@ -1,6 +1,6 @@
 ### This page goes over the items for <b>Kamen Rider OOO.</b>
 
-<details>shi
+<details>
     <summary>
         <h3>Cell Medal
 <img width="16" height="16" alt="cellmedal" src="https://github.com/user-attachments/assets/efdb50da-d062-4fb3-8441-eb85116ede4e" />
@@ -39,6 +39,24 @@
                 Found in:
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gara-Edo-Village">Gara Edo Village</a>
 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kougami-Foundation">Kougami Foundation</a>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Cell Medal Alloy
+<img width="16" height="16" alt="cell_alloy_ingot" src="https://github.com/user-attachments/assets/a48997ce-fd08-43d0-95e5-3e414da66a7d" />
+</h3></summary>
+    <ul>
+           Used to craft the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Cell Medal Programmer</b>.</a>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Created by:
+<br>
+<br>
+<img width="266" height="181" alt="image" src="https://github.com/user-attachments/assets/a6af1f15-75d9-4f68-afb5-6afb5662b8dc" />
+<br>
+<br>
+<li>Smelting a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>.
 </ul>
 </details>
 <details>
@@ -1197,41 +1215,134 @@ Crafted with:
 </details>
 </ul>
 </details>
-</ul>
-</details>
 <details>
     <summary>
-        <h3>Extra Form Capsems
-<img width="16" height="16" alt="zeztz_and_code_zeroider_capsem" src="https://github.com/user-attachments/assets/4d522334-c7da-48d0-abe8-532dae1331e0" />
+        <h3>Shocker Core Medals
+<img width="16" height="16" alt="shocker_medal" src="https://github.com/user-attachments/assets/0fb1e0c7-92bb-4b3a-91aa-760d3d434f09" />
 </h3></summary>
     <ul>
         <details>
     <summary>
-        <h3>Zeztz & CODE Zeroider Capsem
-<img width="16" height="16" alt="zeztz_and_code_zeroider_capsem" src="https://github.com/user-attachments/assets/4d522334-c7da-48d0-abe8-532dae1331e0" />
+        <h3>Shocker Core Medal
+<img width="16" height="16" alt="shocker_medal" src="https://github.com/user-attachments/assets/0fb1e0c7-92bb-4b3a-91aa-760d3d434f09" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Impact Zeroider Form</b>.
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tamashiy Combo and Shocker Legs</b>, and to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Six Group OOO Driver</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/45a90a2d-dcb9-42dd-9d65-f930104e6ece" />
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+<br>
+<br>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/38e76ab0-3869-469f-95f9-f06dbc12eeac" />
 <br>
 Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Impact Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Booster Capsem</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medal</b></a>
+<li> 3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-(1971)-Items"><b>Shocker Emblem</b></a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Charge Capsem
-<img width="16" height="16" alt="charge_capsem" src="https://github.com/user-attachments/assets/2e4a197a-5829-42b5-ab33-398780d7b7d4" />
+        <h3>Gel Shocker Core Medal
+<img width="16" height="16" alt="gel_shocker_medal" src="https://github.com/user-attachments/assets/31c7effc-6913-48dc-b250-2757fc1760bc" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Visions Form</b>.
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Six Group OOO Driver</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-                Found in:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow">Stageshow</a>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Destron Core Medal
+<img width="16" height="16" alt="destron_medal" src="https://github.com/user-attachments/assets/85f93fef-8232-46d6-90af-83fa33b62c6c" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Six Group OOO Driver</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>G.O.D. Core Medal
+<img width="16" height="16" alt="god_medal" src="https://github.com/user-attachments/assets/7c70c828-b548-40b7-a69e-c5a302a675b5" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Six Group OOO Driver</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Garanda Core Medal
+<img width="16" height="16" alt="garanda_medal" src="https://github.com/user-attachments/assets/6a72af46-5dd4-46c9-8714-22c1a2269373" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Six Group OOO Driver</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Delza Core Medal
+<img width="16" height="16" alt="delza_medal" src="https://github.com/user-attachments/assets/d2112fe9-d005-4223-97be-e144dea3c64a" />
+</h3></summary>
+    <ul>
+           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor">Six Group OOO Driver</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Neo Shocker Core Medal
+<img width="16" height="16" alt="neo_shocker_medal" src="https://github.com/user-attachments/assets/e7a56ab1-c446-4c77-8be8-3da791a2c673" />
+</h3></summary>
+    <ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Jin Dogma Core Medal
+<img width="16" height="16" alt="jin_dogma_medal" src="https://github.com/user-attachments/assets/996078a1-60c6-4bdf-8e28-66281b652b0a" />
+</h3></summary>
+    <ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Badan Core Medal
+<img width="16" height="16" alt="badan_medal" src="https://github.com/user-attachments/assets/91554e01-6134-4b05-9b67-cbf98888d3ff" />
+</h3></summary>
+    <ul>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</ul>
+</details>
 </ul>
 </details>
 </ul>
@@ -1239,82 +1350,289 @@ Crafted with:
 </details>
 <details>
     <summary>
-        <h3>Lord Capsems
-<img width="16" height="16" alt="extra_capsem" src="https://github.com/user-attachments/assets/77e8e3f4-484b-4b63-8fd8-6bcaa463fa2e" />
+        <h3>Foundation X Core Medals
+<img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/c182d243-939f-44b5-a299-99b35b2d7b03" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Foundation X Tajadol Medals
+<img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/687de0c2-3d74-4a94-b85d-335d5d5c5174" />
 </h3></summary>
     <ul>
         <details>
     <summary>
-        <h3>Extra Capsem
-<img width="16" height="16" alt="extra_capsem" src="https://github.com/user-attachments/assets/c4b293b3-c568-43f8-bcea-051b6c71e99a" />
+        <h3>Foundation X Taka Core Medal
+<img width="16" height="16" alt="foundation_x_taka_medal" src="https://github.com/user-attachments/assets/977f1e17-a23e-4053-9841-3e1a9944dbf0" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three">Lord Three's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Lord Invoker (Three)</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo, Tatoba Combo, and Taka Head.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)">Lord Three</a>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-(Mob)">Kaiser</a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Shock Capsem
-<img width="16" height="16" alt="shock_capsem" src="https://github.com/user-attachments/assets/954d8186-e178-44a5-83ec-a91f04aa2b41" />
+        <h3>Foundation X Kujaku Core Medal
+<img width="16" height="16" alt="foundation_x_kujaku_medal" src="https://github.com/user-attachments/assets/2c470269-dec0-4d09-8d47-ffd3844c69a9" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Five">Lord Five's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Lord Invoker (Five)</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo and Kujaku Body</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)">Lord Three</a>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Bikaiser-(Mob)">Bikaiser</a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Panic Capsem
-<img width="16" height="16" alt="panic_capsem" src="https://github.com/user-attachments/assets/3fa32015-7b7c-4bf2-9d15-f186d068e68a" />
+        <h3>Foundation X Condor Core Medal
+<img width="16" height="16" alt="foundation_x_condor_medal" src="https://github.com/user-attachments/assets/ec3898e7-e102-482e-990c-43aab86d02b2" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Six">Lord Six's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Lord Invoker (Six)</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo and Condor Legs</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)">Lord Three</a>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-Reverse-(Mob)">Kaiser Reverse</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Foundation X Latorartar Medals
+<img width="16" height="16" alt="foundation_x_lion_medal" src="https://github.com/user-attachments/assets/5c97b317-a78f-4df8-ab35-d9ca6f33ed6c" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Foundation X Lion Core Medal
+<img width="16" height="16" alt="foundation_x_lion_medal" src="https://github.com/user-attachments/assets/e0c84789-e708-4fbf-9f5f-69859f4a757a" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Latorartar Combo and Lion Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-(Mob)">Kaiser</a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Clear Capsem
-<img width="16" height="16" alt="clear_capsem" src="https://github.com/user-attachments/assets/ad099ee4-eb3a-42b3-9bdd-ec6587918b4b" />
+        <h3>Foundation X Tora Core Medal
+<img width="16" height="16" alt="foundation_x_tora_medal" src="https://github.com/user-attachments/assets/55e3e720-e104-4b69-861b-34b3c6b9cf70" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three">Lord Three's</a> Clear Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Lord Invoker (Thirteen)</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Latorartar Combo, Tatoba Combo, and Tora Body.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)">Lord Three</a>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Bikaiser-(Mob)">Bikaiser</a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Lord Booster Capsem
-<img width="16" height="16" alt="lord_booster_capsem" src="https://github.com/user-attachments/assets/16494b97-c77d-4137-b80f-8fef9a5cba25" />
+        <h3>Foundation X Cheetah Core Medal
+<img width="16" height="16" alt="foundation_x_cheetah_medal" src="https://github.com/user-attachments/assets/32f1c440-8dee-451d-a172-8fa7c5724371" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three">Lord Three's</a> Booster Form</b>.
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Latorartar Combo and  Cheetah Legs</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)">Lord Three</a>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-Reverse-(Mob)">Kaiser Reverse</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Foundation X Gatakiriba Medals
+<img width="16" height="16" alt="foundation_x_kuwagata_medal" src="https://github.com/user-attachments/assets/9d84a03a-ead6-4fee-9f31-80c261a84b32" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Foundation X Kuwagata Core Medal
+<img width="16" height="16" alt="foundation_x_kuwagata_medal" src="https://github.com/user-attachments/assets/52dc479b-dbf5-44c5-bfe2-297978b3ba2b" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Gatakiriba Combo and Kuwagata Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-(Mob)">Kaiser</a>
 </ul>
 </details>
         <details>
     <summary>
-        <h3>Break Code Down Capsem
-<img width="16" height="16" alt="break_code_down_capsem" src="https://github.com/user-attachments/assets/009ef414-e087-4e4f-984b-291b68ab7792" />
+        <h3>Foundation X Kamakiri Core Medal
+<img width="16" height="16" alt="foundation_x_kamakiri_medal" src="https://github.com/user-attachments/assets/a6fb7038-4202-455b-885b-130307f5a773" />
 </h3></summary>
     <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three">Lord Three,</a> <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Five">Lord Five,</a> and <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Six">Lord Six's</a> Break CODE Down Forms</b>.
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Gatakiriba Combo and Kamakiri Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Bikaiser-(Mob)">Bikaiser</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Foundation X Batta Core Medal
+<img width="16" height="16" alt="foundation_x_batta_medal" src="https://github.com/user-attachments/assets/c5dc3ed5-e3ca-4db2-b7e3-5386dced498b" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Gatakiriba Combo, Tatoba Combo, and Batta Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-Reverse-(Mob)">Kaiser Reverse</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Foundation X Sagohzo Medals
+<img width="16" height="16" alt="foundation_x_sai_medal" src="https://github.com/user-attachments/assets/8ebeeab3-b91f-4799-afd9-91d720694471" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Foundation X Sai Core Medal
+<img width="16" height="16" alt="foundation_x_sai_medal" src="https://github.com/user-attachments/assets/bf77c4d6-29cd-4ca1-ba8c-38c78f53122a" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Sai Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-(Mob)">Kaiser</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Foundation X Gorilla Core Medal
+<img width="16" height="16" alt="foundation_x_gorilla_medal" src="https://github.com/user-attachments/assets/ffbed8e4-6820-41b0-844d-0e2e5fe1bfcf" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Gorilla Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Bikaiser-(Mob)">Bikaiser</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Foundation X Zou Core Medal
+<img width="16" height="16" alt="foundation_x_zou_medal" src="https://github.com/user-attachments/assets/4225f8b2-40da-4cd8-b89e-3102f99c8ed7" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Zou Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-Reverse-(Mob)">Kaiser Reverse</a>
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Foundation X Shauta Medals
+<img width="16" height="16" alt="foundation_x_shachi_medal" src="https://github.com/user-attachments/assets/9972bdf2-0f12-4eda-82e4-7de936dbe6bd" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Foundation X Shachi Core Medal
+<img width="16" height="16" alt="foundation_x_shachi_medal" src="https://github.com/user-attachments/assets/5246504a-32f2-4536-8d32-33fa3a36d292" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Shachi Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-(Mob)">Kaiser</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Foundation X Unagi Core Medal
+<img width="16" height="16" alt="foundation_x_unagi_medal" src="https://github.com/user-attachments/assets/0722f2ec-25ac-468c-aa00-f53bdb3c7537" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Unagi Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Bikaiser-(Mob)">Bikaiser</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Foundation X Tako Core Medal
+<img width="16" height="16" alt="foundation_x_tako_medal" src="https://github.com/user-attachments/assets/9fd3f443-77e5-46b9-9ead-6b83e30cbe35" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Tako Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kaiser-Reverse-(Mob)">Kaiser Reverse</a>
+</ul>
+</details>
+</ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Zeus Core Medals
+<img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/c68076f1-0384-4134-9313-d6a817774925" />
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Zeus Tajadol Medals
+<img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/7eabff87-3af5-4a9c-bdf1-75a23e8cb392" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Zeus Taka Core Medal
+<img width="16" height="16" alt="zeus_taka_medal" src="https://github.com/user-attachments/assets/6a9dd5de-fc99-4e06-9987-ba959ff52d78" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo, Tatoba Combo, and Taka Head.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Kujaku Core Medal
+<img width="16" height="16" alt="zeus_kujaku_medal" src="https://github.com/user-attachments/assets/c6ae7891-9725-4659-9c01-6571838c759e" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo and Kujaku Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Condor Core Medal
+<img width="16" height="16" alt="zeus_condor_medal" src="https://github.com/user-attachments/assets/4da97588-171a-4b96-9fd6-e36229a690fa" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Tajadol Combo and Condor Legs</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Item is currently unobtainable.
@@ -1322,185 +1640,19 @@ Item is currently unobtainable.
 </details>
 </ul>
 </details>
-        <details>
-    <summary>
-        <h3>Dawn Capsems
-<img width="16" height="16" alt="punish_capsem" src="https://github.com/user-attachments/assets/fe0787e7-5ca4-4403-adc5-6e25251fa32b" />
-</h3></summary>
-    <ul>
 <details>
     <summary>
-        <h3>Punish Capsem
-<img width="16" height="16" alt="punish_capsem" src="https://github.com/user-attachments/assets/fe0787e7-5ca4-4403-adc5-6e25251fa32b" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn">Kamen Rider Dawn's</a> Base Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Weapons">Breakam Dawn (Taiken Mode)</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn-(Mob)">Kamen Rider Dawn</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Chaos Capsem (Dawn)
-<img width="16" height="16" alt="chaos_dawn_capsem" src="https://github.com/user-attachments/assets/cd4fd990-a16c-4109-b1e2-c4efdd1bab4a" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn">Kamen Rider Dawn's</a> Chaos Dawn Form</b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/df2b3ab5-b522-4f0a-9f5b-c06df8f970b7" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Chaos Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Punish Capsem</b></a>
-</ul>
-</details>
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Nox Capsems
-<img width="16" height="16" alt="shadow_capsem" src="https://github.com/user-attachments/assets/331ba9e6-1da2-4caa-b439-e82f8ced9c5b" />
+        <h3>Zeus Latorartar Medals
+<img width="16" height="16" alt="zeus_lion_medal" src="https://github.com/user-attachments/assets/55dd5d39-86f4-4f7f-8918-6a83ab792d23" />
 </h3></summary>
     <ul>
         <details>
     <summary>
-        <h3>Erase Capsem
-<img width="16" height="16" alt="erase_capsem" src="https://github.com/user-attachments/assets/e4ed5720-238d-4bdd-8707-aec5e81ca8de" />
+        <h3>Zeus Lion Core Medal
+<img width="16" height="16" alt="zeus_lion_medal" src="https://github.com/user-attachments/assets/5c5450a6-e511-4d57-ba7e-91a5dd075a76" />
 </h3></summary>
     <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Knight Invoker (Nox)</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nox-Knight-(Mob)">Nox Knight</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Shadow Capsem
-<img width="16" height="16" alt="shadow_capsem" src="https://github.com/user-attachments/assets/331ba9e6-1da2-4caa-b439-e82f8ced9c5b" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Normal State Form</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Nox Driver</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare-(Mob)">Shadow Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Gun Capsem
-<img width="16" height="16" alt="gun_capsem" src="https://github.com/user-attachments/assets/8de0ba46-e530-4d13-af26-260561d5d8c3" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Gun Shadow Form</b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare">Gun Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Wolf Capsem
-<img width="16" height="16" alt="wolf_capsem" src="https://github.com/user-attachments/assets/49980780-80bd-4d98-809f-ba0a7a8a846b" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Wolf Shadow Form</b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare">Wolf Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Midnight Shadow Capsem
-<img width="16" height="16" alt="midnight_shadow_capsem" src="https://github.com/user-attachments/assets/052918a9-3e37-42e9-8ae8-f30d1a8af9c8" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Midnight Shadow Form</b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare-(Mob)">Midnight Shadow Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Extra Shadow Capsem
-<img width="16" height="16" alt="extra_shadow_capsem" src="https://github.com/user-attachments/assets/910ad344-8561-4f04-ade4-3d52f1715c75" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Nox">Kamen Rider Nox's</a> Extra Shadow Form</b>.
-            <div></div>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f66e8441-b03d-4364-b550-67d3a9af046f" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Extra Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Midnight Shadow Capsem</b></a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Phantom Capsem
-<img width="16" height="16" alt="phantom_capsem" src="https://github.com/user-attachments/assets/edf74143-52b8-4f23-917a-244b3ca9fdce" />
-</h3></summary>
-    <ul>
-           Allows you to get the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Heart of Impact Capsem</a></b> from the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phantom-Gore-Nightmare-(Mob)">Phantom Gore Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Chaos Capsem
-<img width="16" height="16" alt="chaos_capsem" src="https://github.com/user-attachments/assets/efa66466-1916-4fe3-b694-94ef364a1078" />
-</h3></summary>
-    <ul>
-           Used as ammo for the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Weapons">Lady Guantlet</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phantom-Gore-Nightmare-(Mob)">Phantom Gore Nightmare</a>
-</ul>
-</details>
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Other Capsems
-<img width="16" height="16" alt="darkness_capsem" src="https://github.com/user-attachments/assets/e229fe7b-e7a0-4611-8f66-7f0698f667bf" />
-</h3></summary>
-    <ul>
-        <details>
-    <summary>
-        <h3>Darkness Capsem
-<img width="16" height="16" alt="darkness_capsem" src="https://github.com/user-attachments/assets/e229fe7b-e7a0-4611-8f66-7f0698f667bf" />
-</h3></summary>
-    <ul>
-           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness">Zeztz Darkness Nightmare's</a> Base and Powered Up Forms</b> and craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Zeztz Darkness Belt</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness-(Mob)">Zeztz Darkness Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Daydream Capsem
-<img width="16" height="16" alt="daydream_capsem" src="https://github.com/user-attachments/assets/7e18bb7e-e3c6-417f-96cc-3d6b36642df6" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Mugen Driver</a>.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Latorartar Combo and Lion Head</a>.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Item is currently unobtainable.
@@ -1508,754 +1660,347 @@ Item is currently unobtainable.
 </details>
         <details>
     <summary>
-        <h3>Void Capsem
-<img width="16" height="16" alt="void_capsem" src="https://github.com/user-attachments/assets/c494bda4-084b-4678-91df-78ca0e96c474" />
+        <h3>Zeus Tora Core Medal
+<img width="16" height="16" alt="zeus_tora_medal" src="https://github.com/user-attachments/assets/0541dfc8-495f-4723-8d82-b51450cb6592" />
 </h3></summary>
     <ul>
-           Used to obtain the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Plasma Capsem</a></b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nox-Knight-(Mob)">Nox Knight</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Song Capsem
-<img width="16" height="16" alt="song_capsem" src="https://github.com/user-attachments/assets/3145edf0-2227-4a37-a228-1a5e9317f60a" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">VISIONS Music Disc</a></b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Zeztz Capsem (Sweets ver.)
-<img width="16" height="16" alt="sweets_capsem" src="https://github.com/user-attachments/assets/ce5c0d6a-ab09-4527-9922-4c513f88a21d" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Gashapon Capsule (Halloween)</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Zeztz Capsem (Charadeco ver.)
-<img width="16" height="16" alt="charadeco_capsem" src="https://github.com/user-attachments/assets/a9cbbc13-803f-461e-aa60-d0bf5f03c5c1" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Gift</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Zeztz Capsem (Telemaga ver.)
-<img width="16" height="16" alt="telemaga_capsem" src="https://github.com/user-attachments/assets/e9e7d01d-dbd4-4f02-b1f4-4fc11b8c90b2" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn-(Mob)">Kamen Rider Dawn</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Zeztz Capsem (Fashion ver.)
-<img width="16" height="16" alt="fashion_capsem" src="https://github.com/user-attachments/assets/4cac71b0-23ca-4883-92a0-92b2d121a5b9" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare-(Mob)">Shadow Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Capsem Dropper Capsem
-<img width="16" height="16" alt="capsem_dropper_capsem" src="https://github.com/user-attachments/assets/063d0feb-cbeb-4314-8bc0-9bec341e8b4b" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items">Capsem Dropper</a></b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Catastrophe-Gore-Nightmare-(Mob)">Catastrophe Gore Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Code: Somnia Capsem
-<img width="16" height="16" alt="code_somnia_capsem" src="https://github.com/user-attachments/assets/0da17b87-fcf6-49d1-a1f3-f365bc20e0d2" />
-</h3></summary>
-    <ul>
-           Applies the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">Flatten</a> Effect</b> to any nearby entities transformed into:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Baby-Nightmare">Baby Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gun-Nightmare">Gun Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Wolf-Nightmare">Wolf Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Cat-Nightmare">Cat Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shadow-Nightmare">Shadow Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Catastrophe-Gore-Nightmare">Catastrophe Gore Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phantom-Gore-Nightmare">Phantom Gore Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Oblivion-Gore-Nightmare">Oblivion Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness">Zeztz Darkness Nightmare</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Metamateriam">Metamateriam</a>
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn">Kamen Rider Dawn</a>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phantom-Gore-Nightmare-(Mob)">Phantom Gore Nightmare</a>
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Gold Zeztz Capsems
-<img width="16" height="16" alt="impact_capsem_gold" src="https://github.com/user-attachments/assets/4390d56a-b484-40bc-99a0-bb6e34b3be36" />
-</h3></summary>
-    <ul>
-        <details>
-    <summary>
-        <h3>Impact Capsem (Gold Ver.)
-<img width="16" height="16" alt="impact_capsem_gold" src="https://github.com/user-attachments/assets/4ddae868-c0d8-4655-b74b-d06088362414" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Oblivion-Gore-Nightmare-(Mob)">Oblivion Gore Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Transform Capsem (Gold Ver.)
-<img width="16" height="16" alt="transform_capsem_gold" src="https://github.com/user-attachments/assets/d054ea0c-b0f9-4ba6-a3ad-0dba26a30733" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Oblivion-Gore-Nightmare-(Mob)">Oblivion Gore Nightmare</a>
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Wing Capsem (Gold Ver.)
-<img width="16" height="16" alt="wing_capsem_gold" src="https://github.com/user-attachments/assets/1cc09a15-d868-47d3-b55e-25526df5019e" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Oblivion-Gore-Nightmare-(Mob)">Oblivion Gore Nightmare</a>
-</ul>
-</details>
-</ul>
-</details>
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Legend Capsems
-<img width="16" height="16" alt="kuuga_capsem" src="https://github.com/user-attachments/assets/c5189ddd-f57f-4672-8d58-f7d525b5d217" />
-</h3></summary>
-    <ul>
-        <details>
-    <summary>
-        <h3>Gochizo Capsem
-<img width="16" height="16" alt="gochizo_capsem" src="https://github.com/user-attachments/assets/0d9e9024-b012-4c76-b354-2fa2e6c57bf7" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Kuuga Capsem
-<img width="16" height="16" alt="kuuga_capsem" src="https://github.com/user-attachments/assets/cbd3d8f8-3420-4724-9b13-e1ea6ce940ba" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Agito Capsem
-<img width="16" height="16" alt="agito_capsem" src="https://github.com/user-attachments/assets/7b3d9c5c-b128-403d-849f-c754f90e3a51" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Ryuki Capsem
-<img width="16" height="16" alt="ryuki_capsem" src="https://github.com/user-attachments/assets/9c152ca5-2c45-45b3-9788-a4aa20d02b7d" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Faiz Capsem
-<img width="16" height="16" alt="faiz_capsem" src="https://github.com/user-attachments/assets/40cca920-8032-47f4-9025-919f4a740f86" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Blade Capsem
-<img width="16" height="16" alt="blade_capsem" src="https://github.com/user-attachments/assets/2dce4128-2046-46ec-96f3-a637c52f7b99" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Hibiki Capsem
-<img width="16" height="16" alt="hibiki_capsem" src="https://github.com/user-attachments/assets/30a23195-7250-46d5-89da-a411c3f5b675" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Kabuto Capsem
-<img width="16" height="16" alt="kabuto_capsem" src="https://github.com/user-attachments/assets/e57140d8-dd2e-4645-9ed3-e7914b90f33b" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Den-O Capsem
-<img width="16" height="16" alt="den_o_capsem" src="https://github.com/user-attachments/assets/7f18f48d-98aa-4a03-932b-ab82c3ea0df9" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Kiva Capsem
-<img width="16" height="16" alt="kiva_capsem" src="https://github.com/user-attachments/assets/09a6ba56-8ebf-439f-9fff-d5e9bc3c5315" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Decade Capsem
-<img width="16" height="16" alt="decade_capsem" src="https://github.com/user-attachments/assets/6cf1e034-11e6-4d79-87df-3366f320309b" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>W Capsem
-<img width="16" height="16" alt="w_capsem" src="https://github.com/user-attachments/assets/758b2efe-781d-4753-9950-19a83be20714" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>OOO Capsem
-<img width="16" height="16" alt="ooo_capsem" src="https://github.com/user-attachments/assets/6799b1bc-6ec2-4f15-b26e-91420e4a5786" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Fourze Capsem
-<img width="16" height="16" alt="fourze_capsem" src="https://github.com/user-attachments/assets/e708e993-641b-44f5-b267-2c1fada292f7" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Wizard Capsem
-<img width="16" height="16" alt="wizard_capsem" src="https://github.com/user-attachments/assets/74fe3f2b-c8fd-408e-b2d3-7fa45303f577" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Gaim Capsem
-<img width="16" height="16" alt="gaim_capsem" src="https://github.com/user-attachments/assets/5f4b5261-8b50-4339-aff7-e12a7a319a6c" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Drive Capsem
-<img width="16" height="16" alt="drive_capsem" src="https://github.com/user-attachments/assets/cf01350e-89d5-48e2-97e0-76fed1cb1b99" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Ghost Capsem
-<img width="16" height="16" alt="ghost_capsem" src="https://github.com/user-attachments/assets/db878a47-ac30-49c8-b197-dce604c4e263" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Ex-Aid Capsem
-<img width="16" height="16" alt="ex_aid_capsem" src="https://github.com/user-attachments/assets/71c6ac7e-1148-43f8-a23d-89acf68c7825" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Build Capsem
-<img width="16" height="16" alt="build_capsem" src="https://github.com/user-attachments/assets/2e87c7ca-b14f-44b2-875c-1d699ad149c9" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Zi-O Capsem
-<img width="16" height="16" alt="zi_o_capsem" src="https://github.com/user-attachments/assets/a78494c5-87eb-4035-93a3-96f35f49eefb" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Zero-One Capsem
-<img width="16" height="16" alt="zero_one_capsem" src="https://github.com/user-attachments/assets/65175bda-85ab-4a7c-b649-a866e25824c2" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Saber Capsem
-<img width="16" height="16" alt="saber_capsem" src="https://github.com/user-attachments/assets/c2ce9bd7-16d0-42a0-91b9-d4ba6d355922" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Revice Capsem
-<img width="16" height="16" alt="revice_capsem" src="https://github.com/user-attachments/assets/f74293f5-a110-4a49-b539-9b802134ac29" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Geats Capsem
-<img width="16" height="16" alt="geats_capsem" src="https://github.com/user-attachments/assets/022bea7f-6511-4145-bc9b-667806a61860" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Gotchard Capsem
-<img width="16" height="16" alt="gotchard_capsem" src="https://github.com/user-attachments/assets/c3b18f4b-8d50-4b34-95da-a2a03d6a48da" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Gavv Capsem
-<img width="16" height="16" alt="gavv_capsem" src="https://github.com/user-attachments/assets/edbaf3c2-f153-4401-862a-2737cdf5c7a7" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-        <details>
-    <summary>
-        <h3>Legend Capsem
-<img width="16" height="16" alt="legend_capsem" src="https://github.com/user-attachments/assets/909a81ec-e108-4a5d-abd7-2894b43461fb" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Capsem Dropper</a> (In <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/The-City-Dimension">The City Dimension</a>)
-</ul>
-</details>
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Agent Rings
-<img width="16" height="16" alt="agent_number_ring_zero" src="https://github.com/user-attachments/assets/51a93671-a8da-4173-aa2a-eb05890f737a" />
-</h3></summary>
-    <ul>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Zero)
-<img width="16" height="16" alt="agent_number_ring_zero" src="https://github.com/user-attachments/assets/ea274efa-f4ce-402b-bd33-f469670d4584" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a>.</b>
-<br>
-<br>
-           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Warehouse">Nightmare Warehouse</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness-(Mob)">Zeztz Darkness Nightmare</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: One)
-<img width="16" height="16" alt="agent_number_ring_one" src="https://github.com/user-attachments/assets/f2e61f15-ba87-4c39-a02e-5bf4fc4817f2" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a>.</b>
-<br>
-<br>
-           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Prison">Nightmare Prison</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Dawn-(Mob)">Kamen Rider Dawn</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Two)
-<img width="16" height="16" alt="agent_number_ring_two" src="https://github.com/user-attachments/assets/d987b3e6-76b2-4eea-bac7-8844088f109b" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Weapons">Lady Gauntlet</a>.</b>
-<br>
-<br>
-           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/White-Nightmare-Garden">White Nightmare Garden</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Phantom-Gore-Nightmare-(Mob)">Phantom Gore Nightmare</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Three)
-<img width="16" height="16" alt="agent_number_ring_three" src="https://github.com/user-attachments/assets/d9469d49-d114-41c0-bdd7-b2acb1830dad" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lord-Three-(Mob)">Lord Three</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Four)
-<img width="16" height="16" alt="agent_number_ring_four" src="https://github.com/user-attachments/assets/ae3d2674-72f5-47df-a66a-fbce59dc30ec" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a>.</b>
-<br>
-<br>
-           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare-Garden">Nightmare Garden</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nox-Knight-(Mob)">Nox Knight</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Five)
-<img width="16" height="16" alt="agent_number_ring_five" src="https://github.com/user-attachments/assets/b1f80284-0a7d-4864-98f9-16d9021dfc5b" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Lord Three Boss Block</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Six)
-<img width="16" height="16" alt="agent_number_ring_six" src="https://github.com/user-attachments/assets/638cf15f-a430-483f-9d36-4b0ef369229a" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Lord Three Boss Block</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Seven)
-<img width="16" height="16" alt="agent_number_ring_seven" src="https://github.com/user-attachments/assets/8ae3fd00-953a-462d-aab8-45a5e9eaf991" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Agent Capsem</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Dualmare Capsem</a>.</b>
-<br>
-<br>
-           Also held in your off-hand to gurantee access to the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ruined-City">Ruined City</a></b> when entering the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Catastrophe-Gore-Nightmare-(Mob)">Catastrophe Gore Nightmare</a>
-</details>
-<details>
-    <summary>
-        <h3>Agent Number Ring (Code Number: Eight)
-<img width="16" height="16" alt="agent_number_ring_eight" src="https://github.com/user-attachments/assets/a08f0c9f-b232-4760-b4ef-908f2ca46075" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Oblivion-Gore-Nightmare-(Mob)">Oblivion Gore Nightmare</a>
-</details>
-<details>
-    <summary>
-        <h3>Code Number: Thirteen's Ear Cuff
-<img width="16" height="16" alt="thirteen_ear_cuff" src="https://github.com/user-attachments/assets/2b7421a8-cfe6-4e8b-bef4-2beea7ac58bf" />
-</h3></summary>
-    <ul>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li>Trial Spawners in the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Dream-Dimension">Dream Dimension</a>
-</details>
-<details>
-    <summary>
-        <h3>Code Number: Seventeen's Cat Necklace
-<img width="16" height="16" alt="seventeen_necklace" src="https://github.com/user-attachments/assets/f208ae0c-f5fb-4b1a-8511-f5ff0bbcc38f" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Armor">Lord Invoker (Seventeen)</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nightmare">Cat Nightmare</a>
-</details>
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Other Items
-<img width="16" height="16" alt="code_zeroider_spawn_egg" src="https://github.com/user-attachments/assets/cd44f75c-ebcf-4421-be6c-fb1ee7ccdb7f" />
-</h3></summary>
-    <ul>
-<details>
-    <summary>
-        <h3>Zeroider Core
-<img width="16" height="16" alt="zeroider_core" src="https://github.com/user-attachments/assets/421a4edf-8332-4757-802b-6991a2f40d6c" />
-</h3></summary>
-    <ul>
-           Used to craft the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items">Booster Capsem</a>.</b>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Nox-Knight-(Mob)">Kamen Rider Nox</a>
-</details>
-        <details>
-    <summary>
-        <h3>Zeztz Exdream Driver Buckle
-<img width="16" height="16" alt="zeztz_exdream_driver_buckle" src="https://github.com/user-attachments/assets/4a6bc1be-8aef-4109-8610-d0c6d0b05de5" />
-</h3></summary>
-    <ul>
-           Used to forge the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Zeztz Exdream Driver</b>.
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6ea88171-b906-4ffb-b1df-2e0b9ad7b93a" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Dualmare Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Shadow Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Punish Capsem</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Capsem Cylinder</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Coffee</b></a>
-<li> 4 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>CODE Capsems</b></a>
-</ul>
-</details>
-<details>
-    <summary>
-        <h3>Capsem Cylinder
-<img width="16" height="16" alt="capsem_cylinder" src="https://github.com/user-attachments/assets/68c09fc1-9ec7-45ab-a166-4e792b7bd462" />
-</h3></summary>
-    <ul>
-           Used to Hold <b>5 Stacks of Capsems:</b>
-<br>
-<br>
-<img width="520" height="490" alt="image" src="https://github.com/user-attachments/assets/7a6b0143-cbf1-47fa-820b-40a79413996c" />
-<br>
-            <div></div>
-                <b><h2>How to obtain:</h2></b>
-                <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f7146920-6b4f-401a-a555-9bc56c1c8ffc" />
-<br>
-Crafted with:
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Storage Case</b></li>
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>CODE Capsems</b></li>
-</details>
-<details>
-    <summary>
-        <h3>Zeztz Phone
-<img width="16" height="16" alt="zeztz_phone" src="https://github.com/user-attachments/assets/22b08aaa-2c4d-4610-ad2c-ba8e4cb2eeda" />
-</h3></summary>
-    <ul>
-           Lets the user know when <b>it is possible to Sleep.</b>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Latorartar Combo, Tatoba Combo, and Tora Body.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
 Item is currently unobtainable.
+</ul>
 </details>
         <details>
     <summary>
-        <h3>Code Zeroider
-<img width="16" height="16" alt="code_zeroider_spawn_egg" src="https://github.com/user-attachments/assets/7749db34-f6b8-4fa8-b059-eb3d082d6eca" />
+        <h3>Zeus Cheetah Core Medal
+<img width="16" height="16" alt="zeus_cheetah_medal" src="https://github.com/user-attachments/assets/0cc2910c-91e0-4c9b-85a7-b655db7da94e" />
 </h3></summary>
     <ul>
-           Spawns the<b> Code Zeroider</b> when Right-Clicked.
-<br>
-<img width="445" height="448" alt="Code Zeroider" src="https://github.com/user-attachments/assets/32f5c6b8-c18f-4ff2-b63d-8cd65da413d1" />
-<br>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Latorartar Combo and  Cheetah Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Zeus Gatakiriba Medals
+<img width="16" height="16" alt="foundation_x_kuwagata_medal" src="https://github.com/user-attachments/assets/9d84a03a-ead6-4fee-9f31-80c261a84b32" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Zeus Kuwagata Core Medal
+<img width="16" height="16" alt="zeus_kuwagata_medal" src="https://github.com/user-attachments/assets/c28fdd70-58b7-4b09-a13d-30027c40feae" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Gatakiriba Combo and Kuwagata Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Kamakiri Core Medal
+<img width="16" height="16" alt="zeus_kamakiri_medal" src="https://github.com/user-attachments/assets/b5069cdd-4b23-408e-9ae9-21d21d94786b" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Gatakiriba Combo and Kamakiri Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Batta Core Medal
+<img width="16" height="16" alt="zeus_batta_medal" src="https://github.com/user-attachments/assets/5822fd7f-621b-47dd-aae3-8e8a7913e4cf" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Gatakiriba Combo, Tatoba Combo, and Batta Legs.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Zeus Sagohzo Medals
+<img width="16" height="16" alt="zeus_sai_medal" src="https://github.com/user-attachments/assets/09dc9c41-3066-4b62-8697-0f04d453534f" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Zeus Sai Core Medal
+<img width="16" height="16" alt="zeus_sai_medal" src="https://github.com/user-attachments/assets/1ce6df94-2ad8-4228-b528-5386b067f532" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Sai Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Gorilla Core Medal
+<img width="16" height="16" alt="zeus_gorilla_medal" src="https://github.com/user-attachments/assets/4edf6f67-5992-4d61-8711-cdcf7a9db428" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Gorilla Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Zou Core Medal
+<img width="16" height="16" alt="zeus_zou_medal" src="https://github.com/user-attachments/assets/e7c13899-8d36-496d-93fc-6fdbccbfcdc7" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Sagohzo Combo and Zou Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Zeus Shauta Medals
+<img width="16" height="16" alt="zeus_shachi_medal" src="https://github.com/user-attachments/assets/ea818f98-1539-4060-982e-b4bf32afd72c" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Zeus Shachi Core Medal
+<img width="16" height="16" alt="zeus_shachi_medal" src="https://github.com/user-attachments/assets/0ce3aea6-e536-48ca-b6ff-b8e08248ddee" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Shachi Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Unagi Core Medal
+<img width="16" height="16" alt="zeus_unagi_medal" src="https://github.com/user-attachments/assets/7c2e0803-8895-4304-92de-166a59b539c9" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Unagi Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Tako Core Medal
+<img width="16" height="16" alt="zeus_tako_medal" src="https://github.com/user-attachments/assets/f860163f-15b0-4c7c-9ab6-0b5aaeec3231" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Shauta Combo and Tako Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Zeus Putotyra Medals
+<img width="16" height="16" alt="zeus_ptera_medal" src="https://github.com/user-attachments/assets/f451c5c1-21de-4ceb-8b07-56f7f3655081" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Zeus Ptera Core Medal
+<img width="16" height="16" alt="zeus_ptera_medal" src="https://github.com/user-attachments/assets/81d50cff-c947-4040-ab9d-9096965d23fc" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Putotyra Combo and Ptera Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Tricera Core Medal
+<img width="16" height="16" alt="zeus_tricera_medal" src="https://github.com/user-attachments/assets/766996d0-cf57-4c66-9658-f9e1b89f4a8a" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Putotyra Combo and Tricera Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Tyranno Core Medal
+<img width="16" height="16" alt="zeus_tyranno_medal" src="https://github.com/user-attachments/assets/2f4c2ebf-56fd-4e83-a5d5-fba67e2154db" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Putotyra Combo and Tyranno Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Zeus Mukachiri Medals
+<img width="16" height="16" alt="zeus_mukade_medal" src="https://github.com/user-attachments/assets/e490202c-7705-4ae9-8575-13f2653b54f5" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Zeus Mukade Core Medal
+<img width="16" height="16" alt="zeus_mukade_medal" src="https://github.com/user-attachments/assets/3bb08636-759e-44b8-9b1a-2e95d150a507" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Mukachiri Combo and Mukade Head</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Hachi Core Medal
+<img width="16" height="16" alt="zeus_hachi_medal" src="https://github.com/user-attachments/assets/b7217b73-1f94-4701-8565-ff355c49bdcd" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Mukachiri Combo and Hachi Body</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Zeus Ari Core Medal
+<img width="16" height="16" alt="zeus_ari_medal" src="https://github.com/user-attachments/assets/ae2ea4bc-6e51-4c6d-b77e-757a8c44e7b9" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO">Kamen Rider OOO's</a> Mukachiri Combo and Ari Legs</a>.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</ul>
+</details>
+</ul>
+</details>
+</details>
+<details>
+    <summary>
+        <h3>Birth Cell Medals
+<img width="16" height="16" alt="birth_core_eyes" src="https://github.com/user-attachments/assets/9bed777f-0cd6-4a79-a2e4-bf226a19e535" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Birth Cell Medal (Powered)
+<img width="16" height="16" alt="birth_core_eyes" src="https://github.com/user-attachments/assets/2c56571c-d387-47b1-a4c9-5bcfa49ac40a" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-Proto">Kamen Rider Birth·Proto Type's</a> Powered Form.</b>
             <div></div>
                 <b><h2>How to obtain:</h2></b>
                 Drops from:
-<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Zeztz-Darkness-(Mob)">Zeztz Darkness Nightmare</a>
-    </ul>
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
         <details>
     <summary>
-        <h3>Zero
-<img width="16" height="16" alt="code_zeroider_spawn_egg" src="https://github.com/user-attachments/assets/7749db34-f6b8-4fa8-b059-eb3d082d6eca" />
+        <h3>Birth Cell Medal (Breast Cannon)
+<img width="16" height="16" alt="birth_core_breast_cannon" src="https://github.com/user-attachments/assets/94d4dcf3-8046-403e-ac7f-b1b5cecfbcc2" />
 </h3></summary>
     <ul>
-            The <b>Code Zeroider</b> will transform into <b>Zero</b> when <b>Shift Right Clicked</b>.
-<br>
-<img width="279" height="537" alt="Zero" src="https://github.com/user-attachments/assets/e8649653-d909-4c08-97af-5bdfd8e183c0" />
-<br>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-Proto">Kamen Rider Birth·Proto Type's</a> Breast Cannon CLAW.</b>
             <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
 </details>
+        <details>
+    <summary>
+        <h3>Birth Cell Medal (Crane Arm)
+<img width="16" height="16" alt="birth_core_crane_arm" src="https://github.com/user-attachments/assets/1637f2f3-f24d-4b7c-b856-d55a673a5655" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-Proto">Kamen Rider Birth·Proto Type's</a> Crane Arm CLAW.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Birth Cell Medal (Shovel Arm)
+<img width="16" height="16" alt="birth_core_shovel_arm" src="https://github.com/user-attachments/assets/e8086a03-9a8d-4cda-ad29-0923ba1c3e5a" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth's</a> Shovel Arm CLAW.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Birth Cell Medal (Caterpillar Leg)
+<img width="16" height="16" alt="birth_core_catepillar_leg" src="https://github.com/user-attachments/assets/5349a8af-6ee2-41f8-aa6d-3aaca18afa88" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth's</a> Caterpillar Leg CLAW.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Birth Cell Medal (Drill Arm)
+<img width="16" height="16" alt="birth_core_drill_arm" src="https://github.com/user-attachments/assets/2ead5c04-32cf-479f-b3ae-984bc008beba" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth's</a> Drill Arm CLAW.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
+</details>
+        <details>
+    <summary>
+        <h3>Birth Cell Medal (Cutter Wing)
+<img width="16" height="16" alt="birth_core_cutter_wing" src="https://github.com/user-attachments/assets/d6965865-923d-4313-99e0-d4450a60ee22" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth</a> and <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-Proto">Kamen Rider Birth·Proto Type's</a> Cutter Wing CLAW.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks">Cell Medal Programmer</a>
+</ul>
 </details>
 </ul>
 </details>
