@@ -168,3 +168,246 @@ Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Aqua Core</b></a>
 </details>
+        <details>
+    <summary>
+        <h3>Poseidon Driver
+<img width="16" height="16" alt="poseidon_driver" src="https://github.com/user-attachments/assets/76dc8e69-722b-4195-adc4-f7efcd707b34" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon">Kamen Rider Poseidon.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Poseidon-(Mob)">Kamen Rider Poseidon</a>
+</details>
+        <details>
+    <summary>
+        <h3>OOO Driver (Ancient OOO)
+<img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/925aeb5d-11cf-4690-9db7-54875ac90ed8" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ancient-OOO">Kamen Rider Ancient OOO.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f74053c8-9510-4f3f-b1ed-cf45bdac985c" />
+<br>
+Crafted with:
+<li> 6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Ancient Taka Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Ancient Tora Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Ancient Batta Core Medal</b></a>
+</details>
+        <details>
+    <summary>
+        <h3>OOO Driver (Goda)
+<img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/925aeb5d-11cf-4690-9db7-54875ac90ed8" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Goda">Kamen Rider Goda.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/480cb505-634f-43c4-9cbd-45da7c0386e9" />
+<br>
+Crafted with:
+<li> 6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Goda Mukade Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Goda Hachi Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Goda Ari Core Medal</b></a>
+</details>
+        <details>
+    <summary>
+        <h3>OOO Driver (Shocker OOO)
+<img width="16" height="16" alt="ooodriver" src="https://github.com/user-attachments/assets/925aeb5d-11cf-4690-9db7-54875ac90ed8" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-OOO">Shocker OOO.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/4f1ca270-4b5a-438d-81b2-70e07aeecfea" />
+<br>
+Crafted with:
+<li> 6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Shocker Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Gel Shocker Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Destron Core Medal</b></a>
+</details>
+        <details>
+    <summary>
+        <h3>Six Group OOO Driver
+<img width="16" height="16" alt="oooooodriver" src="https://github.com/user-attachments/assets/fb03eaf1-d3a7-474f-85dc-ec57e7f222ab" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOOOOO">Kamen Rider OOOOOO.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/13c62431-c6fd-46f0-bc0f-9e6ee2aaa666" />
+<br>
+Crafted with:
+<li> 3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Shocker Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Gel Shocker Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Destron Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>G.O.D. Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Garanda Core Medal</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Delza Core Medal</b></a>
+</details>
+        <details>
+    <summary>
+        <h3>Gaia Core Typhoon
+<img width="16" height="16" alt="core_driver" src="https://github.com/user-attachments/assets/f895d1f6-9049-4c60-a31a-a2b95a35238f" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core">Kamen Rider Core.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-(Mob)">Kamen Rider Core</a>
+</details>
+        <details>
+    <summary>
+        <h3>Powered Up Gaia Core Typhoon
+<img width="16" height="16" alt="powered_up_core_driver" src="https://github.com/user-attachments/assets/fa43f89a-8ec7-4ccf-ad50-b825b297173a" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-Reinforced">Kamen Rider Core (Reinforced).</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Core-Powered-Up">Powered Up Kamen Rider Core</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belts
+<img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/37db1069-d317-44de-a014-bd451238bda5" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Lost Ankh)
+<img width="16" height="16" alt="greeed_blet_lost" src="https://github.com/user-attachments/assets/40a9dc9c-027b-4ee8-bb09-f1eefbf4b780" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lost-Ankh">Ankh (Lost).</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Lost-Ankh-(Mob)">Ankh (Lost)</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Ankh Complete)
+<img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/2ab8e676-a5b6-4f5b-ab73-d73c7eace8c4" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ankh-Complete">Ankh (Complete).</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Ankh-Complete-(Mob)">Ankh (Complete)</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Uva)
+<img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/2ab8e676-a5b6-4f5b-ab73-d73c7eace8c4" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Uva">Uva.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Uva-(Mob)">Uva</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Kazari)
+<img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/2ab8e676-a5b6-4f5b-ab73-d73c7eace8c4" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kazari">Kazari.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kazari-(Mob)">Kazari</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Mezool)
+<img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/2ab8e676-a5b6-4f5b-ab73-d73c7eace8c4" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mezool">Mezool.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Mezool-(Mob)">Mezool</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Gamel)
+<img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/2ab8e676-a5b6-4f5b-ab73-d73c7eace8c4" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gamel">Gamel.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Gamel-(Mob)">Gamel</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Muchiri)
+<img width="16" height="16" alt="greeed_blet_ankh" src="https://github.com/user-attachments/assets/2ab8e676-a5b6-4f5b-ab73-d73c7eace8c4" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Muchiri">Muchiri.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Muchiri-(Mob)">Muchiri</a>
+</details>
+        <details>
+    <summary>
+        <h3>Greeed Belt (Kyoryu)
+<img width="16" height="16" alt="greeed_blet_kyoryu" src="https://github.com/user-attachments/assets/a1b2b85a-fa1f-47b4-83ab-2f36a87ba37f" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kyoryu-Greeed">Kyoryu Greeed.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kyoryu-Greeed-(Mob)">Kyoryu Greeed</a>
+</details>
+        <details>
+    <summary>
+        <h3>Shocker Greeed Belt
+<img width="16" height="16" alt="greeed_blet_shocker" src="https://github.com/user-attachments/assets/5ccc6e6e-3bba-44c9-af77-1624d09a0b16" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed">Shocker Greeed.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+                Drops from:
+<li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Greeed-(Mob)">Shocker Greeed</a>
+</details>
+    </ul>
+</details>
