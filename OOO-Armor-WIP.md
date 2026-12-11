@@ -72,7 +72,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/839b442b-b8f9-4dfe-85ce-f9b3a0ff3b91" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f74053c8-9510-4f3f-b1ed-cf45bdac985c" />
 <br>
 Crafted with:
 <li> 6 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
@@ -82,185 +82,89 @@ Crafted with:
 </details>
         <details>
     <summary>
-        <h3>Garren Buckle
-<img width="16" height="16" alt="garrendriver" src="https://github.com/user-attachments/assets/927ecc5c-c630-48c9-9f43-5c375234947c" />
+        <h3>Birth Driver
+<img width="16" height="16" alt="birth_driver" src="https://github.com/user-attachments/assets/de4026d3-6223-4d3e-af89-21f674d985ef" />
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Garren">Kamen Rider Garren.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth">Kamen Rider Birth.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/604e16ba-1372-44d7-9e90-34b6f438015c" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6526adc5-aed3-4177-b7ec-45cb91e4deae" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Stag Rouze Card</b></a>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Birth Core</b></a>
 </details>
         <details>
     <summary>
-        <h3>Chalice Rouzer
-<img width="16" height="16" alt="chalicerouzer" src="https://github.com/user-attachments/assets/a8bb94db-65f2-492d-956a-6bd4c36f334f" />
+        <h3>Birth Driver (Proto Type)
+<img width="16" height="16" alt="birth_driver" src="https://github.com/user-attachments/assets/de4026d3-6223-4d3e-af89-21f674d985ef" />
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Chalice">Kamen Rider Chalice.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-Proto">Kamen Rider Birth·Proto Type.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f0c8d8e8-f77e-4149-806d-540ca2b958da" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/dd093dac-2315-4ee6-b53e-6386aa9b4449" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Mantis Rouze Card</b></a>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Proto Birth Core</b></a>
 </details>
         <details>
     <summary>
-        <h3>Leangle Buckle
-<img width="16" height="16" alt="leangle_belt" src="https://github.com/user-attachments/assets/aeb80fcd-ebdd-432b-b7db-266506273e34" />
+        <h3>Birth Driver X
+<img width="16" height="16" alt="birth_driver_x" src="https://github.com/user-attachments/assets/7ceb2577-b13b-4579-9d8b-874ba491ae2e" />
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Leangle">Kamen Rider Leangle.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Birth-X">Kamen Rider Birth X.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/fe60638a-a26b-45d2-bd5a-7f6a1139b12e" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ad05f297-4fdc-438f-b163-db33effb6f66" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Spider Rouze Card</b></a>
+<li> 5 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/OOO-Armor"><b>Birth Driver</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Ebi Core Medal</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Kani Core Medal</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Sasori Core Medal</b>
 </details>
         <details>
     <summary>
-        <h3>Glaive Buckle
-<img width="16" height="16" alt="glaive_buckle" src="https://github.com/user-attachments/assets/2a4feae0-8286-4429-80ab-3c0491bb5d28" />
+        <h3>ReBirth Driver
+<img width="16" height="16" alt="rebirth_driver" src="https://github.com/user-attachments/assets/63e1dd20-f012-483c-9efe-ef12b1f85cf7" />
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Glaive">Kamen Rider Glaive.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Rebirth">Kamen Rider Rebirth.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/375c0f60-e9de-4ad6-9a5e-78d37a370c36" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e25e007a-6d05-44fc-9dc7-4acf255bb38b" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Kerberus Rouze Card (Glaive)</b></a>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>ReBirth Core</b></a>
 </details>
         <details>
     <summary>
-        <h3>Lance Buckle
-<img width="16" height="16" alt="lance_buckle" src="https://github.com/user-attachments/assets/b3d9029a-a9e4-4830-9650-6e4098510eed" />
+        <h3>Aqua Driver
+<img width="16" height="16" alt="aqua_driver" src="https://github.com/user-attachments/assets/2963261d-2a64-48d6-ab13-b60f010bae0f" />
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Lance">Kamen Rider Lance.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Aqua">Kamen Rider Aqua.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/8258a9e4-4432-48f2-8914-33a814da267f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/0e09cb8f-eafa-4b8f-8323-717de0898cc7" />
 <br>
 Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Kerberus Rouze Card (Lance)</b></a>
-</details>
-        <details>
-    <summary>
-        <h3>Larc Buckle
-<img width="16" height="16" alt="larc_buckle" src="https://github.com/user-attachments/assets/492f0abb-14de-409b-b389-3677d115340d" />
-</h3></summary>
-    <ul>
-        <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Larc">Kamen Rider Larc.</b>
-            <div></div>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/eb99c33d-8dbd-47cf-b349-59a4eeb215aa" />
-<br>
-Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Change Kerberus Rouze Card (Larc)</b></a>
-</details>
-        <details>
-    <summary>
-        <h3>Undead Buckle
-<img width="16" height="16" alt="undead_buckle" src="https://github.com/user-attachments/assets/c5f52252-be58-4923-b713-1976dac54d8f" />
-</h3></summary>
-    <ul>
-        <div></div>
-Used to henshin into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead">Undead.</b>
-            <div></div>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1b9c1a8d-c06a-4f1d-8542-47267e4c7307" />
-<br>
-Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <b>Chain</b>
-</details>
-        <details>
-    <summary>
-        <h3>Undead Rouzer
-<img width="16" height="16" alt="black_jokerrouzer" src="https://github.com/user-attachments/assets/a247e868-bf5e-4925-821c-bfe974ff1604" />
-</h3></summary>
-    <ul>
-        <div></div>
-Used to henshin into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Joker-Undead">Joker Undead.</b>
-            <div></div>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e4a46290-55f1-43bc-abb1-7534bd1879e0" />
-<br>
-Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Joker Rouze Card</b></a>
-</details>
-        <details>
-    <summary>
-        <h3>Undead Rouzer (Albino Joker)
-<img width="16" height="16" alt="albino_jokerrouzer" src="https://github.com/user-attachments/assets/c17c2091-ab03-46d2-9b75-a4031979b468" />
-</h3></summary>
-    <ul>
-        <div></div>
-Used to henshin into the <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Albino-Joker-Undead">Albino Joker Undead.</b>
-            <div></div>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/56e8f02b-3d98-4254-9d2e-05c2b66c89af" />
-<br>
-Crafted with:
-<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Albino Joker Rouze Card</b></a>
-</details>
-        <details>
-    <summary>
-        <h3>Blay Buckle (Fake Blade)
-<img width="16" height="16" alt="bladedriver" src="https://github.com/user-attachments/assets/b405abd3-c15f-45fd-8407-86c2c4570a7b" />
-</h3></summary>
-    <ul>
-        <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fake-Blade">Kamen Rider Fake Blade.</b>
-            <div></div>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-Item is currently Unobtainable.
-</details>
-        <details>
-    <summary>
-        <h3>Taiyaki Secret Weapon
-<img width="16" height="16" alt="taiyaki_secret_weapon" src="https://github.com/user-attachments/assets/a6bcc7d7-a06e-4455-953a-5875a356e11a" />
-</h3></summary>
-    <ul>
-        <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Taiyaki-Master">Taiyaki Master Ultimate Form.</b>
-            <div></div>
-                <b><h2>How to Obtain:</h2></b>
-                <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7ef886ed-1d30-45d0-828e-735bb87c9e6a" />
-<br>
-Crafted with:
-<li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items"><b>Blank Rouze Cards</b>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Weapons"><b>Taiyaki Mold</b></a>
-<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Taiyaki</b></a>
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Cell Medals</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-OOO-Items"><b>Aqua Core</b></a>
 </details>
