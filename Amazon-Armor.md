@@ -99,3 +99,15 @@ Crafted with:
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon-Items"><b>Condorer Wheel</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Sinister Pachinko Ball</b>
 </details>
+        <details>
+    <summary>
+        <h3>Condorer (Fake)
+<img width="16" height="16" alt="condorer" src="https://github.com/user-attachments/assets/766b5504-e215-4f1b-8ce0-153e416af07c" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Amazon">Fake Amazon.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</details>
