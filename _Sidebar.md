@@ -466,6 +466,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 <img width="16" height="16" alt="dark_condorer" src="https://github.com/user-attachments/assets/86794847-e009-460a-8ae9-430f2c6fabde" />
                             </a>
                         </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Fake-Amazon">
+                                Fake Amazon
+                                <img width="16" height="16" alt="condorer" src="https://github.com/user-attachments/assets/4eb6ab83-ec1c-4c9d-b27e-b324a83afed1" />
+                            </a>
+                        </li>
                     </ul>
                 </details>
                 <details>
