@@ -74,7 +74,7 @@ Boss Spawns:
                         <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fifteen-(Mob)">
                                 Kamen Rider Fifteen
-                                <img width="16" height="16" alt="sengoku_driver_fifteen" src="https://github.com/user-attachments/assets/27ac75a1-06f4-44b0-ab82-ed71061428a6" /></a> (10%)
+                                <img width="16" height="16" alt="sengoku_driver_fifteen" src="https://github.com/user-attachments/assets/27ac75a1-06f4-44b0-ab82-ed71061428a6" /></a> (20%)
                         </li>
 <br>
 <br>
