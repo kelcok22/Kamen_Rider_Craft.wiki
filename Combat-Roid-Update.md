@@ -101,7 +101,6 @@ This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wik
 </h3></summary>
     <ul>
 <h3> This Mob will drop 1 item, along with the standard Combat Roid Drops. </h3>
-
                     <li>
                         <img width="16" height="16" alt="commandoroid_belt_core" src="https://github.com/user-attachments/assets/e0f4e269-cf92-47ec-94e4-1ad0d9f090e9" /> <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>Commandoroid Belt Core</b></a>(50%) </li>
                     <li>
