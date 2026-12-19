@@ -74,6 +74,10 @@ Boss Spawns:
                         </li>
 <br>
 This Mob appears in: <b>Kamen Rider Faiz (2003, TV show)</b>
+<br>
+<br>
+Fighting this mob with an <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>S.I.C. Hero Saga</b></a> in your inventory will transform this mob into <b>Riotrooper V2</b>.
+<br>
 <details>
     <summary>
         <h3>Riotrooper V2
@@ -81,10 +85,6 @@ This Mob appears in: <b>Kamen Rider Faiz (2003, TV show)</b>
 </h3></summary>
 <br>
 This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Riotrooper-V2"><b>Riotrooper V2</b></a> armor, and thus has this armors effects.
-<br>
-<br>
-Fighting this mob with an <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>S.I.C. Hero Saga</b></a> in your inventory will transform this mob into <b>Riotrooper V2</b>.
-<br>
 <br>
 <img width="255" height="521" alt="Riotrooper V2" src="https://github.com/user-attachments/assets/322af660-2399-4726-a500-a3b47157cf68" />
 <ul>
