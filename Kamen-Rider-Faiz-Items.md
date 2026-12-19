@@ -301,13 +301,13 @@ Crafted with:
 <details>
     <summary>
         <h3>Faiz Axel (Next Faiz)
-<img width="16" height="16" alt="faiz_axel_next" src="https://github.com/user-attachments/assets/acee97e1-2793-4338-9676-e2e0275793d8" />
+<img width="16" height="16" alt="faiz_axel_next" src="https://github.com/user-attachments/assets/7ba0954c-2a7d-48a9-930d-3bdaecd602aa" />
 </h3></summary>
     <ul>
                     <li>
-                         When transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Next-Faiz"><b>Kamen Rider Next Faiz</a>/b>, this items texture will change:</b></li>
+                         When transformed into <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Next-Faiz"><b>Kamen Rider Next Faiz</a></b>, this items texture will change:</b></li>
 <br>
-<img width="160" height="160" alt="Next Faiz Axel" src="https://github.com/user-attachments/assets/ecd6e4b4-c4cf-44b3-9b14-ef088cb99b1b" />
+<img width="160" height="160" alt="Next Faiz Axel" src="https://github.com/user-attachments/assets/d5c6869d-6e72-4796-8e53-62c4a3864781" />
 </details>
 <details>
     <summary>
