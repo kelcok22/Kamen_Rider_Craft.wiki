@@ -122,7 +122,7 @@ Crafted with:
 </h3></summary>
     <ul>
         <div></div>
-Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Super%E2%80%901">Kamen Rider Super-1.</b>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Amaterasu">Amaterasu.</b>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
@@ -131,4 +131,21 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>Amaterasu Belt Core</b>
+</details>
+        <details>
+    <summary>
+        <h3>Commandoroid Belt
+<img width="16" height="16" alt="commandoroid_belt" src="https://github.com/user-attachments/assets/c7bf3601-e0f0-41a8-978e-a9f8eddaede4" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into a <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Commandoroid">Commandoroid.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/0be98755-b9e8-4293-91fa-3843c9ae7fe2" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Rider Circuits</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-ZX-Items"><b>Commandoroid Belt Core</b>
 </details>
