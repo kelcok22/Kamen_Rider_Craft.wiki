@@ -81,7 +81,7 @@ Boss Spawns:
 This Mob appears in: <b>Birth of the 10th! Kamen Riders All Together!! (1984, TV Special)</b>
 <br>
 <br>
-Fighting this mob with an <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Kamen Rider Spirits Manga</b></a> in your inventory will transform this mob into <b>Commandoroid</b>.
+Fighting this mob with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Kamen Rider Spirits Manga</b></a> in your inventory will transform this mob into <b>Commandoroid</b>.
 <br>
 <details>
     <summary>
