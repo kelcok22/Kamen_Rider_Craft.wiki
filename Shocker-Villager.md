@@ -53,6 +53,11 @@ Shocker Monitor</a>.</b>
                     <li>
                         <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
 <img width="16" height="24" alt="image" src="https://github.com/user-attachments/assets/68b20e40-547d-4909-a893-31cb6c8a0e2d" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Ichigo Chair</b></li>
+
+<h6> Potential Master Trades:</h6>
+                    <li>
+                        <img width="16" height="16" alt="emerald" src="https://github.com/user-attachments/assets/83c4b9e9-85f5-4b9c-ad5b-830228a68a36" /> 2 <b>Emeralds</b> -> 
+<img width="16" height="16" alt="black_manga" src="https://github.com/user-attachments/assets/352dfece-466e-4125-89c5-5ca99783615f" /> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Black-Items"><b>Kamen Rider Black Manga</b></li>
         </ul>
     </details>
     <details>
