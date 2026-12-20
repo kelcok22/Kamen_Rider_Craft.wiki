@@ -40,6 +40,77 @@ Found in:
 </details>
 <details>
     <summary>
+        <h3>DNA Extractor
+<img width="16" height="16" alt="amazon_cell_extractor_front" src="https://github.com/user-attachments/assets/b7bea9f1-cd8d-40a7-81ff-5a74fbfbe73b" />
+</h3></summary>
+<img width="262" height="292" alt="DNA Extractor" src="https://github.com/user-attachments/assets/7e4dc921-2a60-4bd1-b4f8-ac4d854018da" />
+    <ul>
+           Putting a specific item into the <b>Main Slot</b> and an optional item into the <b>Modifier Slot</b> will output a specific item, depending on the inserted <b>Main and Modifier Items</b>.
+            <br>
+            <b>DNA Extractor UI:</b>
+            <br>
+            <br>
+            <img width="345" height="325" alt="image" src="https://github.com/user-attachments/assets/b77c1a1a-cbcf-4134-8a6a-35176377a0d4" />
+            <div></div>
+<details>
+    <summary>
+        <h3>Recipes
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Shin Stone 
+<img width="16" height="16" alt="shin_stone" src="https://github.com/user-attachments/assets/cba0a774-7fb4-44e7-89fc-7e176970e1c4" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="grasshopper" src="https://github.com/user-attachments/assets/1db94ab9-c97f-4930-bff0-ddd24a91d614" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Grasshoppers</b>
+<br>
+<li> Modifier Slot: <img width="16" height="16" alt="empty_vial" src="https://github.com/user-attachments/assets/ac28bf3c-53c3-442b-9669-674ef44e301b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Empty Vials</b></a>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li><img width="16" height="16" alt="shin_stone" src="https://github.com/user-attachments/assets/6d86de1f-25f9-43d5-86d3-d566f88c617c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items"><b> Shin Stones</b>
+<br>
+<br>
+<img width="520" height="206" alt="image" src="https://github.com/user-attachments/assets/3d62896a-032b-49fc-9f0e-c0ebf47cd32c" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Amazon Cell Vial 
+<img width="16" height="16" alt="amazon_cell_vial" src="https://github.com/user-attachments/assets/29509df6-09f1-4c20-be96-def4e3a5eb36" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="piranha" src="https://github.com/user-attachments/assets/848dd9d8-76b9-4aa6-8d0b-9c78159326ad" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Pirahnas</b>
+<br>
+<li> Modifier Slot: <img width="16" height="16" alt="empty_vial" src="https://github.com/user-attachments/assets/ac28bf3c-53c3-442b-9669-674ef44e301b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Empty Vials</b></a>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li><img width="16" height="16" alt="amazon_cell_vial" src="https://github.com/user-attachments/assets/088292b7-3218-4f5d-90a0-11a72d6fecbe" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazons-Items"><b> Amazon Cell Vials</b>
+<br>
+<br>
+<img width="517" height="210" alt="image" src="https://github.com/user-attachments/assets/98f97013-25cf-46a5-9438-96e2b9f5452a" />
+</ul>
+</details>
+</ul>
+</details>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/42991934-fd76-443c-9d06-5455916e32f3" />
+<br>
+Crafted with:
+<li> 4 <b>Iron Ingots</b>
+<li> 3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Empty Vials</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon-Items"><b>Condorer Wheel</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Monitor</b>
+</details>
+<details>
+    <summary>
         <h3>G-Chip Programmer
 <img width="16" height="16" alt="g_chip_programer" src="https://github.com/user-attachments/assets/3d5dcae9-3db9-4f72-afd5-0a4c8af1e8ba" />
 </h3></summary>
