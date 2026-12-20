@@ -70,3 +70,17 @@
                 <li><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Combat-Roid">Commandoroid</a></li>
             </ul>
 </details>
+<details>
+    <summary>
+        <h3>Kamen Rider Spirits Manga
+            <img width="16" height="16" alt="kamen_rider_spirits_manga" src="https://github.com/user-attachments/assets/08a33393-e1ab-4f0d-bcf2-82f9a6f32545" />
+        </h3>
+    </summary>
+    <ul>
+        Used to turn <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Combat-Roid">Combat Roids</a></b> into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Combat-Roid">Commandoroids</a>.</b>
+        <div></div>
+                <b><h2>How to obtain:</h2></b>
+Traded from:
+<li><b> Expert <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Shocker-Villager">Shocker Villager</b>
+            </ul>
+</details>
