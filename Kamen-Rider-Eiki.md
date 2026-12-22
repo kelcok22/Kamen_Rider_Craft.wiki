@@ -4,6 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="eikidriver" src="https://github.com/user-attachments/assets/fde59d69-8f13-4efc-ac68-121b0d8e6dc5" />
 <b>Ongekiko Hakuryoku</b>.
 </a>
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onsa_eiki" src="https://github.com/user-attachments/assets/3c262ddf-753e-4718-a015-f245a5249361" />
+<b> Henshin Onsa (Eiki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 
 <ul>
     
