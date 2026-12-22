@@ -23,7 +23,7 @@ Get this effect by breaking <b>Glass Blocks</b> with a <a href="https://github.c
 Summons <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b> around the user.
 <br>
 <br>
-There is a <b>7% chance</b> of a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Category Ace Undead</a></b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b>.
+There is a <b>8% chance</b> of a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-Ace"><b>Category Ace Undead</a></b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)"><b>Undead</a></b>.
 <br>
 <br>
 Get this effect by right clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Blade-Items">
