@@ -1115,6 +1115,46 @@ This card is consumed upon use.
     </ul>
 </details>
 </details>
+<details>
+    <summary>
+        <h3>Legend Vent Cards
+<img width="16" height="16" alt="agito_legend_vent" src="https://github.com/user-attachments/assets/1b5cbec3-a150-4273-a8ae-914d24fa8094" />
+</h3></summary>
+    <ul>
+        <details>
+    <summary>
+        <h3>Legend Vent Card (Agito)
+<img width="16" height="16" alt="agito_legend_vent" src="https://github.com/user-attachments/assets/00a435c9-abc1-433c-9998-835d205d4dd2" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki">Kamen Rider Ryuki's</a> Legend Vent (Agito) Form.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</details>
+        <details>
+    <summary>
+        <h3>Legend Vent Card (Kuuga)
+<img width="16" height="16" alt="kuuga_legend_vent" src="https://github.com/user-attachments/assets/77048a1b-ddd4-48eb-8e5a-609bab588b11" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Knight">Kamen Rider Knight's</a> Legend Vent (Kuuga) Form.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</details>
+        <details>
+    <summary>
+        <h3>Legend Vent Card (G3-X)
+<img width="16" height="16" alt="g3_x_legend_vent" src="https://github.com/user-attachments/assets/7e4139b1-bdd1-4c15-b8f3-58959f69e2c0" />
+</h3></summary>
+    <ul>
+           Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zolda">Kamen Rider Zolda's</a> Legend Vent (G3-X) Form.</b>
+            <div></div>
+                <b><h2>How to obtain:</h2></b>
+Item is currently unobtainable.
+</details>
+</details>
 </details>
 <details>
     <summary>
