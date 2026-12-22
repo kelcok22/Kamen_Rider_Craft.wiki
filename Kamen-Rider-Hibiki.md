@@ -4,11 +4,14 @@ This rider transforms with the
     <img width="16" height="16" alt="hibikidriver" src="https://github.com/user-attachments/assets/23f809f9-94f5-4421-acb4-27b67aa2f5c0" />
     <b>Ongekiko Kaentsuzumi</b>.
 </a>
+<br>
+<br>
+Right-Clicking any <b>Form Item</b> again while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects as the standard form.
 
 <details>
     <summary>
         <h3>Base Form
-            <img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/df782a90-616a-4f36-b398-b7962c8d6389" />
+            <img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/fdd6c258-f4e0-4b9d-b41f-cd155b53ac80" />
         </h3>
     </summary>
     <ul>
@@ -17,7 +20,7 @@ This rider transforms with the
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
-            <img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/df782a90-616a-4f36-b398-b7962c8d6389" />
+            <img width="16" height="16" alt="henshin_onsa" src="https://github.com/user-attachments/assets/cb5bad8c-c310-40dd-834d-6e70802b2405" />
             <b>Henshin Onsa Onkaku.</b>
         </a>
         <br>
@@ -38,12 +41,57 @@ This rider transforms with the
         </ul>
         <br>
         This form appears in: <b>Kamen Rider Hibiki (2005, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Unmasked Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="398" height="484" alt="20261125-0101-27 3734750" src="https://github.com/user-attachments/assets/03f5ae16-398d-412f-a075-afcf434a6891" />
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Kurenai (Incomplete)
+            <img width="16" height="16" alt="henshin_onsa_kurenai" src="https://github.com/user-attachments/assets/f79d2c99-f217-46b3-9d37-fc93523954cc" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="254" height="532" alt="Hibiki Incomplete kurenai" src="https://github.com/user-attachments/assets/d2dbcf8a-7e62-4625-9e59-2bf9a184c08b" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+            <img width="16" height="16" alt="henshin_onsa_kurenai" src="https://github.com/user-attachments/assets/79a377cd-fb13-47a7-bf7a-7a43181a1216" />
+            <b>Henshin Onsa Onkaku (Kurenai)</a> While Sneaking.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/8613f4d5-9014-4c68-9308-301d65506a49" /> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/2c5f01ef-b0c7-429e-86ea-bda012841be1" /> 
+                Haste IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/b2040e74-3e00-4c95-8d5e-442ee33df77d" />
+                Strength II
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Hibiki (2005, TV show)</b>
     </ul>
 </details>
 <details>
     <summary>
         <h3>Kurenai
-            <img width="16" height="16" alt="henshin_onsa_kurenai" src="https://github.com/user-attachments/assets/fa19a8a1-ed5f-4be3-9b91-e52755590d39" />
+            <img width="16" height="16" alt="henshin_onsa_kurenai" src="https://github.com/user-attachments/assets/f79d2c99-f217-46b3-9d37-fc93523954cc" />
         </h3>
     </summary>
     <ul>
@@ -52,7 +100,7 @@ This rider transforms with the
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
-            <img width="16" height="16" alt="henshin_onsa_kurenai" src="https://github.com/user-attachments/assets/fa19a8a1-ed5f-4be3-9b91-e52755590d39" />
+            <img width="16" height="16" alt="henshin_onsa_kurenai" src="https://github.com/user-attachments/assets/79a377cd-fb13-47a7-bf7a-7a43181a1216" />
             <b>Henshin Onsa Onkaku (Kurenai).</b>
         </a>
         <br>
@@ -138,6 +186,109 @@ This rider transforms with the
     </summary>
     <ul>
 <img width="572" height="670" alt="20261002-1805-07 8146146" src="https://github.com/user-attachments/assets/2fdc5938-32b8-4833-8f80-a3cf3adc4071" />
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Armed Form (Sengoku Period)
+            <img width="16" height="16" alt="armed_saber_sengoku" src="https://github.com/user-attachments/assets/6cc435ef-b310-4145-b72c-abea468875ab" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="271" height="531" alt="Hibiki Armed Sengoku" src="https://github.com/user-attachments/assets/90d9e653-794e-4c24-abad-12482b237695" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Weapons">
+            <img width="16" height="16" alt="armed_saber_sengoku" src="https://github.com/user-attachments/assets/6cc435ef-b310-4145-b72c-abea468875ab" />
+            <b>Armed Saber (Sengoku Period).</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/8613f4d5-9014-4c68-9308-301d65506a49" /> 
+                Speed II
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/89dfaf35-956f-439d-bfa2-ab2584bf513a" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="regeneration" src="https://github.com/user-attachments/assets/683cabef-9290-4633-8873-9fce914509c5" /> 
+                Regeneration
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/2c5f01ef-b0c7-429e-86ea-bda012841be1" /> 
+                Haste IV
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/b2040e74-3e00-4c95-8d5e-442ee33df77d" />
+                Strength III
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Seven Ogres (2006, S.I.C. Hero Saga)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="532" height="514" alt="20261125-0112-34 4716261" src="https://github.com/user-attachments/assets/3ed4c5f2-794f-4a10-8325-8dc2b62efdd8" />
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Transformed Asumu
+            <img width="16" height="16" alt="hibiki_card" src="https://github.com/user-attachments/assets/8582625b-a7c3-4437-bdeb-ada8a2017912" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="218" height="381" alt="Transformed Asumu" src="https://github.com/user-attachments/assets/3850ebb8-d4a7-44fb-a8a6-c923a65e28e3" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Decade-Items">
+            <img width="16" height="16" alt="hibiki_card" src="https://github.com/user-attachments/assets/129c2b25-3e60-46f8-b834-7031fc12dc85" />
+            <b>KamenRide Hibiki.</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects"><img width="18" height="18" alt="small" src="https://github.com/user-attachments/assets/5a0a7783-c65f-4684-b706-9a9e27801d13" />
+            <b>Shrink II</b>
+        </a>
+            </li>
+            <li>
+                <img width="18" height="18" alt="speed" src="https://github.com/user-attachments/assets/5bd4bf7a-1bba-4e65-bf04-7153d84502bd" /> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="haste" src="https://github.com/user-attachments/assets/2c5f01ef-b0c7-429e-86ea-bda012841be1" /> 
+                Haste II
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/b2040e74-3e00-4c95-8d5e-442ee33df77d" />
+                Strength
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b>Kamen Rider Decade (2009, TV show)</b>
+<hr>
+<details>
+    <summary>
+        <h3>Pose
+        </h3>
+    </summary>
+    <ul>
+<img width="350" height="418" alt="20261125-0118-23 7746281" src="https://github.com/user-attachments/assets/dfe61243-eabf-428f-8a7c-e77c59aff9bb" />
     </ul>
 </details>
     </ul>
