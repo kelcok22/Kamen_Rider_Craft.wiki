@@ -2,21 +2,21 @@
 <details>
     <summary>
         <h3>Armors
-<img width="16" height="16" alt="hibikihead" src="https://github.com/user-attachments/assets/52c2f71d-182a-476e-82c0-9c6a8b255593" />
+<img width="16" height="16" alt="hibikihead" src="https://github.com/user-attachments/assets/3bbb6e47-fd9c-4950-b055-fad5aa939096" />
 </h3></summary>
     <ul>
 <h2>Worn Alongside a Hibiki belt to transform.</h2>
 <details>
     <summary>
         <h3>Hibiki Helmet
-<img width="16" height="16" alt="hibikihead" src="https://github.com/user-attachments/assets/de59f8d6-e015-4f84-8cef-7e618a1d8ded" />
+<img width="16" height="16" alt="hibikihead" src="https://github.com/user-attachments/assets/7ed5d40c-918b-4d2f-9428-5dd0c7263399" />
 </h3></summary>
     <ul>
         <div></div>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/47be0dc7-dfd0-4310-b547-40132e8cdb53" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7c0bd1d4-6098-44d3-946b-b48621e5140c" />
 <br>
 Crafted with:
 <li> 5 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -24,14 +24,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Hibiki Chestplate
-<img width="16" height="16" alt="hibikitroso" src="https://github.com/user-attachments/assets/06088dd6-0111-473d-b8ed-b67cd37e612b" />
+<img width="16" height="16" alt="hibikitroso" src="https://github.com/user-attachments/assets/e46d8b4e-d432-4687-9b37-99888b87adf9" />
 </h3></summary>
     <ul>
         <div></div>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/22820dd5-f4c3-4f49-9ffa-665cf2931f66" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e52629bb-9103-4a48-ab64-9cd73a4fe027" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -39,14 +39,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Hibiki Leggings
-<img width="16" height="16" alt="hibikilegs" src="https://github.com/user-attachments/assets/0f86a41f-9441-49e8-bcaa-56fc344725f9" />
+<img width="16" height="16" alt="hibikilegs" src="https://github.com/user-attachments/assets/0a4efb4e-a1a8-4f26-9657-a1a5bbb3f20c" />
 </h3></summary>
     <ul>
         <div></div>
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ec434637-f84b-4acb-9425-8496b26616b1" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e52492f1-ea5c-49bc-bc73-ff5f0d115c44" />
 <br>
 Crafted with:
 <li> 7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -78,7 +78,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/df17e49e-ab3f-48b8-baf3-6db0b58a24bb" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/39063c2a-da82-4854-907d-937def2e14ed" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -95,7 +95,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7ab29ed3-0c93-494e-99d6-d8fa553926c6" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/997e3932-5fc3-4d9b-b443-ef425bb295d5" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -112,7 +112,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/93db0684-9e8c-4bba-a588-23d453d5ab65" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/54287752-b180-42f3-a705-d4a995d07f54" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -129,7 +129,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7a696cbb-8ce9-48d7-881f-e6b2f4b9d2af" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/15d1d4ec-8aca-448f-b828-99ca245aad4b" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
@@ -146,7 +146,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/d9638a18-3cea-4006-966f-2c03fbd3b64c" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/af6d00f0-06b4-4021-8726-f0fe9222b063" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -163,7 +163,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/5509ab17-71bb-40dd-ac84-cf19aa74dfe2" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1fd8c1c0-9d7c-4572-8766-70782bf05cb8" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
@@ -180,7 +180,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/27b4acbf-4449-47cd-b99f-b922acda859f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1ceb4ec1-82ed-4be5-b159-5f7377fe9abe" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
@@ -197,11 +197,45 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="367" height="183" alt="image" src="https://github.com/user-attachments/assets/80e90ae4-1f5f-4add-94a1-a60fbc1c2f4f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/0e24ef3a-b35c-472a-ba80-48336315d20f" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onsa (Nishiki)</b>
+</details>
+        <details>
+    <summary>
+        <h3>Ongekiko (Jaki)
+<img width="16" height="16" alt="jakidriver" src="https://github.com/user-attachments/assets/7a52a263-ed57-41e2-8cbc-8793bcc89071" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Jaki">Kamen Rider Jaki.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f3efb2c9-892e-4afe-af2b-35e5b213ad71" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onsa (Jaki)</b>
+</details>
+        <details>
+    <summary>
+        <h3>Ongekiko (Akatsuki)
+<img width="16" height="16" alt="akatsukidriver" src="https://github.com/user-attachments/assets/939a35b3-8122-41c0-8d92-fd8d39bdef50" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Akatsuki">Kamen Rider Akatsuki.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/38c3fad2-13db-4dae-86d1-244f1a957636" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onsa (Eiki)</b>
 </details>
 </details>
 <details>
@@ -221,7 +255,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/974d8bb1-621b-4c93-85ef-9f71da6b4d28" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/d04f6dd6-4b29-4df0-a18d-3b17773799c3" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -238,7 +272,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e3ddb0d8-4f34-4443-b705-58afb7bee095" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/a3306fcf-c668-4794-91d2-3b515f1f4650" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
@@ -255,11 +289,28 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7db0ab66-3b46-49ff-ab4e-18c898c53217" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ff3c9fa1-c9db-4c6f-bb95-d15dbe8cba74" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onibue (Shouki)</b>
+</details>
+        <details>
+    <summary>
+        <h3>Ongekimei (Akira)
+<img width="16" height="16" alt="akiradriver" src="https://github.com/user-attachments/assets/1998b9f8-b4ec-4cc7-b95a-9908918de650" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Transformed-Akira">Transformed Akira.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e5bcc563-bf77-40dd-bf6c-e947e71929ec" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onibue (Akira)</b>
 </details>
         <details>
     <summary>
@@ -272,7 +323,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/aeea65bb-e662-4ec1-98dd-00c521d1602b" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b9938b8d-d2c7-4e98-9deb-77a0cb216078" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -289,7 +340,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f86440a7-4fb2-402a-bff4-49566196e8e0" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/0e213dd0-bfec-4ef4-9697-9facf2d2a456" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
@@ -306,7 +357,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/da401e55-c43b-4555-a0b0-5c7b684afcfa" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b699f0da-ef9c-4c25-83d9-7ae67e443103" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
@@ -323,11 +374,28 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ac4b274a-3109-4282-9a22-65601cb377ed" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/dc6cfbae-cb5e-4e7c-bac1-bef550928a64" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onibue (Fubuki)</b>
+</details>
+        <details>
+    <summary>
+        <h3>Ongekimei Sennorikyu
+<img width="16" height="16" alt="kagayakidriver" src="https://github.com/user-attachments/assets/775e9cea-d40e-41ff-9c67-030ce4cdec01" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kagayaki">Kamen Rider Kagayaki.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ce267f8b-3f83-456b-acc9-c2aa1beffa8e" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Onibue (Kagayaki)</b>
 </details>
 </details>
 <details>
@@ -347,7 +415,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/af2264f8-e08c-4e0c-9585-23c4324a3c64" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/dbe534de-42c0-4b84-83f3-ac2e281a7b02" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -364,7 +432,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c05b1e78-4479-4964-8590-c5b10d19f007" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/a5bdb08e-a88b-4c02-8066-140195d5ef0d" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -381,7 +449,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1b31b59f-b1f7-469b-bdda-d5ad5c210e4c" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/fc8dbef6-fa87-4547-9933-6c36bf9a8b5a" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
@@ -398,7 +466,7 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e3bdead4-ac5c-4b11-89bc-892293385279" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7503bc28-cccb-498d-a9da-451d64d04602" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
@@ -415,11 +483,28 @@ Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
             <div></div>
                 <b><h2>How to Obtain:</h2></b>
                 <ul>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c3a50437-75e0-4c7a-963e-84953aeb714d" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/da43f50d-e0d5-4ead-bff4-f989e8b24c46" />
 <br>
 Crafted with:
 <li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Cyan Onishi</b>
 <li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Kigen (Banki)</b>
+</details>
+        <details>
+    <summary>
+        <h3>Ongekishin (Mujaki)
+<img width="16" height="16" alt="mujakidriver" src="https://github.com/user-attachments/assets/b6c1fea1-12b1-4fad-b610-c9a19de9105b" />
+</h3></summary>
+    <ul>
+        <div></div>
+Used to henshin into <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Mujaki">Kamen Rider Mujaki.</b>
+            <div></div>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/37b259ad-a092-4ec1-967a-ea182b5334a1" />
+<br>
+Crafted with:
+<li> 8 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Henshin Kigen (Mujaki)</b>
 </details>
 </details>
         <details>
