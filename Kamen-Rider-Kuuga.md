@@ -850,6 +850,6 @@ This form appears in: <b>HEROES VINYL ART Kamen Rider Kuuga -TOUMA- (2025, Toyli
         </h3>
     </summary>
     <ul>
-<img width="306" height="416" alt="20261024-0231-20 4148175" src="https://github.com/user-attachments/assets/a48c2901-4779-4fa9-97c0-f6bfee03a081" />
+<img width="444" height="506" alt="20261222-2052-52 7988364" src="https://github.com/user-attachments/assets/680c0ba1-717b-4f03-bcff-276dae300862" />
     </ul>
 </details>
