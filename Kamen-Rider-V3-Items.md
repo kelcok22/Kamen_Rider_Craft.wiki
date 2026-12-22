@@ -3,14 +3,14 @@
 <details>
     <summary>
         <h3>Cores
-            <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/015b70cb-a19f-40bd-9d7c-48e215af5df8">
+            <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/1a873c24-65b1-4aa3-bc25-60d21267a59c" />
         </h3>
     </summary>
     <ul>
         <details>
             <summary>
                 <h3>Double Typhoon Core
-                    <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/1eee1f72-1f61-4804-a332-c4654f155b11">
+                    <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/acc57733-d31c-4f53-b24d-95b27fcf4ebb" />
                 </h3>
             </summary>
             <ul>
@@ -24,7 +24,7 @@
         <details>
             <summary>
                 <h3>Blue Double Typhoon Core
-                    <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/16941894-2556-4d1a-9b78-98c5cec3f84f">
+                    <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/ffc4cf59-8e67-44f4-a2d1-5df2da4556e2" />
                 </h3>
             </summary>
             <ul>
@@ -62,7 +62,7 @@
         <div></div>
         <b><h2>How to obtain:</h2></b>
         <ul>
-            <img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/aa784bcc-2df0-431b-8fc6-e74f660ed916">
+            <img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7b43a8ff-2d1f-46f4-bdeb-8a35bd8d218d" />
             <br>
             Crafted with:
             <blockquote>
