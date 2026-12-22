@@ -280,6 +280,37 @@ This rider transforms with the
         This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Legend Vent (Agito)
+            <img width="16" height="16" alt="agito_legend_vent" src="https://github.com/user-attachments/assets/5a3d824f-f24c-44b4-bfcb-1a44689a867b" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="246" height="521" alt="Agito" src="https://github.com/user-attachments/assets/47108399-e362-4aa6-86cd-7fe4e5cb4adc" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="agito_legend_vent" src="https://github.com/user-attachments/assets/1babadac-27e4-4823-9037-d0acaa5e0bb7" />
+            <b>Legend Vent Card (Agito).</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+        <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/5fb5fe10-ebd9-4b8b-9c48-a8025adcdeac" /> 
+                Strength
+            </li>
+        </ul>
+        <br>
+        This form appears in: <b><a href="https://youtu.be/2UDPVntWHAs?feature=shared">Kamen Rider World 02 </a>(2002, StageShow)</b>
+    </ul>
+</details>
 <h2> Extra</h2>
 <hr>
 <details>
