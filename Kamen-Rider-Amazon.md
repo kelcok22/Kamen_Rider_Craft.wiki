@@ -1,18 +1,18 @@
 ### This page goes over the form's and effects for <b>Kamen Rider Amazon.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Amazon-Armor">
-    <img width="16" height="16" alt="condorer" src="https://github.com/user-attachments/assets/41bbceb8-af54-4c51-9122-b7d2efea1165" />
+    <img width="16" height="16" alt="condorer" src="https://github.com/user-attachments/assets/52d0902e-6675-4c15-9e3a-5fc88fd6100b" />
     <b>Condorer</b>.
 </a>
 
 <details>
     <summary>
         <h3>Base Form
-            <img width="16" height="16" alt="condorer_wheel" src="https://github.com/user-attachments/assets/08945940-9986-4df6-bbe5-be54439826f3" />
+            <img width="16" height="16" alt="condorer_wheel" src="https://github.com/user-attachments/assets/686f90a3-5758-473f-8c12-0e8b6a48c0de" />
         </h3>
     </summary>
     <ul>
-        <img width="253" height="531" alt="Amazon" src="https://github.com/user-attachments/assets/061bfd1b-74da-44cf-8a55-3a47ceee5767" />
+        <img width="253" height="532" alt="Amazon" src="https://github.com/user-attachments/assets/4a01a15e-2fe6-48eb-958f-2e42f1c06009" />
         <br>
         <br>
         Accessed with the
@@ -64,7 +64,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="253" height="531" alt="Pre Amazon" src="https://github.com/user-attachments/assets/c05ff087-397a-49b5-8816-41a2f1ffd074" />
+        <img width="253" height="532" alt="Pre Amazon" src="https://github.com/user-attachments/assets/1f0febf8-a3c2-40d0-8ba3-4999b96b7aa1" />
         <br>
         <br>
         Accessed with the
