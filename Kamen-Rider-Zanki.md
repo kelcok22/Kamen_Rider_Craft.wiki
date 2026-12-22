@@ -4,10 +4,15 @@ This rider transforms with the
 <img width="16" height="16" alt="zankidriver" src="https://github.com/user-attachments/assets/3df789e9-a923-4552-a0c0-bde82faa1454" />
 <b>Ongekishin Zantetsu</b>.
 </a>
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_kigen_zanki" src="https://github.com/user-attachments/assets/72f78adf-9fc5-4b41-acb1-5096f7c75809" />
+<b> Henshin Kigen Onka</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 
 <ul>
     
-<img width="261" height="531" alt="Zanki" src="https://github.com/user-attachments/assets/4ce30f29-c340-4ada-859e-728e0daf8137" />
+<img width="252" height="532" alt="Zanki" src="https://github.com/user-attachments/assets/6e462ba3-2147-4edd-9f3a-0af4372f9694" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
