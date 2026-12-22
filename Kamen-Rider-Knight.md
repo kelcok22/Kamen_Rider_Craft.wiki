@@ -189,6 +189,41 @@ This rider transforms with the
         This form appears in: <b>Card Warrior Kamen Riders (2009, Manga/Toyline)</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Legend Vent (Kuuga)
+            <img width="16" height="16" alt="kuuga_legend_vent" src="https://github.com/user-attachments/assets/2cbfbd6a-19c1-4ddd-83ab-b03a27e6098c" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="246" height="522" alt="Kuuga" src="https://github.com/user-attachments/assets/dbe610db-ce78-4eb6-8edf-745588c709bc" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="kuuga_legend_vent" src="https://github.com/user-attachments/assets/72ad9ea8-08ea-483a-abf4-cb7397e8ffd1" />
+            <b>Legend Vent Card (Kuuga).</b>
+        </a>
+        <br>
+                <b><h2>This forms effects include:</h2></b>
+                <ul>
+            <li>
+                <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Positive-Effects"><img width="18" height="18" alt="punch" src="https://github.com/user-attachments/assets/5c1ce5bc-312d-4464-bd58-f476387efc32" />
+            <b>Punch II</b>
+        </a>
+            </li>
+                    <li>
+                        <img width="18" height="18" alt="jump_boost" src="https://github.com/user-attachments/assets/73cd5722-848e-417d-88fe-eeb22c16e1e2" /> Jump Boost </li>
+                </ul>
+<hr>
+C Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Punch-Abilities"><b>Rider Punch</b></a>
+<br>
+V Ability: <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kick-Abilities"><b>Rider Kick</b></a>
+<br>
+        <br>
+        This form appears in: <b><a href="https://youtu.be/2UDPVntWHAs?feature=shared">Kamen Rider World 02 </a>(2002, StageShow)</b>
+    </ul>
+</details>
 <h2> Extra</h2>
 <hr>
 <details>
