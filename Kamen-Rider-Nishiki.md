@@ -4,7 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="nishikidriver" src="https://github.com/user-attachments/assets/127261e8-3e92-41b8-b22c-05818204e83a" />
 <b>Ongekiko (Nishiki)</b>.
 </a>
-
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onsa_nishiki" src="https://github.com/user-attachments/assets/f0c9458c-86f8-4deb-9b76-796277a4b746" />
+<b> Henshin Onsa (Nishiki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 <ul>
     
 <img width="274" height="532" alt="Nishiki" src="https://github.com/user-attachments/assets/b320e556-c6fd-4955-8025-a9d428fe9592" />
