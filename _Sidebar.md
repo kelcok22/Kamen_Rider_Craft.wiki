@@ -705,6 +705,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                                 <img width="16" height="16" alt="tsukuyomi_belt" src="https://github.com/user-attachments/assets/92151ecc-c0ee-4f5f-ac98-8e910e5b5872" />
                             </a>
                         </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Commandoroid">
+                                Commandoroid
+                                <img width="16" height="16" alt="commandoroid_belt" src="https://github.com/user-attachments/assets/13778b85-d251-4ebe-b902-97cc4eb13216" />
+                            </a>
+                        </li>
                     </ul>
                 </details>
                 <details>
@@ -1804,6 +1810,12 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             </a>
                         </li>
                         <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Transformed-Akira">
+                                Transformed Akira
+                                <img width="16" height="16" alt="akiradriver" src="https://github.com/user-attachments/assets/83df6798-6ef0-4a64-8700-bf899149c5f3" />
+                            </a>
+                        </li>
+                        <li>
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amaki">
                                 Kamen Rider Amaki
                                 <img width="16" height="16" alt="amakidriver" src="https://github.com/user-attachments/assets/eb8d6a8a-ca7b-4a81-9d89-3ba4a090ca88" />
@@ -1849,6 +1861,30 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
                             <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Fubuki">
                                 Kamen Rider Fubuki
                                 <img width="16" height="16" alt="fubukidriver" src="https://github.com/user-attachments/assets/76376087-8619-474d-9b05-407fa58ad1e8" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Jaki">
+                                Kamen Rider Jaki
+                                <img width="16" height="16" alt="jakidriver" src="https://github.com/user-attachments/assets/08b57447-89b5-4ff5-ad64-e325276cce6d" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Mujaki">
+                                Kamen Rider Mujaki
+                                <img width="16" height="16" alt="mujakidriver" src="https://github.com/user-attachments/assets/d74fa67f-417c-4abf-b5e1-85e13643a44f" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kagayaki">
+                                Kamen Rider Kagayaki
+                                <img width="16" height="16" alt="kagayakidriver" src="https://github.com/user-attachments/assets/ca057f1f-e1cc-4fab-9785-cca4f43230b8" />
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Akatsuki">
+                                Kamen Rider Akatsuki
+                                <img width="16" height="16" alt="akatsukidriver" src="https://github.com/user-attachments/assets/3c9075d6-a3d1-4f71-bfb9-a38a45af0efd" />
                             </a>
                         </li>
                         <li>
