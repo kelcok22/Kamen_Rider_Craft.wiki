@@ -4,7 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="ibukidriver" src="https://github.com/user-attachments/assets/a6764424-d367-446a-abc7-bbb0ef0a8b5a" />
 <b>Ongekimei (Amaki)</b>.
 </a>
-
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onibue_amaki" src="https://github.com/user-attachments/assets/45b445b1-3080-4f2d-b62f-80f82ff93bd2" />
+<b> Henshin Onibue (Amaki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 <ul>
     
 <img width="251" height="532" alt="Amaki" src="https://github.com/user-attachments/assets/13ae858a-0582-4a01-831e-5aca0f650c19" />
