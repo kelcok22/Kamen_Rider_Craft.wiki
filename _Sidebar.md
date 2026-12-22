@@ -1731,7 +1731,7 @@ This wiki describes how to obtain riders and items from **Kamen Rider Craft** as
         <details>
             <summary>
                 Kamen Rider Hibiki (2005)            
-<img width="16" height="16" alt="hibikihead" src="https://github.com/user-attachments/assets/8402593d-dc79-45d9-be7b-883f6acacd75" />
+<img width="16" height="16" alt="hibikihead" src="https://github.com/user-attachments/assets/89712044-694c-4b42-a42c-12294fbc051a" />
             </summary>
             <ul>
                 <details>
