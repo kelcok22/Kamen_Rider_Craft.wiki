@@ -3,7 +3,7 @@
 <details>
     <summary>
         <h3>Condorer Wheel
-            <img width="16" height="16" alt="condorer_wheel" src="https://github.com/user-attachments/assets/5bce3829-5839-4c18-ba66-fbb294ab4107" />
+            <img width="16" height="16" alt="condorer_wheel" src="https://github.com/user-attachments/assets/d34c7bd9-c459-4406-a6da-2087bc54699a" />
         </h3>
     </summary>
     <ul>
