@@ -4,7 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="kiramekidriver" src="https://github.com/user-attachments/assets/16b7325b-2fe4-42cb-ab68-1158e91107ff" />
 <b>Ongekimei (Kirameki)</b>.
 </a>
-
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onsa_kirameki" src="https://github.com/user-attachments/assets/17b59a90-c14d-438b-8ccd-e0a94e4c60d7" />
+<b> Henshin Onsa (Kirameki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 <ul>
     
 <img width="285" height="562" alt="Kirameki" src="https://github.com/user-attachments/assets/65895b58-aa70-4140-8fb1-85faac10370b" />
