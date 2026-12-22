@@ -324,7 +324,12 @@ Crafted with:
            Used to access <b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz">Kamen Rider Zeztz's</a> Physicam Advance Form</b>.
             <div></div>
                 <b><h2>How to obtain:</h2></b>
-Item is currently unobtainable.
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b318b4dd-394c-4a76-99dd-117609b2ae39" />
+<br>
+Crafted with:
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Charge Capsem</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Chaos Capsem (Dawn)</b></a>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Zeztz-Items"><b>Extra Shadow Capsem</b></a>
 </ul>
 </details>
 </ul>
