@@ -114,6 +114,41 @@ This rider transforms with the
         This form appears in: <b>Kamen Rider Ryuki (2002, TV show)</b>
     </ul>
 </details>
+<details>
+    <summary>
+        <h3>Legend Vent (G3-X)
+            <img width="16" height="16" alt="g3_x_legend_vent" src="https://github.com/user-attachments/assets/1e3fd170-09a1-4f54-84dc-dbd25b8f09b6" />
+        </h3>
+    </summary>
+    <ul>
+        <img width="290" height="522" alt="G3-X" src="https://github.com/user-attachments/assets/994ae78f-93ee-4a9f-ba21-fe7ad0053a37" />
+        <br>
+        <br>
+        Accessed with the
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Ryuki-Items">
+            <img width="16" height="16" alt="g3_x_legend_vent" src="https://github.com/user-attachments/assets/825776c4-0771-4332-a4e1-1f0bb99ef2b1" />
+            <b>Legend Vent Card (G3-X).</b>
+        </a>
+        <br>
+        <b><h2>This form's effects include:</h2></b>
+                <ul>
+            <li>
+                <img width="18" height="18" alt="image" src="https://github.com/user-attachments/assets/7c12af21-6f8a-4541-a1be-8f38417a3aaf"> 
+                Speed
+            </li>
+            <li>
+                <img width="18" height="18" alt="resistance" src="https://github.com/user-attachments/assets/17be6173-794c-4433-91ae-e650bf21d5da" /> 
+                Resistance III
+            </li>
+            <li>
+                <img width="18" height="18" alt="strength" src="https://github.com/user-attachments/assets/37d8f48e-afc4-46c6-af97-776f68794a17"> 
+                Strength II
+            </li>
+                </ul>
+        <br>
+        This form appears in: <b><a href="https://youtu.be/2UDPVntWHAs?feature=shared">Kamen Rider World 02 </a>(2002, StageShow)</b>
+    </ul>
+</details>
 <h2> Extra</h2>
 <hr>
 <details>
