@@ -40,34 +40,184 @@ Found in:
 </details>
 <details>
     <summary>
+        <h3>DNA Extractor
+<img width="16" height="16" alt="amazon_cell_extractor_front" src="https://github.com/user-attachments/assets/b7bea9f1-cd8d-40a7-81ff-5a74fbfbe73b" />
+</h3></summary>
+<img width="262" height="292" alt="DNA Extractor" src="https://github.com/user-attachments/assets/7e4dc921-2a60-4bd1-b4f8-ac4d854018da" />
+    <ul>
+           Putting a specific item into the <b>Main Slot</b> and an optional item into the <b>Modifier Slot</b> will output a specific item, depending on the inserted <b>Main and Modifier Items</b>.
+            <br>
+            <b>DNA Extractor UI:</b>
+            <br>
+            <br>
+            <img width="345" height="325" alt="image" src="https://github.com/user-attachments/assets/b77c1a1a-cbcf-4134-8a6a-35176377a0d4" />
+            <div></div>
+<details>
+    <summary>
+        <h3>Recipes
+</h3></summary>
+    <ul>
+<details>
+    <summary>
+        <h3>Shin Stone 
+<img width="16" height="16" alt="shin_stone" src="https://github.com/user-attachments/assets/cba0a774-7fb4-44e7-89fc-7e176970e1c4" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="grasshopper" src="https://github.com/user-attachments/assets/1db94ab9-c97f-4930-bff0-ddd24a91d614" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Grasshoppers</b>
+<br>
+<li> Modifier Slot: <img width="16" height="16" alt="empty_vial" src="https://github.com/user-attachments/assets/ac28bf3c-53c3-442b-9669-674ef44e301b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Empty Vials</b></a>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li><img width="16" height="16" alt="shin_stone" src="https://github.com/user-attachments/assets/6d86de1f-25f9-43d5-86d3-d566f88c617c" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Shin-Items"><b> Shin Stones</b>
+<br>
+<br>
+<img width="520" height="206" alt="image" src="https://github.com/user-attachments/assets/3d62896a-032b-49fc-9f0e-c0ebf47cd32c" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Amazon Cell Vial 
+<img width="16" height="16" alt="amazon_cell_vial" src="https://github.com/user-attachments/assets/29509df6-09f1-4c20-be96-def4e3a5eb36" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="piranha" src="https://github.com/user-attachments/assets/848dd9d8-76b9-4aa6-8d0b-9c78159326ad" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Pirahnas</b>
+<br>
+<li> Modifier Slot: <img width="16" height="16" alt="empty_vial" src="https://github.com/user-attachments/assets/ac28bf3c-53c3-442b-9669-674ef44e301b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Empty Vials</b></a>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li><img width="16" height="16" alt="amazon_cell_vial" src="https://github.com/user-attachments/assets/088292b7-3218-4f5d-90a0-11a72d6fecbe" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazons-Items"><b> Amazon Cell Vials</b>
+<br>
+<br>
+<img width="517" height="210" alt="image" src="https://github.com/user-attachments/assets/98f97013-25cf-46a5-9438-96e2b9f5452a" />
+</ul>
+</details>
+</ul>
+</details>
+                <b><h2>How to Obtain:</h2></b>
+                <ul>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/42991934-fd76-443c-9d06-5455916e32f3" />
+<br>
+Crafted with:
+<li> 4 <b>Iron Ingots</b>
+<li> 3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Empty Vials</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Amazon-Items"><b>Condorer Wheel</b>
+<li> 1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Blocks"><b>Monitor</b>
+</details>
+<details>
+    <summary>
         <h3>G-Chip Programmer
 <img width="16" height="16" alt="g_chip_programer" src="https://github.com/user-attachments/assets/3d5dcae9-3db9-4f72-afd5-0a4c8af1e8ba" />
 </h3></summary>
 <img width="265" height="294" alt="G_Chip_programmer" src="https://github.com/user-attachments/assets/86843806-216b-41b7-9104-be03fdf3a724" />
     <ul>
-           Drops a random <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b>G-Chip</b></a> when right-clicked with a <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"></a>
-<img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/c7d10a93-23f4-45e7-b0ba-93cc86b688ce" />
-<b>Blank G-System Chip.</b>
+           Putting a specific item into the <b>Main Slot</b> and an optional item into the <b>Modifier Slot</b> will output a random item, depending on the inserted <b>Main and Modifier Items</b>.
+            <br>
+            <b>G-Chip Programmer UI:</b>
+            <br>
+            <br>
+            <img width="345" height="325" alt="image" src="https://github.com/user-attachments/assets/a2e6f528-72bf-4673-a7a9-0799809bb97b" />
             <div></div>
 <details>
     <summary>
-        <h3>Drops
+        <h3>Recipes
 </h3></summary>
     <ul>
-                    <li>
-                        <img width="16" height="16" alt="g3" src="https://github.com/user-attachments/assets/edc36bf3-2c94-4147-b270-16dba096de36" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3 Chip</b></a> (50%) </li>
-                    <li>
-                        <img width="16" height="16" alt="g3x" src="https://github.com/user-attachments/assets/8780578c-9a01-47a7-bf4c-b9dc37f734f4" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3-X Chip</b></a> (15%) </li>
-                    <li>
-                        <img width="16" height="16" alt="g3mild" src="https://github.com/user-attachments/assets/4d414089-78e0-4e3b-a9ae-5fff7303c569" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3 Mild Chip</b></a> (10%) </li>
-                    <li>
-                        <img width="16" height="16" alt="v1_chip" src="https://github.com/user-attachments/assets/4fe2605a-4334-4517-8e92-efb116f0177e" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> V1 Chip</b></a> (10%) </li>
-                    <li>
-                        <img width="16" height="16" alt="g4" src="https://github.com/user-attachments/assets/a14e65eb-de7f-47c1-92da-0f2292d717fd" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G4 Chip</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="g6" src="https://github.com/user-attachments/assets/b294a74f-e48d-4e0c-b7b9-0d9999329b4b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G6 Chip</b></a> (5%) </li>
-                    <li>
-                        <img width="16" height="16" alt="g1" src="https://github.com/user-attachments/assets/120b5284-6e4a-45ac-81ab-31f47425b95d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G1 Chip</b></a> (5%) </li>
+<details>
+    <summary>
+        <h3>Blank G-Chips 
+<img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/c847dd15-b65e-4f2b-8f65-6e9b5a579786" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="kuuga_growing" src="https://github.com/user-attachments/assets/1a6a395c-1863-4eb5-b87e-e7d920cf5ffd" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Kuuga-Items"><b> Kuuga Growing Amadams</b>
+<br>
+<li> Modifier Slot: <img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/f51c2b32-93dc-4b9d-b1b8-3a2b81ac3b9a" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Rider Circuits</b></a>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li><img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/c847dd15-b65e-4f2b-8f65-6e9b5a579786" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Blank G-System Chips</b>
+<br>
+<br>
+<img width="516" height="210" alt="image" src="https://github.com/user-attachments/assets/67dd4580-63ac-41f7-b8ca-e6ed17a1be4e" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Weak G-Chips 
+<img width="16" height="16" alt="g3mild" src="https://github.com/user-attachments/assets/761b00a3-39bb-4f92-80c0-6a726dd2351f" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/c847dd15-b65e-4f2b-8f65-6e9b5a579786" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Blank G-System Chips</b>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li><img width="16" height="16" alt="g3mild" src="https://github.com/user-attachments/assets/761b00a3-39bb-4f92-80c0-6a726dd2351f" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3 Mild Chip</a> (33%)</b>
+<br>
+<li><img width="16" height="16" alt="g1" src="https://github.com/user-attachments/assets/3de0e5be-da31-49da-8e7a-8fd9d1246f4a" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G1 Chip</a> (33%)</b>
+<br>
+<li><img width="16" height="16" alt="v1_chip" src="https://github.com/user-attachments/assets/53cc8c32-95a5-471e-8f53-4b88f1aff98a" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> V1 Chip</a> (33%)</b>
+<br>
+<br>
+<img width="512" height="207" alt="image" src="https://github.com/user-attachments/assets/924475dc-6d43-46bf-bed4-b508196a33bb" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Basic G-Chips 
+<img width="16" height="16" alt="g3" src="https://github.com/user-attachments/assets/aafc8ef3-1d17-4912-8917-0c655e1c9f71" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="g3core" src="https://github.com/user-attachments/assets/c847dd15-b65e-4f2b-8f65-6e9b5a579786" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> Blank G-System Chips</b>
+<br>
+<li> Modifier Slot: 
+<img width="16" height="16" alt="rider_circuit" src="https://github.com/user-attachments/assets/3d620e6e-c477-4eef-96e5-fc316befeaa4" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b> Rider Circuits</b></a>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li>
+<img width="16" height="16" alt="g3" src="https://github.com/user-attachments/assets/aafc8ef3-1d17-4912-8917-0c655e1c9f71" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3 Chip</a> (80%)</b>
+<br>
+<li><img width="16" height="16" alt="g4" src="https://github.com/user-attachments/assets/807142f7-2791-4bfe-8020-1ad1e18375f9" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G4 Chip</a> (20%)</b>
+<br>
+<br>
+<img width="510" height="208" alt="image" src="https://github.com/user-attachments/assets/420d60e9-28bb-4e53-b1c6-b31a801abca3" />
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>G3-X-Chips 
+<img width="16" height="16" alt="g3x" src="https://github.com/user-attachments/assets/d04d4fb3-f5bb-4bc5-a05e-8de5bf1f4807" />
+</h3></summary>
+    <ul>
+<b>Inputs:</b>
+<li> Main Slot: <img width="16" height="16" alt="g3" src="https://github.com/user-attachments/assets/aafc8ef3-1d17-4912-8917-0c655e1c9f71" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3 Chips</b>
+<br>
+<li> Modifier Slot: <img width="16" height="16" alt="g4" src="https://github.com/user-attachments/assets/807142f7-2791-4bfe-8020-1ad1e18375f9" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G4 Chips</b></a>
+<br>
+<br>
+<b>Outputs:</b>
+<br>
+<li><img width="16" height="16" alt="g3x" src="https://github.com/user-attachments/assets/c9b961f7-dd88-4828-8195-240328036144" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G3-X Chip</a> (57%)</b>
+<br>
+<li><img width="16" height="16" alt="g4x" src="https://github.com/user-attachments/assets/441b3503-c6f4-4b1f-b06f-a5ae067946cc" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G4-X Chip</a> (29%)</b>
+<br>
+<li><img width="16" height="16" alt="g6" src="https://github.com/user-attachments/assets/9c153886-1100-442b-a5f1-b943e57d3ad4" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Agito-Items"><b> G6 Chip</a> (14%)</b>
+<br>
+<br>
+<img width="450" height="208" alt="image" src="https://github.com/user-attachments/assets/6dd3d956-bec2-4f77-8026-7fe814fa4d74" />
+</ul>
+</details>
 </ul>
 </details>
                 <b><h2>How to Obtain:</h2></b>
