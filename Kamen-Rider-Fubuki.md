@@ -4,7 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="fubukidriver" src="https://github.com/user-attachments/assets/38f2fca1-cf35-4f08-b499-219a7b5084b4" />
 <b>Ongekimei (Fubuki)</b>.
 </a>
-
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onibue_fubuki" src="https://github.com/user-attachments/assets/38b404cc-2ebd-4593-91b4-5f290232cad5" />
+<b> Henshin Onibue (Fubuki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 <ul>
     
 <img width="250" height="531" alt="Fubuki" src="https://github.com/user-attachments/assets/7f0bbae2-2d37-4514-b830-c6240a9affc4" />
