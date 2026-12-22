@@ -2,7 +2,7 @@
 <br>
 To find Category Ace Undeads, the player must obtain the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Neutral-Effects">
 <img width="18" height="18" alt="unsealed" src="https://github.com/user-attachments/assets/a5c1f9d6-dec5-4634-b509-828b77cf3ddc" />
-<b>Unsealed Effect</b></a>, where there is a <b>7% chance</b> of an <b>Ace Undead</b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">
+<b>Unsealed Effect</b></a>, where there is an <b>8% chance</b> of an <b>Ace Undead</b> spawning in place of a standard <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Undead-(Mob)">
 <img width="16" height="16" alt="undead_buckle" src="https://github.com/user-attachments/assets/12d22762-d1d6-4e15-a556-75d98dc2bdd3" />
 <b>Undead</b></a>.
 <br>
