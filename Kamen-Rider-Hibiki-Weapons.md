@@ -3,17 +3,21 @@
 <details>
     <summary>
         <h3>Ongekibos
-<img width="16" height="16" alt="ongekibo_rekka" src="https://github.com/user-attachments/assets/b7394ee4-20be-45ed-bbdb-fe7581a1d510" />
+<img width="16" height="16" alt="ongekibo_rekka" src="https://github.com/user-attachments/assets/b5196ce4-3984-48c6-a681-3307458a1947" />
         </h3>
     </summary>
     <ul>
 <details>
     <summary>
         <h3>Ongekibo Rekka
-<img width="16" height="16" alt="ongekibo_rekka" src="https://github.com/user-attachments/assets/6d1bb74d-c830-4a3e-9da1-1add1e9d29c8" />
+<img width="16" height="16" alt="ongekibo_rekka" src="https://github.com/user-attachments/assets/d2c97a81-4a2f-4d60-94fb-b4371ffaed21" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo Rekka" src="https://github.com/user-attachments/assets/22172c32-723c-4503-b1b4-174986455328" />
         <br>
         <br>
         Primarily used by
@@ -33,7 +37,7 @@
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/4cd1b603-9e1d-445a-9f2b-9b02f9d9d9ec" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b0ecb82b-b909-4955-8fe5-99ff50e92aa4" />
 <br>
 Crafted with:
 <blockquote>
@@ -55,10 +59,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekibo Yamase
-<img width="16" height="16" alt="ongekibo_yamase" src="https://github.com/user-attachments/assets/ef0da93e-85c9-46b8-b5a2-186e574c4049" />
+<img width="16" height="16" alt="ongekibo_yamase" src="https://github.com/user-attachments/assets/c95c8a9a-45a4-4734-83cf-349642dd0338" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo yamase" src="https://github.com/user-attachments/assets/db8ac256-33cc-45ee-9c65-89130c91c974" />
         <br>
         <br>
         Primarily used by
@@ -78,7 +86,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/2c4df0bf-cbee-4192-9f14-c3936016aa8f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/10d06da2-ad13-43a7-8723-ca7497351f08" />
 <br>
 Crafted with:
 <blockquote>
@@ -100,10 +108,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekibo Rakurai
-<img width="16" height="16" alt="ongekibo_rakurai" src="https://github.com/user-attachments/assets/fd5576dd-a18d-49d7-9e52-6ab8f7cb7946" />
+<img width="16" height="16" alt="ongekibo_rakurai" src="https://github.com/user-attachments/assets/d2293c96-304a-473c-9364-8998245165c3" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo Rakurai" src="https://github.com/user-attachments/assets/830aa04a-3c58-4675-bf2a-53e429f4a17c" />
         <br>
         <br>
         Primarily used by
@@ -123,7 +135,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/eba5d748-a41d-4c82-a5d2-a0fadeb61fad" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/3bcfeda3-72ae-4fd7-a6c5-2e8d31dc438d" />
 <br>
 Crafted with:
 <blockquote>
@@ -145,10 +157,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekibo Shakubyoushi
-<img width="16" height="16" alt="ongekibo_shakubyoushi" src="https://github.com/user-attachments/assets/6aabbcf5-254d-4eab-a7b8-38dc575c4989" />
+<img width="16" height="16" alt="ongekibo_shakubyoushi" src="https://github.com/user-attachments/assets/78cad1f4-32e0-4ab3-a74b-e1875d15ed1e" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo Shakubyoushi" src="https://github.com/user-attachments/assets/800dffe5-3d2d-4657-b8c1-d7480cc53947" />
         <br>
         <br>
         Primarily used by
@@ -168,7 +184,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/f69c165e-ca3a-43d4-8d1b-c8bb4b99c507" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/4b68cd88-a297-49d5-b863-a23498456357" />
 <br>
 Crafted with:
 <blockquote>
@@ -190,10 +206,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekibo Nachiguro
-<img width="16" height="16" alt="ongekibo_nachiguro" src="https://github.com/user-attachments/assets/0e16f1c0-4cbc-46e8-8d41-8ce10ae46ef9" />
+<img width="16" height="16" alt="ongekibo_nachiguro" src="https://github.com/user-attachments/assets/bb8c2245-e7d4-4727-9725-0a2bcc5091b8" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo Nachiguro" src="https://github.com/user-attachments/assets/37467d6a-7842-477f-90b3-8bb11b8a14df" />
         <br>
         <br>
         Primarily used by
@@ -213,7 +233,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/58e46df8-52f6-4570-9118-311295f94bb1" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/18c3a2f6-bc05-4e7a-98ba-066e41b22691" />
 <br>
 Crafted with:
 <blockquote>
@@ -235,10 +255,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekibo Rokushou
-<img width="16" height="16" alt="ongekibo_rokushou" src="https://github.com/user-attachments/assets/c2d4c151-84a5-48e0-8904-b867a7e63cab" />
+<img width="16" height="16" alt="ongekibo_rokushou" src="https://github.com/user-attachments/assets/d37b6115-45a9-45c6-bb77-e6bc4bee3a1e" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo Rokushou" src="https://github.com/user-attachments/assets/c51e725a-6b13-4d82-80cf-97456855a3f5" />
         <br>
         <br>
         Primarily used by
@@ -258,7 +282,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/025e80d8-52c1-4a61-9068-72364d93b701" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c123304a-63d9-4ceb-b0f0-ba6a1eabac04" />
 <br>
 Crafted with:
 <blockquote>
@@ -280,10 +304,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekibo Gouriki
-<img width="16" height="16" alt="ongekibo_gouriki" src="https://github.com/user-attachments/assets/aadc5e68-ade8-404f-bc94-82de25bad542" />
+<img width="16" height="16" alt="ongekibo_gouriki" src="https://github.com/user-attachments/assets/f4f054ca-2780-4bda-ab22-da245773e3fb" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo Gouriki" src="https://github.com/user-attachments/assets/70885262-f62e-4965-a8b8-beb249dae363" />
         <br>
         <br>
         Primarily used by
@@ -303,7 +331,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/247192e5-8097-425d-9cfa-f3aae8b56e57" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/8731117e-cc96-49da-a933-cb57ba3291f3" />
 <br>
 Crafted with:
 <blockquote>
@@ -325,10 +353,14 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekibo Ressui
-<img width="16" height="16" alt="ongekibo_gouriki" src="https://github.com/user-attachments/assets/aadc5e68-ade8-404f-bc94-82de25bad542" />
+<img width="16" height="16" alt="ongekibo_ressui" src="https://github.com/user-attachments/assets/7fc92992-c167-4afb-9067-9b0f4f86f4b5" />
         </h3>
     </summary>
     <ul>
+        <br>
+        When held, this weapons texture will change:
+        <br>
+<img width="160" height="160" alt="Ongekibo Ressui" src="https://github.com/user-attachments/assets/026b7f0e-0d2f-4b57-bb9c-027769f18d30" />
         <br>
         <br>
         Primarily used by
@@ -348,7 +380,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e6ec3377-d968-4928-ae98-8dda7d85db3f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6372f43c-02a8-49ef-b1a0-9f79aad133b7" />
 <br>
 Crafted with:
 <blockquote>
@@ -371,8 +403,15 @@ Crafted with:
 </details>
 <details>
     <summary>
+        <h3>Armed Sabers
+<img width="16" height="16" alt="armed_saber" src="https://github.com/user-attachments/assets/04a53eee-8e97-4e99-880e-d687c29ddb2d" />
+        </h3>
+    </summary>
+    <ul>
+<details>
+    <summary>
         <h3>Armed Saber
-<img width="16" height="16" alt="armed_saber" src="https://github.com/user-attachments/assets/6610a724-e163-41b1-b59a-8158163a0c25" />
+<img width="16" height="16" alt="armed_saber" src="https://github.com/user-attachments/assets/4b150c97-cdc2-462e-86c8-90fdb20d6b8d" />
         </h3>
     </summary>
     <ul>
@@ -397,7 +436,54 @@ Right-Clicking this weapon allows you to access <a href="https://github.com/kelc
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7093f7bf-d487-4ed6-a60d-edc21c3da7ef" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/4e1c8991-823c-413e-b678-d580314caed1" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Weapons">
+            <b>Midaredouji no Hamono</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+<details>
+    <summary>
+        <h3>Armed Saber (Sengoku Period)
+<img width="16" height="16" alt="armed_saber_sengoku" src="https://github.com/user-attachments/assets/2640ff07-ea2a-47f3-879f-2bdadde27db1" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki">
+            <b>Kamen Rider Hibiki.</b>
+        </a>
+        <br>
+        <br>
+Right-Clicking this weapon allows you to access <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki"><b>Kamen Rider Hibiki's</a> Armed Form (Sengoku Period)</b>.
+<br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                13 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Sword.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/5c357e73-0aec-4cda-acad-1282c4826e63" />
 <br>
 Crafted with:
 <blockquote>
@@ -416,10 +502,19 @@ Crafted with:
 </blockquote>
     </ul>
 </details>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Ongekikans
+<img width="16" height="16" alt="ongekikan_reppuu" src="https://github.com/user-attachments/assets/89cb21ea-8da4-481b-b39d-89f75b81e392" />
+        </h3>
+    </summary>
+    <ul>
 <details>
     <summary>
         <h3>Ongekikan Reppuu
-<img width="16" height="16" alt="ongekikan_reppuu" src="https://github.com/user-attachments/assets/f31391ca-ff0f-444d-86ef-c4326c3b219f" />
+<img width="16" height="16" alt="ongekikan_reppuu" src="https://github.com/user-attachments/assets/89cb21ea-8da4-481b-b39d-89f75b81e392" />
         </h3>
     </summary>
     <ul>
@@ -442,7 +537,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/ce3518c9-d58c-41fc-88b0-5032a31b8e90" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/5a69d22a-ae45-45e7-a45d-5248160d04d8" />
 <br>
 Crafted with:
 <blockquote>
@@ -463,15 +558,62 @@ Crafted with:
 </details>
 <details>
     <summary>
+        <h3>Ongekikan Arashi
+<img width="16" height="16" alt="ongekikan_arashi" src="https://github.com/user-attachments/assets/a5d9ef1c-18aa-4e69-be7b-d2db40d823a7" />
+        </h3>
+    </summary>
+    <ul>
+        <br>
+        <br>
+        Primarily used by
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Touki">
+            <b>Kamen Rider Touki (Series).</b>
+        </a>
+        <br>
+        <br>
+        <b><h2>This weapon's stats are:</h2></b>
+        <ul>
+            <li>
+                7 Attack Damage
+            </li>
+            <li>
+                1.6 Attack Speed
+            </li>
+        </ul>
+        <b><h2>This weapon functions as a Bow.</h2></b>
+        <b><h2>How to obtain:</h2></b>
+<img width="247" height="121" alt="image" src="https://github.com/user-attachments/assets/00d8ddc2-3f03-4682-be96-10b39c45a875" />
+<br>
+Crafted with:
+<blockquote>
+    <li>
+        7 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b>Red Onishi</b>
+    </li>
+    <li>
+        1
+        <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+            <b>Henshin Onibue (Toki)</b>
+        </a>
+    </li>
+    <li>
+        1 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Misc-Items"><b>Base Weapon</b>
+    </li>
+</blockquote>
+    </ul>
+</details>
+    </ul>
+</details>
+<details>
+    <summary>
         <h3>Ongekigens
-<img width="16" height="16" alt="ongekigen_retsurai" src="https://github.com/user-attachments/assets/24c549f1-606c-4cdb-81b6-b769434d14d8" />
+<img width="16" height="16" alt="ongekigen_retsurai" src="https://github.com/user-attachments/assets/738a4ab5-fd60-400b-96a1-51422f4a7ee8" />
         </h3>
     </summary>
     <ul>
 <details>
     <summary>
         <h3>Ongekigen Retsurai
-<img width="16" height="16" alt="ongekigen_retsurai" src="https://github.com/user-attachments/assets/10d48a3f-a90f-4b82-8bca-075f63612522" />
+<img width="16" height="16" alt="ongekigen_retsurai" src="https://github.com/user-attachments/assets/7002d0a3-54ae-4788-94af-b6f559c1ebbb" />
         </h3>
     </summary>
     <ul>
@@ -494,7 +636,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/80193008-10d9-4f85-8e25-c19f69727d3b" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/0f08701c-1339-4d29-be81-ee5fbb77848b" />
 <br>
 Crafted with:
 <blockquote>
@@ -516,7 +658,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongeki Shingen Retsuzan
-<img width="16" height="16" alt="ongeki_shingen_retsuzan" src="https://github.com/user-attachments/assets/3130e559-09da-4a52-acf1-df9423a0fb47" />
+<img width="16" height="16" alt="ongeki_shingen_retsuzan" src="https://github.com/user-attachments/assets/d7793e17-93a6-4ea3-bb8d-57ddf10d02d2" />
         </h3>
     </summary>
     <ul>
@@ -539,7 +681,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/7ed8d0ec-4c32-4a9a-b837-a6686d47707d" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b79f963a-9d11-4fbc-b946-b694453a4dc8" />
 <br>
 Crafted with:
 <blockquote>
@@ -561,7 +703,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekigen Enma
-<img width="16" height="16" alt="ongekigen_enma" src="https://github.com/user-attachments/assets/00989d13-de04-4221-bed2-6a3c9ffd93d4" />
+<img width="16" height="16" alt="ongekigen_enma" src="https://github.com/user-attachments/assets/54aee471-ae80-4b33-81aa-1a9f531ec0d4" />
         </h3>
     </summary>
     <ul>
@@ -584,7 +726,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/91b70060-d520-4774-8640-599767017450" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/38ab630d-ff60-4df5-b3e7-3c41defa9716" />
 <br>
 Crafted with:
 <blockquote>
@@ -606,7 +748,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekigen Togenkyo
-<img width="16" height="16" alt="ongekigen_enma" src="https://github.com/user-attachments/assets/00989d13-de04-4221-bed2-6a3c9ffd93d4" />
+<img width="16" height="16" alt="ongekigen_togenkyo" src="https://github.com/user-attachments/assets/211fb041-f7b1-4afb-8833-f47cd18e49e7" />
         </h3>
     </summary>
     <ul>
@@ -629,7 +771,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/42917477-23b6-4389-a1b2-b0a41a06504d" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/c3dad7e0-6c95-4c63-94f0-f9cb183eaccb" />
 <br>
 Crafted with:
 <blockquote>
@@ -653,14 +795,14 @@ Crafted with:
 <details>
     <summary>
         <h3>7 Senki Weapons
-<img width="16" height="16" alt="echo_sword_onsaken" src="https://github.com/user-attachments/assets/fe450075-a899-4f2f-93af-261a725d8317" />
+<img width="16" height="16" alt="echo_sword_onsaken" src="https://github.com/user-attachments/assets/0cd06711-3aea-4987-86b0-c50735186a7c" />
         </h3>
     </summary>
     <ul>
 <details>
     <summary>
         <h3>Echo Sword Onsaken
-<img width="16" height="16" alt="echo_sword_onsaken" src="https://github.com/user-attachments/assets/47b82224-b252-4290-a10f-bebd4f1c5e3e" />
+<img width="16" height="16" alt="echo_sword_onsaken" src="https://github.com/user-attachments/assets/6d8fb460-add3-4d4c-a936-64acdd7d55b5" />
         </h3>
     </summary>
     <ul>
@@ -683,7 +825,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1f417cdf-3a5a-4d63-980e-c25b91bc4da9" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/35eb9a3a-7e71-41f1-a844-3da39fff9ca1" />
 <br>
 Crafted with:
 <blockquote>
@@ -705,7 +847,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekikanabo Retto
-<img width="16" height="16" alt="ongekikanabo_retto" src="https://github.com/user-attachments/assets/3f7b6690-1e20-4e78-8bc6-cb5bb74e61dd" />
+<img width="16" height="16" alt="ongekikanabo_retto" src="https://github.com/user-attachments/assets/5395816e-4589-4785-9a78-1e38e7af5819" />
         </h3>
     </summary>
     <ul>
@@ -728,7 +870,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/2178fb49-59be-4d8f-a66e-41aa1116f145" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b2ed9ef1-7e00-4b0d-be45-7096903b73c7" />
 <br>
 Crafted with:
 <blockquote>
@@ -750,7 +892,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekitriangle Ressetsu
-<img width="16" height="16" alt="ongekisankaku_ressetsu" src="https://github.com/user-attachments/assets/671fe876-d1ad-405f-ad3c-fd36e77bb95a" />
+<img width="16" height="16" alt="ongekisankaku_ressetsu" src="https://github.com/user-attachments/assets/f61ec8f2-a814-42e4-94f1-5cfbd2b13394" />
         </h3>
     </summary>
     <ul>
@@ -773,7 +915,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/31949893-e0ca-46d3-aa8d-438375f6026f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1a93a4ab-5735-4da4-9ba3-0d4fff760083" />
 <br>
 Crafted with:
 <blockquote>
@@ -795,7 +937,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekishinbaru Retsuban
-<img width="16" height="16" alt="ongeki_shincho_retsuban" src="https://github.com/user-attachments/assets/266a7fa6-0630-4dbb-bff4-ef7f8e03ab3c" />
+<img width="16" height="16" alt="ongeki_shincho_retsuban" src="https://github.com/user-attachments/assets/059cc6ab-e031-466d-b39f-09a5c6c59b8d" />
         </h3>
     </summary>
     <ul>
@@ -818,7 +960,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Sword.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/b676db98-88c0-45a0-9dd9-f0633a2447ed" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/1521bd2a-c3c7-4740-83ab-993944946460" />
 <br>
 Crafted with:
 <blockquote>
@@ -840,7 +982,7 @@ Crafted with:
 <details>
     <summary>
         <h3>Ongekiflute Rekku
-<img width="16" height="16" alt="ongekiflute_rekku" src="https://github.com/user-attachments/assets/c4ec7f3a-c61f-458c-9207-34ed43b044b1" />
+<img width="16" height="16" alt="ongekiflute_rekku" src="https://github.com/user-attachments/assets/8ad29e11-f1fa-4454-8666-5339755608b8" />
         </h3>
     </summary>
     <ul>
@@ -863,7 +1005,7 @@ Crafted with:
         </ul>
         <b><h2>This weapon functions as a Bow.</h2></b>
         <b><h2>How to obtain:</h2></b>
-<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/a5b38e62-e6fe-4467-bbd4-6af27971735f" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/6c9db57c-9867-4c4c-b1e0-1b564b5cf57e" />
 <br>
 Crafted with:
 <blockquote>
