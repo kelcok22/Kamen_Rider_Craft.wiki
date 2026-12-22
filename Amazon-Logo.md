@@ -8,7 +8,7 @@ Used for display or can be used for <b>one of two banner patterns:</b>
 <br>
 <img width="563" height="441" alt="image" src="https://github.com/user-attachments/assets/936341d3-1bca-444b-81c0-d7686c66aa5f" />
 <b><h2>How to obtain:</h2></b>
-<img width="244" height="122" alt="image" src="https://github.com/user-attachments/assets/b79b48c4-5f0b-427b-a6c0-1d408ab36f6e" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/d19ca199-91c5-48a3-8835-20b4e848da2e" />
 <br>
 Crafted with:
 <blockquote>
