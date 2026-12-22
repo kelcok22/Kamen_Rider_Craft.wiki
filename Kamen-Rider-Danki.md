@@ -4,6 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="dankidriver" src="https://github.com/user-attachments/assets/1d4de36a-74c1-4cd1-a3b7-41d8b05b297e" />
 <b>Ongekiko Mikageban</b>.
 </a>
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onsa_danki" src="https://github.com/user-attachments/assets/30d44c6d-2794-4f62-a8a9-758927552eed" />
+<b> Henshin Onsa (Danki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 
 <ul>
     
