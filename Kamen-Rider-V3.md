@@ -1,23 +1,23 @@
 ### This page goes over the forms and effects for <b>Kamen Rider V3.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/V3-Armor">
-    <img width="16" height="16" alt="double_typhoon" src="https://github.com/user-attachments/assets/668b3e52-024c-4891-a7a7-1443d8adf60e">
+    <img width="16" height="16" alt="double_typhoon" src="https://github.com/user-attachments/assets/00813a13-ab64-470b-8bef-3b4455967098" />
     <b>Double Typhoon</b>.
 </a>
 
 <details>
     <summary>
         <h3>Base Form
-            <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/5cd26af0-2ba8-4589-b34c-1af86066404b">
+            <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/10523de3-5aba-479e-8d88-598b7d7f0b46" />
         </h3>
     </summary>
     <ul>
-        <img width="237" height="522" alt="V3" src="https://github.com/user-attachments/assets/e3617e7c-8b9a-49e6-b61f-41ab3ecb6d02" />
+        <img width="237" height="522" alt="V3" src="https://github.com/user-attachments/assets/3eaaa70d-06a7-49b6-ac43-e024a196f49d" />
         <br>
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items">
-            <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/892352bd-6f6d-4e08-a432-1b16143de117">
+            <img width="16" height="16" alt="double_typhoon_core" src="https://github.com/user-attachments/assets/4c7c0261-1dab-4ed9-8a4c-3e4debe0eb71" />
             <b>Double Typhoon Core.</b>
         </a>
         <br>
@@ -60,16 +60,16 @@ This rider transforms with the
 <details>
     <summary>
         <h3>Blue Form
-            <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/a66b97fc-6a09-415d-ab71-24649d817685">
+            <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/bcaec180-8f1a-4c4a-9749-8f09a6f20887" />
         </h3>
     </summary>
     <ul>
-        <img width="237" height="522" alt="V3_blue" src="https://github.com/user-attachments/assets/d9649f83-6caf-42f2-9cbc-d7baf5d5c24b" />
+        <img width="237" height="522" alt="V3_blue" src="https://github.com/user-attachments/assets/6f9aacf4-25fb-4c05-96e3-a45b86b3b798" />
         <br>
         <br>
         Accessed with the
         <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-V3-Items">
-            <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/a66b97fc-6a09-415d-ab71-24649d817685">
+            <img width="16" height="16" alt="blue_double_typhoon_core" src="https://github.com/user-attachments/assets/aa95efd4-5b31-45e7-a8c8-1a302a6f758b" />
             <b>Blue Double Typhoon Core.</b>
         </a>
         <br>
@@ -105,7 +105,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="237" height="522" alt="V3_artist" src="https://github.com/user-attachments/assets/e8b23fcd-3a45-4811-aab0-2b7262c56e7f" />
+        <img width="237" height="522" alt="V3_artist" src="https://github.com/user-attachments/assets/db555e72-5fb4-4026-9b78-77b4c98c5ab2" />
         <br>
         <br>
         Accessed with the
@@ -144,7 +144,7 @@ This rider transforms with the
         </h3>
     </summary>
     <ul>
-        <img width="352" height="572" alt="V3 firesalamander" src="https://github.com/user-attachments/assets/b8336a8c-0b06-42ee-a57d-d2e949ed9472" />
+        <img width="410" height="667" alt="V3 firesalamander" src="https://github.com/user-attachments/assets/97931291-a1e7-4db6-bd4e-5a112558ba30" />
         <br>
         <br>
         Accessed with the
