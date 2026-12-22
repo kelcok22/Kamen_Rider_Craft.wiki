@@ -192,6 +192,80 @@ This Mob appears in: <b>Kamen Rider Battle Stage: Faiz vs Delta (2003, Stageshow
 </details>
 <details>
     <summary>
+        <h3>Kamen Rider Jaki
+<img width="16" height="16" alt="jakidriver" src="https://github.com/user-attachments/assets/127588db-62e0-4495-8aac-cb4f483f1055" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Jaki"><b>Kamen Rider Jaki</a> Armor</b>, and thus has this armors effects.
+<br>
+<br>
+<img width="268" height="577" alt="Jaki" src="https://github.com/user-attachments/assets/13022f00-2faf-4dc9-8dce-07cacd17b059" />
+<ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="oni_ore" src="https://github.com/user-attachments/assets/80a0314d-56e7-46a4-9bae-013ed878689f" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Red Onishi</b> </li>
+
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="henshin_onsa_jaki" src="https://github.com/user-attachments/assets/add69ab6-7681-43d3-a298-d585422219f4" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Henshin Onsa (Jaki)</b></a> (75%)</li>
+                    <li>
+                        <img width="16" height="16" alt="henshin_onibue_kagayaki" src="https://github.com/user-attachments/assets/df1cc611-f344-4bb9-87ad-e336e3ed601b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Henshin Onibue (Kagayaki)</b></a> (25%)</li>
+                </ul>
+    </ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt </a> (20%)</b>
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider Hibiki: Special Show (2005, Stageshow)</b>
+</ul>
+</details>
+<details>
+    <summary>
+        <h3>Kamen Rider Mujaki
+<img width="16" height="16" alt="mujakidriver" src="https://github.com/user-attachments/assets/1f27163f-57a5-4153-ad3d-b5ab9aa9f960" />
+</h3></summary>
+<br>
+This Mob is using the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Mujaki"><b>Kamen Rider Mujaki</a> Armor</b>, and thus has this armors effects.
+<br>
+<br>
+<img width="252" height="531" alt="Mujaki" src="https://github.com/user-attachments/assets/dd57a10e-92d2-4880-bc39-26350f0e52e6" />
+<ul>
+<details>
+    <summary>
+        <h3>Drops
+</h3></summary>
+    <ul>
+<h3> This Mob will drop 2 items. </h3>
+
+<h6> Drop 1:</h6>
+                    <li>
+                        <img width="16" height="16" alt="oni_ore" src="https://github.com/user-attachments/assets/80a0314d-56e7-46a4-9bae-013ed878689f" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Red Onishi</b> </li>
+
+<h6> Drop 2:</h6>
+                    <li>
+                        <img width="16" height="16" alt="henshin_onsa_jaki" src="https://github.com/user-attachments/assets/add69ab6-7681-43d3-a298-d585422219f4" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Henshin Kigen (Mujaki)</b></a> (75%)</li>
+                    <li>
+                        <img width="16" height="16" alt="henshin_onibue_kagayaki" src="https://github.com/user-attachments/assets/df1cc611-f344-4bb9-87ad-e336e3ed601b" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items"><b> Henshin Onibue (Kagayaki)</b></a> (25%)</li>
+                </ul>
+    </ul>
+Spawns from:
+<blockquote>
+    <li><b><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Stageshow-Grunt">Stageshow Grunt </a> (20%)</b>
+</blockquote>
+<br>
+This Mob appears in: <b>Kamen Rider Hibiki: Special Show (2005, Stageshow)</b>
+</ul>
+</details>
+<details>
+    <summary>
         <h3>ChopHopper
 <img width="16" height="16" alt="chophopper_rider_belt" src="https://github.com/user-attachments/assets/13ed6abd-db8d-4efe-8aa1-c63cc73d6a43" />
 </h3></summary>
@@ -409,7 +483,7 @@ This Mob appears in: <b>Kamen Rider Wizard Special Show (2013, Stageshow)</b>
 This Mob is using <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Maja"><b>Kamen Rider Maja</b></a>'s <b>Maja Arms Form</b>, and thus has this forms effects.
 <br>
 <br>
-<img width="397" height="532" alt="Maja" src="https://github.com/user-attachments/assets/451f18d9-e18d-4ebc-9ae8-3c7a5ae74c6f" />
+<img width="408" height="547" alt="Maja" src="https://github.com/user-attachments/assets/d8dffab5-c8d8-4076-bd05-ddcd710af858" />
 <ul>
 <br>
 This mob spawns holding <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Weapons"><b>Maja's Sword</b></a>.
@@ -422,11 +496,11 @@ This mob spawns holding <a href="https://github.com/kelcok22/Kamen_Rider_Craft/w
 
 <h6> Drop 1:</h6>
                     <li>
-                        <img width="16" height="16" alt="himawari_lockseed" src="https://github.com/user-attachments/assets/9d30f0e5-939e-460a-9a9e-6b20fcc70bf1" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Items"><b> Himawari Lockseeds</b> </li>
+                        <img width="16" height="16" alt="himawari_lockseed" src="https://github.com/user-attachments/assets/fa48e82f-4edf-4a24-aa58-3a4593af13e6" /> 1-3 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Items"><b> Himawari Lockseeds</b> </li>
 
 <h6> Drop 2:</h6>
                     <li>
-                        <img width="16" height="16" alt="maja_lockseed" src="https://github.com/user-attachments/assets/a2b7116c-4011-4e53-a6fc-d81188673109" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Items"><b> Maja Lockseed</b></a></li>
+                        <img width="16" height="16" alt="maja_lockseed" src="https://github.com/user-attachments/assets/e7e5368c-5662-4c2e-a612-c6c9b086696d" /><a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Gaim-Items"><b> Maja Lockseed</b></a></li>
                 </ul>
     </ul>
 Spawns from:
