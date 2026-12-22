@@ -4,7 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="toukidriver" src="https://github.com/user-attachments/assets/f79c59de-7df5-4ff2-9918-f31d12395558" />
 <b>Ongekiko (Touki)</b>.
 </a>
-
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onsa_touki" src="https://github.com/user-attachments/assets/3188c380-f572-42cb-babd-cf10f6acf9a9" />
+<b> Henshin Onsa (Touki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 <ul>
     
 <img width="254" height="541" alt="Touki movie" src="https://github.com/user-attachments/assets/f6b5947a-689a-45da-bb15-05246bb1cd0a" />
