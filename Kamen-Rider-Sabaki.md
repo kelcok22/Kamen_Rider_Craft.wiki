@@ -4,10 +4,15 @@ This rider transforms with the
 <img width="16" height="16" alt="sabakidriver" src="https://github.com/user-attachments/assets/e4bd7764-09c1-4f40-8abc-6961374565e3" />
 <b>Ongekishin Gokuraku</b>.
 </a>
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_kigen_sabaki" src="https://github.com/user-attachments/assets/3a339db9-b3a0-4b5a-94f1-ab2c52869abc" />
+<b> Henshin Kigen (Sabaki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 
 <ul>
     
-<img width="261" height="533" alt="Sabaki" src="https://github.com/user-attachments/assets/d0a9ebb8-9dec-4f8f-a416-26daef3107a2" />
+<img width="252" height="534" alt="Sabaki" src="https://github.com/user-attachments/assets/e14f79e9-ca5a-44eb-979a-dd35025e8c24" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
