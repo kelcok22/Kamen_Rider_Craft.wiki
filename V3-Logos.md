@@ -12,7 +12,7 @@ Used for display or can be used for <b>one of three banner patterns:</b>
 <br>
 <img width="871" height="416" alt="image" src="https://github.com/user-attachments/assets/7eb9bd79-3a99-459b-96e8-a8e90b626fb8" />
 <b><h2>How to obtain:</h2></b>
-<img width="245" height="121" alt="image" src="https://github.com/user-attachments/assets/0835b86b-3c56-4894-a005-2eab04c5eed8" />
+<img width="247" height="122" alt="image" src="https://github.com/user-attachments/assets/e8049021-f390-4f6c-962c-7d7d28687ce3" />
 <br>
 Crafted with:
 <blockquote>
