@@ -4,7 +4,11 @@ This debatable rider transforms with the
 <img width="16" height="16" alt="kyosukedriver" src="https://github.com/user-attachments/assets/1fee385e-c62c-4df7-9355-16ccae5393a7" />
 <b>Ongekiko (Transformed Kyosuke)</b>.
 </a>
-
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onsa_kyoki" src="https://github.com/user-attachments/assets/990f1755-c939-4a55-a8f9-d58e68f15d3b" />
+<b> Henshin Onsa (Kyoki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 <ul>
     
 <img width="254" height="531" alt="Transformed Kyosuke" src="https://github.com/user-attachments/assets/037d567a-e8b7-4381-a3f3-6c90fe4a21f1" />
