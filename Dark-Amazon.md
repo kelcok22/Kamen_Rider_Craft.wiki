@@ -1,7 +1,7 @@
 ### This page goes over the effects for <b>Dark Amazon.</b>
 This rider transforms with the
 <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Amazon-Armor">
-    <img width="16" height="16" alt="dark_condorer" src="https://github.com/user-attachments/assets/d866282e-8196-4e2a-9918-d81da72780d0" />
+    <img width="16" height="16" alt="dark_condorer" src="https://github.com/user-attachments/assets/704c2729-50a9-47df-89c4-a6584f4679c6" />
     <b>Condorer (Dark Amazon)</b>.
 </a>
 
