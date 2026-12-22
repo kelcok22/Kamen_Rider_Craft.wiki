@@ -4,6 +4,11 @@ This rider transforms with the
 <img width="16" height="16" alt="ibukidriver" src="https://github.com/user-attachments/assets/a6764424-d367-446a-abc7-bbb0ef0a8b5a" />
 <b>Ongekimei Narukaze</b>.
 </a>
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_onibue_ibuki" src="https://github.com/user-attachments/assets/aeb8c919-e3c3-4a6b-a635-46e106d89c52" />
+<b> Henshin Onibue Onteki</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 
 <ul>
     
