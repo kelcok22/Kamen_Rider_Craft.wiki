@@ -4,10 +4,15 @@ This rider transforms with the
 <img width="16" height="16" alt="shukidriver" src="https://github.com/user-attachments/assets/dacb87d0-f70d-4359-a44f-2f92e9a7278e" />
 <b>Ongekishin</b>.
 </a>
+<br>
+<br>
+Right-Clicking the <a href="https://github.com/kelcok22/Kamen_Rider_Craft/wiki/Kamen-Rider-Hibiki-Items">
+<img width="16" height="16" alt="henshin_kigen_shuki" src="https://github.com/user-attachments/assets/30c2ead0-b6b5-4ff1-8940-d9d06738eee9" />
+<b> Henshin Kigen Onjo (Shuki)</b></a> while transformed will put the player into <b>Unmasked Form</b>, which will reveal the <b>Players Head</b> while keeping the same effects.
 
 <ul>
     
-<img width="261" height="532" alt="Shuki" src="https://github.com/user-attachments/assets/4822c90e-e8cd-41c1-b13a-7e6773056e2e" />
+<img width="252" height="531" alt="Shuki" src="https://github.com/user-attachments/assets/5ae904d4-fb56-4585-9b3f-70e5a3fd3314" />
     <br>
     <br>
     <b><h2>This Riders effects include:</h2></b>
